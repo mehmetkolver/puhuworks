@@ -48,3 +48,35 @@ body { margin: 0; background: var(--bg); }
 /* Rakam şeridi 3 öğe (2026-12-03: "Ekip" maddesi kaldırıldı). Telefonda alt alta. */
 .pw-proof { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @container pw (max-width: 640px) { .pw-proof { grid-template-columns: minmax(0, 1fr); } }
+
+/* Telefon şeridi, mobil (2026-12-03 düzeltmesi): ortaya hizalı kaydırma iOS'ta ilk telefonu yarım gösteriyordu.
+   Başa hizalı: ilk ekran tam, sonraki yandan görünür (kaydırılabildiği belli olur). */
+@container pw (max-width: 640px) {
+  .pw-phones { scroll-snap-type: x proximity; scroll-padding-inline: clamp(20px, 12.6px + 1.9cqw, 40px); }
+  .pw-phones .pw-phone { width: 58%; scroll-snap-align: start; }
+}
+
+/* Açılış animasyonu (Intro.astro). Yalnız <html data-intro> varken görünür. */
+.intro { display: none; }
+[data-intro] .intro {
+  position: fixed; inset: 0; z-index: 100; display: grid; place-items: center;
+  background: var(--bg); transition: transform 600ms var(--ease-in-out), opacity 600ms var(--ease-in-out);
+}
+[data-intro] body { overflow: hidden; }
+.intro-out .intro { transform: translateY(-100%); opacity: 0.98; }
+.intro__mark { display: flex; flex-direction: column; align-items: center; gap: 18px; }
+.intro__svg { overflow: visible; }
+.intro__ring { fill: none; stroke: var(--brand); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 82; stroke-dashoffset: 82; transform-box: fill-box; transform-origin: center; transform: rotate(-90deg); animation: intro-draw 700ms var(--ease-out) forwards; }
+.intro__ring--r { animation-delay: 120ms; }
+.intro__pupil { fill: var(--brand); transform-box: fill-box; transform-origin: center; transform: scale(0); animation: intro-pop 360ms var(--ease-out) forwards; animation-delay: 620ms; }
+.intro__pupil--r { animation-delay: 700ms; }
+.intro__beak { fill: var(--brand); stroke: var(--brand); stroke-width: 2; stroke-linejoin: round; opacity: 0; transform: translateY(-6px); animation: intro-beak 360ms var(--ease-out) forwards; animation-delay: 820ms; }
+.intro__word { font: 600 15px/1 var(--font-display); letter-spacing: 0.6em; margin-right: -0.6em; color: var(--ink); opacity: 0; animation: intro-word 600ms var(--ease-out) forwards; animation-delay: 880ms; }
+@keyframes intro-draw { to { stroke-dashoffset: 0; } }
+@keyframes intro-pop { 60% { transform: scale(1.25); } to { transform: scale(1); } }
+@keyframes intro-beak { to { opacity: 1; transform: none; } }
+@keyframes intro-word { from { letter-spacing: 0.9em; } to { opacity: 1; letter-spacing: 0.16em; margin-right: -0.16em; } }
+/* Perde açıkken hero beklesin; perde kalkınca kendi gecikmeleriyle başlasın. */
+[data-intro]:not(.intro-out) .hero .pw-rise, [data-intro]:not(.intro-out) .hero-word,
+[data-intro]:not(.intro-out) .pw-badge, [data-intro]:not(.intro-out) .hero-stage * { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .intro { display: none !important; } }

@@ -1,0 +1,22 @@
+---
+/**
+ * Açılış animasyonu (2026-12-03, hesap sahibinin isteği): logo C "Halka" çizilir, göz bebekleri ve gaga belirir,
+ * PUHU WORKS yazısı açılır, perde yukarı kalkar. Oturumda bir kez (sessionStorage `pw-intro`).
+ *
+ * Yalnız Base.astro'daki baş betiği <html data-intro> koyarsa görünür: JavaScript kapalıysa, hareket azaltma
+ * tercihi açıksa ya da bu oturumda zaten gösterildiyse hiç çizilmez ve içerik beklemez. Perde açılırken
+ * hero animasyonları bekler, perde kalkınca başlar (site.css).
+ */
+---
+<div class="intro" aria-hidden="true">
+  <div class="intro__mark">
+    <svg class="intro__svg" viewBox="0 0 64 64" width="136" height="136">
+      <circle class="intro__ring intro__ring--l" cx="20" cy="28" r="13" />
+      <circle class="intro__ring intro__ring--r" cx="44" cy="28" r="13" />
+      <circle class="intro__pupil intro__pupil--l" cx="22.5" cy="26" r="4" />
+      <circle class="intro__pupil intro__pupil--r" cx="46.5" cy="26" r="4" />
+      <path class="intro__beak" d="M27.5 47L32 55L36.5 47Z" />
+    </svg>
+    <span class="intro__word">PUHU WORKS</span>
+  </div>
+</div>
