@@ -7,7 +7,7 @@ import type { Lang } from '../i18n';
 import { getDict, pathFor } from '../i18n';
 import { COMPANY } from '../i18n/legal';
 
-const SITE = 'https://puhuworks.com';
+const SITE = 'https://puhusoftware.com';
 
 export function homeJsonLd(lang: Lang): object {
   const t = getDict(lang);
@@ -15,7 +15,9 @@ export function homeJsonLd(lang: Lang): object {
   const org = {
     '@type': ['Organization', 'ProfessionalService'],
     '@id': `${SITE}/#org`,
-    name: 'Puhuworks',
+    name: 'Puhu Software',
+    // Eski ad (2026-12-04'e kadar): arama motorları iki adı aynı işletme olarak bağlasın.
+    alternateName: 'Puhuworks',
     legalName: COMPANY.name,
     url: SITE,
     logo: `${SITE}/apple-touch-icon.png`,
@@ -32,13 +34,12 @@ export function homeJsonLd(lang: Lang): object {
   const apps = [
     { name: 'Stocky', url: 'https://stocky.puhuworks.com/', category: 'BusinessApplication', os: 'iOS, Android, Web' },
     { name: '360 Garaj', url: 'https://360garaj.com/', category: 'LifestyleApplication', os: 'iOS, Android, Web' },
-    { name: 'Mojly', url: 'https://mojly.puhuworks.com/', category: 'EntertainmentApplication', os: 'iOS, Android' },
   ].map((a) => ({ '@type': 'SoftwareApplication', name: a.name, url: a.url, applicationCategory: a.category, operatingSystem: a.os, author: { '@id': `${SITE}/#org` } }));
   return {
     '@context': 'https://schema.org',
     '@graph': [
       org,
-      { '@type': 'WebSite', '@id': `${SITE}/#site`, url: SITE, name: 'Puhuworks', inLanguage: ['tr', 'en'], publisher: { '@id': `${SITE}/#org` } },
+      { '@type': 'WebSite', '@id': `${SITE}/#site`, url: SITE, name: 'Puhu Software', inLanguage: ['tr', 'en'], publisher: { '@id': `${SITE}/#org` } },
       { '@type': 'WebPage', '@id': `${url}#page`, url, name: t.meta.title, description: t.meta.description, inLanguage: lang, isPartOf: { '@id': `${SITE}/#site` }, about: { '@id': `${SITE}/#org` } },
       ...apps,
       { '@type': 'FAQPage', '@id': `${url}#faq`, inLanguage: lang, mainEntity: t.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },

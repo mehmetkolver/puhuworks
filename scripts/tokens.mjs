@@ -15,7 +15,7 @@ const flat = ['spacing', 'radius', 'duration', 'easing', 'breakpoint']
 const fonts = Object.entries(T.type.families).map(([k, v]) => `  --font-${k}: ${v};`);
 
 const out = [
-  `/* Puhuworks tasarım sistemi: design-system/tokens.json'dan üretildi (npm run tokens). Elle düzenlemeyin. */`,
+  `/* Puhu Software tasarım sistemi: design-system/tokens.json'dan üretildi (npm run tokens). Elle düzenlemeyin. */`,
   `:root, [data-theme="${first}"] {\n${themed(first)}\n}`,
   ...themes.slice(1).map((th) => `[data-theme="${th}"] {\n${themed(th)}\n}`),
   `:root {\n${[...flat, ...fonts].join('\n')}\n}`,

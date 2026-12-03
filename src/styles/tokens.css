@@ -1,4 +1,4 @@
-/* Puhuworks tasarım sistemi: design-system/tokens.json'dan üretildi (npm run tokens). Elle düzenlemeyin. */
+/* Puhu Software tasarım sistemi: design-system/tokens.json'dan üretildi (npm run tokens). Elle düzenlemeyin. */
 
 :root, [data-theme="dark"] {
   --bg: #0E0F12;
@@ -21,7 +21,6 @@
   --focus: #7FA6FF;
   --stocky: #4F7CFF;
   --garaj: var(--brand);
-  --mojly: #5AA0FF;
   --shadow-glow: 0 14px 36px -14px rgba(47,91,255,0.75);
   --shadow-float: 0 40px 80px -32px rgba(0,0,0,0.7);
   --shadow-none: none;
@@ -48,7 +47,6 @@
   --focus: #2448E0;
   --stocky: #0033CC;
   --garaj: var(--brand);
-  --mojly: #2E6BF5;
   --shadow-glow: 0 14px 32px -14px rgba(27,47,91,0.6);
   --shadow-float: 0 40px 80px -36px rgba(14,15,18,0.25);
   --shadow-none: none;

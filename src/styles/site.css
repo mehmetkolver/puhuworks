@@ -71,7 +71,7 @@ body { margin: 0; background: var(--bg); }
 .intro__pupil { fill: var(--brand); transform-box: fill-box; transform-origin: center; transform: scale(0); animation: intro-pop 360ms var(--ease-out) forwards; animation-delay: 620ms; }
 .intro__pupil--r { animation-delay: 700ms; }
 .intro__beak { fill: var(--brand); stroke: var(--brand); stroke-width: 2; stroke-linejoin: round; opacity: 0; transform: translateY(-6px); animation: intro-beak 360ms var(--ease-out) forwards; animation-delay: 820ms; }
-.intro__word { font: 600 15px/1 var(--font-display); letter-spacing: 0.6em; margin-right: -0.6em; color: var(--ink); opacity: 0; animation: intro-word 600ms var(--ease-out) forwards; animation-delay: 880ms; }
+.intro__word { font: 400 15px/1 var(--font-display); letter-spacing: 0.6em; margin-right: -0.6em; color: var(--ink); opacity: 0; animation: intro-word 600ms var(--ease-out) forwards; animation-delay: 880ms; }
 @keyframes intro-draw { to { stroke-dashoffset: 0; } }
 @keyframes intro-pop { 60% { transform: scale(1.25); } to { transform: scale(1); } }
 @keyframes intro-beak { to { opacity: 1; transform: none; } }
@@ -80,3 +80,4 @@ body { margin: 0; background: var(--bg); }
 [data-intro]:not(.intro-out) .hero .pw-rise, [data-intro]:not(.intro-out) .hero-word,
 [data-intro]:not(.intro-out) .pw-badge, [data-intro]:not(.intro-out) .hero-stage * { animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) { .intro { display: none !important; } }
+.intro__word b { font-weight: 700; }

@@ -1,15 +1,15 @@
 /** Türkçe metinler: REFERANS. en.ts bu yapıya uymak zorunda (Dict tipi). */
 export const tr = {
-      meta: { title: 'Mobil Uygulama Geliştirme ve Yazılım Ajansı · Puhuworks', description: 'Mobil uygulama yaptırmak mı istiyorsunuz? iOS ve Android uygulama, web yazılım ve yapay zeka entegrasyonunu tasarımdan yayına tek ekiple geliştiriyoruz.', skip: 'İçeriğe geç', ogAlt: 'Puhuworks: Fikrinizi insanların sevdiği bir ürüne dönüştürelim. Stocky, 360 Garaj ve Mojly ekranlarıyla.' },
+      meta: { title: 'Mobil Uygulama Geliştirme ve Yazılım Ajansı · Puhu Software', description: 'Mobil uygulama yaptırmak mı istiyorsunuz? iOS ve Android uygulama, web yazılım ve yapay zeka entegrasyonunu tasarımdan yayına tek ekiple geliştiriyoruz.', skip: 'İçeriğe geç', ogAlt: 'Puhu Software: Fikrinizi insanların sevdiği bir ürüne dönüştürelim. Stocky ve 360 Garaj ekranlarıyla.' },
       nav: { services: 'Hizmetler', products: 'Ürünler', quality: 'Kalite', process: 'Süreç', faq: 'SSS', contact: 'İletişim', cta: 'Projeni konuşalım' },
       themeToLight: 'Açık temaya geç', themeToDark: 'Koyu temaya geç',
       hero: { badge: 'Yazılım ajansı · Mobil uygulama, web ve yapay zeka',
         title: 'Fikrinizi insanların sevdiği bir ürüne dönüştürelim.', accent: [2, 3],
-        sub: 'Puhuworks; mobil uygulama, web platformu ve yapay zeka çözümlerini tasarımdan yayına tek ekiple üretir. Aşağıdaki dört ürünü sıfırdan biz geliştirdik; aynı özeni sizin projenize taşıyoruz.',
+        sub: 'Puhu Software; mobil uygulama, web platformu ve yapay zeka çözümlerini tasarımdan yayına tek ekiple üretir. Aşağıdaki üç ürünü sıfırdan biz geliştirdik; aynı özeni sizin projenize taşıyoruz.',
         cta: 'Ücretsiz keşif görüşmesi al', cta2: 'Ürünlerimizi incele', assure: ['İlk görüşme ücretsiz', 'Taahhüt yok', 'Türkçe ve İngilizce'] },
-      proof: { label: 'Rakamlarla Puhuworks', items: [
-        { n: '4', l: 'Sıfırdan geliştirdiğimiz uygulama' },
-        { n: '1.600+', l: 'Ürünlerimizdeki otomatik test dosyası' }, { n: '3', l: 'Platform: iOS, Android ve web' } ] },
+      proof: { label: 'Rakamlarla Puhu Software', items: [
+        { n: '3', l: 'Sıfırdan geliştirdiğimiz uygulama' },
+        { n: '1.500+', l: 'Ürünlerimizdeki otomatik test dosyası' }, { n: '3', l: 'Platform: iOS, Android ve web' } ] },
       tech: 'Kullandığımız teknolojiler',
       svc: { kicker: 'Hizmetler', title: 'Fikirden yayına, ihtiyacınız olan her şey.', lead: 'Bir ürünün başarılı olması için gereken her adımı tek çatı altında yürütüyoruz.',
         s1: { h: 'Mobil uygulama geliştirme', p: 'iOS ve Android için tek kod tabanıyla akıcı, mağazaya hazır uygulamalar.', tags: ['Flutter', 'iOS ve Android', 'Mağaza yayını'] },
@@ -46,15 +46,6 @@ export const tr = {
           tabs: [ { label: 'Panel ve randevu', h: 'Atölyenin günü tek ekranda', p: 'Ciro, net kâr, açık iş emirleri ve onay bekleyenler panelde; 360 Garaj\'dan gelen talepler ve randevular tek listede.', bullets: ['Günlük, haftalık, aylık ciro ve kâr', 'Çalışma saatlerine göre takvim', 'Talebe teklif ver, randevuya çevir'], alt: ['Servis+ panel', 'Servis+ randevular', 'Servis+ talepler'] },
             { label: 'Kabul ve iş emri', h: 'Araç kabulünden teslime kadar', p: 'Aracı fotoğraf, kilometre, yakıt ve hasar işaretiyle kabul et; iş emrini ustaya ata, bulgular ve ek işler onay için müşteriye gitsin.', bullets: ['Otomobilden traktöre altı araç türü', 'Danışman, şef ve usta akışları', 'Teslimden önce kalite kontrol listesi'], alt: ['Servis+ araç kabul formu', 'Servis+ iş emri', 'Servis+ kalite kontrol'] },
             { label: 'Kasa ve kampanya', h: 'Kasanı ve müşterini büyüt', p: 'Tahsilat, gider, açık hesap ve ödenecek parçalar kasa defterinde; kampanyalarla 360 Garaj kullanıcılarına bölgende görün.', bullets: ['Ödeme türüne göre gün sonu', 'Kampanya kredisi, gösterim ve talep raporu', 'Bakım hatırlatmaları'], alt: ['Servis+ kasa', 'Servis+ kampanyalar'] } ] },
-        mojly: { name: 'Mojly', tag: 'Yapay zeka sticker uygulaması',
-          lead: 'Tek fotoğraftan ifadeli, yazısı düzenlenebilir bir sticker paketi; ya da yazdığınız her şeyden tek bir sticker. Yapay zeka çizer, siz tek dokunuşla WhatsApp, Telegram ya da iMessage\'a gönderirsiniz.',
-          stack: ['Flutter', 'NestJS', 'Yapay zeka görsel üretimi', 'RevenueCat'],
-          points: [ { h: 'Yeni: Keşfet', p: 'Yüzlerce hazır sticker kategoriye göre; dokunun, kopyalayın, sohbete yapıştırın.' },
-            { h: 'Mağaza için kurgulandı', p: 'Anahtar kelimeler gerçek mağaza arama önerilerinden seçildi; ödeme ekranı ve akış araştırmayla tasarlandı.' },
-            { h: 'Uçtan uca satın alma', p: 'Apple ve Google ile giriş, abonelik ve tek seferlik paket satın alma; hesap açmadan başlanır.' } ],
-          tabs: [ { label: 'Fotoğraftan paket', h: 'Tek fotoğraf, koca bir paket', p: 'Bebeğin, kendinizin, çiftin ya da evcil hayvanın fotoğrafını seçin, bir stil seçin; ifadeli paket hazır ve sohbete bir dokunuş uzakta.', bullets: ['Kawaii, 3D animasyon, anime, webtoon, amigurumi, suluboya ve dahası', '6, 12 ya da 24 ifade', 'WhatsApp, Telegram ve iMessage'], alt: ['Mojly konu ve stil seçimi', 'Mojly sticker paketi', 'Mojly paketi WhatsApp\'a ekleme'] },
-            { label: 'AI Prompt Sticker', h: 'Yazın, biz çizelim', p: 'Aklınızdaki sticker\'ı yazın, yapay zeka çizsin; ya da bir fotoğraf yükleyin, arka planı otomatik silinip sticker\'a dönüşsün.', bullets: ['Yazıdan tek sticker', 'Fotoğraftan arka plansız sticker', 'Hazır Mojly Seçkisi paketleri'], alt: ['Mojly ana sayfa', 'Mojly AI sticker sonucu', 'Mojly arka plan silme'] },
-            { label: 'Düzenleme ve güven', h: 'Sizin sözleriniz, sizin kontrolünüz', p: 'Her sticker\'ın yazısını, stilini ve süslerini düzenleyin; beğenmezseniz aynı ifadeyle yeniden çizdirin. Fotoğraf siz izin vermeden gönderilmez.', bullets: ['Yazı önerileri 13 dilde', 'Fotoğraf 24 saat içinde sunucudan silinir', 'Fotoğraflar model eğitiminde kullanılmaz'], alt: ['Mojly sticker düzenleyici', 'Mojly yeniden çizim', 'Mojly fotoğraf izni'] } ] }
       },
       q: { kicker: 'Kalite', title: 'Kaliteyi şansa bırakmıyoruz.', lead: 'Kendi ürünlerimizde uyguladığımız standartlar, sizin projenizin de varsayılanı. Her madde bugün bu ürünlerin kod tabanında çalışan bir kural.',
         items: [
@@ -62,8 +53,8 @@ export const tr = {
           { n: '02', h: 'Erişilebilirlik ölçülür', p: '44px dokunma hedefi, AA kontrast taraması, iki kat büyütülmüş yazıda taşmayan ekranlar, ekran okuyucu etiketleri.', proof: '360 Garaj: kontrast ve yazı ölçeği testleri' },
           { n: '03', h: 'Tasarım sistemiyle kurulur', p: 'Renk, ölçü ve hareket token\'lardan gelir; ekranlarda çıplak değer yazılmaz. İki tema aynı dili konuşur.', proof: 'Her ürünün ve bu sitenin kendi tasarım sistemi' },
           { n: '04', h: 'Sözleşmeyle konuşan istemci', p: 'Mobil uygulama sunucuyla OpenAPI sözleşmesi üzerinden konuşur; her istek testte şemaya karşı doğrulanır.', proof: '360 Garaj ve Servis+' },
-          { n: '05', h: 'Baştan çok dilli', p: 'Metinler kodda değil çeviri dosyalarında; diller arası anahtar eşitliği testle korunur.', proof: 'Mojly 16, 360 Garaj 14, Stocky 13 dil' },
-          { n: '06', h: 'Önce gizlilik', p: 'Kullanıcı izinleri kendi seçer, verisini indirip silebilir; fotoğraf izin olmadan gönderilmez. Sırlar koda yazılmaz.', proof: 'Mojly izin ekranı, 360 Garaj veri indirme' } ] },
+          { n: '05', h: 'Baştan çok dilli', p: 'Metinler kodda değil çeviri dosyalarında; diller arası anahtar eşitliği testle korunur.', proof: '360 Garaj 14, Stocky 13 dil' },
+          { n: '06', h: 'Önce gizlilik', p: 'Kullanıcı izinleri kendi seçer, verisini indirip silebilir. Sırlar koda yazılmaz.', proof: '360 Garaj veri indirme, Stocky ekip yetkileri' } ] },
       pc: { kicker: 'Süreç', title: 'Nasıl çalışıyoruz?', steps: [
         { n: '01', h: 'Keşif', p: 'Hedefinizi, kullanıcılarınızı ve bütçenizi birlikte netleştiriyoruz.', out: 'Çıktı: kapsam ve aşamalı takvim' },
         { n: '02', h: 'Tasarım', p: 'Tasarım sistemi ve tıklanabilir prototiple ürünü kodlamadan önce görüp deniyorsunuz.', out: 'Çıktı: prototip ve tasarım sistemi' },
@@ -80,8 +71,8 @@ export const tr = {
         { q: 'iOS ve Android için ayrı ayrı mı geliştiriyorsunuz?', a: 'Hayır. Flutter ile tek kod tabanından hem iOS hem Android uygulaması çıkarıyoruz; gerekirse aynı ürünün web paneli de aynı ekipten gelir. App Store ve Google Play yayın süreçlerini de biz yürütüyoruz.' },
         { q: 'Yayından sonra destek veriyor musunuz?', a: 'Evet. Bakım, güncelleme, mağaza süreçleri ve yeni özellikler için birlikte çalışmaya devam ediyoruz.' },
         { q: 'Sadece tasarım ya da sadece geliştirme alabilir miyim?', a: 'Elbette. Hizmetlerimizi ayrı ayrı da sunuyoruz; mevcut ekibinizle birlikte de çalışabiliriz.' },
-        { q: 'Mobil uygulamaya yapay zeka entegrasyonu nasıl yapılır?', a: 'Önce gerçekten fayda sağlayacağı yeri buluyoruz. Mojly\'de olduğu gibi görsel üretimi, asistanlar ya da otomasyonları ürününüzün akışına, gizliliği koruyarak yerleştiriyoruz.' } ],
-      copy: '© 2026 Puhuworks. Tüm hakları saklıdır.'
+        { q: 'Mobil uygulamaya yapay zeka entegrasyonu nasıl yapılır?', a: 'Önce gerçekten fayda sağlayacağı yeri buluyoruz. Görsel üretimi, asistanlar ya da otomasyonları ürününüzün akışına, gizliliği koruyarak yerleştiriyoruz.' } ],
+      copy: '© 2026 Puhu Software. Tüm hakları saklıdır.'
     } as const;
 
 export type Dict = DeepString<typeof tr>;

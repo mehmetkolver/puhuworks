@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://puhuworks.com/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://puhuworks.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://puhuworks.com/en/"/>
+    <loc>https://puhusoftware.com/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://puhusoftware.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://puhusoftware.com/en/"/>
   </url>
   <url>
-    <loc>https://puhuworks.com/en/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://puhuworks.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://puhuworks.com/en/"/>
+    <loc>https://puhusoftware.com/en/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://puhusoftware.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://puhusoftware.com/en/"/>
   </url>
   <url>
-    <loc>https://puhuworks.com/gizlilik/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://puhuworks.com/gizlilik/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://puhuworks.com/en/privacy/"/>
+    <loc>https://puhusoftware.com/gizlilik/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://puhusoftware.com/gizlilik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://puhusoftware.com/en/privacy/"/>
   </url>
   <url>
-    <loc>https://puhuworks.com/en/privacy/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://puhuworks.com/gizlilik/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://puhuworks.com/en/privacy/"/>
+    <loc>https://puhusoftware.com/en/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://puhusoftware.com/gizlilik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://puhusoftware.com/en/privacy/"/>
   </url>
 </urlset>

@@ -9,7 +9,7 @@
 import type { Lang } from './index';
 
 export const COMPANY = {
-  name: 'Mehmet Kolver (Puhuworks)',
+  name: 'Mehmet Kolver (Puhu Software)',
   address: 'Millet Mah. Koçaslan Sk. A Blok HHC Akgün Sitesi No: 15A İç Kapı No: 29, Yıldırım / Bursa, Türkiye',
   taxOffice: 'Yıldırım Vergi Dairesi',
   taxNo: '5750542755',
@@ -31,11 +31,11 @@ const tr: LegalDict = {
   footer: { privacy: 'Gizlilik' },
   form: { privacyLink: 'Aydınlatma metni' },
   privacy: {
-    title: 'Gizlilik ve KVKK aydınlatma metni · Puhuworks',
-    description: 'puhuworks.com iletişim formunda hangi kişisel verilerin, hangi amaçla ve ne kadar süre işlendiğini anlatan aydınlatma metni.',
+    title: 'Gizlilik ve KVKK aydınlatma metni · Puhu Software',
+    description: 'puhusoftware.com iletişim formunda hangi kişisel verilerin, hangi amaçla ve ne kadar süre işlendiğini anlatan aydınlatma metni.',
     kicker: 'Gizlilik',
     updated: 'Son güncelleme: 3 Aralık 2026',
-    intro: 'Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) md. 10 ve AB Genel Veri Koruma Tüzüğü (GDPR) md. 13 uyarınca puhuworks.com sitesini ve iletişim formunu kullandığınızda kişisel verilerinizin nasıl işlendiğini açıklar.',
+    intro: 'Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) md. 10 ve AB Genel Veri Koruma Tüzüğü (GDPR) md. 13 uyarınca puhusoftware.com sitesini ve iletişim formunu kullandığınızda kişisel verilerinizin nasıl işlendiğini açıklar.',
     sections: [
       { h: 'Veri sorumlusu', list: [
         `${COMPANY.name}`,
@@ -70,18 +70,18 @@ const tr: LegalDict = {
     ],
     back: 'Ana sayfaya dön',
   },
-  notFound: { title: 'Sayfa bulunamadı · Puhuworks', h: 'Bu sayfa burada değil.', p: 'Aradığınız adres taşınmış ya da hiç var olmamış olabilir.', home: 'Ana sayfaya dön' },
+  notFound: { title: 'Sayfa bulunamadı · Puhu Software', h: 'Bu sayfa burada değil.', p: 'Aradığınız adres taşınmış ya da hiç var olmamış olabilir.', home: 'Ana sayfaya dön' },
 };
 
 const en: LegalDict = {
   footer: { privacy: 'Privacy' },
   form: { privacyLink: 'Privacy notice' },
   privacy: {
-    title: 'Privacy notice · Puhuworks',
-    description: 'Which personal data the puhuworks.com contact form processes, why, and for how long.',
+    title: 'Privacy notice · Puhu Software',
+    description: 'Which personal data the puhusoftware.com contact form processes, why, and for how long.',
     kicker: 'Privacy',
     updated: 'Last updated: 3 December 2026',
-    intro: 'This notice explains how your personal data is processed when you use puhuworks.com and its contact form, in line with the EU General Data Protection Regulation (GDPR) Art. 13 and Turkish Law No. 6698 on the Protection of Personal Data (KVKK) Art. 10.',
+    intro: 'This notice explains how your personal data is processed when you use puhusoftware.com and its contact form, in line with the EU General Data Protection Regulation (GDPR) Art. 13 and Turkish Law No. 6698 on the Protection of Personal Data (KVKK) Art. 10.',
     sections: [
       { h: 'Controller', list: [
         `${COMPANY.name}`,
@@ -116,7 +116,7 @@ const en: LegalDict = {
     ],
     back: 'Back to home',
   },
-  notFound: { title: 'Page not found · Puhuworks', h: 'This page isn’t here.', p: 'The address may have moved, or it may never have existed.', home: 'Back to home' },
+  notFound: { title: 'Page not found · Puhu Software', h: 'This page isn’t here.', p: 'The address may have moved, or it may never have existed.', home: 'Back to home' },
 };
 
 export function getLegal(lang: Lang): LegalDict { return lang === 'en' ? en : tr; }

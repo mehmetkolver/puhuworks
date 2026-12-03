@@ -1,7 +1,8 @@
 ---
 /**
- * Puhuworks logosu — C "Halka" (seçildi 2026-12-03): tek kalınlıkta iki göz halkası, göz bebekleri ve küçük gaga;
- * yanında geniş harf aralıklı PUHU WORKS. Renk --brand'den gelir (koyuda #2F5BFF, açıkta #1B2F5B).
+ * Puhu Software logosu — C "Halka" (seçildi 2026-12-03; marka adı 2026-12-04 Puhu Software oldu): tek kalınlıkta
+ * iki göz halkası, göz bebekleri ve küçük gaga; yanında geniş harf aralıklı PUHU (kalın) SOFTWARE (ince).
+ * Renk --brand'den gelir. Yazı ölçüleri ve mobil kırılımlar tasarım sisteminde (puhuworks.css: .pw-logo*).
  * 32 px altında çizgiler incelir: küçük boylarda public/favicon.svg'deki dolu sürüm kullanılır.
  */
 interface Props { href?: string; size?: 'md' | 'sm' }
@@ -9,23 +10,12 @@ const { href, size = 'md' } = Astro.props;
 const Tag = href ? 'a' : 'span';
 const px = size === 'sm' ? 32 : 40;
 ---
-<Tag class:list={['pw-logo', size === 'sm' && 'pw-logo--sm']} href={href} aria-label="Puhuworks">
+<Tag class:list={['pw-logo', size === 'sm' && 'pw-logo--sm']} href={href} aria-label="Puhu Software">
   <svg class="pw-logo__svg" viewBox="0 0 64 64" width={px} height={px} aria-hidden="true">
     <circle cx="20" cy="28" r="13" fill="none" stroke="var(--brand)" stroke-width="6" />
     <circle cx="44" cy="28" r="13" fill="none" stroke="var(--brand)" stroke-width="6" />
     <circle cx="22.5" cy="26" r="4" fill="var(--brand)" /><circle cx="46.5" cy="26" r="4" fill="var(--brand)" />
     <path d="M27.5 47L32 55L36.5 47Z" fill="var(--brand)" stroke="var(--brand)" stroke-width="2" stroke-linejoin="round" />
   </svg>
-  <span class="pw-logo__word" aria-hidden="true">PUHU WORKS</span>
+  <span class="pw-logo__word" aria-hidden="true"><span class="pw-logo__w1">PUHU</span><span class="pw-logo__w2">SOFTWARE</span></span>
 </Tag>
-<style is:global>
-  .pw-logo__svg { display: block; flex: none; }
-  .pw-logo__word { font: 600 16px/1 var(--font-display); letter-spacing: 0.16em; color: var(--ink); white-space: nowrap; }
-  .pw-logo--sm .pw-logo__word { font-size: 13px; }
-  @container pw (max-width: 400px) {
-    .pw-header .pw-logo { gap: 8px; }
-    .pw-header .pw-logo__svg { width: 34px; height: 34px; }
-    .pw-header .pw-logo__word { font-size: 13px; letter-spacing: 0.12em; }
-  }
-  @container pw (max-width: 340px) { .pw-header .pw-logo__word { display: none; } }
-</style>

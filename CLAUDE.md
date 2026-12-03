@@ -1,9 +1,9 @@
-# puhuworks-web — çalışma kuralları
+# puhuworks-web (Puhu Software sitesi) — çalışma kuralları
 
-Puhuworks tanıtım sitesi. Astro 7 (statik) + React 19 adacıkları, TypeScript strict. Ayrıntı: README.md.
+Puhu Software tanıtım sitesi (2026-12-04: marka Puhuworks → Puhu Software; alan adı puhusoftware.com). Astro 7 (statik) + React 19 adacıkları, TypeScript strict. Ayrıntı: README.md.
 
 ## Tasarımın kaynağı
-- Tek kaynak Puhuworks tasarım sistemi: https://claude.ai/artifact/AWMTw6DMte29oc4u9L1nKj (kopyası `design-system/`).
+- Tek kaynak Puhu Software tasarım sistemi: https://claude.ai/artifact/AWMTw6DMte29oc4u9L1nKj (kopyası `design-system/`).
   Önce `design-system/README.md` okunur ("Kodlama için" bölümü dahil).
 - Site tasarımı (masaüstü/tablet/mobil çizimleri): https://claude.ai/artifact/86WGrCaM8LfkMW5KZkedny
 - Renk, ölçü, köşe, gölge, süre yalnız token'dan (`var(--…)`). Bileşende ya da sayfada çıplak hex/px renk yazılmaz.

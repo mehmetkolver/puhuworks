@@ -1,7 +1,7 @@
-# Puhuworks web sitesi
+# Puhu Software web sitesi
 
-Puhuworks'ün tanıtım sitesi. Astro 7 + React adacıkları; Türkçe (`/`) ve İngilizce (`/en/`), koyu ve açık tema.
-Tasarımın tek kaynağı **Puhuworks tasarım sistemi**dir (claude.ai/artifact/AWMTw6DMte29oc4u9L1nKj); bu depodaki
+Puhu Software'in tanıtım sitesi (eski adı Puhuworks). Astro 7 + React adacıkları; Türkçe (`/`) ve İngilizce (`/en/`), koyu ve açık tema.
+Tasarımın tek kaynağı **Puhu Software tasarım sistemi**dir (claude.ai/artifact/AWMTw6DMte29oc4u9L1nKj); bu depodaki
 `design-system/` klasörü onun kopyasıdır.
 
 ## Çalıştırma
@@ -20,7 +20,8 @@ npm run preview           # derlenmiş siteyi yerelde aç
 
 - Proje `puhuworks` (Cloudflare, mehmetkolver hesabı); bu depoya GitHub uygulamasıyla bağlı.
   Derleme: `npm run build` → `dist`, `NODE_VERSION=22`; `PUBLIC_CONTACT_*` değişkenleri Pages ayarlarında.
-- `main` → canlı (`puhuworks.com`; `www` → apex 301, Cloudflare yönlendirme kuralı).
+- `main` → canlı: `puhusoftware.com` (ana adres, canonical) ve geçiş süresince `puhuworks.com`; ikisinde de `www` → apex 301.
+- 2026-12-04: marka Puhu Software, alan adı puhusoftware.com (Metunic, DNS Cloudflare). puhuworks.com kademeli bırakılacak; `puhuworks.com/app-ads.txt` AdMob için yerinde kalmalı.
   Öteki dallar önizleme alır: `<dal>.puhuworks.pages.dev`.
 - `*.pages.dev` Türkiye'de erişilemiyor; önizleme `onizleme.puhuworks.com` üzerinden açılır
   (`public/_headers` o adı arama motorlarına kapatır).

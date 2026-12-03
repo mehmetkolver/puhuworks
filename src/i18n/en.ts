@@ -1,16 +1,16 @@
 import type { Dict } from './tr';
 
 export const en: Dict = {
-      meta: { title: 'Flutter App Development and AI Studio · Puhuworks', description: 'Software studio in Turkey building iOS and Android apps with Flutter, web platforms and AI integration, from MVP to launch. Free discovery call.', skip: 'Skip to content', ogAlt: 'Puhuworks: Let’s turn your idea into a product people love. With screens from Stocky, 360 Garaj and Mojly.' },
+      meta: { title: 'Flutter App Development and AI Studio · Puhu Software', description: 'Software studio in Turkey building iOS and Android apps with Flutter, web platforms and AI integration, from MVP to launch. Free discovery call.', skip: 'Skip to content', ogAlt: 'Puhu Software: Let’s turn your idea into a product people love. With screens from Stocky and 360 Garaj.' },
       nav: { services: 'Services', products: 'Products', quality: 'Quality', process: 'Process', faq: 'FAQ', contact: 'Contact', cta: 'Let’s talk' },
       themeToLight: 'Switch to light theme', themeToDark: 'Switch to dark theme',
       hero: { badge: 'App development studio · Mobile, web and AI',
         title: 'Let’s turn your idea into a product people love.', accent: [6, 7],
-        sub: 'Puhuworks designs and builds mobile apps, web platforms and AI features with one team, from first sketch to launch. We built the four apps below from scratch, and we bring the same care to yours.',
+        sub: 'Puhu Software designs and builds mobile apps, web platforms and AI features with one team, from first sketch to launch. We built the three apps below from scratch, and we bring the same care to yours.',
         cta: 'Book a free discovery call', cta2: 'See our products', assure: ['First call is free', 'No commitment', 'Turkish and English'] },
-      proof: { label: 'Puhuworks in numbers', items: [
-        { n: '4', l: 'Apps we built from scratch' },
-        { n: '1,600+', l: 'Automated test files across our products' }, { n: '3', l: 'Platforms: iOS, Android and web' } ] },
+      proof: { label: 'Puhu Software in numbers', items: [
+        { n: '3', l: 'Apps we built from scratch' },
+        { n: '1,500+', l: 'Automated test files across our products' }, { n: '3', l: 'Platforms: iOS, Android and web' } ] },
       tech: 'Technologies we use',
       svc: { kicker: 'Services', title: 'Everything you need, from idea to launch.', lead: 'We run every step a product needs to succeed under one roof.',
         s1: { h: 'Mobile app development', p: 'Fluid, store-ready apps for iOS and Android from a single codebase.', tags: ['Flutter', 'iOS and Android', 'Store release'] },
@@ -47,15 +47,6 @@ export const en: Dict = {
           tabs: [ { label: 'Panel and bookings', h: 'The workshop’s day on one screen', p: 'Revenue, net profit, open work orders and pending approvals on the panel; requests and bookings from 360 Garaj in one list.', bullets: ['Daily, weekly and monthly revenue and profit', 'Calendar that follows your hours', 'Quote a request, turn it into a booking'], alt: ['Servis+ panel', 'Servis+ bookings', 'Servis+ requests'] },
             { label: 'Intake and work orders', h: 'From intake to handover', p: 'Check the car in with photos, mileage, fuel and damage marks; assign the work order, and findings and extra work go to the customer for approval.', bullets: ['Six vehicle types, from cars to tractors', 'Advisor, chief and technician flows', 'Quality checklist before handover'], alt: ['Servis+ vehicle intake form', 'Servis+ work order', 'Servis+ quality check'] },
             { label: 'Cash and campaigns', h: 'Grow your till and your customers', p: 'Payments, expenses, open accounts and parts to pay in the cash book; campaigns make you visible to 360 Garaj drivers nearby.', bullets: ['End of day by payment type', 'Campaign credit, views and request report', 'Service reminders'], alt: ['Servis+ cash book', 'Servis+ campaigns'] } ] },
-        mojly: { name: 'Mojly', tag: 'AI sticker app',
-          lead: 'One photo becomes an expressive sticker pack with editable captions, or anything you type becomes a single sticker. AI draws it; you send it to WhatsApp, Telegram or iMessage in one tap.',
-          stack: ['Flutter', 'NestJS', 'AI image generation', 'RevenueCat'],
-          points: [ { h: 'New: Explore', p: 'Hundreds of ready-made stickers by category; tap, copy, paste into the chat.' },
-            { h: 'Built for the app stores', p: 'Keywords chosen from real store search suggestions; the paywall and flow were designed from research.' },
-            { h: 'Purchases end to end', p: 'Sign in with Apple or Google, subscriptions and one-off packs; start without an account.' } ],
-          tabs: [ { label: 'Pack from a photo', h: 'One photo, a whole pack', p: 'Pick a photo of your baby, yourself, a couple or a pet, choose a style, and the pack is one tap away from the chat.', bullets: ['Kawaii, 3D animation, anime, webtoon, amigurumi, watercolour and more', '6, 12 or 24 expressions', 'WhatsApp, Telegram and iMessage'], alt: ['Mojly subject and style picker', 'Mojly sticker pack', 'Mojly adding the pack to WhatsApp'] },
-            { label: 'AI Prompt Sticker', h: 'Type it, we draw it', p: 'Describe the sticker you want and AI draws it; or upload a photo and the background is removed automatically.', bullets: ['A single sticker from text', 'Background-free sticker from a photo', 'Curated Mojly Picks packs'], alt: ['Mojly home', 'Mojly AI sticker result', 'Mojly background removal'] },
-            { label: 'Editing and trust', h: 'Your words, your control', p: 'Edit every sticker’s caption, style and extras; redraw it with the same expression if you like. Your photo is never sent without permission.', bullets: ['Caption suggestions in 13 languages', 'Photos deleted from servers within 24 hours', 'Photos are never used for training'], alt: ['Mojly sticker editor', 'Mojly redraw', 'Mojly photo consent'] } ] }
       },
       q: { kicker: 'Quality', title: 'We don’t leave quality to chance.', lead: 'The standards we hold our own products to are the default for yours. Each item is a rule that runs in these codebases today.',
         items: [
@@ -63,8 +54,8 @@ export const en: Dict = {
           { n: '02', h: 'Accessibility is measured', p: '44px touch targets, AA contrast scans, screens that hold at double text size, screen reader labels.', proof: '360 Garaj: contrast and text scale tests' },
           { n: '03', h: 'Built on a design system', p: 'Colors, sizes and motion come from tokens, never raw values in screens. Both themes speak the same language.', proof: 'Every product, and this site, has its own design system' },
           { n: '04', h: 'Contract-checked clients', p: 'The mobile apps talk to the server through an OpenAPI contract; every request is validated against the schema in tests.', proof: '360 Garaj and Servis+' },
-          { n: '05', h: 'Multilingual from day one', p: 'Copy lives in translation files, not code; key parity across languages is enforced by tests.', proof: 'Mojly 16, 360 Garaj 14, Stocky 13 languages' },
-          { n: '06', h: 'Privacy first', p: 'Users choose their permissions and can download or delete their data; photos are never sent without consent. No secrets in code.', proof: 'Mojly consent screen, 360 Garaj data export' } ] },
+          { n: '05', h: 'Multilingual from day one', p: 'Copy lives in translation files, not code; key parity across languages is enforced by tests.', proof: '360 Garaj 14, Stocky 13 languages' },
+          { n: '06', h: 'Privacy first', p: 'Users choose their permissions and can download or delete their data. No secrets in code.', proof: '360 Garaj data export, Stocky team permissions' } ] },
       pc: { kicker: 'Process', title: 'How we work', steps: [
         { n: '01', h: 'Discovery', p: 'We clarify your goals, users and budget together.', out: 'Output: scope and phased timeline' },
         { n: '02', h: 'Design', p: 'You see and try the product as a clickable prototype on a design system before any code.', out: 'Output: prototype and design system' },
@@ -81,6 +72,6 @@ export const en: Dict = {
         { q: 'Do you build iOS and Android separately?', a: 'No. With Flutter we ship both the iOS and the Android app from one codebase, and the same team can build the web panel. We also handle App Store and Google Play releases.' },
         { q: 'Do you offer support after launch?', a: 'Yes. We keep working with you on maintenance, updates, store releases and new features.' },
         { q: 'Can I hire you just for design or just for development?', a: 'Of course. Each service is available on its own, and we’re happy to work alongside your team.' },
-        { q: 'How do you integrate AI into a mobile app?', a: 'First we find where it truly helps. As in Mojly, we build image generation, assistants or automation into your product’s flow while protecting privacy.' } ],
-      copy: '© 2026 Puhuworks. All rights reserved.'
+        { q: 'How do you integrate AI into a mobile app?', a: 'First we find where it truly helps. We build image generation, assistants or automation into your product’s flow while protecting privacy.' } ],
+      copy: '© 2026 Puhu Software. All rights reserved.'
     };

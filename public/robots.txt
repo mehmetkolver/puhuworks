@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://puhuworks.com/sitemap.xml
+Sitemap: https://puhusoftware.com/sitemap.xml
