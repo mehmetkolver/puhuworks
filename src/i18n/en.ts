@@ -1,10 +1,10 @@
 import type { Dict } from './tr';
 
 export const en: Dict = {
-      meta: { title: 'Puhuworks · Mobile, web and AI software studio', description: 'Puhuworks designs and builds mobile apps, web platforms and AI features with one team, from sketch to launch. We built Stocky, 360 Garaj and Mojly from scratch.', skip: 'Skip to content', ogAlt: 'Puhuworks: Let’s turn your idea into a product people love. With screens from Stocky, 360 Garaj and Mojly.' },
+      meta: { title: 'Flutter App Development and AI Studio · Puhuworks', description: 'Software studio in Turkey building iOS and Android apps with Flutter, web platforms and AI integration, from MVP to launch. Free discovery call.', skip: 'Skip to content', ogAlt: 'Puhuworks: Let’s turn your idea into a product people love. With screens from Stocky, 360 Garaj and Mojly.' },
       nav: { services: 'Services', products: 'Products', quality: 'Quality', process: 'Process', faq: 'FAQ', contact: 'Contact', cta: 'Let’s talk' },
       themeToLight: 'Switch to light theme', themeToDark: 'Switch to dark theme',
-      hero: { badge: 'Software studio · Mobile, web and AI',
+      hero: { badge: 'App development studio · Mobile, web and AI',
         title: 'Let’s turn your idea into a product people love.', accent: [6, 7],
         sub: 'Puhuworks designs and builds mobile apps, web platforms and AI features with one team, from first sketch to launch. We built the four apps below from scratch, and we bring the same care to yours.',
         cta: 'Book a free discovery call', cta2: 'See our products', assure: ['First call is free', 'No commitment', 'Turkish and English'] },
@@ -13,9 +13,9 @@ export const en: Dict = {
         { n: '1,600+', l: 'Automated test files across our products' }, { n: '3', l: 'Platforms: iOS, Android and web' } ] },
       tech: 'Technologies we use',
       svc: { kicker: 'Services', title: 'Everything you need, from idea to launch.', lead: 'We run every step a product needs to succeed under one roof.',
-        s1: { h: 'Mobile apps', p: 'Fluid, store-ready apps for iOS and Android from a single codebase.', tags: ['Flutter', 'iOS and Android', 'Store release'] },
+        s1: { h: 'Mobile app development', p: 'Fluid, store-ready apps for iOS and Android from a single codebase.', tags: ['Flutter', 'iOS and Android', 'Store release'] },
         s2: { h: 'Web development', p: 'From company sites to admin panels: web platforms that scale as you grow.', tags: ['React', 'SSR', 'APIs and infrastructure'] },
-        s3: { h: 'AI solutions', p: 'Image generation, assistants and workflow automation built into your product.', tags: ['Image generation', 'Assistants', 'Automation'] },
+        s3: { h: 'AI integration', p: 'Image generation, assistants and workflow automation built into your product, including apps you already run.', tags: ['Image generation', 'Assistants', 'Automation'] },
         s4: { h: 'UI/UX design', p: 'From research to prototype: interfaces built on a design system and understood at first touch.', tags: ['Design systems', 'Prototyping', 'Accessibility'] } },
       pr: { kicker: 'Our products', title: 'We built them for ourselves first.', lead: 'We apply the process we offer you to our own products. Every screen below comes from the apps themselves, and we took each one from idea to the app stores.',
         next: 'The next product could be yours.', nextCta: 'Let’s talk', tabsLabel: 'screens' },
@@ -80,10 +80,11 @@ export const en: Dict = {
         types: ['Mobile app', 'Web', 'AI', 'Design', 'Not sure yet'], sentH: 'Thank you!', sentP: 'Your message reached us. We’ll get back to you soon to plan a first call.', again: 'Write another message', sending: 'Sending…', error: 'Your message could not be sent. Please try again or write to us directly:' },
       faqTitle: 'Frequently asked questions',
       faq: [
-        { q: 'How long does a project take?', a: 'It depends on scope. After the discovery call you get a clear timeline split into phases.' },
-        { q: 'How is pricing done?', a: 'Once the scope is clear, we give a transparent quote as a fixed project or a monthly team model.' },
+        { q: 'How long does it take to build a mobile app?', a: 'It depends on scope. After the discovery call you get a clear timeline split into phases; launching a first version with the core features (an MVP) is often the fastest route.' },
+        { q: 'How much does app development cost?', a: 'Cost depends on the number of screens and features, the platforms, and any backend or AI work. Once the scope is clear, we give a transparent quote as a fixed project or a monthly team model.' },
+        { q: 'Do you build iOS and Android separately?', a: 'No. With Flutter we ship both the iOS and the Android app from one codebase, and the same team can build the web panel. We also handle App Store and Google Play releases.' },
         { q: 'Do you offer support after launch?', a: 'Yes. We keep working with you on maintenance, updates, store releases and new features.' },
         { q: 'Can I hire you just for design or just for development?', a: 'Of course. Each service is available on its own, and we’re happy to work alongside your team.' },
-        { q: 'How would you add AI to my product?', a: 'First we find where it truly helps. As in Mojly, we build image generation, assistants or automation into your product’s flow while protecting privacy.' } ],
+        { q: 'How do you integrate AI into a mobile app?', a: 'First we find where it truly helps. As in Mojly, we build image generation, assistants or automation into your product’s flow while protecting privacy.' } ],
       copy: '© 2026 Puhuworks. All rights reserved.'
     };

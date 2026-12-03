@@ -1,9 +1,9 @@
 /** Türkçe metinler: REFERANS. en.ts bu yapıya uymak zorunda (Dict tipi). */
 export const tr = {
-      meta: { title: 'Puhuworks · Mobil, web ve yapay zeka yazılım stüdyosu', description: 'Puhuworks; mobil uygulama, web platformu ve yapay zeka çözümlerini tasarımdan yayına tek ekiple üretir. Stocky, 360 Garaj ve Mojly\'yi sıfırdan biz geliştirdik.', skip: 'İçeriğe geç', ogAlt: 'Puhuworks: Fikrinizi insanların sevdiği bir ürüne dönüştürelim. Stocky, 360 Garaj ve Mojly ekranlarıyla.' },
+      meta: { title: 'Mobil Uygulama Geliştirme ve Yazılım Ajansı · Puhuworks', description: 'Mobil uygulama yaptırmak mı istiyorsunuz? iOS ve Android uygulama, web yazılım ve yapay zeka entegrasyonunu tasarımdan yayına tek ekiple geliştiriyoruz.', skip: 'İçeriğe geç', ogAlt: 'Puhuworks: Fikrinizi insanların sevdiği bir ürüne dönüştürelim. Stocky, 360 Garaj ve Mojly ekranlarıyla.' },
       nav: { services: 'Hizmetler', products: 'Ürünler', quality: 'Kalite', process: 'Süreç', faq: 'SSS', contact: 'İletişim', cta: 'Projeni konuşalım' },
       themeToLight: 'Açık temaya geç', themeToDark: 'Koyu temaya geç',
-      hero: { badge: 'Yazılım stüdyosu · Mobil, web ve yapay zeka',
+      hero: { badge: 'Yazılım ajansı · Mobil uygulama, web ve yapay zeka',
         title: 'Fikrinizi insanların sevdiği bir ürüne dönüştürelim.', accent: [2, 3],
         sub: 'Puhuworks; mobil uygulama, web platformu ve yapay zeka çözümlerini tasarımdan yayına tek ekiple üretir. Aşağıdaki dört ürünü sıfırdan biz geliştirdik; aynı özeni sizin projenize taşıyoruz.',
         cta: 'Ücretsiz keşif görüşmesi al', cta2: 'Ürünlerimizi incele', assure: ['İlk görüşme ücretsiz', 'Taahhüt yok', 'Türkçe ve İngilizce'] },
@@ -12,9 +12,9 @@ export const tr = {
         { n: '1.600+', l: 'Ürünlerimizdeki otomatik test dosyası' }, { n: '3', l: 'Platform: iOS, Android ve web' } ] },
       tech: 'Kullandığımız teknolojiler',
       svc: { kicker: 'Hizmetler', title: 'Fikirden yayına, ihtiyacınız olan her şey.', lead: 'Bir ürünün başarılı olması için gereken her adımı tek çatı altında yürütüyoruz.',
-        s1: { h: 'Mobil uygulama', p: 'iOS ve Android için tek kod tabanıyla akıcı, mağazaya hazır uygulamalar.', tags: ['Flutter', 'iOS ve Android', 'Mağaza yayını'] },
-        s2: { h: 'Web geliştirme', p: 'Kurumsal siteden yönetim paneline, büyüdükçe ölçeklenen web platformları.', tags: ['React', 'SSR', 'API ve altyapı'] },
-        s3: { h: 'Yapay zeka çözümleri', p: 'Ürününüze giren görsel üretimi, asistanlar ve iş akışı otomasyonları.', tags: ['Görsel üretimi', 'Asistan', 'Otomasyon'] },
+        s1: { h: 'Mobil uygulama geliştirme', p: 'iOS ve Android için tek kod tabanıyla akıcı, mağazaya hazır uygulamalar.', tags: ['Flutter', 'iOS ve Android', 'Mağaza yayını'] },
+        s2: { h: 'Web yazılım geliştirme', p: 'Kurumsal siteden yönetim paneline, büyüdükçe ölçeklenen web platformları.', tags: ['React', 'SSR', 'API ve altyapı'] },
+        s3: { h: 'Yapay zeka entegrasyonu', p: 'Ürününüze giren görsel üretimi, asistanlar ve iş akışı otomasyonları; mevcut uygulamanıza da eklenir.', tags: ['Görsel üretimi', 'Asistan', 'Otomasyon'] },
         s4: { h: 'UI/UX tasarım', p: 'Araştırmadan prototipe, tasarım sistemiyle kurulan ve ilk dokunuşta anlaşılan arayüzler.', tags: ['Tasarım sistemi', 'Prototip', 'Erişilebilirlik'] } },
       pr: { kicker: 'Ürünlerimiz', title: 'Önce kendimiz için yaptık.', lead: 'Size önerdiğimiz süreci kendi ürünlerimizde uyguluyoruz. Aşağıdaki ekranların hepsi uygulamaların kendisinden; her ürünü fikirden mağazaya kadar biz götürdük.',
         next: 'Sıradaki ürün sizinki olabilir.', nextCta: 'Projeni konuşalım', tabsLabel: 'ekranları' },
@@ -79,11 +79,12 @@ export const tr = {
         types: ['Mobil uygulama', 'Web', 'Yapay zeka', 'Tasarım', 'Henüz emin değilim'], sentH: 'Teşekkürler!', sentP: 'Mesajınız bize ulaştı. En kısa sürede dönüp ilk görüşmeyi planlayacağız.', again: 'Yeni mesaj yaz', sending: 'Gönderiliyor…', error: 'Mesaj gönderilemedi. Lütfen tekrar deneyin ya da doğrudan yazın:' },
       faqTitle: 'Sık sorulan sorular',
       faq: [
-        { q: 'Bir proje ne kadar sürer?', a: 'Kapsama göre değişir. Keşif görüşmesinin sonunda aşamalara bölünmüş net bir takvim sunuyoruz.' },
-        { q: 'Fiyatlandırma nasıl yapılıyor?', a: 'Kapsamı birlikte netleştirdikten sonra proje bazlı ya da aylık ekip modeliyle şeffaf bir teklif veriyoruz.' },
+        { q: 'Bir mobil uygulama ne kadar sürede geliştirilir?', a: 'Kapsama göre değişir. Keşif görüşmesinin sonunda aşamalara bölünmüş net bir takvim sunuyoruz; önce temel özelliklerle yayına çıkan bir ilk sürüm (MVP) planlamak çoğu zaman en hızlı yoldur.' },
+        { q: 'Mobil uygulama yaptırma fiyatları nasıl belirlenir?', a: 'Fiyatı ekran ve özellik sayısı, platformlar, sunucu ve yapay zeka ihtiyacı belirler. Kapsamı birlikte netleştirdikten sonra proje bazlı ya da aylık ekip modeliyle şeffaf bir teklif veriyoruz.' },
+        { q: 'iOS ve Android için ayrı ayrı mı geliştiriyorsunuz?', a: 'Hayır. Flutter ile tek kod tabanından hem iOS hem Android uygulaması çıkarıyoruz; gerekirse aynı ürünün web paneli de aynı ekipten gelir. App Store ve Google Play yayın süreçlerini de biz yürütüyoruz.' },
         { q: 'Yayından sonra destek veriyor musunuz?', a: 'Evet. Bakım, güncelleme, mağaza süreçleri ve yeni özellikler için birlikte çalışmaya devam ediyoruz.' },
         { q: 'Sadece tasarım ya da sadece geliştirme alabilir miyim?', a: 'Elbette. Hizmetlerimizi ayrı ayrı da sunuyoruz; mevcut ekibinizle birlikte de çalışabiliriz.' },
-        { q: 'Yapay zekayı ürünüme nasıl eklersiniz?', a: 'Önce gerçekten fayda sağlayacağı yeri buluyoruz. Mojly\'de olduğu gibi görsel üretimi, asistanlar ya da otomasyonları ürününüzün akışına, gizliliği koruyarak yerleştiriyoruz.' } ],
+        { q: 'Mobil uygulamaya yapay zeka entegrasyonu nasıl yapılır?', a: 'Önce gerçekten fayda sağlayacağı yeri buluyoruz. Mojly\'de olduğu gibi görsel üretimi, asistanlar ya da otomasyonları ürününüzün akışına, gizliliği koruyarak yerleştiriyoruz.' } ],
       copy: '© 2026 Puhuworks. Tüm hakları saklıdır.'
     } as const;
 
