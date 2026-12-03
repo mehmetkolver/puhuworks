@@ -9,7 +9,7 @@ export const en: Dict = {
         sub: 'Puhuworks designs and builds mobile apps, web platforms and AI features with one team, from first sketch to launch. We built the four apps below from scratch, and we bring the same care to yours.',
         cta: 'Book a free discovery call', cta2: 'See our products', assure: ['First call is free', 'No commitment', 'Turkish and English'] },
       proof: { label: 'Puhuworks in numbers', items: [
-        { n: '4', l: 'Apps we built from scratch' }, { n: '1', l: 'Team: one point of contact from design to launch' },
+        { n: '4', l: 'Apps we built from scratch' },
         { n: '1,600+', l: 'Automated test files across our products' }, { n: '3', l: 'Platforms: iOS, Android and web' } ] },
       tech: 'Technologies we use',
       svc: { kicker: 'Services', title: 'Everything you need, from idea to launch.', lead: 'We run every step a product needs to succeed under one roof.',

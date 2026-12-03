@@ -44,3 +44,7 @@ body { margin: 0; background: var(--bg); }
 .notfound .pw-h2 { margin: 0; }
 .notfound__code { margin: 0; font: 700 clamp(72px, 50px + 6cqw, 140px)/1 var(--font-display); letter-spacing: -0.05em; color: var(--accent); }
 .product-visit { margin: 0; }
+
+/* Rakam şeridi 3 öğe (2026-12-03: "Ekip" maddesi kaldırıldı). Telefonda alt alta. */
+.pw-proof { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@container pw (max-width: 640px) { .pw-proof { grid-template-columns: minmax(0, 1fr); } }

@@ -8,7 +8,7 @@ export const tr = {
         sub: 'Puhuworks; mobil uygulama, web platformu ve yapay zeka çözümlerini tasarımdan yayına tek ekiple üretir. Aşağıdaki dört ürünü sıfırdan biz geliştirdik; aynı özeni sizin projenize taşıyoruz.',
         cta: 'Ücretsiz keşif görüşmesi al', cta2: 'Ürünlerimizi incele', assure: ['İlk görüşme ücretsiz', 'Taahhüt yok', 'Türkçe ve İngilizce'] },
       proof: { label: 'Rakamlarla Puhuworks', items: [
-        { n: '4', l: 'Sıfırdan geliştirdiğimiz uygulama' }, { n: '1', l: 'Ekip: tasarımdan yayına tek muhatap' },
+        { n: '4', l: 'Sıfırdan geliştirdiğimiz uygulama' },
         { n: '1.600+', l: 'Ürünlerimizdeki otomatik test dosyası' }, { n: '3', l: 'Platform: iOS, Android ve web' } ] },
       tech: 'Kullandığımız teknolojiler',
       svc: { kicker: 'Hizmetler', title: 'Fikirden yayına, ihtiyacınız olan her şey.', lead: 'Bir ürünün başarılı olması için gereken her adımı tek çatı altında yürütüyoruz.',
