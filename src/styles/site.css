@@ -81,3 +81,9 @@ body { margin: 0; background: var(--bg); }
 [data-intro]:not(.intro-out) .pw-badge, [data-intro]:not(.intro-out) .hero-stage * { animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) { .intro { display: none !important; } }
 .intro__word b { font-weight: 700; }
+
+/* Telefon çerçevesi köşeleri genişlikle orantılı (2026-12-04): tasarım sistemindeki sabit 44px/34px köşe, mobilde
+   ~150px'lik telefonda kapsül gibi görünüyordu. "yatay% / dikey%" ile dairesel köşe = genişliğin %18'i
+   (çerçeve oranı 9/19.5 → dikey %18 / 2.1667 = %8.31); ekran görüntüsü %15 (iç oran ≈ 2.3 → %6.5). */
+.pw-phones .pw-phone { border-radius: 18% / 8.31%; }
+.pw-phones .pw-phone img { border-radius: 15% / 6.5%; }
