@@ -43,3 +43,4 @@ body { margin: 0; background: var(--bg); }
 .notfound { max-width: 860px; min-height: 60vh; padding-block: clamp(48px, 30px + 5cqw, 120px); display: flex; flex-direction: column; gap: 20px; }
 .notfound .pw-h2 { margin: 0; }
 .notfound__code { margin: 0; font: 700 clamp(72px, 50px + 6cqw, 140px)/1 var(--font-display); letter-spacing: -0.05em; color: var(--accent); }
+.product-visit { margin: 0; }

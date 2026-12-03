@@ -32,7 +32,7 @@ export function homeJsonLd(lang: Lang): object {
   const apps = [
     { name: 'Stocky', url: 'https://stocky.puhuworks.com/', category: 'BusinessApplication', os: 'iOS, Android, Web' },
     { name: '360 Garaj', url: 'https://360garaj.com/', category: 'LifestyleApplication', os: 'iOS, Android, Web' },
-    { name: 'Mojly', url: 'https://play.google.com/store/apps/details?id=com.mojly.mojly', category: 'EntertainmentApplication', os: 'iOS, Android' },
+    { name: 'Mojly', url: 'https://mojly.puhuworks.com/', category: 'EntertainmentApplication', os: 'iOS, Android' },
   ].map((a) => ({ '@type': 'SoftwareApplication', name: a.name, url: a.url, applicationCategory: a.category, operatingSystem: a.os, author: { '@id': `${SITE}/#org` } }));
   return {
     '@context': 'https://schema.org',

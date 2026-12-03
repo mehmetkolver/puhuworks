@@ -124,6 +124,7 @@ const contactLabels = { ...t.f };
             </div>
             <p class="pw-lead">{p.tx.lead}</p>
             <div class="pw-tags">{p.tx.stack.map((g) => <span class="pw-tag">{g}</span>)}</div>
+            <p class="product-visit"><a class="pw-btn pw-btn--ghost pw-btn--sm" href={p.url} target="_blank" rel="noopener" aria-label={`${p.tx.name}: ${t.pr.visit} (${new URL(p.url).host})`}>{t.pr.visit} <span aria-hidden="true">↗</span></a></p>
           </div>
           <ul class="pw-points">
             {p.tx.points.map((pt) => (
@@ -132,9 +133,6 @@ const contactLabels = { ...t.f };
           </ul>
         </div>
         <ProductTabs client:visible label={`${p.tx.name} ${t.pr.tabsLabel}`} tabs={p.tabs} />
-        <div class="pw-statrow">
-          {p.tx.stats.map((s) => <div class="pw-stat"><span class="pw-stat__num">{s.n}</span><span class="pw-stat__label">{s.l}</span></div>)}
-        </div>
       </article>
     ))}
     <div class="next-cta pw-reveal">
