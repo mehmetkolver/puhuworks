@@ -1,11 +1,12 @@
 ---
 import Header from './Header.astro';
-import Logo from './Logo.astro';
+import Footer from './Footer.astro';
 import Icon from './Icon.astro';
 import ProductTabs, { type ProductTab } from './react/ProductTabs';
 import Faq from './react/Faq';
 import ContactForm from './react/ContactForm';
 import { getDict, type Lang } from '../i18n';
+import { getLegal, LEGAL_PATHS } from '../i18n/legal';
 import { PRODUCTS, HERO_SCREENS, TECH } from '../data/products';
 
 interface Props { lang: Lang }
@@ -183,7 +184,7 @@ const contactLabels = { ...t.f };
         )}
       </div>
       <div class="pw-contact__form">
-        <ContactForm client:visible labels={contactLabels} types={t.f.types} lang={lang} fallbackEmail={email} />
+        <ContactForm client:visible labels={contactLabels} types={t.f.types} lang={lang} fallbackEmail={email} privacyHref={LEGAL_PATHS[lang]} privacyLink={getLegal(lang).form.privacyLink} />
       </div>
     </div>
   </section>
@@ -195,15 +196,4 @@ const contactLabels = { ...t.f };
   </section>
 </main>
 
-<footer class="pw-footer">
-  <div class="pw-wrap pw-footer__in">
-    <Logo size="sm" />
-    <nav aria-label={lang === 'en' ? 'Footer' : 'Alt menü'}>
-      <a class="pw-navlink" href="#hizmetler">{t.nav.services}</a>
-      <a class="pw-navlink" href="#urunler">{t.nav.products}</a>
-      <a class="pw-navlink" href="#kalite">{t.nav.quality}</a>
-      <a class="pw-navlink" href="#iletisim">{t.nav.contact}</a>
-    </nav>
-    <span>{t.copy}</span>
-  </div>
-</footer>
+<Footer lang={lang} />

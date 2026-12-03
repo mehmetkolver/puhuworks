@@ -1,0 +1,23 @@
+---
+/** 404: Cloudflare Pages bulunamayan her adreste 404.html'i verir. Türkçe ve İngilizce birlikte. */
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { getLegal } from '../i18n/legal';
+const tr = getLegal('tr').notFound;
+const en = getLegal('en').notFound;
+---
+<Base lang="tr" title={tr.title} noindex>
+  <Header lang="tr" />
+  <main id="icerik" class="pw-wrap notfound">
+    <p class="notfound__code" aria-hidden="true">404</p>
+    <h1 class="pw-h2">{tr.h}</h1>
+    <p class="pw-lead">{tr.p}</p>
+    <p lang="en" class="pw-lead">{en.h} {en.p}</p>
+    <div class="cta-row">
+      <a class="pw-btn pw-btn--primary pw-btn--lg" href="/">{tr.home}</a>
+      <a class="pw-btn pw-btn--ghost pw-btn--lg" href="/en/" lang="en">{en.home}</a>
+    </div>
+  </main>
+  <Footer lang="tr" />
+</Base>

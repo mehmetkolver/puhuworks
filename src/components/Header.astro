@@ -2,12 +2,16 @@
 import Logo from './Logo.astro';
 import ThemeSwitch from './react/ThemeSwitch';
 import { getDict, pathFor, type Lang } from '../i18n';
-interface Props { lang: Lang }
+/** `paths`: dil düğmelerinin gideceği karşılık sayfalar (alt sayfalarda); yoksa ana sayfalar. */
+interface Props { lang: Lang; paths?: Record<Lang, string> }
 const { lang } = Astro.props;
 const t = getDict(lang);
+const paths: Record<Lang, string> = Astro.props.paths ?? { tr: pathFor('tr'), en: pathFor('en') };
+// Bölüm bağlantıları ana sayfaya göredir: alt sayfadan da doğru yere gider.
+const home = pathFor(lang);
 const links = [
-  { href: '#hizmetler', label: t.nav.services }, { href: '#urunler', label: t.nav.products },
-  { href: '#kalite', label: t.nav.quality }, { href: '#surec', label: t.nav.process }, { href: '#sss', label: t.nav.faq },
+  { href: `${home}#hizmetler`, label: t.nav.services }, { href: `${home}#urunler`, label: t.nav.products },
+  { href: `${home}#kalite`, label: t.nav.quality }, { href: `${home}#surec`, label: t.nav.process }, { href: `${home}#sss`, label: t.nav.faq },
 ];
 ---
 <header class="pw-wrap pw-header">
@@ -17,11 +21,11 @@ const links = [
   </nav>
   <div class="pw-header__actions">
     <nav class="pw-seg" aria-label="Dil / Language">
-      <a href={pathFor('tr')} hreflang="tr" lang="tr" aria-current={lang === 'tr' ? 'page' : undefined} class="pw-seg__link">TR</a>
-      <a href={pathFor('en')} hreflang="en" lang="en" aria-current={lang === 'en' ? 'page' : undefined} class="pw-seg__link">EN</a>
+      <a href={paths.tr} hreflang="tr" lang="tr" aria-current={lang === 'tr' ? 'page' : undefined} class="pw-seg__link">TR</a>
+      <a href={paths.en} hreflang="en" lang="en" aria-current={lang === 'en' ? 'page' : undefined} class="pw-seg__link">EN</a>
     </nav>
     <ThemeSwitch client:load toLight={t.themeToLight} toDark={t.themeToDark} />
-    <a class="pw-btn pw-btn--primary pw-btn--sm pw-header__cta" href="#iletisim">{t.nav.cta}</a>
+    <a class="pw-btn pw-btn--primary pw-btn--sm pw-header__cta" href={`${home}#iletisim`}>{t.nav.cta}</a>
   </div>
 </header>
 <style is:global>

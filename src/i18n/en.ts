@@ -1,7 +1,7 @@
 import type { Dict } from './tr';
 
 export const en: Dict = {
-      meta: { title: 'Puhuworks · Mobile, web and AI software studio', description: 'Puhuworks designs and builds mobile apps, web platforms and AI features with one team, from sketch to launch. We built Stocky, 360 Garaj and Mojly from scratch.', skip: 'Skip to content' },
+      meta: { title: 'Puhuworks · Mobile, web and AI software studio', description: 'Puhuworks designs and builds mobile apps, web platforms and AI features with one team, from sketch to launch. We built Stocky, 360 Garaj and Mojly from scratch.', skip: 'Skip to content', ogAlt: 'Puhuworks: Let’s turn your idea into a product people love. With screens from Stocky, 360 Garaj and Mojly.' },
       nav: { services: 'Services', products: 'Products', quality: 'Quality', process: 'Process', faq: 'FAQ', contact: 'Contact', cta: 'Let’s talk' },
       themeToLight: 'Switch to light theme', themeToDark: 'Switch to dark theme',
       hero: { badge: 'Software studio · Mobile, web and AI',

@@ -51,7 +51,8 @@ npm run preview           # derlenmiş siteyi yerelde aç
 
 ## Yayından önce
 
-- [ ] **Logo**: `src/components/Logo.astro` ve `public/favicon.svg` geçici işaret; logo gelince yalnız bunlar değişir. OG görseli (1200×630) eklenir.
+- [x] **Logo**: C "Halka" seçildi ve uygulandı: `src/components/Logo.astro`, `public/favicon.svg` (küçük boy dolu sürüm), `public/apple-touch-icon.png`, `public/og/`. Logo dosyaları `public/brand/logo-c-*.svg`.
+- [x] **Paylaşım görseli**: `public/og/og-tr.jpg`, `og-en.jpg` (1200×630); `Base.astro` Open Graph ve Twitter kartı etiketlerini dile göre verir.
 - [x] **E-posta**: `PUBLIC_CONTACT_EMAIL=support@puhuworks.com` (Pages ayarlarında).
 - [ ] **Form**: `PUBLIC_CONTACT_ENDPOINT=https://inventory-api.puhuworks.com/site-contact` ayarlı; Stocky ucu canlıya çıkınca çalışır.
 - [x] **Alan adı**: `astro.config.mjs` → `site: https://puhuworks.com`.

@@ -27,3 +27,19 @@ body { margin: 0; background: var(--bg); }
 .next-cta { margin-top: var(--space-4); padding: clamp(24px, 18.4px + 1.43cqw, 40px); border-radius: var(--radius-2xl); border: 1px dashed var(--field-border); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; }
 .next-cta p { margin: 0; font: 600 clamp(22px, 18.3px + 0.95cqw, 32px)/1.2 var(--font-display); letter-spacing: -0.02em; }
 .faq-wrap { max-width: 948px; }
+
+/* Gizlilik sayfası (2026-12-03): okunur satır uzunluğu, token renkleri. */
+.legal { max-width: 860px; padding-block: clamp(32px, 20px + 3cqw, 72px) var(--space-24); display: flex; flex-direction: column; gap: 16px; }
+.legal .pw-h2 { margin: 0; }
+.legal__updated { margin: 0; font: 500 14px/1.4 var(--font-sans); color: var(--muted); }
+.legal__section { padding-top: 24px; border-top: 1px solid var(--line); }
+.legal__section h2 { margin: 0 0 12px; font: 600 clamp(20px, 18.5px + 0.4cqw, 24px)/1.3 var(--font-display); letter-spacing: -0.01em; color: var(--ink); }
+.legal__section p, .legal__section li { font: 400 16px/1.7 var(--font-sans); color: var(--muted); overflow-wrap: anywhere; }
+.legal__section p { margin: 12px 0 0; }
+.legal__section ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
+.legal a:not(.pw-btn), .pw-form__note a { color: var(--accent); }
+
+/* 404 */
+.notfound { max-width: 860px; min-height: 60vh; padding-block: clamp(48px, 30px + 5cqw, 120px); display: flex; flex-direction: column; gap: 20px; }
+.notfound .pw-h2 { margin: 0; }
+.notfound__code { margin: 0; font: 700 clamp(72px, 50px + 6cqw, 140px)/1 var(--font-display); letter-spacing: -0.05em; color: var(--accent); }

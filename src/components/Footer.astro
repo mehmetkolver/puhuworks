@@ -1,0 +1,25 @@
+---
+/** Alt bilgi: ana sayfa ve alt sayfalarda ortak. Bölüm bağlantıları ana sayfaya göredir. */
+import Logo from './Logo.astro';
+import { getDict, pathFor, type Lang } from '../i18n';
+import { getLegal, LEGAL_PATHS } from '../i18n/legal';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = getDict(lang);
+const L = getLegal(lang);
+const home = pathFor(lang);
+---
+<footer class="pw-footer">
+  <div class="pw-wrap pw-footer__in">
+    <Logo size="sm" href={home} />
+    <nav aria-label={lang === 'en' ? 'Footer' : 'Alt menü'}>
+      <a class="pw-navlink" href={`${home}#hizmetler`}>{t.nav.services}</a>
+      <a class="pw-navlink" href={`${home}#urunler`}>{t.nav.products}</a>
+      <a class="pw-navlink" href={`${home}#kalite`}>{t.nav.quality}</a>
+      <a class="pw-navlink" href={`${home}#iletisim`}>{t.nav.contact}</a>
+      <a class="pw-navlink" href={LEGAL_PATHS[lang]}>{L.footer.privacy}</a>
+    </nav>
+    <span>{t.copy}</span>
+  </div>
+</footer>

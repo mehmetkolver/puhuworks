@@ -8,8 +8,8 @@ export type Theme = 'dark' | 'light';
 export interface Screen { src: string; alt: string }
 export interface LinkItem { label: string; href: string }
 
-/** Geçici marka işareti: mavi kutuda iki beyaz "baykuş gözü" + "puhuworks". Logo gelince değişir. */
-export interface LogoProps { href?: string; size?: 'md' | 'sm'; withText?: boolean }
+/** Logo C "Halka": iki göz halkası + gaga ve PUHU WORKS. `small`: 32 px altı için dolu sürüm. */
+export interface LogoProps { href?: string; size?: 'md' | 'sm'; withText?: boolean; small?: boolean }
 
 export interface HeaderProps {
   homeHref?: string;

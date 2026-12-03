@@ -27,14 +27,14 @@
 .pw-grid4{display:grid;grid-template-columns:repeat(4, minmax(0, 1fr));gap:var(--space-4)}
 .pw-grid3{display:grid;grid-template-columns:repeat(3, minmax(0, 1fr));gap:var(--space-4)}
 
-/* ---------- Logo (geçici işaret) ---------- */
+/* ---------- Logo: C "Halka" (seçildi 2026-12-03) ---------- */
 .pw-logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
-.pw-logo__mark{display:flex;gap:4px;padding:9px;border-radius:12px;background:var(--brand)}
-.pw-logo__mark span{width:9px;height:9px;border-radius:50%;background:var(--on-brand)}
-.pw-logo__text{font:700 22px/1 var(--font-display);letter-spacing:-0.02em}
-.pw-logo--sm .pw-logo__mark{padding:7px;border-radius:10px;gap:3px}
-.pw-logo--sm .pw-logo__mark span{width:7px;height:7px}
-.pw-logo--sm .pw-logo__text{font-size:18px}
+.pw-logo__svg{display:block;flex:none;width:40px;height:40px}
+.pw-logo__word{font:600 16px/1 var(--font-display);letter-spacing:.16em;white-space:nowrap;color:var(--ink)}
+.pw-logo--sm .pw-logo__svg{width:32px;height:32px}
+.pw-logo--sm .pw-logo__word{font-size:13px}
+@container pw (max-width: 400px){.pw-header .pw-logo{gap:8px}.pw-header .pw-logo__svg{width:34px;height:34px}.pw-header .pw-logo__word{font-size:13px;letter-spacing:.12em}}
+@container pw (max-width: 340px){.pw-header .pw-logo__word{display:none}}
 
 /* ---------- Header ---------- */
 .pw-header{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);padding-block:20px}

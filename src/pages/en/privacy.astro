@@ -1,0 +1,7 @@
+---
+import Base from '../../layouts/Base.astro';
+import Privacy from '../../components/Privacy.astro';
+import { getLegal, LEGAL_PATHS } from '../../i18n/legal';
+const P = getLegal('en').privacy;
+---
+<Base lang="en" title={P.title} description={P.description} paths={LEGAL_PATHS}><Privacy lang="en" /></Base>

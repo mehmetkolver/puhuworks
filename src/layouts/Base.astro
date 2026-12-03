@@ -4,30 +4,50 @@ import '../styles/puhuworks.css';
 import '../styles/site.css';
 import { getDict, pathFor, LANGS, type Lang } from '../i18n';
 
-interface Props { lang: Lang }
-const { lang } = Astro.props;
+/**
+ * Alt sayfalar (gizlilik, 404) kendi başlık/açıklamasını ve dil karşılıklarını verir;
+ * verilmezse ana sayfanınkiler kullanılır. `noindex`: 404 gibi dizinlenmeyecek sayfalar.
+ */
+interface Props { lang: Lang; title?: string; description?: string; paths?: Record<Lang, string>; noindex?: boolean }
+const { lang, noindex = false } = Astro.props;
 const t = getDict(lang);
+const title = Astro.props.title ?? t.meta.title;
+const description = Astro.props.description ?? t.meta.description;
+const paths: Record<Lang, string> = Astro.props.paths ?? { tr: pathFor('tr'), en: pathFor('en') };
 const site = Astro.site ?? new URL('https://puhuworks.com');
-const canonical = new URL(pathFor(lang), site).href;
+const canonical = new URL(paths[lang], site).href;
+/** Paylaşım görseli: public/og/og-<dil>.jpg (1200×630). Kaynağı tasarım tuvalindeki OG çizimi. */
+const ogImage = new URL(`/og/og-${lang}.jpg`, site).href;
 ---
 <!doctype html>
 <html lang={lang} data-theme="dark">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{t.meta.title}</title>
-    <meta name="description" content={t.meta.description} />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={canonical} />
-    {LANGS.map((l) => <link rel="alternate" hreflang={l} href={new URL(pathFor(l), site).href} />)}
-    <link rel="alternate" hreflang="x-default" href={new URL('/', site).href} />
+    {LANGS.map((l) => <link rel="alternate" hreflang={l} href={new URL(paths[l], site).href} />)}
+    <link rel="alternate" hreflang="x-default" href={new URL(paths.tr, site).href} />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content={t.meta.title} />
-    <meta property="og:description" content={t.meta.description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={lang === 'en' ? 'en_US' : 'tr_TR'} />
-    <!-- TODO(logo): logo gelince 1200×630 og:image eklenecek -->
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={t.meta.ogAlt} />
+    <meta property="og:site_name" content="Puhuworks" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
     <meta name="theme-color" content="#0E0F12" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" />

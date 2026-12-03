@@ -19,6 +19,7 @@ Puhuworks tanıtım sitesi. Astro 7 (statik) + React 19 adacıkları, TypeScript
 - JavaScript yalnız etkileşim gereken yerde (React adacığı, `client:visible`; tema düğmesi `client:load`).
 - Kırılmalar kap sorgusu (`@container pw`): 1100 / 960 / 640. Akışkan boyutlar `cqw` ile.
 - Telefon/WhatsApp iletişim satırı yok (karar 2026-12-03).
+- Logo: C "Halka" (seçildi 2026-12-03): iki göz halkası + gaga, yanında PUHU WORKS (Space Grotesk 600, harf aralığı 0.16em). Yeniden çizilmez, gerilmez, gölge almaz. Renk `--brand`; mavi zeminde beyaz. 32 px altında dolu sürüm (`public/brand/logo-c-mark-small.svg`, favicon).
 
 ## Bitti demeden önce
 - `npm run build` hatasız (astro check + build).

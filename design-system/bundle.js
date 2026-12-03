@@ -28,11 +28,24 @@
       paths.map(function (d, i) { return h('path', { key: i, d: d }); }));
   }
 
-  /* ---------- Logo ---------- */
+  /* ---------- Logo: C "Halka" — iki göz halkası, göz bebekleri, gaga + PUHU WORKS ---------- */
+  function LogoMark(p) {
+    var c = 'var(--brand)';
+    if (p.small) {
+      return h('svg', { className: 'pw-logo__svg', viewBox: '0 0 64 64', 'aria-hidden': 'true' },
+        h('circle', { cx: 20, cy: 30, r: 15, fill: c }), h('circle', { cx: 44, cy: 30, r: 15, fill: c }),
+        h('circle', { cx: 22, cy: 28, r: 6, fill: '#FFFFFF' }), h('circle', { cx: 46, cy: 28, r: 6, fill: '#FFFFFF' }),
+        h('path', { d: 'M27 48L32 57L37 48Z', fill: c }));
+    }
+    return h('svg', { className: 'pw-logo__svg', viewBox: '0 0 64 64', 'aria-hidden': 'true' },
+      h('circle', { cx: 20, cy: 28, r: 13, fill: 'none', stroke: c, strokeWidth: 6 }),
+      h('circle', { cx: 44, cy: 28, r: 13, fill: 'none', stroke: c, strokeWidth: 6 }),
+      h('circle', { cx: 22.5, cy: 26, r: 4, fill: c }), h('circle', { cx: 46.5, cy: 26, r: 4, fill: c }),
+      h('path', { d: 'M27.5 47L32 55L36.5 47Z', fill: c, stroke: c, strokeWidth: 2, strokeLinejoin: 'round' }));
+  }
   function Logo(p) {
-    var mark = h('span', { className: 'pw-logo__mark', 'aria-hidden': 'true' }, h('span'), h('span'));
-    var text = p.withText === false ? null : h('span', { className: 'pw-logo__text' }, 'puhuworks');
-    return h(p.href ? 'a' : 'span', { className: cx('pw-logo', p.size === 'sm' && 'pw-logo--sm'), href: p.href, 'aria-label': 'Puhuworks' }, mark, text);
+    var text = p.withText === false ? null : h('span', { className: 'pw-logo__word', 'aria-hidden': 'true' }, 'PUHU WORKS');
+    return h(p.href ? 'a' : 'span', { className: cx('pw-logo', p.size === 'sm' && 'pw-logo--sm'), href: p.href, 'aria-label': 'Puhuworks' }, h(LogoMark, { small: p.small }), text);
   }
 
   /* ---------- Button ---------- */

@@ -1,6 +1,6 @@
 /** Türkçe metinler: REFERANS. en.ts bu yapıya uymak zorunda (Dict tipi). */
 export const tr = {
-      meta: { title: 'Puhuworks · Mobil, web ve yapay zeka yazılım stüdyosu', description: 'Puhuworks; mobil uygulama, web platformu ve yapay zeka çözümlerini tasarımdan yayına tek ekiple üretir. Stocky, 360 Garaj ve Mojly\'yi sıfırdan biz geliştirdik.', skip: 'İçeriğe geç' },
+      meta: { title: 'Puhuworks · Mobil, web ve yapay zeka yazılım stüdyosu', description: 'Puhuworks; mobil uygulama, web platformu ve yapay zeka çözümlerini tasarımdan yayına tek ekiple üretir. Stocky, 360 Garaj ve Mojly\'yi sıfırdan biz geliştirdik.', skip: 'İçeriğe geç', ogAlt: 'Puhuworks: Fikrinizi insanların sevdiği bir ürüne dönüştürelim. Stocky, 360 Garaj ve Mojly ekranlarıyla.' },
       nav: { services: 'Hizmetler', products: 'Ürünler', quality: 'Kalite', process: 'Süreç', faq: 'SSS', contact: 'İletişim', cta: 'Projeni konuşalım' },
       themeToLight: 'Açık temaya geç', themeToDark: 'Koyu temaya geç',
       hero: { badge: 'Yazılım stüdyosu · Mobil, web ve yapay zeka',

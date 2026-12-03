@@ -18,7 +18,7 @@ const TOPICS = ['mobile', 'web', 'ai', 'design', 'unsure'] as const;
  * message, lang + bot tuzağı (`website`, gizli) ve doldurma süresi (`elapsedMs`).
  * Adres yoksa teşekkür ekranı açılır ve konsola uyarı düşer: yayından önce bağlanmalı.
  */
-export default function ContactForm({ labels: L, types, lang, fallbackEmail }: { labels: ContactLabels; types: readonly string[]; lang: string; fallbackEmail?: string }) {
+export default function ContactForm({ labels: L, types, lang, fallbackEmail, privacyHref, privacyLink }: { labels: ContactLabels; types: readonly string[]; lang: string; fallbackEmail?: string; privacyHref?: string; privacyLink?: string }) {
   const [type, setType] = useState(0);
   const [state, setState] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
   // Formun ekrana geliş anı: sunucu 2,5 sn'den hızlı doldurulanı bot sayar.
@@ -98,7 +98,10 @@ export default function ContactForm({ labels: L, types, lang, fallbackEmail }: {
       <button type="submit" className="pw-btn pw-btn--inverse pw-btn--lg pw-btn--block" disabled={state === 'sending'}>
         {state === 'sending' ? L.sending : L.send} <span className="pw-arrow" aria-hidden="true">→</span>
       </button>
-      <p className="pw-form__note">{L.privacy}</p>
+      <p className="pw-form__note">
+        {L.privacy}
+        {privacyHref && privacyLink ? <>{' '}<a href={privacyHref}>{privacyLink}</a></> : null}
+      </p>
     </form>
   );
 }

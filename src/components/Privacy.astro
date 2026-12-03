@@ -1,0 +1,27 @@
+---
+/** Gizlilik / KVKK aydınlatma sayfası (2026-12-03). Metinler src/i18n/legal.ts içinde. */
+import Header from './Header.astro';
+import Footer from './Footer.astro';
+import { pathFor, type Lang } from '../i18n';
+import { getLegal, LEGAL_PATHS } from '../i18n/legal';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const P = getLegal(lang).privacy;
+---
+<Header lang={lang} paths={LEGAL_PATHS} />
+<main id="icerik" class="pw-wrap legal">
+  <p class="pw-overline">{P.kicker}</p>
+  <h1 class="pw-h2">{P.title.split(' · ')[0]}</h1>
+  <p class="legal__updated">{P.updated}</p>
+  <p class="pw-lead">{P.intro}</p>
+  {P.sections.map((s) => (
+    <section class="legal__section">
+      <h2>{s.h}</h2>
+      {s.list && <ul>{s.list.map((li) => <li>{li}</li>)}</ul>}
+      {s.p && s.p.map((p) => <p>{p}</p>)}
+    </section>
+  ))}
+  <p><a class="pw-btn pw-btn--ghost pw-btn--sm" href={pathFor(lang)}>{P.back}</a></p>
+</main>
+<Footer lang={lang} />
