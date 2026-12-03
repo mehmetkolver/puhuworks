@@ -1,0 +1,10 @@
+---
+/** Geçici marka işareti. TODO(logo): gerçek logo gelince yalnız bu dosya değişir. */
+interface Props { href?: string; size?: 'md' | 'sm' }
+const { href, size = 'md' } = Astro.props;
+const Tag = href ? 'a' : 'span';
+---
+<Tag class:list={['pw-logo', size === 'sm' && 'pw-logo--sm']} href={href} aria-label="Puhuworks">
+  <span class="pw-logo__mark" aria-hidden="true"><span></span><span></span></span>
+  <span class="pw-logo__text" aria-hidden="true">puhuworks</span>
+</Tag>

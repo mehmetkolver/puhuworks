@@ -1,0 +1,209 @@
+---
+import Header from './Header.astro';
+import Logo from './Logo.astro';
+import Icon from './Icon.astro';
+import ProductTabs, { type ProductTab } from './react/ProductTabs';
+import Faq from './react/Faq';
+import ContactForm from './react/ContactForm';
+import { getDict, type Lang } from '../i18n';
+import { PRODUCTS, HERO_SCREENS, TECH } from '../data/products';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = getDict(lang);
+const email = import.meta.env.PUBLIC_CONTACT_EMAIL as string | undefined;
+
+const words = t.hero.title.split(' ');
+const services = [
+  { icon: 'phone', ...t.svc.s1, featured: true }, { icon: 'web', ...t.svc.s2, featured: false },
+  { icon: 'spark', ...t.svc.s3, featured: false }, { icon: 'pen', ...t.svc.s4, featured: false },
+];
+const products = PRODUCTS.map((p) => {
+  const tx = t.prod[p.key];
+  const tabs: ProductTab[] = tx.tabs.map((tb, i) => {
+    const shape = p.tabs[i]!;
+    return {
+      label: tb.label, title: tb.h, text: tb.p, bullets: tb.bullets,
+      ...('browser' in shape
+        ? { browser: { src: shape.browser, alt: tb.alt[0] ?? tx.name } }
+        : { phones: shape.phones.map((src, j) => ({ src, alt: tb.alt[j] ?? tx.name })) }),
+    };
+  });
+  return { ...p, tx, tabs };
+});
+const contactLabels = { ...t.f };
+---
+<Header lang={lang} />
+<main id="icerik">
+
+  <!-- HERO -->
+  <section id="top" class="pw-wrap hero">
+    <span class="pw-badge pw-rise"><span class="pw-badge__dot" aria-hidden="true"></span>{t.hero.badge}</span>
+    <h1 class="pw-h1" aria-label={t.hero.title}>
+      {words.map((w, i) => (
+        <><span aria-hidden="true" class:list={['hero-word', t.hero.accent.includes(i) && 'hero-word--accent']} style={`animation-delay:${i * 60}ms`}>{w}</span>{' '}</>
+      ))}
+    </h1>
+    <div class="hero-row">
+      <div class="hero-text">
+        <p class="pw-lead pw-rise d1">{t.hero.sub}</p>
+        <div class="cta-row pw-rise d2">
+          <a class="pw-btn pw-btn--primary pw-btn--lg" href="#iletisim">{t.hero.cta} <span class="pw-arrow" aria-hidden="true">→</span></a>
+          <a class="pw-btn pw-btn--ghost pw-btn--lg" href="#urunler">{t.hero.cta2}</a>
+        </div>
+        <ul class="hero-assure pw-rise d3">
+          {t.hero.assure.map((a) => <li><Icon name="check" size={16} strokeWidth={2.5} />{a}</li>)}
+        </ul>
+      </div>
+      <div class="hero-stage pw-rise d2">
+        <div class="pw-fan" aria-hidden="true">
+          {HERO_SCREENS.map((src) => (
+            <div class="pw-fan__item"><div class="pw-float"><div class="pw-phone"><img src={src} alt="" width="600" height="1298" fetchpriority="high" /></div></div></div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RAKAMLAR -->
+  <section class="pw-wrap" aria-label={t.proof.label}>
+    <div class="pw-proof">
+      {t.proof.items.map((p) => <div class="pw-stat pw-reveal"><span class="pw-stat__num">{p.n}</span><span class="pw-stat__label">{p.l}</span></div>)}
+    </div>
+  </section>
+
+  <!-- TEKNOLOJİ ŞERİDİ -->
+  <section style="padding-top: 40px" aria-label={t.tech}>
+    <div class="pw-marquee">
+      <div class="pw-marquee__track">
+        {[...TECH, ...TECH].map((x, i) => <span class="pw-tag" aria-hidden={i >= TECH.length ? 'true' : undefined}>{x}</span>)}
+      </div>
+    </div>
+  </section>
+
+  <!-- HİZMETLER -->
+  <section id="hizmetler" class="pw-wrap pw-section" aria-labelledby="h-hizmetler">
+    <div class="pw-sechead pw-sechead--split pw-reveal">
+      <div style="display:flex;flex-direction:column;gap:12px;max-width:680px">
+        <p class="pw-overline">{t.svc.kicker}</p>
+        <h2 class="pw-h2" id="h-hizmetler">{t.svc.title}</h2>
+      </div>
+      <p class="pw-lead" style="max-width:440px">{t.svc.lead}</p>
+    </div>
+    <div class="pw-grid4">
+      {services.map((s) => (
+        <article class="pw-card pw-reveal">
+          <span class:list={['pw-iconbox', s.featured && 'pw-iconbox--brand']}><Icon name={s.icon} /></span>
+          <h3>{s.h}</h3>
+          <p>{s.p}</p>
+          <div class="pw-card__foot pw-tags">{s.tags.map((g) => <span class="pw-tag">{g}</span>)}</div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <!-- ÜRÜNLER -->
+  <section id="urunler" class="pw-wrap" style="padding-bottom: var(--section)" aria-labelledby="h-urunler">
+    <div class="pw-sechead pw-reveal">
+      <p class="pw-overline">{t.pr.kicker}</p>
+      <h2 class="pw-h2" id="h-urunler">{t.pr.title}</h2>
+      <p class="pw-lead">{t.pr.lead}</p>
+    </div>
+    {products.map((p) => (
+      <article class="pw-product pw-reveal" id={`urun-${p.key}`} aria-labelledby={`urun-${p.key}-ad`}
+        data-inverse={p.inverse ? '' : undefined} data-theme={p.inverse ? 'light' : undefined}>
+        <div class="pw-product__head">
+          <div class="pw-product__intro">
+            <div class="pw-product__id">
+              <div class="pw-product__logos">{p.logos.map((src) => <img class="pw-product__logo" src={src} alt="" width="56" height="56" />)}</div>
+              <div style="display:flex;flex-direction:column;gap:2px;min-width:0">
+                <h3 class="pw-h3" id={`urun-${p.key}-ad`}>{p.tx.name}</h3>
+                <span class="pw-product__tagline">{p.tx.tag}</span>
+              </div>
+            </div>
+            <p class="pw-lead">{p.tx.lead}</p>
+            <div class="pw-tags">{p.tx.stack.map((g) => <span class="pw-tag">{g}</span>)}</div>
+          </div>
+          <ul class="pw-points">
+            {p.tx.points.map((pt) => (
+              <li><span class="pw-check"><Icon name="check" size={14} strokeWidth={3} /></span><div style="min-width:0"><strong>{pt.h}</strong><span class="pw-points__text">{pt.p}</span></div></li>
+            ))}
+          </ul>
+        </div>
+        <ProductTabs client:visible label={`${p.tx.name} ${t.pr.tabsLabel}`} tabs={p.tabs} />
+        <div class="pw-statrow">
+          {p.tx.stats.map((s) => <div class="pw-stat"><span class="pw-stat__num">{s.n}</span><span class="pw-stat__label">{s.l}</span></div>)}
+        </div>
+      </article>
+    ))}
+    <div class="next-cta pw-reveal">
+      <p>{t.pr.next}</p>
+      <a class="pw-btn pw-btn--primary pw-btn--lg" href="#iletisim">{t.pr.nextCta} <span class="pw-arrow" aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <!-- KALİTE -->
+  <section id="kalite" class="band" aria-labelledby="h-kalite">
+    <div class="pw-wrap pw-section">
+      <div class="pw-sechead pw-reveal">
+        <p class="pw-overline">{t.q.kicker}</p>
+        <h2 class="pw-h2" id="h-kalite">{t.q.title}</h2>
+        <p class="pw-lead">{t.q.lead}</p>
+      </div>
+      <div class="pw-qgrid">
+        {t.q.items.map((q) => (
+          <div class="pw-qitem pw-reveal"><span class="pw-qitem__n">{q.n}</span><h3>{q.h}</h3><p>{q.p}</p><p class="pw-qitem__proof">{q.proof}</p></div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- SÜREÇ -->
+  <section id="surec" class="pw-wrap pw-section" aria-labelledby="h-surec">
+    <div class="pw-sechead pw-reveal">
+      <p class="pw-overline">{t.pc.kicker}</p>
+      <h2 class="pw-h2" id="h-surec">{t.pc.title}</h2>
+    </div>
+    <ol class="pw-grid4" style="margin:0;padding:0;list-style:none">
+      {t.pc.steps.map((s) => (
+        <li class="pw-card pw-reveal" style="gap:14px"><span class="pw-card__num">{s.n}</span><h3>{s.h}</h3><p>{s.p}</p><span class="pw-card__out">{s.out}</span></li>
+      ))}
+    </ol>
+  </section>
+
+  <!-- İLETİŞİM -->
+  <section id="iletisim" class="pw-wrap" style="padding-bottom: var(--section)">
+    <div class="pw-contact pw-reveal">
+      <div class="pw-contact__copy">
+        <h2 class="pw-h-contact">{t.ct.title}</h2>
+        <p>{t.ct.lead}</p>
+        <ol class="pw-contact__steps">{t.ct.steps.map((c) => <li><b>{c.n}</b>{c.t}</li>)}</ol>
+        {email && (
+          <div class="pw-contact__direct">{t.ct.direct}<a href={`mailto:${email}`}><Icon name="mail" size={20} />{email}</a></div>
+        )}
+      </div>
+      <div class="pw-contact__form">
+        <ContactForm client:visible labels={contactLabels} types={t.f.types} lang={lang} fallbackEmail={email} />
+      </div>
+    </div>
+  </section>
+
+  <!-- SSS -->
+  <section id="sss" class="pw-wrap faq-wrap" style="padding-bottom: var(--section)" aria-labelledby="h-sss">
+    <h2 class="pw-h2 pw-reveal" id="h-sss" style="text-align:center;margin-bottom:32px">{t.faqTitle}</h2>
+    <Faq client:visible items={t.faq} />
+  </section>
+</main>
+
+<footer class="pw-footer">
+  <div class="pw-wrap pw-footer__in">
+    <Logo size="sm" />
+    <nav aria-label={lang === 'en' ? 'Footer' : 'Alt menü'}>
+      <a class="pw-navlink" href="#hizmetler">{t.nav.services}</a>
+      <a class="pw-navlink" href="#urunler">{t.nav.products}</a>
+      <a class="pw-navlink" href="#kalite">{t.nav.quality}</a>
+      <a class="pw-navlink" href="#iletisim">{t.nav.contact}</a>
+    </nav>
+    <span>{t.copy}</span>
+  </div>
+</footer>

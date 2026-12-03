@@ -1,0 +1,91 @@
+/* Puhuworks tasarım sistemi: design-system/tokens.json'dan üretildi (npm run tokens). Elle düzenlemeyin. */
+
+:root, [data-theme="dark"] {
+  --bg: #0E0F12;
+  --surface: #181A1F;
+  --surface-2: #22252C;
+  --surface-3: #2A2D35;
+  --line: #2A2D35;
+  --field-border: #6E727C;
+  --ink: #F4F5F7;
+  --muted: #A3A7B2;
+  --accent: #7FA6FF;
+  --brand: #2F5BFF;
+  --brand-hover: #2448E0;
+  --on-brand: #FFFFFF;
+  --brand-soft: #17244D;
+  --inverse: #F4F5F7;
+  --on-inverse: #0E0F12;
+  --success: #3DDC84;
+  --danger: #FF7A7A;
+  --focus: #7FA6FF;
+  --stocky: #4F7CFF;
+  --garaj: var(--brand);
+  --mojly: #5AA0FF;
+  --shadow-glow: 0 14px 36px -14px rgba(47,91,255,0.75);
+  --shadow-float: 0 40px 80px -32px rgba(0,0,0,0.7);
+  --shadow-none: none;
+}
+
+[data-theme="light"] {
+  --bg: #F4F5F7;
+  --surface: #FFFFFF;
+  --surface-2: #F0F1F4;
+  --surface-3: #E3E5EA;
+  --line: #E3E5EA;
+  --field-border: #838892;
+  --ink: #0E0F12;
+  --muted: #5B606B;
+  --accent: #2448E0;
+  --brand: #1B2F5B;
+  --brand-hover: #2F5BFF;
+  --on-brand: #FFFFFF;
+  --brand-soft: #E4E9F6;
+  --inverse: #0E0F12;
+  --on-inverse: #F4F5F7;
+  --success: #187A42;
+  --danger: #B42318;
+  --focus: #2448E0;
+  --stocky: #0033CC;
+  --garaj: var(--brand);
+  --mojly: #2E6BF5;
+  --shadow-glow: 0 14px 32px -14px rgba(27,47,91,0.6);
+  --shadow-float: 0 40px 80px -36px rgba(14,15,18,0.25);
+  --shadow-none: none;
+}
+
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --space-32: 128px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-2xl: 40px;
+  --radius-device: 44px;
+  --radius-pill: 999px;
+  --dur-fast: 160ms;
+  --dur-base: 280ms;
+  --dur-reveal: 700ms;
+  --dur-marquee: 40s;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --bp-lg: 1100px;
+  --bp-md: 960px;
+  --bp-sm: 640px;
+  --bp-mobile: 390px;
+  --container: 1240px;
+  --font-display: "Space Grotesk", Inter, system-ui, sans-serif;
+  --font-sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+

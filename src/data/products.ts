@@ -1,0 +1,32 @@
+/**
+ * Ürün vitrini: görseller ve yerleşim. Metinler src/i18n içinde (prod.<anahtar>), sekme sırası burada ile aynı.
+ * Ekranlar uygulamaların kendi görsel (golden) testlerinden ve mağaza çekimlerinden; çizilmiş taslak değil.
+ */
+export type ProductKey = 'stocky' | 'garaj' | 'servis' | 'mojly';
+
+export interface ProductShape {
+  key: ProductKey;
+  logos: string[];
+  /** Karşı temada çizilir: sayfa koyuysa panel açık. Art arda iki ters panel olmaz. */
+  inverse: boolean;
+  /** Her sekme ya 2–3 telefon ekranı ya da tek bir web paneli ekranı gösterir. */
+  tabs: ({ phones: string[] } | { browser: string })[];
+}
+
+const img = (n: string) => `/img/${n}.webp`;
+
+export const PRODUCTS: ProductShape[] = [
+  { key: 'stocky', logos: [img('icon-stocky')], inverse: false, tabs: [
+    { browser: img('stocky-web-urunler') }, { browser: img('stocky-web-kasa') }, { phones: [img('stocky-m-home'), img('stocky-m-sell')] } ] },
+  { key: 'garaj', logos: [img('icon-garaj')], inverse: true, tabs: [
+    { phones: [img('g-firm-list'), img('g-firm'), img('g-book')] }, { phones: [img('g-home'), img('g-request'), img('g-vehicle')] }, { phones: [img('g-fleet-panel'), img('g-charging')] } ] },
+  { key: 'servis', logos: [img('icon-servis')], inverse: false, tabs: [
+    { phones: [img('s-panel'), img('s-randevu'), img('s-talepler')] }, { phones: [img('s-kabul-formu'), img('s-is-emri'), img('s-kalite-kontrol')] }, { phones: [img('s-kasa'), img('s-kampanyalar')] } ] },
+  { key: 'mojly', logos: [img('icon-mojly')], inverse: true, tabs: [
+    { phones: [img('mj-styles'), img('mj-pack'), img('mj-export')] }, { phones: [img('mj-home'), img('mj-prompt'), img('mj-cutout')] }, { phones: [img('mj-editor'), img('mj-redraw'), img('mj-consent')] } ] },
+];
+
+/** Açılıştaki üç telefon (süs). */
+export const HERO_SCREENS = [img('stocky-m-home'), img('g-home'), img('mj-home')];
+
+export const TECH = ['Flutter', 'Dart', 'Riverpod', 'React 19', 'React Router', 'TypeScript', 'NestJS', 'Astro', 'Tailwind', 'Vite', 'OpenAPI', 'Kubernetes', 'Playwright', 'Vitest', 'RevenueCat', 'Firebase', 'OpenStreetMap'];

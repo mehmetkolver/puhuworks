@@ -1,0 +1,30 @@
+---
+import Logo from './Logo.astro';
+import ThemeSwitch from './react/ThemeSwitch';
+import { getDict, pathFor, type Lang } from '../i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = getDict(lang);
+const links = [
+  { href: '#hizmetler', label: t.nav.services }, { href: '#urunler', label: t.nav.products },
+  { href: '#kalite', label: t.nav.quality }, { href: '#surec', label: t.nav.process }, { href: '#sss', label: t.nav.faq },
+];
+---
+<header class="pw-wrap pw-header">
+  <Logo href={pathFor(lang)} />
+  <nav class="pw-header__nav" aria-label={lang === 'en' ? 'Main menu' : 'Ana menü'}>
+    {links.map((l) => <a class="pw-navlink" href={l.href}>{l.label}</a>)}
+  </nav>
+  <div class="pw-header__actions">
+    <nav class="pw-seg" aria-label="Dil / Language">
+      <a href={pathFor('tr')} hreflang="tr" lang="tr" aria-current={lang === 'tr' ? 'page' : undefined} class="pw-seg__link">TR</a>
+      <a href={pathFor('en')} hreflang="en" lang="en" aria-current={lang === 'en' ? 'page' : undefined} class="pw-seg__link">EN</a>
+    </nav>
+    <ThemeSwitch client:load toLight={t.themeToLight} toDark={t.themeToDark} />
+    <a class="pw-btn pw-btn--primary pw-btn--sm pw-header__cta" href="#iletisim">{t.nav.cta}</a>
+  </div>
+</header>
+<style is:global>
+  .pw-seg__link { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 38px; padding: 0 12px; border-radius: var(--radius-pill); color: var(--muted); font: 600 13px/1 var(--font-sans); text-decoration: none; transition: background var(--dur-fast), color var(--dur-fast); }
+  .pw-seg__link[aria-current="page"] { background: var(--ink); color: var(--bg); }
+</style>

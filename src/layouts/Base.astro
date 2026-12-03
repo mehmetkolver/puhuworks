@@ -1,0 +1,59 @@
+---
+import '../styles/tokens.css';
+import '../styles/puhuworks.css';
+import '../styles/site.css';
+import { getDict, pathFor, LANGS, type Lang } from '../i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = getDict(lang);
+const site = Astro.site ?? new URL('https://puhuworks.com');
+const canonical = new URL(pathFor(lang), site).href;
+---
+<!doctype html>
+<html lang={lang} data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{t.meta.title}</title>
+    <meta name="description" content={t.meta.description} />
+    <link rel="canonical" href={canonical} />
+    {LANGS.map((l) => <link rel="alternate" hreflang={l} href={new URL(pathFor(l), site).href} />)}
+    <link rel="alternate" hreflang="x-default" href={new URL('/', site).href} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={t.meta.title} />
+    <meta property="og:description" content={t.meta.description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={lang === 'en' ? 'en_US' : 'tr_TR'} />
+    <!-- TODO(logo): logo gelince 1200×630 og:image eklenecek -->
+    <meta name="theme-color" content="#0E0F12" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" />
+    <!-- Tema: kayıtlı seçim varsa o, yoksa koyu (marka varsayılanı). Boyamadan önce çalışır, parlama olmaz. -->
+    <script is:inline>
+      try { var s = localStorage.getItem('pw-theme'); if (s === 'light' || s === 'dark') document.documentElement.setAttribute('data-theme', s); } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#icerik">{t.meta.skip}</a>
+    <div class="pw-root">
+      <slot />
+    </div>
+    <!-- Ters paneller (data-inverse) her zaman sayfanın karşı temasında çizilir. -->
+    <script is:inline>
+      (function () {
+        function apply(theme) {
+          document.documentElement.setAttribute('data-theme', theme);
+          var other = theme === 'dark' ? 'light' : 'dark';
+          document.querySelectorAll('[data-inverse]').forEach(function (el) { el.setAttribute('data-theme', other); });
+          var m = document.querySelector('meta[name="theme-color"]');
+          if (m) m.setAttribute('content', theme === 'dark' ? '#0E0F12' : '#F4F5F7');
+        }
+        window.__pwSetTheme = function (theme) { try { localStorage.setItem('pw-theme', theme); } catch (e) {} apply(theme); };
+        apply(document.documentElement.getAttribute('data-theme') || 'dark');
+      })();
+    </script>
+  </body>
+</html>
