@@ -8,7 +8,7 @@ body { margin: 0; background: var(--bg); }
 
 /* Hero */
 .hero { padding-top: clamp(28px, 14px + 3.6cqw, 72px); padding-bottom: clamp(48px, 33px + 3.81cqw, 88px); }
-.hero .pw-h1 { margin-top: 24px; }
+.hero .pw-h1 { margin-top: 0; } /* 2026-12-04: üstteki rozet kaldırıldı */
 .hero-word { display: inline-block; animation: pw-rise 900ms var(--ease-out) both; }
 .hero-word--accent { color: var(--accent); }
 .hero-row { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; margin-top: clamp(28px, 20px + 2cqw, 48px); }

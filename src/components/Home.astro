@@ -39,7 +39,6 @@ const contactLabels = { ...t.f };
 
   <!-- HERO -->
   <section id="top" class="pw-wrap hero">
-    <span class="pw-badge pw-rise"><span class="pw-badge__dot" aria-hidden="true"></span>{t.hero.badge}</span>
     <h1 class="pw-h1" aria-label={t.hero.title}>
       {words.map((w, i) => (
         <><span aria-hidden="true" class:list={['hero-word', t.hero.accent.includes(i) && 'hero-word--accent']} style={`animation-delay:${i * 60}ms`}>{w}</span>{' '}</>

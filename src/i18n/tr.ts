@@ -3,8 +3,7 @@ export const tr = {
       meta: { title: 'Mobil Uygulama Geliştirme ve Yazılım Ajansı · Puhu Software', description: 'Mobil uygulama yaptırmak mı istiyorsunuz? iOS ve Android uygulama, web yazılım ve yapay zeka entegrasyonunu tasarımdan yayına tek ekiple geliştiriyoruz.', skip: 'İçeriğe geç', ogAlt: 'Puhu Software: Fikrinizi insanların sevdiği bir ürüne dönüştürelim. Stocky ve 360 Garaj ekranlarıyla.' },
       nav: { services: 'Hizmetler', products: 'Ürünler', quality: 'Kalite', process: 'Süreç', faq: 'SSS', contact: 'İletişim', cta: 'Projeni konuşalım' },
       themeToLight: 'Açık temaya geç', themeToDark: 'Koyu temaya geç',
-      hero: { badge: 'Yazılım ajansı · Mobil uygulama, web ve yapay zeka',
-        title: 'Fikrinizi insanların sevdiği bir ürüne dönüştürelim.', accent: [2, 3],
+      hero: { title: 'Fikrinizi insanların sevdiği bir ürüne dönüştürelim.', accent: [2, 3],
         sub: 'Puhu Software; mobil uygulama, web platformu ve yapay zeka çözümlerini tasarımdan yayına tek ekiple üretir. Aşağıdaki üç ürünü sıfırdan biz geliştirdik; aynı özeni sizin projenize taşıyoruz.',
         cta: 'Ücretsiz keşif görüşmesi al', cta2: 'Ürünlerimizi incele', assure: ['İlk görüşme ücretsiz', 'Taahhüt yok', 'Türkçe ve İngilizce'] },
       proof: { label: 'Rakamlarla Puhu Software', items: [

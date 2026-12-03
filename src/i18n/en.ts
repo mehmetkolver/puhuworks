@@ -4,8 +4,7 @@ export const en: Dict = {
       meta: { title: 'Flutter App Development and AI Studio · Puhu Software', description: 'Software studio in Turkey building iOS and Android apps with Flutter, web platforms and AI integration, from MVP to launch. Free discovery call.', skip: 'Skip to content', ogAlt: 'Puhu Software: Let’s turn your idea into a product people love. With screens from Stocky and 360 Garaj.' },
       nav: { services: 'Services', products: 'Products', quality: 'Quality', process: 'Process', faq: 'FAQ', contact: 'Contact', cta: 'Let’s talk' },
       themeToLight: 'Switch to light theme', themeToDark: 'Switch to dark theme',
-      hero: { badge: 'App development studio · Mobile, web and AI',
-        title: 'Let’s turn your idea into a product people love.', accent: [6, 7],
+      hero: { title: 'Let’s turn your idea into a product people love.', accent: [6, 7],
         sub: 'Puhu Software designs and builds mobile apps, web platforms and AI features with one team, from first sketch to launch. We built the three apps below from scratch, and we bring the same care to yours.',
         cta: 'Book a free discovery call', cta2: 'See our products', assure: ['First call is free', 'No commitment', 'Turkish and English'] },
       proof: { label: 'Puhu Software in numbers', items: [
