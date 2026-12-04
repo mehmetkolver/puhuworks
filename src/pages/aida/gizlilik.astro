@@ -1,0 +1,7 @@
+---
+import Base from '../../layouts/Base.astro';
+import AidaLegal from '../../components/AidaLegal.astro';
+import { getAida, AIDA_PATHS } from '../../i18n/aida';
+const P = getAida('tr', 'privacy');
+---
+<Base lang="tr" title={P.title} description={P.description} paths={AIDA_PATHS.privacy}><AidaLegal lang="tr" page="privacy" /></Base>

@@ -1,0 +1,30 @@
+---
+/** Aida gizlilik ve hesap silme sayfaları (2026-12-04). Metinler src/i18n/aida.ts içinde. */
+import Header from './Header.astro';
+import Footer from './Footer.astro';
+import { pathFor, type Lang } from '../i18n';
+import { getAida, AIDA_PATHS, type AidaPage } from '../i18n/aida';
+
+interface Props { lang: Lang; page: AidaPage }
+const { lang, page } = Astro.props;
+const P = getAida(lang, page);
+const other: AidaPage = page === 'privacy' ? 'deletion' : 'privacy';
+const otherLabel = getAida(lang, other).h1;
+---
+<Header lang={lang} paths={AIDA_PATHS[page]} />
+<main id="icerik" class="pw-wrap legal">
+  <p class="pw-overline" lang="en">{P.kicker}</p>
+  <h1 class="pw-h2">{P.h1}</h1>
+  <p class="legal__updated">{P.updated}</p>
+  <p class="pw-lead">{P.intro}</p>
+  {P.sections.map((s) => (
+    <section class="legal__section">
+      <h2>{s.h}</h2>
+      {s.list && <ul>{s.list.map((li) => <li>{li}</li>)}</ul>}
+      {s.p && s.p.map((p) => <p>{p}</p>)}
+    </section>
+  ))}
+  <p><a href={AIDA_PATHS[other][lang]}>{otherLabel}</a></p>
+  <p><a class="pw-btn pw-btn--ghost pw-btn--sm" href={pathFor(lang)}>{P.back}</a></p>
+</main>
+<Footer lang={lang} />
