@@ -2,7 +2,7 @@
  * Ürün vitrini: görseller ve yerleşim. Metinler src/i18n içinde (prod.<anahtar>), sekme sırası burada ile aynı.
  * Ekranlar uygulamaların kendi görsel (golden) testlerinden ve mağaza çekimlerinden; çizilmiş taslak değil.
  */
-export type ProductKey = 'stocky' | 'garaj' | 'servis';
+export type ProductKey = 'stocky' | 'garaj' | 'servis' | 'kokpit';
 
 export interface ProductShape {
   key: ProductKey;
@@ -24,6 +24,9 @@ export const PRODUCTS: ProductShape[] = [
     { phones: [img('g-firm-list'), img('g-firm'), img('g-book')] }, { phones: [img('g-home'), img('g-request'), img('g-vehicle')] }, { phones: [img('g-fleet-panel'), img('g-charging')] } ] },
   { key: 'servis', url: 'https://360garaj.com/', logos: [img('icon-servis')], inverse: false, tabs: [
     { phones: [img('s-panel'), img('s-randevu'), img('s-talepler')] }, { phones: [img('s-kabul-formu'), img('s-is-emri'), img('s-kalite-kontrol')] }, { phones: [img('s-kasa'), img('s-kampanyalar')] } ] },
+  // Kokpit (macOS, 2026-12-04): ekranlar uygulamanın kendisi, kurgusal örnek verilerle (Atlas, Nimbus).
+  { key: 'kokpit', url: 'https://puhusoftware.com/kokpit/', logos: [img('icon-kokpit')], inverse: true, tabs: [
+    { browser: img('k-ofis') }, { browser: img('k-panel') }, { browser: img('k-kurulum') } ] },
 ];
 
 /** Açılıştaki üç telefon (süs). */
