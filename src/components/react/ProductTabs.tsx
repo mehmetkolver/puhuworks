@@ -53,7 +53,7 @@ export default function ProductTabs({ label, tabs }: { label: string; tabs: Prod
         ) : (
           <div className="pw-phones">
             {(tab.phones ?? []).map((s, i) => (
-              <div className="pw-phone" key={s.src}><img src={s.src} alt={s.alt} width={600} height={1298} loading={i === 0 ? 'eager' : 'lazy'} /></div>
+              <div className="pw-phone" key={s.src}><img src={s.src} alt={s.alt} width={600} height={1304} loading={i === 0 ? 'eager' : 'lazy'} /></div>
             ))}
           </div>
         )}
