@@ -15,7 +15,12 @@ export interface ProductShape {
   tabs: ({ phones: string[] } | { browser: string })[];
 }
 
-const img = (n: string) => `/img/${n}.webp`;
+/**
+ * Görseller tarayıcıda 7 gün önbellekte kalır (public/_headers). Bir ekran değişince eski ziyaretçiler de yenisini
+ * görsün diye SURUM artırılır (2026-12-04: telefon ekranlarına durum çubuğu eklendi).
+ */
+const SURUM = '2';
+const img = (n: string) => `/img/${n}.webp?v=${SURUM}`;
 
 export const PRODUCTS: ProductShape[] = [
   { key: 'stocky', url: 'https://stocky.puhuworks.com/', logos: [img('icon-stocky')], inverse: false, tabs: [
