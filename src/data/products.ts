@@ -17,9 +17,9 @@ export interface ProductShape {
 
 /**
  * Görseller tarayıcıda 7 gün önbellekte kalır (public/_headers). Bir ekran değişince eski ziyaretçiler de yenisini
- * görsün diye SURUM artırılır (2026-12-04: telefon ekranlarına durum çubuğu eklendi).
+ * görsün diye SURUM artırılır (2: durum çubuğu eklendi; 3: şarj haritası ve talep detayı gerçek çekimle, 2026-12-04).
  */
-const SURUM = '2';
+const SURUM = '3';
 const img = (n: string) => `/img/${n}.webp?v=${SURUM}`;
 
 export const PRODUCTS: ProductShape[] = [

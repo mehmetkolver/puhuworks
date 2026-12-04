@@ -12,6 +12,9 @@ durunca üstleri kayık görünüyordu. Bu betik scripts/ekran-ham/ içindeki ha
      küçülterek sığdırır. İçerik kesilmez, ezilmez.
   3. Tüm ekranlara (Stocky dahil) kamera adası, alt şeridi boş olanlara ana ekran çizgisi çizer.
 
+Ham dosyalar: golden testlerden 600 × 1298 (durum çubuğu yok) ya da gerçek cihaz/simülatör çekiminden 600 × 1304
+(durum çubuğu var; g-charging ve g-request 2026-12-04'te 360garaj-app tanıtım çekiminden, g10 ve g13).
+
 Çalıştırma: python3 scripts/telefon-ekranlari.py   (Pillow gerekir; ham dosyalar değişmez, tekrar çalıştırılabilir)
 """
 from pathlib import Path
@@ -165,8 +168,9 @@ def main():
     maske = durum_maskesi()
     for yol in sorted(HAM.glob('*.webp')):
         im = Image.open(yol).convert('RGB')
-        if yol.name.startswith('stocky-m-'):
-            sonuc = im.resize((W, H)) if im.size != (W, H) else im.copy()
+        if im.size == (W, H):
+            # 600 × 1304 ham = cihazın kendi durum çubuğuyla çekilmiş (Stocky, simülatör çekimleri).
+            sonuc = im.copy()
         else:
             sonuc = durum_cubugu_ekle(im, maske)
         sonuc = ada_ve_cizgi(sonuc)
