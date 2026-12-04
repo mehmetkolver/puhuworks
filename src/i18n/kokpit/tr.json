@@ -1,0 +1,305 @@
+{
+  "nav": {
+    "home": "Kokpit",
+    "privacy": "Gizlilik",
+    "terms": "Kullanım koşulları",
+    "support": "Destek",
+    "language": "Dil",
+    "by": "Puhu Software ürünü",
+    "skip": "İçeriğe geç",
+    "updated": "Son güncelleme: 4 Aralık 2026",
+    "back": "Kokpit ana sayfasına dön",
+    "contact": "Bize yazın",
+    "copy": "© 2026 Puhu Software. Tüm hakları saklıdır."
+  },
+  "landing": {
+    "title": "Kokpit · Uygulama işinizin Mac'teki kokpiti",
+    "description": "Kokpit, mobil uygulamalarınızın kurulum, gelir, abonelik, reklam ve yorum verisini Mac menü çubuğunda toplar; yapay zekâ ekibi her gün öneri hazırlar.",
+    "kicker": "macOS için",
+    "h1": "Uygulama işinizin kokpiti, Mac menü çubuğunda",
+    "lead": "App Store, Google Play, RevenueCat, Meta reklamları ve Google Analytics verilerinizi tek panelde görün. Yapay zekâ ekibiniz her gün not, yorum yanıtı, reklam ve tasarım önerisi hazırlasın; hiçbir şey siz onaylamadan yayımlanmasın.",
+    "badge": "Mac App Store'da yakında",
+    "shotCaption": "Kokpit paneli ve ofis görünümü (örnek verilerle)",
+    "featuresHead": "Neler yapar?",
+    "features": [
+      {
+        "icon": "chart",
+        "h": "Bütün uygulamalarınız tek panelde",
+        "p": "Kurulum, gelir, etkin abone, aylık yinelenen gelir, reklam harcaması ve son yorumlar. Ürünleriniz mağaza hesaplarınızdan kendiliğinden bulunur."
+      },
+      {
+        "icon": "bell",
+        "h": "Düşüş ve sıçramalarda uyarı",
+        "p": "Kurulum, gelir, abone ve reklam harcaması son iki haftanın olağan seyrinden saparsa macOS bildirimi alırsınız."
+      },
+      {
+        "icon": "users",
+        "h": "Yapay zekâ ekibi ve ofis",
+        "p": "Analist, destek, operasyon, Meta reklam, yazılım, UI/UX, ASO ve sosyal medya rolleri. Görevleri siz atarsınız, adlarını siz verirsiniz."
+      },
+      {
+        "icon": "check",
+        "h": "Her öneri sizin onayınızla",
+        "p": "Ajanlar yorum yanıtı, reklam metni ve iş listesi taslağı hazırlar. Hiçbirini kendisi göndermez ya da yayımlamaz."
+      },
+      {
+        "icon": "lock",
+        "h": "Verileriniz Mac'inizde",
+        "p": "Anahtarlar Keychain'de, veriler cihazınızda durur. Kokpit'in sunucusu yoktur; geliştiriciye hiçbir veri gönderilmez."
+      },
+      {
+        "icon": "globe",
+        "h": "14 dil",
+        "p": "Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Felemenkçe, Portekizce, Rusça, Ukraynaca, Lehçe, Endonezce, Vietnamca ve Arapça."
+      }
+    ],
+    "howHead": "Nasıl başlanır?",
+    "how": [
+      {
+        "h": "Claude'u bağlayın",
+        "p": "Ajanlar sizin Anthropic API anahtarınızla çalışır; kullanım doğrudan Anthropic hesabınıza yansır."
+      },
+      {
+        "h": "Hesaplarınızı bağlayın",
+        "p": "App Store Connect ile başlayın; isterseniz Google Play, RevenueCat, Meta ve Google Analytics'i ekleyin."
+      },
+      {
+        "h": "Ekibiniz çalışsın",
+        "p": "Panel menü çubuğunda açılır; ajanlar her sabah notlarını ve önerilerini gelen kutusuna bırakır."
+      }
+    ],
+    "reqHead": "Gereksinimler",
+    "req": [
+      "macOS 14 Sonoma ya da daha yeni",
+      "Anthropic API anahtarı (ajanlar için)",
+      "En az bir App Store Connect ya da Google Play hesabı",
+      "Kokpit Pro aboneliği (ücretsiz deneme ile başlar)"
+    ]
+  },
+  "privacy": {
+    "title": "Kokpit gizlilik politikası · Puhu Software",
+    "description": "Kokpit macOS uygulamasının hangi verileri nerede tuttuğu, hangi servislere neyi gönderdiği ve verilerinizi nasıl silebileceğiniz.",
+    "kicker": "Gizlilik",
+    "h1": "Kokpit gizlilik politikası",
+    "intro": "Bu politika, Kokpit macOS uygulamasını kullandığınızda verilerinizin nasıl işlendiğini açıklar. Kısaca: Kokpit sizinle ilgili hiçbir veriyi bize göndermez. Verileriniz Mac'inizde durur ve yalnız sizin bağladığınız servislerle, sizin anahtarlarınızla konuşulur.",
+    "sections": [
+      {
+        "h": "Uygulamayı geliştiren",
+        "company": true
+      },
+      {
+        "h": "Topladığımız veriler",
+        "p": [
+          "Hiçbir veri toplamıyoruz. Kokpit'in bir sunucusu yoktur; analiz, reklam ya da izleme aracı içermez; kullanım istatistiği ya da kişisel bilgi bize gönderilmez.",
+          "Kokpit kendisi çökme raporu göndermez. macOS'ta \"Uygulama geliştiricileriyle paylaş\" seçeneğini açtıysanız Apple, kimliğinizi içermeyen çökme raporlarını bizimle paylaşabilir; bu ayar sizin denetiminizdedir.",
+          "Mac App Store'daki gizlilik etiketimiz bu nedenle \"Veri Toplanmıyor\" şeklindedir."
+        ]
+      },
+      {
+        "h": "Mac'inizde tutulan veriler",
+        "list": [
+          "Bağladığınız hesapların anahtarları (App Store Connect, Google, RevenueCat, Meta, Anthropic): macOS Keychain'de, yalnız bu cihazda.",
+          "Hesaplarınızdan çekilen veriler (kurulum, satış, abonelik, reklam ve kullanım rakamları, mağaza yorumları) ile ajanların hazırladığı notlar ve öneriler: uygulamanın kendi klasöründe, yerel bir veritabanında.",
+          "Tercihleriniz (dil, tema, şirket ve çalışan adları): uygulama ayarlarında."
+        ],
+        "p": [
+          "Uygulama Mac App Store korumalı alanında (sandbox) çalışır; kendi klasörü dışındaki dosyalarınıza, yalnız sizin seçtiğiniz anahtar dosyası dışında erişemez."
+        ]
+      },
+      {
+        "h": "Doğrudan bağlanılan servisler",
+        "p": [
+          "Kokpit, sizin bağladığınız servislere Mac'inizden doğrudan ve şifreli bağlantıyla gider. Araya bizim ya da başkasının sunucusu girmez. Her servis kendi gizlilik politikasına tabidir:"
+        ],
+        "list": [
+          "Apple App Store Connect: satış raporları, uygulama listesi ve yorumlar.",
+          "Google (Play Developer API, Cloud Storage, Analytics): kurulum ve satış raporları, yorumlar, kullanım verisi.",
+          "RevenueCat: abonelik ve gelir ölçümleri.",
+          "Meta (Graph API): reklam kampanyası harcama ve sonuçları.",
+          "Anthropic (Claude API): ajanlar çalıştığında görevle ilgili veri (ürün adları, ölçümler, kampanya adları, mağaza yorumları ve yorumcu takma adları) sizin API anahtarınızla Anthropic'e gönderilir. Bu işlem Anthropic'in ticari koşulları ve gizlilik politikasına tabidir.",
+          "open.er-api.com: döviz kurları (kişisel veri içermez).",
+          "Apple iTunes Search API: mağaza sayfanızın herkese açık metni (ASO önerileri için)."
+        ]
+      },
+      {
+        "h": "Satın almalar",
+        "p": [
+          "Kokpit Pro aboneliği Apple üzerinden alınır. Ödeme bilgileriniz bize ulaşmaz; uygulama yalnız aboneliğin etkin olup olmadığını Apple'dan cihazınızda öğrenir."
+        ]
+      },
+      {
+        "h": "Bildirimler",
+        "p": [
+          "Uyarılar Mac'inizde yerel bildirim olarak gösterilir; bildirim sunucusu kullanılmaz."
+        ]
+      },
+      {
+        "h": "Verilerinizi silme",
+        "list": [
+          "Ayarlar › Genel › \"Bütün bağlantıları ve verileri sil\" ile Keychain kayıtları ve yerel veritabanı silinir.",
+          "Uygulamayı kaldırdığınızda uygulama klasörü de silinir.",
+          "Bağladığınız servislerdeki anahtarları (ör. App Store Connect API anahtarı, Anthropic API anahtarı) o servislerin panelinden iptal edebilirsiniz."
+        ]
+      },
+      {
+        "h": "Çocuklar",
+        "p": [
+          "Kokpit iş kullanıcılarına yöneliktir ve 13 yaşından küçükler için tasarlanmamıştır."
+        ]
+      },
+      {
+        "h": "Haklarınız",
+        "p": [
+          "KVKK ve GDPR kapsamındaki haklarınızı (bilgi alma, düzeltme, silme, itiraz) kullanmak için bize yazabilirsiniz. Hakkınızda veri tutmadığımız için çoğu durumda yanıtımız bunu doğrulamak olacaktır; Mac'inizdeki verileri yukarıdaki adımlarla kendiniz silebilirsiniz."
+        ]
+      },
+      {
+        "h": "Değişiklikler",
+        "p": [
+          "Bu politikayı değiştirirsek güncel sürümü bu sayfada yayımlar ve tarihini güncelleriz. Toplanan verilerde bir değişiklik olursa uygulama içinde de haber veririz."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Kokpit kullanım koşulları · Puhu Software",
+    "description": "Kokpit macOS uygulamasının ve Kokpit Pro aboneliğinin kullanım koşulları.",
+    "kicker": "Kullanım koşulları",
+    "h1": "Kokpit kullanım koşulları",
+    "intro": "Kokpit'i kullanarak Apple'ın Standart Son Kullanıcı Lisans Sözleşmesi'ni (Standart EULA) ve aşağıdaki ek koşulları kabul etmiş olursunuz. Bu koşullar ile Apple'ın Standart EULA'sı çelişirse Apple'ın sözleşmesi geçerlidir.",
+    "eulaLink": "Apple Standart EULA",
+    "sections": [
+      {
+        "h": "Hizmet",
+        "p": [
+          "Kokpit, sizin bağladığınız mağaza, abonelik, reklam ve analiz hesaplarındaki verileri Mac'inizde bir araya getiren ve yapay zekâ ajanlarıyla öneri hazırlayan bir macOS uygulamasıdır. Verileriniz cihazınızda işlenir."
+        ]
+      },
+      {
+        "h": "Kokpit Pro aboneliği",
+        "list": [
+          "Kokpit'in panel, uyarı ve ofis özellikleri Kokpit Pro aboneliği gerektirir. Aylık ve yıllık planlar sunulur; güncel fiyatlar Mac App Store'da ve uygulamada gösterilir.",
+          "Yeni abonelere ücretsiz deneme sunulabilir. Deneme bitmeden iptal etmezseniz seçtiğiniz plan ücretlendirilir.",
+          "Ödeme, satın alma onaylandığında Apple Kimliğinize yansıtılır. Abonelik, dönem bitmeden en az 24 saat önce iptal edilmedikçe kendiliğinden yenilenir ve yenileme ücreti dönem bitmeden önceki 24 saat içinde alınır.",
+          "Aboneliğinizi App Store hesap ayarlarınızdan yönetebilir ve iptal edebilirsiniz. İadeler Apple'ın iade kurallarına tabidir ve Apple üzerinden istenir."
+        ]
+      },
+      {
+        "h": "Bağladığınız hesaplar ve ücretleri",
+        "p": [
+          "App Store Connect, Google, RevenueCat, Meta ve Anthropic hesaplarınızın ve anahtarlarınızın sorumluluğu sizdedir; bu servislerin kendi koşulları geçerlidir.",
+          "Ajanlar sizin Anthropic API anahtarınızla çalışır. Anthropic'in kullanım ücretleri doğrudan Anthropic tarafından size faturalanır ve Kokpit Pro ücretine dahil değildir.",
+          "Kokpit; Apple, Google, Meta, RevenueCat ya da Anthropic ile bağlantılı değildir ve onlar tarafından onaylanmamıştır."
+        ]
+      },
+      {
+        "h": "Yapay zekâ çıktıları",
+        "p": [
+          "Ajanların notları, yanıt taslakları ve önerileri yapay zekâ tarafından üretilir; hatalı, eksik ya da güncel olmayan bilgi içerebilir. Kokpit hiçbir içeriği kendiliğinden yayımlamaz ya da göndermez. Bir öneriyi kullanmadan önce gözden geçirmek ve sonuçlarından sorumlu olmak size aittir."
+        ]
+      },
+      {
+        "h": "Kabul edilebilir kullanım",
+        "list": [
+          "Kokpit'i yalnızca erişim yetkiniz olan hesaplarla ve yasalara uygun biçimde kullanın.",
+          "Uygulamayı kopyalamayın, tersine mühendislik uygulamayın, kaynak koduna dönüştürmeye ya da koruma önlemlerini aşmaya çalışmayın.",
+          "Bağladığınız servislerin kullanım koşullarına ve mağaza kurallarına uyun."
+        ]
+      },
+      {
+        "h": "Sorumluluğun sınırı",
+        "p": [
+          "Kokpit \"olduğu gibi\" sunulur. Yasaların izin verdiği ölçüde, üçüncü taraf servislerdeki kesintilerden, bu servislerden gelen verilerin doğruluğundan ve yapay zekâ çıktılarına dayanarak alınan kararlardan doğan zararlardan sorumlu değiliz. Tüketici olarak yasalardan doğan haklarınız saklıdır."
+        ]
+      },
+      {
+        "h": "Değişiklikler ve iletişim",
+        "p": [
+          "Bu koşulları değiştirirsek güncel sürümü bu sayfada yayımlarız. Sorularınız için bize yazabilirsiniz."
+        ]
+      },
+      {
+        "h": "Uygulamayı sunan",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Kokpit destek · Puhu Software",
+    "description": "Kokpit kurulumu, hesap bağlama, abonelik ve sık sorulan sorular.",
+    "kicker": "Destek",
+    "h1": "Kokpit destek",
+    "intro": "Kurulumda ya da kullanımda takıldığınız yerde aşağıdaki yanıtlara bakın. Bulamazsanız bize yazın; Kokpit sürümünüzü ve gördüğünüz hata mesajını eklemeniz işimizi hızlandırır.",
+    "contactHead": "İletişim",
+    "contactText": "E-posta:",
+    "faqHead": "Sık sorulan sorular",
+    "faq": [
+      {
+        "q": "Kokpit'i kullanmak için neye ihtiyacım var?",
+        "a": [
+          "macOS 14 ya da daha yeni bir Mac, ajanlar için bir Anthropic API anahtarı ve en az bir App Store Connect ya da Google Play hesabı. Kokpit Pro aboneliği ücretsiz denemeyle başlar."
+        ]
+      },
+      {
+        "q": "Anthropic API anahtarını nasıl alırım?",
+        "a": [
+          "platform.claude.com adresinde oturum açın, Settings › API Keys bölümünden yeni bir anahtar oluşturun ve Kokpit'te Claude adımına yapıştırın. Ajanların çalışması için Anthropic hesabınızda kredi bulunmalıdır (Settings › Billing).",
+          "Admin anahtarı (sk-ant-admin ile başlayan) değil, normal bir API anahtarı gerekir."
+        ]
+      },
+      {
+        "q": "App Store Connect'i nasıl bağlarım?",
+        "a": [
+          "App Store Connect › Users and Access › Integrations › App Store Connect API › Team Keys bölümünde Finance ya da Sales rolüyle bir anahtar oluşturun. Anahtar dosyası (.p8) yalnızca bir kez indirilebilir; Key ID ve Issuer ID'yi not edin.",
+          "Satış raporları için Vendor numarası gerekir: Payments and Financial Reports sayfasının sol üstünde yazar."
+        ]
+      },
+      {
+        "q": "Google Play'i nasıl bağlarım?",
+        "a": [
+          "Google Cloud'da bir servis hesabı oluşturup JSON anahtarını indirin. Play Console › Kullanıcılar ve izinler bölümünde bu servis hesabını davet edin ve \"Uygulama bilgilerini görüntüleme ve toplu raporları indirme\" iznini verin. Rapor kovasının adı (pubsite_prod_ ile başlar) Play Console › Raporları indir sayfasında görünür.",
+          "Yeni davet edilen servis hesabının rapor izni Google tarafında 24 ile 48 saat içinde etkinleşir; bu sürede kurulum ve satış raporları için \"403\" hatası görmeniz olağandır."
+        ]
+      },
+      {
+        "q": "RevenueCat, Meta ve Google Analytics'i nasıl bağlarım?",
+        "a": [
+          "RevenueCat: Project settings › API keys bölümünde v2 gizli anahtar oluşturun; Charts metrics ve Project configuration için okuma izni yeterlidir.",
+          "Meta: Business Ayarları › Sistem kullanıcıları bölümünde bir sistem kullanıcısına reklam hesabınızı atayın ve ads_read izniyle jeton oluşturun.",
+          "Google Analytics: GA4 mülkünüzde Yönetici › Mülk erişim yönetimi bölümünden servis hesabına Görüntüleyici rolü verin."
+        ]
+      },
+      {
+        "q": "Ajanlar ne kadar tutar?",
+        "a": [
+          "Ajanlar sizin Anthropic API anahtarınızla çalışır ve Anthropic kullanımı token başına doğrudan size faturalar. Kokpit bu ücrete bir şey eklemez. Kullanımı sınırlamak için Kokpit günde en çok 40 ajan işi çalıştırır."
+        ]
+      },
+      {
+        "q": "\"Anthropic bağlantısı doğrulanamadı\" hatası alıyorum.",
+        "a": [
+          "Kokpit, Anthropic bağlantısını sertifika sabitlemeyle korur. Araya giren bir proxy, ağ izleme ya da güvenlik yazılımı bağlantıyı değiştiriyorsa bu hata görülür. O yazılımı kapatıp yeniden deneyin."
+        ]
+      },
+      {
+        "q": "Aboneliğimi nasıl yönetir ya da iptal ederim?",
+        "a": [
+          "Mac'te App Store › hesabınız › Hesap Ayarları › Abonelikler bölümünden ya da Kokpit'te Ayarlar › Genel › \"Aboneliği yönet\" ile. Dönem bitmeden en az 24 saat önce iptal ederseniz yeni dönem ücretlendirilmez.",
+          "İade talepleri Apple tarafından değerlendirilir: reportaproblem.apple.com."
+        ]
+      },
+      {
+        "q": "Aboneliğim başka bir Mac'te görünmüyor.",
+        "a": [
+          "Aynı Apple Kimliği ile giriş yaptığınızdan emin olun ve Kokpit'te abonelik ekranındaki \"Satın alımları geri yükle\" düğmesine basın."
+        ]
+      },
+      {
+        "q": "Verilerimi nasıl silerim?",
+        "a": [
+          "Ayarlar › Genel › \"Bütün bağlantıları ve verileri sil\" ile bütün anahtarlar ve yerel veriler silinir. Kokpit'in sunucusu olmadığı için bizde silinecek bir kopya yoktur."
+        ]
+      }
+    ]
+  }
+}

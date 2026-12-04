@@ -1,0 +1,305 @@
+{
+  "nav": {
+    "home": "Kokpit",
+    "privacy": "Privacy",
+    "terms": "Terms of use",
+    "support": "Support",
+    "language": "Language",
+    "by": "A Puhu Software product",
+    "skip": "Skip to content",
+    "updated": "Last updated: December 4, 2026",
+    "back": "Back to the Kokpit home page",
+    "contact": "Contact us",
+    "copy": "© 2026 Puhu Software. All rights reserved."
+  },
+  "landing": {
+    "title": "Kokpit · The cockpit for your app business on your Mac",
+    "description": "Kokpit brings the install, revenue, subscription, ad and review data of your mobile apps together in the Mac menu bar; an AI team prepares suggestions every day.",
+    "kicker": "For macOS",
+    "h1": "The cockpit for your app business, in your Mac menu bar",
+    "lead": "See your App Store, Google Play, RevenueCat, Meta ads and Google Analytics data in a single dashboard. Let your AI team prepare notes, review replies, ad and design suggestions every day; nothing is published without your approval.",
+    "badge": "Coming soon to the Mac App Store",
+    "shotCaption": "Kokpit dashboard and office view (with sample data)",
+    "featuresHead": "What does it do?",
+    "features": [
+      {
+        "icon": "chart",
+        "h": "All your apps in one dashboard",
+        "p": "Installs, revenue, active subscribers, monthly recurring revenue, ad spend and recent reviews. Your products are found automatically from your store accounts."
+      },
+      {
+        "icon": "bell",
+        "h": "Alerts on drops and spikes",
+        "p": "If installs, revenue, subscribers or ad spend deviate from their usual pattern of the last two weeks, you get a macOS notification."
+      },
+      {
+        "icon": "users",
+        "h": "AI team and office",
+        "p": "Analyst, support, operations, Meta ads, software, UI/UX, ASO and social media roles. You assign the tasks and you choose their names."
+      },
+      {
+        "icon": "check",
+        "h": "Every suggestion needs your approval",
+        "p": "Agents draft review replies, ad copy and task lists. None of them sends or publishes anything on its own."
+      },
+      {
+        "icon": "lock",
+        "h": "Your data stays on your Mac",
+        "p": "Keys stay in the Keychain and data stays on your device. Kokpit has no server; no data is sent to the developer."
+      },
+      {
+        "icon": "globe",
+        "h": "14 languages",
+        "p": "Turkish, English, German, French, Spanish, Italian, Dutch, Portuguese, Russian, Ukrainian, Polish, Indonesian, Vietnamese and Arabic."
+      }
+    ],
+    "howHead": "How to get started",
+    "how": [
+      {
+        "h": "Connect Claude",
+        "p": "Agents run on your own Anthropic API key; usage is billed directly to your Anthropic account."
+      },
+      {
+        "h": "Connect your accounts",
+        "p": "Start with App Store Connect; add Google Play, RevenueCat, Meta and Google Analytics if you like."
+      },
+      {
+        "h": "Let your team work",
+        "p": "The dashboard opens from the menu bar; every morning the agents leave their notes and suggestions in the inbox."
+      }
+    ],
+    "reqHead": "Requirements",
+    "req": [
+      "macOS 14 Sonoma or later",
+      "An Anthropic API key (for the agents)",
+      "At least one App Store Connect or Google Play account",
+      "A Kokpit Pro subscription (starts with a free trial)"
+    ]
+  },
+  "privacy": {
+    "title": "Kokpit privacy policy · Puhu Software",
+    "description": "What data the Kokpit macOS app keeps and where, what it sends to which services, and how you can delete your data.",
+    "kicker": "Privacy",
+    "h1": "Kokpit privacy policy",
+    "intro": "This policy explains how your data is processed when you use the Kokpit macOS app. In short: Kokpit does not send any data about you to us. Your data stays on your Mac and is exchanged only with the services you connect, using your own keys.",
+    "sections": [
+      {
+        "h": "Developer of the app",
+        "company": true
+      },
+      {
+        "h": "Data we collect",
+        "p": [
+          "We do not collect any data. Kokpit has no server; it contains no analytics, advertising or tracking tools; no usage statistics or personal information is sent to us.",
+          "Kokpit itself does not send crash reports. If you have turned on the \"Share with app developers\" option in macOS, Apple may share crash reports that do not identify you with us; this setting is under your control.",
+          "For this reason, our privacy label on the Mac App Store is \"Data Not Collected\"."
+        ]
+      },
+      {
+        "h": "Data stored on your Mac",
+        "list": [
+          "Keys for the accounts you connect (App Store Connect, Google, RevenueCat, Meta, Anthropic): in the macOS Keychain, on this device only.",
+          "Data retrieved from your accounts (install, sales, subscription, ad and usage figures, store reviews) and the notes and suggestions prepared by the agents: in a local database in the app's own folder.",
+          "Your preferences (language, theme, company and employee names): in the app settings."
+        ],
+        "p": [
+          "The app runs in the Mac App Store sandbox; it cannot access your files outside its own folder, except for the key file you select."
+        ]
+      },
+      {
+        "h": "Services connected directly",
+        "p": [
+          "Kokpit connects from your Mac directly to the services you connect, over an encrypted connection. No server of ours or anyone else's sits in between. Each service is subject to its own privacy policy:"
+        ],
+        "list": [
+          "Apple App Store Connect: sales reports, app list and reviews.",
+          "Google (Play Developer API, Cloud Storage, Analytics): install and sales reports, reviews, usage data.",
+          "RevenueCat: subscription and revenue metrics.",
+          "Meta (Graph API): ad campaign spend and results.",
+          "Anthropic (Claude API): when agents run, task-related data (product names, metrics, campaign names, store reviews and reviewer nicknames) is sent to Anthropic with your API key. This processing is subject to Anthropic's commercial terms and privacy policy.",
+          "open.er-api.com: exchange rates (contains no personal data).",
+          "Apple iTunes Search API: the public text of your store page (for ASO suggestions)."
+        ]
+      },
+      {
+        "h": "Purchases",
+        "p": [
+          "The Kokpit Pro subscription is purchased through Apple. Your payment information does not reach us; the app only learns from Apple, on your device, whether the subscription is active."
+        ]
+      },
+      {
+        "h": "Notifications",
+        "p": [
+          "Alerts are shown as local notifications on your Mac; no notification server is used."
+        ]
+      },
+      {
+        "h": "Deleting your data",
+        "list": [
+          "Settings › General › \"Delete all connections and data…\" deletes the Keychain entries and the local database.",
+          "When you uninstall the app, the app folder is deleted as well.",
+          "You can revoke the keys in the services you connected (e.g. the App Store Connect API key, the Anthropic API key) from those services' dashboards."
+        ]
+      },
+      {
+        "h": "Children",
+        "p": [
+          "Kokpit is intended for business users and is not designed for children under 13."
+        ]
+      },
+      {
+        "h": "Your rights",
+        "p": [
+          "To exercise your rights under KVKK (Turkish data protection law) and the GDPR (access, rectification, erasure, objection), you can write to us. Since we do not hold data about you, in most cases our response will be to confirm this; you can delete the data on your Mac yourself using the steps above."
+        ]
+      },
+      {
+        "h": "Changes",
+        "p": [
+          "If we change this policy, we will publish the current version on this page and update its date. If there is any change to the data collected, we will also let you know within the app."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Kokpit terms of use · Puhu Software",
+    "description": "Terms of use for the Kokpit macOS app and the Kokpit Pro subscription.",
+    "kicker": "Terms of use",
+    "h1": "Kokpit terms of use",
+    "intro": "By using Kokpit, you accept Apple's Standard End User License Agreement (Standard EULA) and the additional terms below. If these terms conflict with Apple's Standard EULA, Apple's agreement prevails.",
+    "eulaLink": "Apple Standard EULA",
+    "sections": [
+      {
+        "h": "Service",
+        "p": [
+          "Kokpit is a macOS app that brings together, on your Mac, the data in the store, subscription, advertising and analytics accounts you connect, and prepares suggestions with AI agents. Your data is processed on your device."
+        ]
+      },
+      {
+        "h": "Kokpit Pro subscription",
+        "list": [
+          "Kokpit's dashboard, alert and office features require a Kokpit Pro subscription. Monthly and yearly plans are offered; current prices are shown on the Mac App Store and in the app.",
+          "New subscribers may be offered a free trial. If you do not cancel before the trial ends, the plan you selected will be charged.",
+          "Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically unless it is canceled at least 24 hours before the end of the current period, and the renewal is charged within the 24 hours before the period ends.",
+          "You can manage and cancel your subscription in your App Store account settings. Refunds are subject to Apple's refund policies and are requested through Apple."
+        ]
+      },
+      {
+        "h": "Connected accounts and their fees",
+        "p": [
+          "You are responsible for your App Store Connect, Google, RevenueCat, Meta and Anthropic accounts and keys; those services' own terms apply.",
+          "Agents run on your own Anthropic API key. Anthropic's usage fees are billed to you directly by Anthropic and are not included in the Kokpit Pro price.",
+          "Kokpit is not affiliated with or endorsed by Apple, Google, Meta, RevenueCat or Anthropic."
+        ]
+      },
+      {
+        "h": "AI output",
+        "p": [
+          "The agents' notes, reply drafts and suggestions are generated by AI and may contain inaccurate, incomplete or outdated information. Kokpit never publishes or sends any content on its own. It is your responsibility to review a suggestion before using it and to answer for the consequences."
+        ]
+      },
+      {
+        "h": "Acceptable use",
+        "list": [
+          "Use Kokpit only with accounts you are authorized to access and in compliance with the law.",
+          "Do not copy the app, reverse engineer it, or attempt to decompile it or circumvent its protection measures.",
+          "Comply with the terms of use of the services you connect and with store rules."
+        ]
+      },
+      {
+        "h": "Limitation of liability",
+        "p": [
+          "Kokpit is provided \"as is\". To the extent permitted by law, we are not liable for damages arising from outages of third-party services, the accuracy of data coming from those services, or decisions made based on AI output. Your statutory rights as a consumer remain unaffected."
+        ]
+      },
+      {
+        "h": "Changes and contact",
+        "p": [
+          "If we change these terms, we will publish the current version on this page. You can write to us with any questions."
+        ]
+      },
+      {
+        "h": "Provider of the app",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Kokpit support · Puhu Software",
+    "description": "Kokpit setup, connecting accounts, subscriptions and frequently asked questions.",
+    "kicker": "Support",
+    "h1": "Kokpit support",
+    "intro": "If you get stuck during setup or use, check the answers below. If you cannot find what you need, write to us; including your Kokpit version and the error message you see helps us help you faster.",
+    "contactHead": "Contact",
+    "contactText": "Email:",
+    "faqHead": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "What do I need to use Kokpit?",
+        "a": [
+          "A Mac with macOS 14 or later, an Anthropic API key for the agents and at least one App Store Connect or Google Play account. The Kokpit Pro subscription starts with a free trial."
+        ]
+      },
+      {
+        "q": "How do I get an Anthropic API key?",
+        "a": [
+          "Sign in at platform.claude.com, create a new key under Settings › API Keys and paste it into the Claude step in Kokpit. Your Anthropic account must have credit for the agents to run (Settings › Billing).",
+          "You need a regular API key, not an Admin key (one starting with sk-ant-admin)."
+        ]
+      },
+      {
+        "q": "How do I connect App Store Connect?",
+        "a": [
+          "In App Store Connect › Users and Access › Integrations › App Store Connect API › Team Keys, create a key with the Finance or Sales role. The key file (.p8) can only be downloaded once; note down the Key ID and Issuer ID.",
+          "Sales reports require your Vendor number: it is shown at the top left of the Payments and Financial Reports page."
+        ]
+      },
+      {
+        "q": "How do I connect Google Play?",
+        "a": [
+          "Create a service account in Google Cloud and download its JSON key. In Play Console › Users and permissions, invite this service account and grant the \"View app information and download bulk reports (read-only)\" permission. The name of the reports bucket (starting with pubsite_prod_) is shown on the Play Console › Download reports page.",
+          "For a newly invited service account, the reports permission becomes active on Google's side within 24 to 48 hours; during this time it is normal to see a \"403\" error for install and sales reports."
+        ]
+      },
+      {
+        "q": "How do I connect RevenueCat, Meta and Google Analytics?",
+        "a": [
+          "RevenueCat: create a v2 secret key under Project settings › API keys; read access to Charts metrics and Project configuration is sufficient.",
+          "Meta: in Business Settings › System users, assign your ad account to a system user and generate a token with the ads_read permission.",
+          "Google Analytics: in your GA4 property, give the service account the Viewer role under Admin › Property access management."
+        ]
+      },
+      {
+        "q": "How much do the agents cost?",
+        "a": [
+          "Agents run on your own Anthropic API key, and Anthropic bills the usage to you directly, per token. Kokpit adds nothing to this fee. To limit usage, Kokpit runs at most 40 agent jobs per day."
+        ]
+      },
+      {
+        "q": "I get the error \"Couldn't verify the connection to Anthropic\".",
+        "a": [
+          "Kokpit protects the Anthropic connection with certificate pinning. This error appears if an intercepting proxy, network monitoring or security software is altering the connection. Turn off that software and try again."
+        ]
+      },
+      {
+        "q": "How do I manage or cancel my subscription?",
+        "a": [
+          "On your Mac, go to App Store › your account › Account Settings › Subscriptions, or in Kokpit use Settings › General › \"Manage subscription\". If you cancel at least 24 hours before the end of the period, you will not be charged for the new period.",
+          "Refund requests are handled by Apple: reportaproblem.apple.com."
+        ]
+      },
+      {
+        "q": "My subscription does not show up on another Mac.",
+        "a": [
+          "Make sure you are signed in with the same Apple Account and click the \"Restore purchases\" button on the subscription screen in Kokpit."
+        ]
+      },
+      {
+        "q": "How do I delete my data?",
+        "a": [
+          "Settings › General › \"Delete all connections and data…\" deletes all keys and local data. Since Kokpit has no server, we have no copy to delete."
+        ]
+      }
+    ]
+  }
+}

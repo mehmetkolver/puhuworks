@@ -1,0 +1,305 @@
+{
+  "nav": {
+    "home": "Kokpit",
+    "privacy": "Privasi",
+    "terms": "Ketentuan penggunaan",
+    "support": "Dukungan",
+    "language": "Bahasa",
+    "by": "Produk Puhu Software",
+    "skip": "Lewati ke konten",
+    "updated": "Terakhir diperbarui: 4 Desember 2026",
+    "back": "Kembali ke beranda Kokpit",
+    "contact": "Hubungi kami",
+    "copy": "© 2026 Puhu Software. Hak cipta dilindungi undang-undang."
+  },
+  "landing": {
+    "title": "Kokpit · Kokpit bisnis aplikasi Anda di Mac",
+    "description": "Kokpit mengumpulkan data instalasi, pendapatan, langganan, iklan, dan ulasan aplikasi seluler Anda di bar menu Mac; tim AI menyiapkan saran setiap hari.",
+    "kicker": "Untuk macOS",
+    "h1": "Kokpit bisnis aplikasi Anda, di bar menu Mac",
+    "lead": "Lihat data App Store, Google Play, RevenueCat, iklan Meta, dan Google Analytics Anda dalam satu panel. Biarkan tim AI Anda menyiapkan catatan, balasan ulasan, serta saran iklan dan desain setiap hari; tidak ada yang dipublikasikan tanpa persetujuan Anda.",
+    "badge": "Segera hadir di Mac App Store",
+    "shotCaption": "Panel Kokpit dan tampilan kantor (dengan data contoh)",
+    "featuresHead": "Apa yang dapat dilakukan?",
+    "features": [
+      {
+        "icon": "chart",
+        "h": "Semua aplikasi Anda dalam satu panel",
+        "p": "Instalasi, pendapatan, pelanggan aktif, pendapatan berulang bulanan, belanja iklan, dan ulasan terbaru. Produk Anda ditemukan secara otomatis dari akun toko aplikasi Anda."
+      },
+      {
+        "icon": "bell",
+        "h": "Peringatan saat terjadi penurunan dan lonjakan",
+        "p": "Jika instalasi, pendapatan, pelanggan, atau belanja iklan menyimpang dari tren normal dua minggu terakhir, Anda akan menerima notifikasi macOS."
+      },
+      {
+        "icon": "users",
+        "h": "Tim AI dan kantor",
+        "p": "Peran analis, dukungan, operasional, iklan Meta, perangkat lunak, UI/UX, ASO, dan media sosial. Anda yang menetapkan tugas, dan Anda pula yang memberi nama."
+      },
+      {
+        "icon": "check",
+        "h": "Setiap saran dengan persetujuan Anda",
+        "p": "Agen menyiapkan draf balasan ulasan, teks iklan, dan daftar tugas. Tidak satu pun yang dikirim atau dipublikasikan oleh agen sendiri."
+      },
+      {
+        "icon": "lock",
+        "h": "Data Anda tetap di Mac Anda",
+        "p": "Kunci disimpan di Keychain, data tetap di perangkat Anda. Kokpit tidak memiliki server; tidak ada data yang dikirim ke pengembang."
+      },
+      {
+        "icon": "globe",
+        "h": "14 bahasa",
+        "p": "Turki, Inggris, Jerman, Prancis, Spanyol, Italia, Belanda, Portugis, Rusia, Ukraina, Polandia, Indonesia, Vietnam, dan Arab."
+      }
+    ],
+    "howHead": "Bagaimana cara memulai?",
+    "how": [
+      {
+        "h": "Hubungkan Claude",
+        "p": "Agen bekerja dengan kunci API Anthropic milik Anda; penggunaan langsung tercatat di akun Anthropic Anda."
+      },
+      {
+        "h": "Hubungkan akun Anda",
+        "p": "Mulailah dengan App Store Connect; jika ingin, tambahkan Google Play, RevenueCat, Meta, dan Google Analytics."
+      },
+      {
+        "h": "Biarkan tim Anda bekerja",
+        "p": "Panel terbuka dari bar menu; setiap pagi agen meninggalkan catatan dan saran mereka di kotak masuk."
+      }
+    ],
+    "reqHead": "Persyaratan",
+    "req": [
+      "macOS 14 Sonoma atau yang lebih baru",
+      "Kunci API Anthropic (untuk agen)",
+      "Setidaknya satu akun App Store Connect atau Google Play",
+      "Langganan Kokpit Pro (dimulai dengan uji coba gratis)"
+    ]
+  },
+  "privacy": {
+    "title": "Kebijakan privasi Kokpit · Puhu Software",
+    "description": "Data apa yang disimpan aplikasi Kokpit untuk macOS dan di mana, apa yang dikirim ke layanan mana, serta cara Anda menghapus data Anda.",
+    "kicker": "Privasi",
+    "h1": "Kebijakan privasi Kokpit",
+    "intro": "Kebijakan ini menjelaskan cara data Anda diproses saat Anda menggunakan aplikasi Kokpit untuk macOS. Singkatnya: Kokpit tidak mengirimkan data apa pun tentang Anda kepada kami. Data Anda tetap di Mac Anda dan hanya dipertukarkan dengan layanan yang Anda hubungkan, menggunakan kunci milik Anda.",
+    "sections": [
+      {
+        "h": "Pengembang aplikasi",
+        "company": true
+      },
+      {
+        "h": "Data yang kami kumpulkan",
+        "p": [
+          "Kami tidak mengumpulkan data apa pun. Kokpit tidak memiliki server; tidak berisi alat analitik, iklan, atau pelacakan; statistik penggunaan maupun informasi pribadi tidak dikirimkan kepada kami.",
+          "Kokpit sendiri tidak mengirim laporan kerusakan (crash). Jika Anda mengaktifkan opsi \"Bagikan dengan pengembang app\" di macOS, Apple dapat membagikan laporan kerusakan yang tidak memuat identitas Anda kepada kami; pengaturan ini berada di bawah kendali Anda.",
+          "Karena itu, label privasi kami di Mac App Store adalah \"Data Tidak Dikumpulkan\"."
+        ]
+      },
+      {
+        "h": "Data yang disimpan di Mac Anda",
+        "list": [
+          "Kunci akun yang Anda hubungkan (App Store Connect, Google, RevenueCat, Meta, Anthropic): di macOS Keychain, hanya di perangkat ini.",
+          "Data yang diambil dari akun Anda (angka instalasi, penjualan, langganan, iklan, dan penggunaan, serta ulasan toko) beserta catatan dan saran yang disiapkan agen: di basis data lokal dalam folder milik aplikasi.",
+          "Preferensi Anda (bahasa, tema, nama perusahaan, dan nama karyawan): di pengaturan aplikasi."
+        ],
+        "p": [
+          "Aplikasi berjalan di dalam lingkungan terisolasi (sandbox) Mac App Store; aplikasi tidak dapat mengakses file Anda di luar foldernya sendiri, kecuali file kunci yang Anda pilih."
+        ]
+      },
+      {
+        "h": "Layanan yang dihubungi secara langsung",
+        "p": [
+          "Kokpit terhubung ke layanan yang Anda hubungkan langsung dari Mac Anda melalui koneksi terenkripsi. Tidak ada server kami atau pihak lain di antaranya. Setiap layanan tunduk pada kebijakan privasinya sendiri:"
+        ],
+        "list": [
+          "Apple App Store Connect: laporan penjualan, daftar aplikasi, dan ulasan.",
+          "Google (Play Developer API, Cloud Storage, Analytics): laporan instalasi dan penjualan, ulasan, data penggunaan.",
+          "RevenueCat: metrik langganan dan pendapatan.",
+          "Meta (Graph API): belanja dan hasil kampanye iklan.",
+          "Anthropic (Claude API): saat agen bekerja, data yang terkait dengan tugas (nama produk, metrik, nama kampanye, ulasan toko, dan nama samaran pengulas) dikirim ke Anthropic dengan kunci API Anda. Pemrosesan ini tunduk pada ketentuan komersial dan kebijakan privasi Anthropic.",
+          "open.er-api.com: kurs mata uang (tidak memuat data pribadi).",
+          "Apple iTunes Search API: teks publik halaman toko Anda (untuk saran ASO)."
+        ]
+      },
+      {
+        "h": "Pembelian",
+        "p": [
+          "Langganan Kokpit Pro dibeli melalui Apple. Informasi pembayaran Anda tidak sampai kepada kami; aplikasi hanya memeriksa dari Apple, di perangkat Anda, apakah langganan aktif."
+        ]
+      },
+      {
+        "h": "Notifikasi",
+        "p": [
+          "Peringatan ditampilkan di Mac Anda sebagai notifikasi lokal; tidak ada server notifikasi yang digunakan."
+        ]
+      },
+      {
+        "h": "Menghapus data Anda",
+        "list": [
+          "Pengaturan › Umum › \"Hapus semua koneksi dan data…\" menghapus entri Keychain dan basis data lokal.",
+          "Saat Anda menghapus aplikasi, folder aplikasi juga ikut terhapus.",
+          "Anda dapat mencabut kunci di layanan yang Anda hubungkan (mis. kunci API App Store Connect, kunci API Anthropic) dari panel layanan tersebut."
+        ]
+      },
+      {
+        "h": "Anak-anak",
+        "p": [
+          "Kokpit ditujukan untuk pengguna bisnis dan tidak dirancang untuk anak di bawah usia 13 tahun."
+        ]
+      },
+      {
+        "h": "Hak-hak Anda",
+        "p": [
+          "Untuk menggunakan hak Anda berdasarkan KVKK dan GDPR (memperoleh informasi, perbaikan, penghapusan, keberatan), Anda dapat menghubungi kami. Karena kami tidak menyimpan data tentang Anda, dalam sebagian besar kasus jawaban kami adalah konfirmasi atas hal tersebut; Anda dapat menghapus sendiri data di Mac Anda dengan langkah-langkah di atas."
+        ]
+      },
+      {
+        "h": "Perubahan",
+        "p": [
+          "Jika kami mengubah kebijakan ini, kami akan memublikasikan versi terbaru di halaman ini dan memperbarui tanggalnya. Jika ada perubahan pada data yang dikumpulkan, kami juga akan memberi tahu Anda di dalam aplikasi."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Ketentuan penggunaan Kokpit · Puhu Software",
+    "description": "Ketentuan penggunaan aplikasi Kokpit untuk macOS dan langganan Kokpit Pro.",
+    "kicker": "Ketentuan penggunaan",
+    "h1": "Ketentuan penggunaan Kokpit",
+    "intro": "Dengan menggunakan Kokpit, Anda menyetujui Perjanjian Lisensi Pengguna Akhir Standar Apple (EULA Standar) dan ketentuan tambahan di bawah ini. Jika ketentuan ini bertentangan dengan EULA Standar Apple, perjanjian Apple yang berlaku.",
+    "eulaLink": "EULA Standar Apple",
+    "sections": [
+      {
+        "h": "Layanan",
+        "p": [
+          "Kokpit adalah aplikasi macOS yang menghimpun data dari akun toko aplikasi, langganan, iklan, dan analitik yang Anda hubungkan di Mac Anda, serta menyiapkan saran dengan agen AI. Data Anda diproses di perangkat Anda."
+        ]
+      },
+      {
+        "h": "Langganan Kokpit Pro",
+        "list": [
+          "Fitur panel, peringatan, dan kantor di Kokpit memerlukan langganan Kokpit Pro. Tersedia paket bulanan dan tahunan; harga terkini ditampilkan di Mac App Store dan di dalam aplikasi.",
+          "Uji coba gratis dapat ditawarkan kepada pelanggan baru. Jika Anda tidak membatalkan sebelum uji coba berakhir, paket yang Anda pilih akan ditagih.",
+          "Pembayaran ditagihkan ke Akun Apple Anda saat pembelian dikonfirmasi. Langganan diperpanjang secara otomatis kecuali dibatalkan setidaknya 24 jam sebelum periode berakhir, dan biaya perpanjangan ditagih dalam 24 jam sebelum periode berakhir.",
+          "Anda dapat mengelola dan membatalkan langganan dari pengaturan akun App Store Anda. Pengembalian dana tunduk pada aturan pengembalian dana Apple dan diajukan melalui Apple."
+        ]
+      },
+      {
+        "h": "Akun yang Anda hubungkan dan biayanya",
+        "p": [
+          "Anda bertanggung jawab atas akun dan kunci App Store Connect, Google, RevenueCat, Meta, dan Anthropic Anda; ketentuan masing-masing layanan tersebut berlaku.",
+          "Agen bekerja dengan kunci API Anthropic Anda. Biaya penggunaan Anthropic ditagihkan langsung kepada Anda oleh Anthropic dan tidak termasuk dalam biaya Kokpit Pro.",
+          "Kokpit tidak berafiliasi dengan Apple, Google, Meta, RevenueCat, atau Anthropic dan tidak didukung oleh mereka."
+        ]
+      },
+      {
+        "h": "Keluaran AI",
+        "p": [
+          "Catatan, draf balasan, dan saran agen dihasilkan oleh kecerdasan buatan dan dapat memuat informasi yang salah, tidak lengkap, atau tidak mutakhir. Kokpit tidak memublikasikan atau mengirim konten apa pun secara otomatis. Anda bertanggung jawab untuk meninjau saran sebelum menggunakannya dan atas akibatnya."
+        ]
+      },
+      {
+        "h": "Penggunaan yang dapat diterima",
+        "list": [
+          "Gunakan Kokpit hanya dengan akun yang Anda berwenang untuk mengaksesnya dan sesuai dengan hukum.",
+          "Jangan menyalin aplikasi, melakukan rekayasa balik, mencoba mendekompilasi, atau mengakali langkah-langkah perlindungannya.",
+          "Patuhi ketentuan penggunaan layanan yang Anda hubungkan dan aturan toko aplikasi."
+        ]
+      },
+      {
+        "h": "Batasan tanggung jawab",
+        "p": [
+          "Kokpit disediakan \"sebagaimana adanya\". Sejauh diizinkan oleh hukum, kami tidak bertanggung jawab atas kerugian yang timbul dari gangguan layanan pihak ketiga, dari keakuratan data yang berasal dari layanan tersebut, atau dari keputusan yang diambil berdasarkan keluaran AI. Hak-hak Anda sebagai konsumen menurut hukum tetap berlaku."
+        ]
+      },
+      {
+        "h": "Perubahan dan kontak",
+        "p": [
+          "Jika kami mengubah ketentuan ini, kami akan memublikasikan versi terbaru di halaman ini. Untuk pertanyaan, Anda dapat menghubungi kami."
+        ]
+      },
+      {
+        "h": "Penyedia aplikasi",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Dukungan Kokpit · Puhu Software",
+    "description": "Penyiapan Kokpit, menghubungkan akun, langganan, dan pertanyaan umum.",
+    "kicker": "Dukungan",
+    "h1": "Dukungan Kokpit",
+    "intro": "Jika Anda mengalami kendala saat penyiapan atau penggunaan, lihat jawaban di bawah ini. Jika tidak menemukannya, hubungi kami; menyertakan versi Kokpit dan pesan kesalahan yang Anda lihat akan mempercepat penanganan.",
+    "contactHead": "Kontak",
+    "contactText": "Email:",
+    "faqHead": "Pertanyaan umum",
+    "faq": [
+      {
+        "q": "Apa yang saya perlukan untuk menggunakan Kokpit?",
+        "a": [
+          "Mac dengan macOS 14 atau yang lebih baru, kunci API Anthropic untuk agen, dan setidaknya satu akun App Store Connect atau Google Play. Langganan Kokpit Pro dimulai dengan uji coba gratis."
+        ]
+      },
+      {
+        "q": "Bagaimana cara mendapatkan kunci API Anthropic?",
+        "a": [
+          "Masuk di platform.claude.com, buat kunci baru di bagian Settings › API Keys, lalu tempelkan di langkah Claude pada Kokpit. Agar agen dapat bekerja, akun Anthropic Anda harus memiliki kredit (Settings › Billing).",
+          "Yang diperlukan adalah kunci API biasa, bukan kunci Admin (yang diawali sk-ant-admin)."
+        ]
+      },
+      {
+        "q": "Bagaimana cara menghubungkan App Store Connect?",
+        "a": [
+          "Di App Store Connect › Users and Access › Integrations › App Store Connect API › Team Keys, buat kunci dengan peran Finance atau Sales. File kunci (.p8) hanya dapat diunduh satu kali; catat Key ID dan Issuer ID.",
+          "Laporan penjualan memerlukan Vendor number: tertera di kiri atas halaman Payments and Financial Reports."
+        ]
+      },
+      {
+        "q": "Bagaimana cara menghubungkan Google Play?",
+        "a": [
+          "Buat akun layanan di Google Cloud dan unduh kunci JSON-nya. Di Play Console › Pengguna dan izin, undang akun layanan ini dan berikan izin \"Melihat informasi aplikasi dan mendownload laporan massal (hanya baca)\". Nama bucket laporan (diawali pubsite_prod_) terlihat di halaman Play Console › Download laporan.",
+          "Izin laporan untuk akun layanan yang baru diundang menjadi aktif di sisi Google dalam 24 hingga 48 jam; selama waktu ini, wajar jika Anda melihat kesalahan \"403\" untuk laporan instalasi dan penjualan."
+        ]
+      },
+      {
+        "q": "Bagaimana cara menghubungkan RevenueCat, Meta, dan Google Analytics?",
+        "a": [
+          "RevenueCat: buat kunci rahasia v2 di bagian Project settings › API keys; izin baca untuk Charts metrics dan Project configuration sudah cukup.",
+          "Meta: di Pengaturan Bisnis › Pengguna sistem, tetapkan akun iklan Anda ke pengguna sistem dan buat token dengan izin ads_read.",
+          "Google Analytics: di properti GA4 Anda, buka Admin › Pengelolaan akses properti dan berikan peran Pelihat kepada akun layanan."
+        ]
+      },
+      {
+        "q": "Berapa biaya agen?",
+        "a": [
+          "Agen bekerja dengan kunci API Anthropic Anda, dan Anthropic menagih penggunaan langsung kepada Anda per token. Kokpit tidak menambahkan apa pun pada biaya ini. Untuk membatasi penggunaan, Kokpit menjalankan paling banyak 40 tugas agen per hari."
+        ]
+      },
+      {
+        "q": "Saya mendapatkan kesalahan \"Koneksi ke Anthropic tidak dapat diverifikasi\".",
+        "a": [
+          "Kokpit melindungi koneksi ke Anthropic dengan penyematan sertifikat (certificate pinning). Kesalahan ini muncul jika proxy perantara, perangkat lunak pemantau jaringan, atau perangkat lunak keamanan mengubah koneksi. Matikan perangkat lunak tersebut dan coba lagi."
+        ]
+      },
+      {
+        "q": "Bagaimana cara mengelola atau membatalkan langganan saya?",
+        "a": [
+          "Di Mac, melalui App Store › akun Anda › Pengaturan Akun › Langganan, atau di Kokpit melalui Pengaturan › Umum › \"Kelola langganan\". Jika Anda membatalkan setidaknya 24 jam sebelum periode berakhir, periode baru tidak akan ditagih.",
+          "Permintaan pengembalian dana ditinjau oleh Apple: reportaproblem.apple.com."
+        ]
+      },
+      {
+        "q": "Langganan saya tidak muncul di Mac lain.",
+        "a": [
+          "Pastikan Anda masuk dengan Akun Apple yang sama, lalu tekan tombol \"Pulihkan Pembelian\" di layar langganan Kokpit."
+        ]
+      },
+      {
+        "q": "Bagaimana cara menghapus data saya?",
+        "a": [
+          "Pengaturan › Umum › \"Hapus semua koneksi dan data…\" menghapus semua kunci dan data lokal. Karena Kokpit tidak memiliki server, tidak ada salinan di pihak kami yang perlu dihapus."
+        ]
+      }
+    ]
+  }
+}

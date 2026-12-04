@@ -1,0 +1,55 @@
+---
+/** Kokpit tanıtım sayfası. Ekranlar uygulamanın kendi görüntüsü (örnek verilerle, tutarlar gizli). */
+import Icon from '../Icon.astro';
+import { getK, kpath } from '../../i18n/kokpit';
+interface Props { lang: string }
+const { lang } = Astro.props;
+const t = getK(lang);
+const L = t.landing;
+const shot = (name: string) => `/img/kokpit/${name}-${lang}.jpg`;
+---
+<main id="icerik">
+  <section class="pw-wrap pw-section k-hero">
+    <div class="k-hero__copy">
+      <p class="pw-overline">{L.kicker}</p>
+      <h1 class="pw-h1 k-hero__title">{L.h1}</h1>
+      <p class="pw-lead">{L.lead}</p>
+      <div class="pw-cta-row">
+        <span class="pw-btn pw-btn--primary" aria-disabled="true">{L.badge}</span>
+        <a class="pw-btn pw-btn--ghost" href={kpath(lang, 'support')}>{t.nav.support}</a>
+      </div>
+    </div>
+    <figure class="k-shots">
+      <img class="k-shots__office" src={shot('office')} alt="" width="1600" height="980" loading="eager" decoding="async" />
+      <img class="k-shots__panel" src={shot('panel')} alt="" width="392" height="600" loading="eager" decoding="async" />
+      <figcaption>{L.shotCaption}</figcaption>
+    </figure>
+  </section>
+
+  <section class="pw-wrap pw-section" aria-labelledby="k-ozellik">
+    <div class="pw-sechead"><h2 id="k-ozellik" class="pw-h2">{L.featuresHead}</h2></div>
+    <div class="pw-grid3">
+      {L.features.map((f) => (
+        <article class="pw-card">
+          <span class="pw-iconbox"><Icon name={f.icon} /></span>
+          <h3>{f.h}</h3>
+          <p>{f.p}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="pw-wrap pw-section" aria-labelledby="k-nasil">
+    <div class="pw-sechead"><h2 id="k-nasil" class="pw-h2">{L.howHead}</h2></div>
+    <ol class="pw-grid3 k-steps">
+      {L.how.map((s, i) => (
+        <li class="pw-card"><span class="pw-card__num">{String(i + 1).padStart(2, '0')}</span><h3>{s.h}</h3><p>{s.p}</p></li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="pw-wrap pw-section k-req" aria-labelledby="k-gerek">
+    <h2 id="k-gerek" class="pw-h3">{L.reqHead}</h2>
+    <ul>{L.req.map((r) => <li><Icon name="check" size={18} /> {r}</li>)}</ul>
+  </section>
+</main>

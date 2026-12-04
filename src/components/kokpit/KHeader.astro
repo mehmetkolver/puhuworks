@@ -1,0 +1,27 @@
+---
+/** Kokpit başlığı: Puhu Software logosu, Kokpit bağlantıları ve 14 dilli dil seçici (JavaScript'siz). */
+import Logo from '../Logo.astro';
+import { KAVAILABLE, kpath, getK, type KPage } from '../../i18n/kokpit';
+
+interface Props { lang: string; page: KPage }
+const { lang, page } = Astro.props;
+const t = getK(lang);
+const current = KAVAILABLE.find((l) => l.code === lang)?.native ?? lang;
+const links: { page: KPage; label: string }[] = [
+  { page: '', label: t.nav.home }, { page: 'support', label: t.nav.support }, { page: 'privacy', label: t.nav.privacy }, { page: 'terms', label: t.nav.terms },
+];
+---
+<header class="pw-wrap pw-header k-header">
+  <Logo href={lang === 'tr' ? '/' : '/en/'} />
+  <nav class="pw-header__nav k-header__nav" aria-label="Kokpit">
+    {links.map((l) => <a class="pw-navlink" href={kpath(lang, l.page)} aria-current={l.page === page ? 'page' : undefined}>{l.label}</a>)}
+  </nav>
+  <details class="k-lang">
+    <summary class="pw-btn pw-btn--ghost pw-btn--sm" aria-label={t.nav.language}>{current}</summary>
+    <ul class="k-lang__list">
+      {KAVAILABLE.map((l) => (
+        <li><a href={kpath(l.code, page)} hreflang={l.code} lang={l.code} aria-current={l.code === lang ? 'true' : undefined}>{l.native}</a></li>
+      ))}
+    </ul>
+  </details>
+</header>

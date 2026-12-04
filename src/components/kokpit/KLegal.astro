@@ -1,0 +1,25 @@
+---
+/** Kokpit gizlilik ve kullanım koşulları sayfası (aynı düzen; sitenin .legal stilleri). */
+import { getK, kpath, companyLines, APPLE_EULA } from '../../i18n/kokpit';
+interface Props { lang: string; kind: 'privacy' | 'terms' }
+const { lang, kind } = Astro.props;
+const t = getK(lang);
+const P = t[kind];
+const eula = kind === 'terms' ? t.terms.eulaLink : null;
+---
+<main id="icerik" class="pw-wrap legal">
+  <p class="pw-overline">{P.kicker}</p>
+  <h1 class="pw-h2">{P.h1}</h1>
+  <p class="legal__updated">{t.nav.updated}</p>
+  <p class="pw-lead">{P.intro}</p>
+  {eula && <p><a href={APPLE_EULA} rel="noopener">{eula}</a></p>}
+  {P.sections.map((s) => (
+    <section class="legal__section">
+      <h2>{s.h}</h2>
+      {s.company && <ul>{companyLines(lang).map((li) => <li>{li}</li>)}</ul>}
+      {s.p && s.p.map((p) => <p>{p}</p>)}
+      {s.list && <ul>{s.list.map((li) => <li>{li}</li>)}</ul>}
+    </section>
+  ))}
+  <p><a class="pw-btn pw-btn--ghost pw-btn--sm" href={kpath(lang)}>{t.nav.back}</a></p>
+</main>

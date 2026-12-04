@@ -1,0 +1,305 @@
+{
+  "nav": {
+    "home": "Kokpit",
+    "privacy": "Prywatność",
+    "terms": "Warunki korzystania",
+    "support": "Pomoc",
+    "language": "Język",
+    "by": "Produkt Puhu Software",
+    "skip": "Przejdź do treści",
+    "updated": "Ostatnia aktualizacja: 4 grudnia 2026 r.",
+    "back": "Powrót do strony głównej Kokpit",
+    "contact": "Kontakt z nami",
+    "copy": "© 2026 Puhu Software. Wszelkie prawa zastrzeżone."
+  },
+  "landing": {
+    "title": "Kokpit · Kokpit Państwa biznesu aplikacji na Macu",
+    "description": "Kokpit zbiera na pasku menu Maca dane o instalacjach, przychodach, subskrypcjach, reklamach i opiniach Państwa aplikacji mobilnych, a zespół AI codziennie przygotowuje rekomendacje.",
+    "kicker": "Dla macOS",
+    "h1": "Kokpit Państwa biznesu aplikacji na pasku menu Maca",
+    "lead": "Dane z App Store, Google Play, RevenueCat, reklam Meta i Google Analytics w jednym panelu. Zespół AI codziennie przygotowuje notatki, odpowiedzi na opinie oraz propozycje reklam i projektów graficznych, a nic nie zostaje opublikowane bez Państwa zgody.",
+    "badge": "Wkrótce w Mac App Store",
+    "shotCaption": "Panel Kokpit i widok biura (z przykładowymi danymi)",
+    "featuresHead": "Co potrafi Kokpit?",
+    "features": [
+      {
+        "icon": "chart",
+        "h": "Wszystkie aplikacje w jednym panelu",
+        "p": "Instalacje, przychody, aktywni subskrybenci, miesięczny przychód cykliczny, wydatki na reklamy i najnowsze opinie. Produkty są wykrywane automatycznie na podstawie kont w sklepach z aplikacjami."
+      },
+      {
+        "icon": "bell",
+        "h": "Alerty o spadkach i skokach",
+        "p": "Gdy instalacje, przychody, liczba subskrybentów lub wydatki na reklamy odbiegają od typowego przebiegu z ostatnich dwóch tygodni, pojawia się powiadomienie macOS."
+      },
+      {
+        "icon": "users",
+        "h": "Zespół AI i biuro",
+        "p": "Role analityka, wsparcia, operacji, reklam Meta, programowania, UI/UX, ASO i mediów społecznościowych. To Państwo przydzielają zadania i nadają imiona."
+      },
+      {
+        "icon": "check",
+        "h": "Każda propozycja wymaga Państwa zgody",
+        "p": "Agenci przygotowują wersje robocze odpowiedzi na opinie, tekstów reklamowych i list zadań. Żaden z nich niczego nie wysyła ani nie publikuje samodzielnie."
+      },
+      {
+        "icon": "lock",
+        "h": "Dane zostają na Macu",
+        "p": "Klucze są przechowywane w Keychain, a dane pozostają na urządzeniu. Kokpit nie ma serwera; żadne dane nie są wysyłane do twórcy aplikacji."
+      },
+      {
+        "icon": "globe",
+        "h": "14 języków",
+        "p": "Turecki, angielski, niemiecki, francuski, hiszpański, włoski, niderlandzki, portugalski, rosyjski, ukraiński, polski, indonezyjski, wietnamski i arabski."
+      }
+    ],
+    "howHead": "Jak zacząć?",
+    "how": [
+      {
+        "h": "Połączenie z Claude",
+        "p": "Agenci działają z Państwa kluczem API Anthropic; użycie jest rozliczane bezpośrednio na Państwa koncie Anthropic."
+      },
+      {
+        "h": "Połączenie kont",
+        "p": "Na początek App Store Connect; w razie potrzeby można dodać Google Play, RevenueCat, Meta i Google Analytics."
+      },
+      {
+        "h": "Zespół zaczyna pracę",
+        "p": "Panel otwiera się z paska menu; każdego ranka agenci zostawiają swoje notatki i propozycje w skrzynce odbiorczej."
+      }
+    ],
+    "reqHead": "Wymagania",
+    "req": [
+      "macOS 14 Sonoma lub nowszy",
+      "Klucz API Anthropic (dla agentów)",
+      "Co najmniej jedno konto App Store Connect lub Google Play",
+      "Subskrypcja Kokpit Pro (zaczyna się od bezpłatnego okresu próbnego)"
+    ]
+  },
+  "privacy": {
+    "title": "Polityka prywatności Kokpit · Puhu Software",
+    "description": "Jakie dane aplikacja Kokpit dla macOS przechowuje i gdzie, co i do jakich usług wysyła oraz jak można usunąć swoje dane.",
+    "kicker": "Prywatność",
+    "h1": "Polityka prywatności Kokpit",
+    "intro": "Niniejsza polityka wyjaśnia, w jaki sposób przetwarzane są Państwa dane podczas korzystania z aplikacji Kokpit dla macOS. W skrócie: Kokpit nie wysyła do nas żadnych danych na Państwa temat. Dane pozostają na Państwa Macu, a komunikacja odbywa się wyłącznie z usługami, które Państwo połączyli, i wyłącznie przy użyciu Państwa kluczy.",
+    "sections": [
+      {
+        "h": "Twórca aplikacji",
+        "company": true
+      },
+      {
+        "h": "Jakie dane zbieramy",
+        "p": [
+          "Nie zbieramy żadnych danych. Kokpit nie ma serwera; nie zawiera narzędzi analitycznych, reklamowych ani śledzących; nie są do nas wysyłane statystyki użycia ani dane osobowe.",
+          "Sam Kokpit nie wysyła raportów o awariach. Jeśli w macOS włączona jest opcja \"Udostępniaj twórcom aplikacji\", Apple może udostępniać nam raporty o awariach, które nie zawierają danych pozwalających Państwa zidentyfikować; to ustawienie pozostaje pod Państwa kontrolą.",
+          "Z tego powodu nasza etykieta prywatności w Mac App Store brzmi \"Dane nie są gromadzone\"."
+        ]
+      },
+      {
+        "h": "Dane przechowywane na Macu",
+        "list": [
+          "Klucze połączonych kont (App Store Connect, Google, RevenueCat, Meta, Anthropic): w macOS Keychain, wyłącznie na tym urządzeniu.",
+          "Dane pobrane z Państwa kont (liczby instalacji, sprzedaży, subskrypcji, reklam i użycia, opinie ze sklepów z aplikacjami) oraz notatki i propozycje przygotowane przez agentów: w lokalnej bazie danych we własnym folderze aplikacji.",
+          "Preferencje (język, motyw, nazwa firmy i imiona pracowników): w ustawieniach aplikacji."
+        ],
+        "p": [
+          "Aplikacja działa w piaskownicy (sandbox) Mac App Store; nie ma dostępu do Państwa plików poza własnym folderem, z wyjątkiem wybranego przez Państwa pliku klucza."
+        ]
+      },
+      {
+        "h": "Usługi, z którymi aplikacja łączy się bezpośrednio",
+        "p": [
+          "Kokpit łączy się z usługami, które Państwo połączyli, bezpośrednio z Państwa Maca, przez szyfrowane połączenie. Nie pośredniczy w tym żaden serwer, ani nasz, ani nikogo innego. Każda usługa podlega własnej polityce prywatności:"
+        ],
+        "list": [
+          "Apple App Store Connect: raporty sprzedaży, lista aplikacji i opinie.",
+          "Google (Play Developer API, Cloud Storage, Analytics): raporty instalacji i sprzedaży, opinie, dane o użyciu.",
+          "RevenueCat: wskaźniki subskrypcji i przychodów.",
+          "Meta (Graph API): wydatki i wyniki kampanii reklamowych.",
+          "Anthropic (Claude API): gdy działają agenci, dane związane z zadaniem (nazwy produktów, wskaźniki, nazwy kampanii, opinie ze sklepów i pseudonimy autorów opinii) są wysyłane do Anthropic przy użyciu Państwa klucza API. To przetwarzanie podlega warunkom handlowym i polityce prywatności Anthropic.",
+          "open.er-api.com: kursy walut (bez danych osobowych).",
+          "Apple iTunes Search API: publicznie dostępny tekst strony Państwa aplikacji w sklepie (na potrzeby propozycji ASO)."
+        ]
+      },
+      {
+        "h": "Zakupy",
+        "p": [
+          "Subskrypcję Kokpit Pro kupuje się za pośrednictwem Apple. Dane płatnicze nie trafiają do nas; aplikacja jedynie sprawdza na urządzeniu w Apple, czy subskrypcja jest aktywna."
+        ]
+      },
+      {
+        "h": "Powiadomienia",
+        "p": [
+          "Alerty są wyświetlane na Macu jako powiadomienia lokalne; nie jest używany żaden serwer powiadomień."
+        ]
+      },
+      {
+        "h": "Usuwanie danych",
+        "list": [
+          "Polecenie Ustawienia › Ogólne › \"Usuń wszystkie połączenia i dane…\" usuwa wpisy w Keychain i lokalną bazę danych.",
+          "Po odinstalowaniu aplikacji usuwany jest również jej folder.",
+          "Klucze w połączonych usługach (np. klucz API App Store Connect, klucz API Anthropic) można unieważnić w panelu danej usługi."
+        ]
+      },
+      {
+        "h": "Dzieci",
+        "p": [
+          "Kokpit jest przeznaczony dla użytkowników biznesowych i nie jest przeznaczony dla osób poniżej 13 roku życia."
+        ]
+      },
+      {
+        "h": "Państwa prawa",
+        "p": [
+          "Aby skorzystać z praw przysługujących na mocy KVKK i RODO (prawo do informacji, sprostowania, usunięcia, sprzeciwu), mogą Państwo do nas napisać. Ponieważ nie przechowujemy danych na Państwa temat, w większości przypadków nasza odpowiedź będzie potwierdzeniem tego faktu; dane na Macu mogą Państwo usunąć samodzielnie, wykonując opisane powyżej kroki."
+        ]
+      },
+      {
+        "h": "Zmiany",
+        "p": [
+          "Jeśli zmienimy tę politykę, opublikujemy aktualną wersję na tej stronie i zaktualizujemy jej datę. Jeśli zmieni się zakres zbieranych danych, poinformujemy o tym również w aplikacji."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Warunki korzystania z Kokpit · Puhu Software",
+    "description": "Warunki korzystania z aplikacji Kokpit dla macOS i subskrypcji Kokpit Pro.",
+    "kicker": "Warunki korzystania",
+    "h1": "Warunki korzystania z Kokpit",
+    "intro": "Korzystając z Kokpit, akceptują Państwo Standardową umowę licencyjną użytkownika końcowego Apple (Standardowa umowa EULA) oraz poniższe warunki dodatkowe. W przypadku sprzeczności między niniejszymi warunkami a Standardową umową EULA Apple pierwszeństwo ma umowa Apple.",
+    "eulaLink": "Standardowa umowa EULA Apple",
+    "sections": [
+      {
+        "h": "Usługa",
+        "p": [
+          "Kokpit to aplikacja dla macOS, która gromadzi na Państwa Macu dane z połączonych przez Państwa kont sklepów z aplikacjami, subskrypcji, reklam i analityki oraz przygotowuje propozycje za pomocą agentów AI. Dane są przetwarzane na Państwa urządzeniu."
+        ]
+      },
+      {
+        "h": "Subskrypcja Kokpit Pro",
+        "list": [
+          "Funkcje panelu, alertów i biura w Kokpit wymagają subskrypcji Kokpit Pro. Dostępne są plany miesięczny i roczny; aktualne ceny są podane w Mac App Store i w aplikacji.",
+          "Nowym subskrybentom może zostać zaoferowany bezpłatny okres próbny. Jeśli subskrypcja nie zostanie anulowana przed końcem okresu próbnego, zostanie naliczona opłata za wybrany plan.",
+          "Płatność jest pobierana z konta Apple w momencie potwierdzenia zakupu. Subskrypcja odnawia się automatycznie, chyba że zostanie anulowana co najmniej 24 godziny przed końcem bieżącego okresu, a opłata za odnowienie jest pobierana w ciągu 24 godzin przed końcem okresu.",
+          "Subskrypcją można zarządzać i ją anulować w ustawieniach konta App Store. Zwroty podlegają zasadom zwrotów Apple i należy o nie wnioskować za pośrednictwem Apple."
+        ]
+      },
+      {
+        "h": "Połączone konta i ich koszty",
+        "p": [
+          "Odpowiedzialność za konta i klucze App Store Connect, Google, RevenueCat, Meta i Anthropic ponoszą Państwo; obowiązują warunki tych usług.",
+          "Agenci działają z Państwa kluczem API Anthropic. Opłaty za korzystanie z Anthropic są fakturowane bezpośrednio przez Anthropic i nie są wliczone w cenę Kokpit Pro.",
+          "Kokpit nie jest powiązany z Apple, Google, Meta, RevenueCat ani Anthropic i nie jest przez nie zatwierdzony."
+        ]
+      },
+      {
+        "h": "Wyniki generowane przez AI",
+        "p": [
+          "Notatki, wersje robocze odpowiedzi i propozycje agentów są generowane przez sztuczną inteligencję i mogą zawierać informacje błędne, niepełne lub nieaktualne. Kokpit nie publikuje ani nie wysyła żadnych treści samodzielnie. Przed użyciem propozycji należy ją sprawdzić; odpowiedzialność za skutki ponoszą Państwo."
+        ]
+      },
+      {
+        "h": "Dopuszczalne korzystanie",
+        "list": [
+          "Kokpit należy używać wyłącznie z kontami, do których ma się uprawnienia dostępu, i zgodnie z prawem.",
+          "Nie wolno kopiować aplikacji, poddawać jej inżynierii wstecznej, próbować jej dekompilować ani obchodzić zabezpieczeń.",
+          "Należy przestrzegać warunków korzystania z połączonych usług oraz zasad sklepów z aplikacjami."
+        ]
+      },
+      {
+        "h": "Ograniczenie odpowiedzialności",
+        "p": [
+          "Kokpit jest udostępniany \"w stanie, w jakim jest\". W zakresie dozwolonym przez prawo nie ponosimy odpowiedzialności za szkody wynikające z przerw w działaniu usług podmiotów trzecich, z dokładności danych pochodzących z tych usług ani z decyzji podjętych na podstawie wyników generowanych przez AI. Ustawowe prawa przysługujące Państwu jako konsumentom pozostają nienaruszone."
+        ]
+      },
+      {
+        "h": "Zmiany i kontakt",
+        "p": [
+          "Jeśli zmienimy niniejsze warunki, opublikujemy aktualną wersję na tej stronie. W razie pytań prosimy o kontakt."
+        ]
+      },
+      {
+        "h": "Dostawca aplikacji",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Pomoc Kokpit · Puhu Software",
+    "description": "Konfiguracja Kokpit, łączenie kont, subskrypcja i najczęściej zadawane pytania.",
+    "kicker": "Pomoc",
+    "h1": "Pomoc Kokpit",
+    "intro": "W razie problemów z konfiguracją lub korzystaniem z aplikacji prosimy zapoznać się z poniższymi odpowiedziami. Jeśli nie ma tu odpowiedzi, prosimy o kontakt; podanie wersji Kokpit i treści komunikatu o błędzie przyspieszy pomoc.",
+    "contactHead": "Kontakt",
+    "contactText": "E-mail:",
+    "faqHead": "Najczęściej zadawane pytania",
+    "faq": [
+      {
+        "q": "Czego potrzeba do korzystania z Kokpit?",
+        "a": [
+          "Maca z macOS 14 lub nowszym, klucza API Anthropic dla agentów oraz co najmniej jednego konta App Store Connect lub Google Play. Subskrypcja Kokpit Pro zaczyna się od bezpłatnego okresu próbnego."
+        ]
+      },
+      {
+        "q": "Jak uzyskać klucz API Anthropic?",
+        "a": [
+          "Należy zalogować się w platform.claude.com, utworzyć nowy klucz w sekcji Settings › API Keys i wkleić go w kroku Claude w Kokpit. Aby agenci mogli działać, na koncie Anthropic muszą być dostępne środki (Settings › Billing).",
+          "Potrzebny jest zwykły klucz API, a nie klucz administratora (zaczynający się od sk-ant-admin)."
+        ]
+      },
+      {
+        "q": "Jak połączyć App Store Connect?",
+        "a": [
+          "W App Store Connect › Users and Access › Integrations › App Store Connect API › Team Keys należy utworzyć klucz z rolą Finance lub Sales. Plik klucza (.p8) można pobrać tylko raz; warto zanotować Key ID i Issuer ID.",
+          "Raporty sprzedaży wymagają podania Vendor number: znajduje się on w lewym górnym rogu strony Payments and Financial Reports."
+        ]
+      },
+      {
+        "q": "Jak połączyć Google Play?",
+        "a": [
+          "Należy utworzyć konto usługi w Google Cloud i pobrać jego klucz JSON. W sekcji Play Console › Użytkownicy i uprawnienia należy zaprosić to konto usługi i nadać mu uprawnienie \"Wyświetlanie informacji o aplikacji i pobieranie raportów zbiorczych (tylko do odczytu)\". Nazwa zasobnika z raportami (zaczyna się od pubsite_prod_) jest widoczna na stronie Play Console › Pobierz raporty.",
+          "Uprawnienie do raportów dla nowo zaproszonego konta usługi zostaje aktywowane po stronie Google w ciągu 24 do 48 godzin; w tym czasie błąd \"403\" przy raportach instalacji i sprzedaży jest normalny."
+        ]
+      },
+      {
+        "q": "Jak połączyć RevenueCat, Meta i Google Analytics?",
+        "a": [
+          "RevenueCat: w sekcji Project settings › API keys należy utworzyć tajny klucz v2; wystarczy uprawnienie do odczytu dla Charts metrics i Project configuration.",
+          "Meta: w sekcji Ustawienia firmy › Użytkownicy systemowi należy przypisać konto reklamowe do użytkownika systemowego i wygenerować token z uprawnieniem ads_read.",
+          "Google Analytics: w usłudze GA4, w sekcji Administracja › Zarządzanie dostępem do usługi, należy nadać kontu usługi rolę Wyświetlający."
+        ]
+      },
+      {
+        "q": "Ile kosztują agenci?",
+        "a": [
+          "Agenci działają z Państwa kluczem API Anthropic, a Anthropic fakturuje użycie bezpośrednio, za każdy token. Kokpit nie dolicza nic do tej opłaty. Aby ograniczyć użycie, Kokpit uruchamia maksymalnie 40 zadań agentów dziennie."
+        ]
+      },
+      {
+        "q": "Pojawia się błąd \"Nie udało się zweryfikować połączenia z Anthropic\".",
+        "a": [
+          "Kokpit chroni połączenie z Anthropic za pomocą przypinania certyfikatów. Ten błąd pojawia się, gdy pośredniczący serwer proxy, program monitorujący sieć lub oprogramowanie zabezpieczające modyfikuje połączenie. Należy wyłączyć to oprogramowanie i spróbować ponownie."
+        ]
+      },
+      {
+        "q": "Jak zarządzać subskrypcją lub ją anulować?",
+        "a": [
+          "Na Macu: App Store › Państwa konto › Ustawienia konta › Subskrypcje, albo w Kokpit: Ustawienia › Ogólne › \"Zarządzaj subskrypcją\". Anulowanie co najmniej 24 godziny przed końcem okresu sprawia, że opłata za nowy okres nie zostanie naliczona.",
+          "Wnioski o zwrot rozpatruje Apple: reportaproblem.apple.com."
+        ]
+      },
+      {
+        "q": "Subskrypcja nie jest widoczna na innym Macu.",
+        "a": [
+          "Należy upewnić się, że zalogowano się na to samo konto Apple, i nacisnąć przycisk \"Przywróć zakupy\" na ekranie subskrypcji w Kokpit."
+        ]
+      },
+      {
+        "q": "Jak usunąć swoje dane?",
+        "a": [
+          "Polecenie Ustawienia › Ogólne › \"Usuń wszystkie połączenia i dane…\" usuwa wszystkie klucze i dane lokalne. Ponieważ Kokpit nie ma serwera, nie posiadamy żadnej kopii, którą trzeba by usunąć."
+        ]
+      }
+    ]
+  }
+}

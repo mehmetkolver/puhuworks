@@ -1,0 +1,305 @@
+{
+  "nav": {
+    "home": "Kokpit",
+    "privacy": "Privacidad",
+    "terms": "Condiciones de uso",
+    "support": "Soporte",
+    "language": "Idioma",
+    "by": "Un producto de Puhu Software",
+    "skip": "Saltar al contenido",
+    "updated": "Última actualización: 4 de diciembre de 2026",
+    "back": "Volver a la página de inicio de Kokpit",
+    "contact": "Escríbanos",
+    "copy": "© 2026 Puhu Software. Todos los derechos reservados."
+  },
+  "landing": {
+    "title": "Kokpit · La cabina de mando de su negocio de apps en el Mac",
+    "description": "Kokpit reúne en la barra de menús del Mac los datos de instalaciones, ingresos, suscripciones, anuncios y reseñas de sus apps móviles; un equipo de IA prepara sugerencias cada día.",
+    "kicker": "Para macOS",
+    "h1": "La cabina de mando de su negocio de apps, en la barra de menús del Mac",
+    "lead": "Vea sus datos de App Store, Google Play, RevenueCat, anuncios de Meta y Google Analytics en un único panel. Deje que su equipo de IA prepare cada día notas, respuestas a reseñas y sugerencias de anuncios y diseño; nada se publica sin su aprobación.",
+    "badge": "Próximamente en el Mac App Store",
+    "shotCaption": "Panel de Kokpit y vista de oficina (con datos de ejemplo)",
+    "featuresHead": "¿Qué hace?",
+    "features": [
+      {
+        "icon": "chart",
+        "h": "Todas sus apps en un solo panel",
+        "p": "Instalaciones, ingresos, suscriptores activos, ingresos recurrentes mensuales, gasto publicitario y últimas reseñas. Sus productos se detectan automáticamente a partir de sus cuentas de las tiendas."
+      },
+      {
+        "icon": "bell",
+        "h": "Alertas ante caídas y picos",
+        "p": "Si las instalaciones, los ingresos, los suscriptores o el gasto publicitario se desvían de su evolución habitual de las últimas dos semanas, recibirá una notificación de macOS."
+      },
+      {
+        "icon": "users",
+        "h": "Equipo de IA y oficina",
+        "p": "Roles de analista, soporte, operaciones, anuncios de Meta, software, UI/UX, ASO y redes sociales. Usted asigna las tareas y elige sus nombres."
+      },
+      {
+        "icon": "check",
+        "h": "Cada sugerencia, con su aprobación",
+        "p": "Los agentes preparan borradores de respuestas a reseñas, textos publicitarios y listas de tareas. Ninguno envía ni publica nada por su cuenta."
+      },
+      {
+        "icon": "lock",
+        "h": "Sus datos, en su Mac",
+        "p": "Las claves se guardan en el Keychain y los datos, en su dispositivo. Kokpit no tiene servidor; no se envía ningún dato al desarrollador."
+      },
+      {
+        "icon": "globe",
+        "h": "14 idiomas",
+        "p": "Turco, inglés, alemán, francés, español, italiano, neerlandés, portugués, ruso, ucraniano, polaco, indonesio, vietnamita y árabe."
+      }
+    ],
+    "howHead": "¿Cómo empezar?",
+    "how": [
+      {
+        "h": "Conecte Claude",
+        "p": "Los agentes funcionan con su propia clave de API de Anthropic; el uso se factura directamente en su cuenta de Anthropic."
+      },
+      {
+        "h": "Conecte sus cuentas",
+        "p": "Empiece con App Store Connect; si lo desea, añada Google Play, RevenueCat, Meta y Google Analytics."
+      },
+      {
+        "h": "Deje trabajar a su equipo",
+        "p": "El panel se abre en la barra de menús; cada mañana los agentes dejan sus notas y sugerencias en la bandeja de entrada."
+      }
+    ],
+    "reqHead": "Requisitos",
+    "req": [
+      "macOS 14 Sonoma o posterior",
+      "Clave de API de Anthropic (para los agentes)",
+      "Al menos una cuenta de App Store Connect o Google Play",
+      "Suscripción a Kokpit Pro (empieza con una prueba gratuita)"
+    ]
+  },
+  "privacy": {
+    "title": "Política de privacidad de Kokpit · Puhu Software",
+    "description": "Qué datos guarda la app Kokpit para macOS y dónde, qué envía a qué servicios y cómo puede eliminar sus datos.",
+    "kicker": "Privacidad",
+    "h1": "Política de privacidad de Kokpit",
+    "intro": "Esta política explica cómo se tratan sus datos cuando utiliza la app Kokpit para macOS. En resumen: Kokpit no nos envía ningún dato sobre usted. Sus datos permanecen en su Mac y solo se intercambian con los servicios que usted conecta, mediante sus propias claves.",
+    "sections": [
+      {
+        "h": "Desarrollador de la app",
+        "company": true
+      },
+      {
+        "h": "Datos que recopilamos",
+        "p": [
+          "No recopilamos ningún dato. Kokpit no tiene servidor; no contiene herramientas de análisis, publicidad ni seguimiento; no se nos envían estadísticas de uso ni información personal.",
+          "Kokpit no envía por sí mismo informes de fallos. Si ha activado la opción \"Compartir con desarrolladores de apps\" en macOS, Apple puede compartir con nosotros informes de fallos que no le identifican; este ajuste está bajo su control.",
+          "Por ello, nuestra etiqueta de privacidad en el Mac App Store es \"No se recopilan datos\"."
+        ]
+      },
+      {
+        "h": "Datos guardados en su Mac",
+        "list": [
+          "Las claves de las cuentas que conecta (App Store Connect, Google, RevenueCat, Meta, Anthropic): en el Keychain de macOS, solo en este dispositivo.",
+          "Los datos obtenidos de sus cuentas (cifras de instalaciones, ventas, suscripciones, anuncios y uso, reseñas de las tiendas) y las notas y sugerencias preparadas por los agentes: en una base de datos local, en la carpeta propia de la app.",
+          "Sus preferencias (idioma, tema, nombres de la empresa y de los empleados): en los ajustes de la app."
+        ],
+        "p": [
+          "La app se ejecuta en el entorno aislado (sandbox) del Mac App Store; no puede acceder a sus archivos fuera de su propia carpeta, salvo al archivo de clave que usted seleccione."
+        ]
+      },
+      {
+        "h": "Servicios conectados directamente",
+        "p": [
+          "Kokpit se conecta desde su Mac directamente a los servicios que usted conecta, mediante una conexión cifrada. No interviene ningún servidor nuestro ni de terceros. Cada servicio está sujeto a su propia política de privacidad:"
+        ],
+        "list": [
+          "Apple App Store Connect: informes de ventas, lista de apps y reseñas.",
+          "Google (Play Developer API, Cloud Storage, Analytics): informes de instalaciones y ventas, reseñas, datos de uso.",
+          "RevenueCat: métricas de suscripciones e ingresos.",
+          "Meta (Graph API): gasto y resultados de las campañas publicitarias.",
+          "Anthropic (Claude API): cuando los agentes se ejecutan, los datos relacionados con la tarea (nombres de productos, métricas, nombres de campañas, reseñas de las tiendas y alias de los autores de las reseñas) se envían a Anthropic con su clave de API. Este tratamiento está sujeto a las condiciones comerciales y a la política de privacidad de Anthropic.",
+          "open.er-api.com: tipos de cambio (no contiene datos personales).",
+          "Apple iTunes Search API: el texto público de su página en la tienda (para las sugerencias de ASO)."
+        ]
+      },
+      {
+        "h": "Compras",
+        "p": [
+          "La suscripción a Kokpit Pro se adquiere a través de Apple. Su información de pago no nos llega; la app solo consulta a Apple, en su dispositivo, si la suscripción está activa."
+        ]
+      },
+      {
+        "h": "Notificaciones",
+        "p": [
+          "Las alertas se muestran como notificaciones locales en su Mac; no se utiliza ningún servidor de notificaciones."
+        ]
+      },
+      {
+        "h": "Eliminación de sus datos",
+        "list": [
+          "Ajustes › General › \"Eliminar todas las conexiones y datos…\" elimina los registros del Keychain y la base de datos local.",
+          "Al desinstalar la app, también se elimina su carpeta.",
+          "Puede revocar las claves de los servicios que ha conectado (p. ej., la clave de API de App Store Connect o la clave de API de Anthropic) desde el panel de cada servicio."
+        ]
+      },
+      {
+        "h": "Menores",
+        "p": [
+          "Kokpit está dirigido a usuarios profesionales y no está diseñado para menores de 13 años."
+        ]
+      },
+      {
+        "h": "Sus derechos",
+        "p": [
+          "Para ejercer sus derechos conforme a la KVKK y el RGPD (información, rectificación, supresión, oposición), puede escribirnos. Como no conservamos datos sobre usted, en la mayoría de los casos nuestra respuesta será confirmarlo; puede eliminar usted mismo los datos de su Mac siguiendo los pasos anteriores."
+        ]
+      },
+      {
+        "h": "Cambios",
+        "p": [
+          "Si modificamos esta política, publicaremos la versión vigente en esta página y actualizaremos su fecha. Si cambian los datos recopilados, también se lo comunicaremos dentro de la app."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Condiciones de uso de Kokpit · Puhu Software",
+    "description": "Condiciones de uso de la app Kokpit para macOS y de la suscripción Kokpit Pro.",
+    "kicker": "Condiciones de uso",
+    "h1": "Condiciones de uso de Kokpit",
+    "intro": "Al utilizar Kokpit, usted acepta el Contrato de Licencia de Usuario Final Estándar de Apple (EULA estándar) y las condiciones adicionales que figuran a continuación. Si estas condiciones entran en conflicto con el EULA estándar de Apple, prevalece el contrato de Apple.",
+    "eulaLink": "EULA estándar de Apple",
+    "sections": [
+      {
+        "h": "Servicio",
+        "p": [
+          "Kokpit es una app para macOS que reúne en su Mac los datos de las cuentas de tiendas, suscripciones, publicidad y análisis que usted conecta, y prepara sugerencias con agentes de IA. Sus datos se procesan en su dispositivo."
+        ]
+      },
+      {
+        "h": "Suscripción a Kokpit Pro",
+        "list": [
+          "Las funciones de panel, alertas y oficina de Kokpit requieren una suscripción a Kokpit Pro. Se ofrecen planes mensuales y anuales; los precios vigentes se muestran en el Mac App Store y en la app.",
+          "Es posible que se ofrezca una prueba gratuita a los nuevos suscriptores. Si no cancela antes de que finalice la prueba, se le cobrará el plan elegido.",
+          "El pago se carga en su cuenta de Apple al confirmar la compra. La suscripción se renueva automáticamente a menos que se cancele al menos 24 horas antes del final del periodo en curso, y la renovación se cobra dentro de las 24 horas anteriores al final del periodo.",
+          "Puede gestionar y cancelar su suscripción en los ajustes de su cuenta de App Store. Los reembolsos están sujetos a las políticas de reembolso de Apple y se solicitan a través de Apple."
+        ]
+      },
+      {
+        "h": "Cuentas conectadas y sus tarifas",
+        "p": [
+          "Usted es responsable de sus cuentas y claves de App Store Connect, Google, RevenueCat, Meta y Anthropic; se aplican las condiciones propias de esos servicios.",
+          "Los agentes funcionan con su propia clave de API de Anthropic. Las tarifas de uso de Anthropic se las factura directamente Anthropic y no están incluidas en el precio de Kokpit Pro.",
+          "Kokpit no está afiliado a Apple, Google, Meta, RevenueCat ni Anthropic, ni cuenta con su respaldo."
+        ]
+      },
+      {
+        "h": "Resultados de la IA",
+        "p": [
+          "Las notas, los borradores de respuesta y las sugerencias de los agentes se generan mediante IA y pueden contener información incorrecta, incompleta o desactualizada. Kokpit nunca publica ni envía contenido por sí mismo. Le corresponde a usted revisar una sugerencia antes de usarla y asumir la responsabilidad de sus consecuencias."
+        ]
+      },
+      {
+        "h": "Uso aceptable",
+        "list": [
+          "Utilice Kokpit solo con cuentas a las que esté autorizado a acceder y de conformidad con la ley.",
+          "No copie la app, no aplique ingeniería inversa ni intente descompilarla o eludir sus medidas de protección.",
+          "Cumpla las condiciones de uso de los servicios que conecte y las normas de las tiendas."
+        ]
+      },
+      {
+        "h": "Limitación de responsabilidad",
+        "p": [
+          "Kokpit se ofrece \"tal cual\". En la medida en que la ley lo permita, no somos responsables de los daños derivados de interrupciones de servicios de terceros, de la exactitud de los datos procedentes de esos servicios ni de las decisiones tomadas a partir de resultados de la IA. Sus derechos legales como consumidor no se ven afectados."
+        ]
+      },
+      {
+        "h": "Cambios y contacto",
+        "p": [
+          "Si modificamos estas condiciones, publicaremos la versión vigente en esta página. Puede escribirnos con cualquier pregunta."
+        ]
+      },
+      {
+        "h": "Proveedor de la app",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Soporte de Kokpit · Puhu Software",
+    "description": "Instalación de Kokpit, conexión de cuentas, suscripción y preguntas frecuentes.",
+    "kicker": "Soporte",
+    "h1": "Soporte de Kokpit",
+    "intro": "Si tiene dificultades durante la configuración o el uso, consulte las respuestas siguientes. Si no encuentra lo que busca, escríbanos; indicar su versión de Kokpit y el mensaje de error que ve nos ayuda a responder más rápido.",
+    "contactHead": "Contacto",
+    "contactText": "Correo electrónico:",
+    "faqHead": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "¿Qué necesito para usar Kokpit?",
+        "a": [
+          "Un Mac con macOS 14 o posterior, una clave de API de Anthropic para los agentes y al menos una cuenta de App Store Connect o Google Play. La suscripción a Kokpit Pro empieza con una prueba gratuita."
+        ]
+      },
+      {
+        "q": "¿Cómo obtengo una clave de API de Anthropic?",
+        "a": [
+          "Inicie sesión en platform.claude.com, cree una clave nueva en Settings › API Keys y péguela en el paso de Claude en Kokpit. Para que los agentes funcionen, su cuenta de Anthropic debe tener crédito (Settings › Billing).",
+          "Se necesita una clave de API normal, no una clave de Admin (que empieza por sk-ant-admin)."
+        ]
+      },
+      {
+        "q": "¿Cómo conecto App Store Connect?",
+        "a": [
+          "En App Store Connect › Users and Access › Integrations › App Store Connect API › Team Keys, cree una clave con el rol Finance o Sales. El archivo de clave (.p8) solo se puede descargar una vez; anote el Key ID y el Issuer ID.",
+          "Para los informes de ventas se necesita su Vendor number: aparece en la parte superior izquierda de la página Payments and Financial Reports."
+        ]
+      },
+      {
+        "q": "¿Cómo conecto Google Play?",
+        "a": [
+          "Cree una cuenta de servicio en Google Cloud y descargue su clave JSON. En Play Console › Usuarios y permisos, invite a esta cuenta de servicio y concédale el permiso \"Ver información de la aplicación y descargar informes en bloque (solo lectura)\". El nombre del bucket de informes (empieza por pubsite_prod_) aparece en la página Play Console › Descargar informes.",
+          "En una cuenta de servicio recién invitada, el permiso de informes se activa en Google en un plazo de 24 a 48 horas; durante ese tiempo es normal ver un error \"403\" en los informes de instalaciones y ventas."
+        ]
+      },
+      {
+        "q": "¿Cómo conecto RevenueCat, Meta y Google Analytics?",
+        "a": [
+          "RevenueCat: cree una clave secreta v2 en Project settings › API keys; basta con permiso de lectura para Charts metrics y Project configuration.",
+          "Meta: en Configuración del negocio › Usuarios del sistema, asigne su cuenta publicitaria a un usuario del sistema y genere un token con el permiso ads_read.",
+          "Google Analytics: en su propiedad de GA4, asigne el rol Lector a la cuenta de servicio desde Administrar › Gestión del acceso a la propiedad."
+        ]
+      },
+      {
+        "q": "¿Cuánto cuestan los agentes?",
+        "a": [
+          "Los agentes funcionan con su propia clave de API de Anthropic, y Anthropic le factura el uso directamente por token. Kokpit no añade nada a esa tarifa. Para limitar el uso, Kokpit ejecuta como máximo 40 tareas de agentes al día."
+        ]
+      },
+      {
+        "q": "Recibo el error \"No se pudo verificar la conexión con Anthropic\".",
+        "a": [
+          "Kokpit protege la conexión con Anthropic mediante la fijación de certificados. Este error aparece si un proxy intermedio, una herramienta de supervisión de red o un software de seguridad modifica la conexión. Desactive ese software y vuelva a intentarlo."
+        ]
+      },
+      {
+        "q": "¿Cómo gestiono o cancelo mi suscripción?",
+        "a": [
+          "En el Mac, desde App Store › su cuenta › Configuración de la cuenta › Suscripciones, o en Kokpit desde Ajustes › General › \"Gestionar suscripción\". Si cancela al menos 24 horas antes del final del periodo, no se le cobrará el nuevo periodo.",
+          "Las solicitudes de reembolso las gestiona Apple: reportaproblem.apple.com."
+        ]
+      },
+      {
+        "q": "Mi suscripción no aparece en otro Mac.",
+        "a": [
+          "Asegúrese de haber iniciado sesión con la misma cuenta de Apple y pulse el botón \"Restaurar compras\" en la pantalla de suscripción de Kokpit."
+        ]
+      },
+      {
+        "q": "¿Cómo elimino mis datos?",
+        "a": [
+          "Ajustes › General › \"Eliminar todas las conexiones y datos…\" elimina todas las claves y los datos locales. Como Kokpit no tiene servidor, no tenemos ninguna copia que eliminar."
+        ]
+      }
+    ]
+  }
+}

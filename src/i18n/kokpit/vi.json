@@ -1,0 +1,305 @@
+{
+  "nav": {
+    "home": "Kokpit",
+    "privacy": "Quyền riêng tư",
+    "terms": "Điều khoản sử dụng",
+    "support": "Hỗ trợ",
+    "language": "Ngôn ngữ",
+    "by": "Sản phẩm của Puhu Software",
+    "skip": "Chuyển đến nội dung",
+    "updated": "Cập nhật lần cuối: ngày 4 tháng 12 năm 2026",
+    "back": "Quay lại trang chủ Kokpit",
+    "contact": "Liên hệ với chúng tôi",
+    "copy": "© 2026 Puhu Software. Bảo lưu mọi quyền."
+  },
+  "landing": {
+    "title": "Kokpit · Buồng lái cho công việc kinh doanh ứng dụng của bạn trên Mac",
+    "description": "Kokpit tập hợp dữ liệu về lượt cài đặt, doanh thu, gói đăng ký, quảng cáo và đánh giá của các ứng dụng di động của bạn ngay trên thanh menu của Mac; đội ngũ AI chuẩn bị đề xuất mỗi ngày.",
+    "kicker": "Dành cho macOS",
+    "h1": "Buồng lái cho công việc kinh doanh ứng dụng của bạn, ngay trên thanh menu của Mac",
+    "lead": "Xem dữ liệu App Store, Google Play, RevenueCat, quảng cáo Meta và Google Analytics của bạn trên một bảng điều khiển. Để đội ngũ AI của bạn chuẩn bị ghi chú, phản hồi đánh giá, đề xuất quảng cáo và thiết kế mỗi ngày; không có gì được xuất bản khi chưa có sự chấp thuận của bạn.",
+    "badge": "Sắp có trên Mac App Store",
+    "shotCaption": "Bảng điều khiển Kokpit và chế độ xem văn phòng (với dữ liệu mẫu)",
+    "featuresHead": "Kokpit làm được gì?",
+    "features": [
+      {
+        "icon": "chart",
+        "h": "Tất cả ứng dụng của bạn trên một bảng điều khiển",
+        "p": "Lượt cài đặt, doanh thu, người đăng ký đang hoạt động, doanh thu định kỳ hằng tháng, chi tiêu quảng cáo và các đánh giá mới nhất. Sản phẩm của bạn được tự động tìm thấy từ các tài khoản cửa hàng ứng dụng của bạn."
+      },
+      {
+        "icon": "bell",
+        "h": "Cảnh báo khi sụt giảm và tăng vọt",
+        "p": "Nếu lượt cài đặt, doanh thu, người đăng ký hoặc chi tiêu quảng cáo lệch khỏi xu hướng thông thường của hai tuần gần nhất, bạn sẽ nhận được thông báo macOS."
+      },
+      {
+        "icon": "users",
+        "h": "Đội ngũ AI và văn phòng",
+        "p": "Các vai trò phân tích, hỗ trợ, vận hành, quảng cáo Meta, phần mềm, UI/UX, ASO và mạng xã hội. Bạn là người giao việc và cũng là người đặt tên."
+      },
+      {
+        "icon": "check",
+        "h": "Mọi đề xuất đều cần bạn chấp thuận",
+        "p": "Các tác nhân soạn bản nháp phản hồi đánh giá, nội dung quảng cáo và danh sách công việc. Không tác nhân nào tự gửi hoặc tự xuất bản bất cứ thứ gì."
+      },
+      {
+        "icon": "lock",
+        "h": "Dữ liệu của bạn ở trên Mac của bạn",
+        "p": "Khóa được lưu trong Keychain, dữ liệu ở lại trên thiết bị của bạn. Kokpit không có máy chủ; không có dữ liệu nào được gửi cho nhà phát triển."
+      },
+      {
+        "icon": "globe",
+        "h": "14 ngôn ngữ",
+        "p": "Tiếng Thổ Nhĩ Kỳ, tiếng Anh, tiếng Đức, tiếng Pháp, tiếng Tây Ban Nha, tiếng Ý, tiếng Hà Lan, tiếng Bồ Đào Nha, tiếng Nga, tiếng Ukraina, tiếng Ba Lan, tiếng Indonesia, tiếng Việt và tiếng Ả Rập."
+      }
+    ],
+    "howHead": "Bắt đầu như thế nào?",
+    "how": [
+      {
+        "h": "Kết nối Claude",
+        "p": "Các tác nhân hoạt động bằng khóa API Anthropic của bạn; mức sử dụng được tính trực tiếp vào tài khoản Anthropic của bạn."
+      },
+      {
+        "h": "Kết nối các tài khoản của bạn",
+        "p": "Bắt đầu với App Store Connect; nếu muốn, hãy thêm Google Play, RevenueCat, Meta và Google Analytics."
+      },
+      {
+        "h": "Để đội ngũ của bạn làm việc",
+        "p": "Bảng điều khiển mở ra từ thanh menu; mỗi sáng, các tác nhân để lại ghi chú và đề xuất của mình trong hộp thư đến."
+      }
+    ],
+    "reqHead": "Yêu cầu",
+    "req": [
+      "macOS 14 Sonoma trở lên",
+      "Khóa API Anthropic (cho các tác nhân)",
+      "Ít nhất một tài khoản App Store Connect hoặc Google Play",
+      "Gói đăng ký Kokpit Pro (bắt đầu bằng bản dùng thử miễn phí)"
+    ]
+  },
+  "privacy": {
+    "title": "Chính sách quyền riêng tư của Kokpit · Puhu Software",
+    "description": "Ứng dụng Kokpit cho macOS lưu những dữ liệu nào và ở đâu, gửi gì đến những dịch vụ nào, và cách bạn có thể xóa dữ liệu của mình.",
+    "kicker": "Quyền riêng tư",
+    "h1": "Chính sách quyền riêng tư của Kokpit",
+    "intro": "Chính sách này giải thích cách dữ liệu của bạn được xử lý khi bạn sử dụng ứng dụng Kokpit cho macOS. Tóm lại: Kokpit không gửi cho chúng tôi bất kỳ dữ liệu nào liên quan đến bạn. Dữ liệu của bạn ở lại trên Mac của bạn và chỉ được trao đổi với các dịch vụ do bạn kết nối, bằng khóa của chính bạn.",
+    "sections": [
+      {
+        "h": "Nhà phát triển ứng dụng",
+        "company": true
+      },
+      {
+        "h": "Dữ liệu chúng tôi thu thập",
+        "p": [
+          "Chúng tôi không thu thập bất kỳ dữ liệu nào. Kokpit không có máy chủ; không chứa công cụ phân tích, quảng cáo hay theo dõi; không có số liệu thống kê sử dụng hay thông tin cá nhân nào được gửi cho chúng tôi.",
+          "Bản thân Kokpit không gửi báo cáo sự cố. Nếu bạn đã bật tùy chọn \"Chia sẻ với nhà phát triển ứng dụng\" trên macOS, Apple có thể chia sẻ với chúng tôi các báo cáo sự cố không chứa danh tính của bạn; cài đặt này do bạn kiểm soát.",
+          "Vì vậy, nhãn quyền riêng tư của chúng tôi trên Mac App Store là \"Không thu thập dữ liệu\"."
+        ]
+      },
+      {
+        "h": "Dữ liệu được lưu trên Mac của bạn",
+        "list": [
+          "Khóa của các tài khoản bạn đã kết nối (App Store Connect, Google, RevenueCat, Meta, Anthropic): trong macOS Keychain, chỉ trên thiết bị này.",
+          "Dữ liệu lấy từ các tài khoản của bạn (số liệu cài đặt, doanh số, gói đăng ký, quảng cáo và mức sử dụng, đánh giá trên cửa hàng) cùng với ghi chú và đề xuất do các tác nhân chuẩn bị: trong một cơ sở dữ liệu cục bộ nằm trong thư mục riêng của ứng dụng.",
+          "Tùy chọn của bạn (ngôn ngữ, chủ đề, tên công ty và tên nhân viên): trong cài đặt của ứng dụng."
+        ],
+        "p": [
+          "Ứng dụng chạy trong môi trường cách ly (sandbox) của Mac App Store; ứng dụng không thể truy cập các tệp của bạn nằm ngoài thư mục riêng của nó, ngoại trừ tệp khóa do bạn chọn."
+        ]
+      },
+      {
+        "h": "Các dịch vụ được kết nối trực tiếp",
+        "p": [
+          "Kokpit kết nối trực tiếp từ Mac của bạn đến các dịch vụ do bạn kết nối, qua kết nối được mã hóa. Không có máy chủ nào của chúng tôi hay của bên khác đứng ở giữa. Mỗi dịch vụ tuân theo chính sách quyền riêng tư riêng của mình:"
+        ],
+        "list": [
+          "Apple App Store Connect: báo cáo doanh số, danh sách ứng dụng và đánh giá.",
+          "Google (Play Developer API, Cloud Storage, Analytics): báo cáo cài đặt và doanh số, đánh giá, dữ liệu sử dụng.",
+          "RevenueCat: chỉ số gói đăng ký và doanh thu.",
+          "Meta (Graph API): chi tiêu và kết quả của chiến dịch quảng cáo.",
+          "Anthropic (Claude API): khi các tác nhân làm việc, dữ liệu liên quan đến nhiệm vụ (tên sản phẩm, chỉ số, tên chiến dịch, đánh giá trên cửa hàng và biệt danh của người đánh giá) được gửi đến Anthropic bằng khóa API của bạn. Việc xử lý này tuân theo các điều khoản thương mại và chính sách quyền riêng tư của Anthropic.",
+          "open.er-api.com: tỷ giá hối đoái (không chứa dữ liệu cá nhân).",
+          "Apple iTunes Search API: nội dung công khai trên trang cửa hàng của bạn (cho các đề xuất ASO)."
+        ]
+      },
+      {
+        "h": "Giao dịch mua",
+        "p": [
+          "Gói đăng ký Kokpit Pro được mua qua Apple. Thông tin thanh toán của bạn không đến với chúng tôi; ứng dụng chỉ hỏi Apple, ngay trên thiết bị của bạn, xem gói đăng ký có đang hoạt động hay không."
+        ]
+      },
+      {
+        "h": "Thông báo",
+        "p": [
+          "Cảnh báo được hiển thị trên Mac của bạn dưới dạng thông báo cục bộ; không sử dụng máy chủ thông báo."
+        ]
+      },
+      {
+        "h": "Xóa dữ liệu của bạn",
+        "list": [
+          "Cài đặt › Chung › \"Xóa tất cả kết nối và dữ liệu…\" sẽ xóa các mục Keychain và cơ sở dữ liệu cục bộ.",
+          "Khi bạn gỡ cài đặt ứng dụng, thư mục của ứng dụng cũng bị xóa.",
+          "Bạn có thể thu hồi khóa trên các dịch vụ đã kết nối (ví dụ: khóa API App Store Connect, khóa API Anthropic) từ bảng điều khiển của các dịch vụ đó."
+        ]
+      },
+      {
+        "h": "Trẻ em",
+        "p": [
+          "Kokpit dành cho người dùng doanh nghiệp và không được thiết kế cho trẻ em dưới 13 tuổi."
+        ]
+      },
+      {
+        "h": "Quyền của bạn",
+        "p": [
+          "Để thực hiện các quyền của bạn theo KVKK và GDPR (được thông tin, chỉnh sửa, xóa, phản đối), bạn có thể liên hệ với chúng tôi. Vì chúng tôi không lưu giữ dữ liệu về bạn, trong hầu hết các trường hợp, câu trả lời của chúng tôi sẽ là xác nhận điều đó; bạn có thể tự xóa dữ liệu trên Mac của mình theo các bước ở trên."
+        ]
+      },
+      {
+        "h": "Thay đổi",
+        "p": [
+          "Nếu thay đổi chính sách này, chúng tôi sẽ công bố phiên bản hiện hành trên trang này và cập nhật ngày. Nếu có thay đổi về dữ liệu được thu thập, chúng tôi cũng sẽ thông báo trong ứng dụng."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Điều khoản sử dụng Kokpit · Puhu Software",
+    "description": "Điều khoản sử dụng ứng dụng Kokpit cho macOS và gói đăng ký Kokpit Pro.",
+    "kicker": "Điều khoản sử dụng",
+    "h1": "Điều khoản sử dụng Kokpit",
+    "intro": "Khi sử dụng Kokpit, bạn chấp nhận Thỏa thuận cấp phép người dùng cuối tiêu chuẩn của Apple (EULA tiêu chuẩn) và các điều khoản bổ sung dưới đây. Nếu các điều khoản này mâu thuẫn với EULA tiêu chuẩn của Apple, thỏa thuận của Apple sẽ được ưu tiên áp dụng.",
+    "eulaLink": "EULA tiêu chuẩn của Apple",
+    "sections": [
+      {
+        "h": "Dịch vụ",
+        "p": [
+          "Kokpit là một ứng dụng macOS tập hợp trên Mac của bạn dữ liệu từ các tài khoản cửa hàng ứng dụng, gói đăng ký, quảng cáo và phân tích mà bạn kết nối, đồng thời chuẩn bị đề xuất bằng các tác nhân AI. Dữ liệu của bạn được xử lý trên thiết bị của bạn."
+        ]
+      },
+      {
+        "h": "Gói đăng ký Kokpit Pro",
+        "list": [
+          "Các tính năng bảng điều khiển, cảnh báo và văn phòng của Kokpit yêu cầu gói đăng ký Kokpit Pro. Có gói theo tháng và theo năm; giá hiện hành được hiển thị trên Mac App Store và trong ứng dụng.",
+          "Người đăng ký mới có thể được cung cấp bản dùng thử miễn phí. Nếu bạn không hủy trước khi bản dùng thử kết thúc, gói bạn đã chọn sẽ bị tính phí.",
+          "Khoản thanh toán được tính vào Tài khoản Apple của bạn khi giao dịch mua được xác nhận. Gói đăng ký tự động gia hạn trừ khi được hủy ít nhất 24 giờ trước khi kỳ hiện tại kết thúc, và phí gia hạn được tính trong vòng 24 giờ trước khi kỳ kết thúc.",
+          "Bạn có thể quản lý và hủy gói đăng ký trong cài đặt tài khoản App Store của mình. Việc hoàn tiền tuân theo quy định hoàn tiền của Apple và được yêu cầu thông qua Apple."
+        ]
+      },
+      {
+        "h": "Các tài khoản bạn kết nối và chi phí",
+        "p": [
+          "Bạn chịu trách nhiệm về các tài khoản và khóa App Store Connect, Google, RevenueCat, Meta và Anthropic của mình; các điều khoản riêng của những dịch vụ này được áp dụng.",
+          "Các tác nhân hoạt động bằng khóa API Anthropic của bạn. Phí sử dụng Anthropic do Anthropic lập hóa đơn trực tiếp cho bạn và không bao gồm trong phí Kokpit Pro.",
+          "Kokpit không liên kết với Apple, Google, Meta, RevenueCat hay Anthropic và không được các bên này chứng thực."
+        ]
+      },
+      {
+        "h": "Nội dung do AI tạo",
+        "p": [
+          "Ghi chú, bản nháp phản hồi và đề xuất của các tác nhân do trí tuệ nhân tạo tạo ra và có thể chứa thông tin sai, thiếu hoặc không còn cập nhật. Kokpit không tự động xuất bản hay gửi bất kỳ nội dung nào. Bạn có trách nhiệm xem xét đề xuất trước khi sử dụng và chịu trách nhiệm về kết quả của việc đó."
+        ]
+      },
+      {
+        "h": "Sử dụng được chấp nhận",
+        "list": [
+          "Chỉ sử dụng Kokpit với những tài khoản mà bạn có quyền truy cập và theo đúng quy định pháp luật.",
+          "Không sao chép ứng dụng, không thực hiện kỹ thuật đảo ngược, không cố gắng dịch ngược mã nguồn hoặc vượt qua các biện pháp bảo vệ.",
+          "Tuân thủ điều khoản sử dụng của các dịch vụ bạn kết nối và quy định của cửa hàng ứng dụng."
+        ]
+      },
+      {
+        "h": "Giới hạn trách nhiệm",
+        "p": [
+          "Kokpit được cung cấp \"nguyên trạng\". Trong phạm vi pháp luật cho phép, chúng tôi không chịu trách nhiệm đối với thiệt hại phát sinh từ sự gián đoạn của các dịch vụ bên thứ ba, từ độ chính xác của dữ liệu đến từ các dịch vụ này hoặc từ các quyết định được đưa ra dựa trên nội dung do AI tạo. Các quyền theo luật định của bạn với tư cách người tiêu dùng vẫn được bảo lưu."
+        ]
+      },
+      {
+        "h": "Thay đổi và liên hệ",
+        "p": [
+          "Nếu thay đổi các điều khoản này, chúng tôi sẽ công bố phiên bản hiện hành trên trang này. Nếu có thắc mắc, bạn có thể liên hệ với chúng tôi."
+        ]
+      },
+      {
+        "h": "Đơn vị cung cấp ứng dụng",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Hỗ trợ Kokpit · Puhu Software",
+    "description": "Thiết lập Kokpit, kết nối tài khoản, gói đăng ký và các câu hỏi thường gặp.",
+    "kicker": "Hỗ trợ",
+    "h1": "Hỗ trợ Kokpit",
+    "intro": "Nếu bạn gặp khó khăn khi thiết lập hoặc sử dụng, hãy xem các câu trả lời dưới đây. Nếu không tìm thấy, hãy liên hệ với chúng tôi; việc cung cấp phiên bản Kokpit và thông báo lỗi bạn thấy sẽ giúp chúng tôi xử lý nhanh hơn.",
+    "contactHead": "Liên hệ",
+    "contactText": "Email:",
+    "faqHead": "Câu hỏi thường gặp",
+    "faq": [
+      {
+        "q": "Tôi cần gì để sử dụng Kokpit?",
+        "a": [
+          "Một máy Mac chạy macOS 14 trở lên, một khóa API Anthropic cho các tác nhân và ít nhất một tài khoản App Store Connect hoặc Google Play. Gói đăng ký Kokpit Pro bắt đầu bằng bản dùng thử miễn phí."
+        ]
+      },
+      {
+        "q": "Làm thế nào để lấy khóa API Anthropic?",
+        "a": [
+          "Đăng nhập tại platform.claude.com, tạo khóa mới trong mục Settings › API Keys rồi dán vào bước Claude trong Kokpit. Để các tác nhân hoạt động, tài khoản Anthropic của bạn cần có tín dụng (Settings › Billing).",
+          "Bạn cần một khóa API thông thường, không phải khóa Admin (bắt đầu bằng sk-ant-admin)."
+        ]
+      },
+      {
+        "q": "Làm thế nào để kết nối App Store Connect?",
+        "a": [
+          "Trong App Store Connect › Users and Access › Integrations › App Store Connect API › Team Keys, hãy tạo một khóa với vai trò Finance hoặc Sales. Tệp khóa (.p8) chỉ có thể tải xuống một lần; hãy ghi lại Key ID và Issuer ID.",
+          "Báo cáo doanh số cần Vendor number: số này hiển thị ở góc trên bên trái của trang Payments and Financial Reports."
+        ]
+      },
+      {
+        "q": "Làm thế nào để kết nối Google Play?",
+        "a": [
+          "Tạo một tài khoản dịch vụ trong Google Cloud và tải khóa JSON của tài khoản đó xuống. Trong Play Console › Người dùng và quyền, hãy mời tài khoản dịch vụ này và cấp quyền \"Xem thông tin ứng dụng và tải báo cáo hàng loạt xuống (chỉ đọc)\". Tên bucket chứa báo cáo (bắt đầu bằng pubsite_prod_) hiển thị trên trang Play Console › Tải báo cáo xuống.",
+          "Quyền xem báo cáo của tài khoản dịch vụ vừa được mời sẽ có hiệu lực phía Google trong vòng 24 đến 48 giờ; trong thời gian này, việc bạn gặp lỗi \"403\" với báo cáo cài đặt và doanh số là bình thường."
+        ]
+      },
+      {
+        "q": "Làm thế nào để kết nối RevenueCat, Meta và Google Analytics?",
+        "a": [
+          "RevenueCat: tạo khóa bí mật v2 trong mục Project settings › API keys; quyền đọc cho Charts metrics và Project configuration là đủ.",
+          "Meta: trong Cài đặt doanh nghiệp › Người dùng hệ thống, hãy chỉ định tài khoản quảng cáo của bạn cho một người dùng hệ thống và tạo mã với quyền ads_read.",
+          "Google Analytics: trong thuộc tính GA4 của bạn, vào Quản trị › Quản lý quyền truy cập vào thuộc tính và cấp vai trò Người xem cho tài khoản dịch vụ."
+        ]
+      },
+      {
+        "q": "Các tác nhân tốn bao nhiêu chi phí?",
+        "a": [
+          "Các tác nhân hoạt động bằng khóa API Anthropic của bạn, và Anthropic lập hóa đơn mức sử dụng trực tiếp cho bạn theo từng token. Kokpit không cộng thêm khoản nào vào chi phí này. Để giới hạn mức sử dụng, Kokpit chạy tối đa 40 tác vụ của tác nhân mỗi ngày."
+        ]
+      },
+      {
+        "q": "Tôi gặp lỗi \"Không xác minh được kết nối tới Anthropic\".",
+        "a": [
+          "Kokpit bảo vệ kết nối tới Anthropic bằng cơ chế ghim chứng chỉ (certificate pinning). Lỗi này xuất hiện nếu một proxy trung gian, phần mềm giám sát mạng hoặc phần mềm bảo mật thay đổi kết nối. Hãy tắt phần mềm đó rồi thử lại."
+        ]
+      },
+      {
+        "q": "Làm thế nào để quản lý hoặc hủy gói đăng ký?",
+        "a": [
+          "Trên Mac, vào App Store › tài khoản của bạn › Cài đặt tài khoản › Đăng ký, hoặc trong Kokpit, vào Cài đặt › Chung › \"Quản lý gói đăng ký\". Nếu bạn hủy ít nhất 24 giờ trước khi kỳ hiện tại kết thúc, kỳ mới sẽ không bị tính phí.",
+          "Yêu cầu hoàn tiền do Apple xem xét: reportaproblem.apple.com."
+        ]
+      },
+      {
+        "q": "Gói đăng ký của tôi không hiển thị trên máy Mac khác.",
+        "a": [
+          "Hãy đảm bảo bạn đã đăng nhập bằng cùng một Tài khoản Apple, rồi nhấn nút \"Khôi phục giao dịch mua\" trên màn hình gói đăng ký trong Kokpit."
+        ]
+      },
+      {
+        "q": "Làm thế nào để xóa dữ liệu của tôi?",
+        "a": [
+          "Cài đặt › Chung › \"Xóa tất cả kết nối và dữ liệu…\" sẽ xóa toàn bộ khóa và dữ liệu cục bộ. Vì Kokpit không có máy chủ, chúng tôi không có bản sao nào cần xóa."
+        ]
+      }
+    ]
+  }
+}

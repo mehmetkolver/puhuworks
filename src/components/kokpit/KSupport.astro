@@ -1,0 +1,30 @@
+---
+/** Kokpit destek: iletişim ve sık sorulan sorular (details/summary, JavaScript'siz). */
+import Icon from '../Icon.astro';
+import { getK, kpath, COMPANY } from '../../i18n/kokpit';
+interface Props { lang: string }
+const { lang } = Astro.props;
+const t = getK(lang);
+const S = t.support;
+---
+<main id="icerik" class="pw-wrap legal">
+  <p class="pw-overline">{S.kicker}</p>
+  <h1 class="pw-h2">{S.h1}</h1>
+  <p class="pw-lead">{S.intro}</p>
+  <section class="legal__section">
+    <h2>{S.contactHead}</h2>
+    <p class="k-contact"><Icon name="mail" size={20} /> {S.contactText} <a href={`mailto:${COMPANY.email}?subject=Kokpit`}>{COMPANY.email}</a></p>
+  </section>
+  <section class="legal__section">
+    <h2>{S.faqHead}</h2>
+    <div class="k-faq">
+      {S.faq.map((f) => (
+        <details class="k-faq__item">
+          <summary>{f.q}</summary>
+          {f.a.map((p) => <p>{p}</p>)}
+        </details>
+      ))}
+    </div>
+  </section>
+  <p><a class="pw-btn pw-btn--ghost pw-btn--sm" href={kpath(lang)}>{t.nav.back}</a></p>
+</main>

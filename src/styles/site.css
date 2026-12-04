@@ -89,3 +89,42 @@ body { margin: 0; background: var(--bg); }
    ekran köşesi %13,8 (hero mobilde ölçüldü: 26/158 px, 20/146 px). Kalın 10px çerçeve köşeyi yuvarlak gösteriyordu. */
 .pw-phones .pw-phone { border-radius: 16.4% / 7.57%; padding: clamp(6px, .8cqw, 10px); }
 .pw-phones .pw-phone img { border-radius: 13.8% / 6.1%; }
+
+/* Kokpit sayfaları (2026-12-04) */
+.k-header { gap: 16px; }
+.k-header__nav .pw-navlink[aria-current="page"] { color: var(--ink); }
+.k-lang { position: relative; }
+.k-lang > summary { list-style: none; cursor: pointer; }
+.k-lang > summary::-webkit-details-marker { display: none; }
+.k-lang__list { position: absolute; inset-inline-end: 0; top: calc(100% + 8px); z-index: 20; margin: 0; padding: 8px; list-style: none; min-width: 200px; max-height: 70vh; overflow: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-float); }
+.k-lang__list a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: var(--radius-md); color: var(--muted); font: 500 15px/1 var(--font-sans); text-decoration: none; }
+.k-lang__list a:hover, .k-lang__list a:focus-visible { background: var(--surface-2); color: var(--ink); }
+.k-lang__list a[aria-current="true"] { color: var(--ink); background: var(--surface-2); }
+.k-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(24px, 12px + 3cqw, 56px); align-items: center; }
+.k-hero__copy { display: flex; flex-direction: column; gap: 18px; }
+.k-hero__title { margin: 0; font-size: clamp(36px, 26px + 2.4cqw, 60px); line-height: 1.05; }
+.k-hero .pw-btn[aria-disabled="true"] { cursor: default; }
+.k-shots { position: relative; margin: 0; padding-inline-end: 9%; }
+.k-shots img { display: block; height: auto; border-radius: var(--radius-lg); border: 1px solid var(--line); box-shadow: var(--shadow-float); }
+.k-shots__office { width: 100%; }
+.k-shots__panel { position: absolute; inset-inline-end: 0; bottom: -6%; width: 26%; }
+.k-shots figcaption { margin-top: 14px; font: 400 13px/1.4 var(--font-sans); color: var(--muted); }
+.k-steps { margin: 0; padding: 0; list-style: none; }
+.k-req ul { margin: 16px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; }
+.k-req li { display: flex; gap: 10px; align-items: flex-start; font: 400 16px/1.6 var(--font-sans); color: var(--muted); }
+.k-req li svg { flex: none; margin-top: 3px; color: var(--success); }
+.k-contact { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.k-faq { display: flex; flex-direction: column; gap: 10px; }
+.k-faq__item { border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--surface); padding: 0 18px; }
+.k-faq__item > summary { cursor: pointer; min-height: 52px; display: flex; align-items: center; font: 600 16px/1.4 var(--font-sans); color: var(--ink); }
+.k-faq__item[open] > summary { border-bottom: 1px solid var(--line); }
+.k-faq__item p { margin: 12px 0; font: 400 15px/1.7 var(--font-sans); color: var(--muted); overflow-wrap: anywhere; }
+[dir="rtl"] .legal__section ul { padding-left: 0; padding-right: 20px; }
+@container pw (max-width: 960px) {
+  .k-hero { grid-template-columns: 1fr; }
+  .k-req ul { grid-template-columns: 1fr; }
+}
+@container pw (max-width: 640px) {
+  .k-header__nav { display: none; }
+}
+[dir="rtl"] .pw-logo { direction: ltr; }

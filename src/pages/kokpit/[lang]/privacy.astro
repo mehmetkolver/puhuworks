@@ -1,0 +1,16 @@
+---
+import KokpitBase from '../../../layouts/KokpitBase.astro';
+import KHeader from '../../../components/kokpit/KHeader.astro';
+import KFooter from '../../../components/kokpit/KFooter.astro';
+import KLegal from '../../../components/kokpit/KLegal.astro';
+import { KAVAILABLE, getK } from '../../../i18n/kokpit';
+
+export function getStaticPaths() { return KAVAILABLE.map((l) => ({ params: { lang: l.code } })); }
+const { lang } = Astro.params as { lang: string };
+const t = getK(lang).privacy;
+---
+<KokpitBase lang={lang} page={'privacy'} title={t.title} description={t.description}>
+  <KHeader lang={lang} page={'privacy'} />
+  <KLegal lang={lang} kind="privacy" />
+  <KFooter lang={lang} />
+</KokpitBase>

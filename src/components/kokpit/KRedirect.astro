@@ -1,0 +1,35 @@
+---
+/**
+ * Dil kodsuz adres (/kokpit/, /kokpit/privacy/ …): tarayıcı diline uygun sayfaya yönlendirir; yoksa İngilizce.
+ * JavaScript kapalıysa dillerin listesi görünür. Dizinlenmez; asıl adresler /kokpit/<dil>/… .
+ */
+import '../../styles/tokens.css';
+import '../../styles/puhuworks.css';
+import '../../styles/site.css';
+import { KAVAILABLE, kpath, type KPage } from '../../i18n/kokpit';
+interface Props { page: KPage }
+const { page } = Astro.props;
+const codes = KAVAILABLE.map((l) => l.code);
+const site = Astro.site ?? new URL('https://puhusoftware.com');
+---
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Kokpit · Puhu Software</title>
+    <link rel="canonical" href={new URL(kpath('en', page), site).href} />
+    <script is:inline define:vars={{ codes, page }}>
+      var langs = (navigator.languages || [navigator.language || 'en']).map(function (l) { return String(l).slice(0, 2).toLowerCase(); });
+      var pick = langs.find(function (l) { return codes.indexOf(l) >= 0; }) || 'en';
+      location.replace('/kokpit/' + pick + '/' + (page ? page + '/' : '') + location.hash);
+    </script>
+  </head>
+  <body>
+    <div class="pw-root"><main class="pw-wrap legal">
+      <h1 class="pw-h2">Kokpit</h1>
+      <ul>{KAVAILABLE.map((l) => <li><a href={kpath(l.code, page)} hreflang={l.code} lang={l.code}>{l.native}</a></li>)}</ul>
+    </main></div>
+  </body>
+</html>
