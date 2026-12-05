@@ -1,0 +1,266 @@
+{
+  "nav": {
+    "home": "Shotday",
+    "privacy": "Privacy",
+    "terms": "Gebruiksvoorwaarden",
+    "support": "Ondersteuning",
+    "language": "Taal",
+    "by": "Een product van Puhu Software",
+    "skip": "Naar de inhoud",
+    "updated": "Laatst bijgewerkt: 5 december 2026",
+    "back": "Terug naar de homepage van Shotday",
+    "contact": "Neem contact op",
+    "copy": "© 2026 Puhu Software. Alle rechten voorbehouden."
+  },
+  "landing": {
+    "title": "Shotday · GLP-1-injectietracker en herinneringen",
+    "description": "Houd je wekelijkse GLP-1-injectie, bijwerkingen, gewicht, eiwit en water bij op één rustige plek. Geen account, je gegevens blijven op je telefoon.",
+    "kicker": "Voor iPhone en Android",
+    "h1": "Een rustige metgezel, elke week weer",
+    "lead": "Gebruik je een wekelijkse GLP-1-injectie zoals semaglutide of tirzepatide? Dan houdt Shotday je injectiedag, injectieplekken, bijwerkingen, gewicht, eiwit en water bij op één plek. Geen oordeel – alleen wat jij invoert, overzichtelijk en makkelijk te lezen.",
+    "badge": "Binnenkort in de App Store en Google Play",
+    "shotCaption": "Het scherm Vandaag van Shotday (met voorbeeldgegevens)",
+    "featuresHead": "Wat doet de app?",
+    "features": [
+      {
+        "icon": "bell",
+        "h": "Mis nooit meer een injectiedag",
+        "p": "Aftellen tot je volgende injectie, zachte herinneringen op de injectiedag en de avond ervoor, vastleggen met één tik en een voorgestelde volgende plek."
+      },
+      {
+        "icon": "pen",
+        "h": "Dagboek voor bijwerkingen",
+        "p": "Leg misselijkheid, vermoeidheid, weinig eetlust en meer in seconden vast met de ernst erbij; zie na elke injectie je weekpatroon."
+      },
+      {
+        "icon": "chart",
+        "h": "Vooruitgang zonder oordeel",
+        "p": "Trends, geen los getal: weekgemiddelde, verandering sinds de start, maten en optionele foto’s die op je telefoon blijven."
+      },
+      {
+        "icon": "spark",
+        "h": "Eiwit en water",
+        "p": "Snel toevoegen, ringen voor je dagdoel en reeksen; widgets voor het beginscherm en het toegangsscherm."
+      },
+      {
+        "icon": "mail",
+        "h": "Artsenrapport",
+        "p": "Vastgelegde doses, gewicht en bijwerkingen in een pdf van één pagina – om te printen of te delen."
+      },
+      {
+        "icon": "lock",
+        "h": "Je gegevens blijven van jou",
+        "p": "Geen account, geen server. Je gegevens blijven op je telefoon; Face ID-vergrendeling, geen advertenties, geen verkoop van gegevens. 17 talen."
+      }
+    ],
+    "note": "Shotday is een app om bij te houden en te herinneren, geen medisch hulpmiddel. De app stelt geen diagnoses, behandelt niet en stelt geen doses voor of wijzigt ze. Bespreek elke beslissing over je behandeling met je arts."
+  },
+  "privacy": {
+    "title": "Privacybeleid van Shotday · Puhu Software",
+    "description": "Het privacybeleid van Shotday: wat de app opslaat, waar dat wordt opgeslagen en welke gegevens je apparaat verlaten.",
+    "kicker": "Privacy",
+    "h1": "Privacybeleid van Shotday",
+    "intro": "Dit beleid legt uit hoe de mobiele app Shotday (iOS en Android), ontwikkeld door Puhu Software, met persoonsgegevens omgaat, in overeenstemming met artikel 10 van de Turkse wet bescherming persoonsgegevens (KVKK) en artikel 13 van de Algemene verordening gegevensbescherming van de EU (AVG). Kort gezegd: er is geen account en geen server van ons; de gezondheidsgegevens die je invoert blijven op je apparaat en bereiken ons nooit.",
+    "sections": [
+      {
+        "h": "Ontwikkelaar",
+        "company": true
+      },
+      {
+        "h": "Gegevens die op je apparaat worden opgeslagen",
+        "list": [
+          "Medicijngegevens: naam van het medicijn, dosis, injectiedag en -tijd, de dosisstappen die je van je arts hebt gekregen, pennen in voorraad.",
+          "Je gegevens: injecties en injectieplekken, gewicht, lengte en maten, bijwerkingen en hun ernst, notities, inname van eiwit en water, doelen.",
+          "Optionele voortgangsfoto’s: alleen bewaard in de eigen map van de app; ze worden nooit toegevoegd aan de back-up van je apparaat of aan je fotobibliotheek.",
+          "Voorkeuren: taal, eenheden, thema, herinneringstijden, Face ID-/biometrische vergrendeling en instellingen voor synchronisatie met gezondheidsapps."
+        ],
+        "p": [
+          "Deze gegevens worden opgeslagen in de lokale database van de app; ze worden niet naar ons of naar een andere server gestuurd. Herinneringen worden op je apparaat ingepland. Controles met Face ID of vingerafdruk worden door het besturingssysteem uitgevoerd; je biometrische gegevens bereiken de app nooit."
+        ]
+      },
+      {
+        "h": "Apple Gezondheid en Health Connect",
+        "p": [
+          "Als je dat toestaat, leest Shotday je gewicht en lengte uit Apple Gezondheid (iPhone) of Health Connect (Android) en schrijft het de wegingen die je vastlegt daarnaartoe. Je kunt deze toestemmingen op elk moment intrekken in je systeeminstellingen.",
+          "Gezondheidsgegevens worden alleen op je apparaat gebruikt om de app te laten werken; ze worden nooit gebruikt voor advertenties of marketing, nooit verkocht en nooit met derden gedeeld."
+        ]
+      },
+      {
+        "h": "De enige gegevens die je apparaat verlaten: abonnementen",
+        "p": [
+          "Betalingen voor Shotday Plus worden afgehandeld door Apple (App Store) of Google (Google Play); je kaartgegevens bereiken ons nooit.",
+          "Om te controleren of je abonnement actief is, gebruiken we RevenueCat, Inc. (USA). RevenueCat ontvangt een willekeurig gegenereerde anonieme gebruikers-ID, aankoop- en verlengingsgegevens (product, datums, aankoopbewijs van de store), het platform van het apparaat en het land. Je naam, e-mailadres en gezondheidsgegevens worden niet doorgegeven.",
+          "Rechtsgrond: uitvoering van een overeenkomst (art. 5/2-c KVKK, art. 6(1)(b) AVG). Doorgifte naar het buitenland is gebaseerd op art. 9 KVKK en de standaardcontractbepalingen van de AVG."
+        ]
+      },
+      {
+        "h": "Analyse, advertenties en tracking",
+        "p": [
+          "Shotday bevat geen analyse-, advertentie- of trackingtools; de app houdt niet bij hoe je hem gebruikt en volgt je niet in andere apps of op andere websites. Er staan geen advertenties in de app."
+        ]
+      },
+      {
+        "h": "Delen dat je zelf start",
+        "p": [
+          "Het artsenrapport (pdf) en de CSV-export worden alleen gemaakt als je ervoor kiest ze te delen of te printen; jij bepaalt waar het bestand naartoe gaat.",
+          "Als de back-up van je apparaat (iCloud of Google) aanstaat, kan de database van de app in die back-up worden opgenomen; voortgangsfoto’s worden uitgesloten. Op deze back-ups zijn de voorwaarden van je Apple- of Google-account van toepassing."
+        ]
+      },
+      {
+        "h": "Bewaring en verwijdering",
+        "p": [
+          "Je gegevens blijven op je apparaat totdat je ze verwijdert. Je kunt alle gegevens verwijderen via Ik › Alle gegevens verwijderen of door de app te verwijderen. Omdat wij geen kopieën bewaren, is er geen serverrecord dat we namens jou kunnen verwijderen.",
+          "Wil je dat het anonieme abonnementsrecord bij RevenueCat wordt verwijderd, stuur ons dan een e-mail; factuurgegevens van de stores vallen onder de wettelijke bewaartermijnen van Apple of Google."
+        ]
+      },
+      {
+        "h": "Kinderen",
+        "p": [
+          "Shotday is niet bedoeld voor personen jonger dan 18 jaar en verzamelt niet bewust gegevens van kinderen."
+        ]
+      },
+      {
+        "h": "Je rechten",
+        "p": [
+          "Op grond van art. 11 KVKK en de AVG heb je het recht om te weten of je gegevens worden verwerkt, om informatie, rectificatie, wissing of beperking van de verwerking te vragen, om bezwaar te maken en om vergoeding van schade te vorderen.",
+          "Stuur je verzoeken naar support@puhuworks.com; we antwoorden binnen 30 dagen. Je kunt ook een klacht indienen bij de Turkse toezichthouder voor de bescherming van persoonsgegevens of bij de toezichthoudende autoriteit van je EU-land."
+        ]
+      },
+      {
+        "h": "Wijzigingen",
+        "p": [
+          "Als we dit beleid wijzigen, publiceren we de nieuwe versie op deze pagina en passen we de datum aan."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Gebruiksvoorwaarden van Shotday · Puhu Software",
+    "description": "Gebruiksvoorwaarden voor de app Shotday en het abonnement Shotday Plus.",
+    "kicker": "Gebruiksvoorwaarden",
+    "h1": "Gebruiksvoorwaarden van Shotday",
+    "intro": "Door Shotday te gebruiken, ga je akkoord met de onderstaande voorwaarden. Heb je de app uit de App Store gedownload, dan geldt ook de standaard licentieovereenkomst voor eindgebruikers van Apple (standaard-EULA); bij strijdigheid gaat de overeenkomst van Apple voor.",
+    "eulaLink": "Standaard-EULA van Apple",
+    "sections": [
+      {
+        "h": "De dienst",
+        "p": [
+          "Shotday is een app waarmee mensen die een wekelijkse GLP-1-injectie gebruiken hun injecties, bijwerkingen, gewicht en voeding kunnen vastleggen en herinneringen kunnen ontvangen. De gegevens worden op je apparaat bewaard."
+        ]
+      },
+      {
+        "h": "Geen medisch hulpmiddel",
+        "list": [
+          "Shotday is geen medisch hulpmiddel; de app stelt geen diagnoses, behandelt niet, stelt geen doses voor of wijzigt ze en vervangt het advies van je arts niet.",
+          "De grafiek ‘geschat medicijnniveau’ is een ruw model op basis van de injecties die je vastlegt, geen meting, en is alleen ter informatie; gebruik hem niet voor beslissingen over je behandeling.",
+          "Gebruik je medicijn altijd zoals je arts voorschrijft en zoals beschreven in de bijsluiter. Bel in een noodgeval het lokale alarmnummer.",
+          "Of herinneringen op tijd aankomen, hangt af van de meldings-, focus- en batterij-instellingen van je apparaat; vertrouw niet alleen op herinneringen."
+        ]
+      },
+      {
+        "h": "Abonnement Shotday Plus",
+        "list": [
+          "Injecties vastleggen en het scherm Vandaag zijn gratis. Het artsenrapport, patronen in bijwerkingen, snel toevoegen via widgets en privéfoto’s vereisen Shotday Plus.",
+          "Er zijn jaar- en weekabonnementen; de actuele prijzen worden in de app en in de store in je lokale valuta getoond. Het jaarabonnement kan voor nieuwe abonnees beginnen met een gratis proefperiode van 7 dagen; als je niet opzegt voordat de proefperiode afloopt, wordt het abonnement in rekening gebracht.",
+          "De betaling wordt bij bevestiging van de aankoop in rekening gebracht via je Apple ID of Google-account. Abonnementen worden automatisch verlengd, tenzij ze ten minste 24 uur vóór het einde van de lopende periode worden opgezegd.",
+          "Je kunt je abonnement beheren en opzeggen in de abonnementsinstellingen van de App Store of Google Play. Terugbetalingen volgen de regels van de store en worden via de store aangevraagd."
+        ]
+      },
+      {
+        "h": "Je gegevens en back-ups",
+        "p": [
+          "Omdat je gegevens op je apparaat worden bewaard, kun je ze kwijtraken als je het apparaat verliest of de app verwijdert. We raden aan belangrijke gegevens als CSV te exporteren of de back-up van je apparaat aan te laten staan."
+        ]
+      },
+      {
+        "h": "Handelsmerken en onafhankelijkheid",
+        "p": [
+          "Shotday is niet gelieerd aan en wordt niet onderschreven door een geneesmiddelenfabrikant. Medicijnnamen in de app zijn geregistreerde handelsmerken van hun eigenaren en worden alleen gebruikt zodat je je eigen medicijn kunt kiezen. Apple, Google en RevenueCat zijn niet verantwoordelijk voor deze dienst."
+        ]
+      },
+      {
+        "h": "Aanvaardbaar gebruik",
+        "list": [
+          "Gebruik de app op een wettige manier en voor persoonlijk bijhouden.",
+          "Kopieer de app niet, pas geen reverse engineering toe en probeer de beveiligingsmaatregelen van de app niet te omzeilen."
+        ]
+      },
+      {
+        "h": "Beperking van aansprakelijkheid",
+        "p": [
+          "Shotday wordt geleverd ‘zoals het is’. Voor zover de wet dat toestaat, zijn we niet aansprakelijk voor schade die voortvloeit uit beslissingen over je behandeling die op basis van de app zijn genomen, uit herinneringen die niet aankomen of uit gegevensverlies op je apparaat. Je wettelijke rechten als consument blijven onverlet."
+        ]
+      },
+      {
+        "h": "Wijzigingen en contact",
+        "p": [
+          "Als we deze voorwaarden wijzigen, publiceren we de actuele versie op deze pagina. Neem bij vragen contact met ons op."
+        ]
+      },
+      {
+        "h": "Aangeboden door",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Ondersteuning voor Shotday · Puhu Software",
+    "description": "Herinneringen in Shotday, Apple Gezondheid en Health Connect, abonnementen, je gegevens en veelgestelde vragen.",
+    "kicker": "Ondersteuning",
+    "h1": "Ondersteuning voor Shotday",
+    "intro": "Kom je ergens niet uit? Bekijk dan de antwoorden hieronder. Staat je antwoord er niet bij, stuur ons dan een e-mail; als je je telefoonmodel, de appversie (staat op de pagina in de store) en wat je ziet vermeldt, kunnen we je sneller helpen. Stel medische vragen aan je arts.",
+    "contactHead": "Contact",
+    "contactText": "E-mail:",
+    "faqHead": "Veelgestelde vragen",
+    "faq": [
+      {
+        "q": "Is Shotday gratis?",
+        "a": [
+          "Injecties vastleggen, het aftellen en het scherm Vandaag zijn gratis. Het artsenrapport, patronen in bijwerkingen, snel toevoegen via widgets en privéfoto’s zitten bij Shotday Plus. Het jaarabonnement kan beginnen met een gratis proefperiode van 7 dagen."
+        ]
+      },
+      {
+        "q": "Waar staan mijn gegevens? Heb ik een account nodig?",
+        "a": [
+          "Er is geen account. Al je gegevens blijven op je telefoon en worden nooit naar ons gestuurd. Als je van telefoon wisselt, gebruik je de apparaatoverdracht van iCloud of Google, of maak je een CSV-bestand via Ik › Mijn gegevens exporteren."
+        ]
+      },
+      {
+        "q": "Ik krijg geen herinneringen",
+        "a": [
+          "Controleer in Instellingen of meldingen voor Shotday zijn toegestaan en of een focus of Niet storen ze niet blokkeert. Op Android is ook de toestemming ‘Wekkers en herinneringen’ nodig voor injectieherinneringen op het juiste tijdstip. In de app zie je onder Ik › Herinneringen welke herinneringen aanstaan."
+        ]
+      },
+      {
+        "q": "Hoe koppel ik Apple Gezondheid of Health Connect?",
+        "a": [
+          "Zet op het scherm Ik de schakelaar ‘Sync met Apple Gezondheid’ of ‘Sync met Health Connect’ aan en sta gewicht en lengte toe in het toestemmingsvenster. Je kunt de toestemmingen later wijzigen in de Gezondheid-app op de iPhone of in de instellingen van Health Connect op Android."
+        ]
+      },
+      {
+        "q": "Stelt Shotday doses voor?",
+        "a": [
+          "Nee. Shotday toont alleen de doses die jij invoert en de dosisstappen die je van je arts hebt gekregen; de app stelt nooit doses voor en wijzigt ze nooit. De grafiek ‘Medicijnniveau’ is een schatting, alleen ter informatie."
+        ]
+      },
+      {
+        "q": "Hoe zeg ik mijn abonnement op?",
+        "a": [
+          "Op de iPhone: Instellingen › je naam › Abonnementen › Shotday. Op Android: Google Play › profiel › Betalingen en abonnementen › Abonnementen › Shotday. De opzegging gaat in aan het einde van de lopende periode."
+        ]
+      },
+      {
+        "q": "Ik heb een nieuwe telefoon – waar is mijn Plus?",
+        "a": [
+          "Open Shotday met dezelfde Apple ID of hetzelfde Google-account en tik op Ik › Aankopen herstellen."
+        ]
+      },
+      {
+        "q": "Hoe verwijder ik al mijn gegevens?",
+        "a": [
+          "Ik › Alle gegevens verwijderen verwijdert al je gegevens definitief van je telefoon; dit kan niet ongedaan worden gemaakt. Als je de app verwijdert, worden de gegevens ook verwijderd."
+        ]
+      }
+    ]
+  }
+}

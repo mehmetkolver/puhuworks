@@ -1,0 +1,16 @@
+---
+import ShotdayBase from '../../../layouts/ShotdayBase.astro';
+import SHeader from '../../../components/shotday/SHeader.astro';
+import SFooter from '../../../components/shotday/SFooter.astro';
+import SLegal from '../../../components/shotday/SLegal.astro';
+import { SAVAILABLE, getS } from '../../../i18n/shotday';
+
+export function getStaticPaths() { return SAVAILABLE.map((l) => ({ params: { lang: l.code } })); }
+const { lang } = Astro.params as { lang: string };
+const t = getS(lang).terms;
+---
+<ShotdayBase lang={lang} page={'terms'} title={t.title} description={t.description}>
+  <SHeader lang={lang} page={'terms'} />
+  <SLegal lang={lang} kind="terms" />
+  <SFooter lang={lang} />
+</ShotdayBase>

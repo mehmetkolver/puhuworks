@@ -1,0 +1,266 @@
+{
+  "nav": {
+    "home": "Shotday",
+    "privacy": "Privatnost",
+    "terms": "Uvjeti korištenja",
+    "support": "Podrška",
+    "language": "Jezik",
+    "by": "Proizvod tvrtke Puhu Software",
+    "skip": "Preskoči na sadržaj",
+    "updated": "Zadnje ažuriranje: 5. prosinca 2026.",
+    "back": "Natrag na početnu stranicu Shotdaya",
+    "contact": "Pišite nam",
+    "copy": "© 2026 Puhu Software. Sva prava pridržana."
+  },
+  "landing": {
+    "title": "Shotday · Praćenje GLP-1 injekcija i podsjetnici",
+    "description": "Pratite tjednu GLP-1 injekciju, nuspojave, tjelesnu težinu, proteine i vodu na jednom mirnom mjestu. Bez računa, vaši podaci ostaju na telefonu.",
+    "kicker": "Za iPhone i Android",
+    "h1": "Miran suputnik, svaki tjedan",
+    "lead": "Ako primate tjednu GLP-1 injekciju, poput semaglutida ili tirzepatida, Shotday na jednom mjestu čuva dan injekcije, mjesta injekcije, nuspojave, tjelesnu težinu, proteine i vodu. Bez osuđivanja – samo ono što unesete, uredno i pregledno.",
+    "badge": "Uskoro na App Storeu i Google Playu",
+    "shotCaption": "Zaslon Danas u Shotdayu (s oglednim podacima)",
+    "featuresHead": "Što aplikacija radi?",
+    "features": [
+      {
+        "icon": "bell",
+        "h": "Nikad ne propustite dan injekcije",
+        "p": "Odbrojavanje do sljedeće injekcije, nježni podsjetnici na dan injekcije i večer prije, bilježenje jednim dodirom i prijedlog sljedećeg mjesta."
+      },
+      {
+        "icon": "pen",
+        "h": "Dnevnik nuspojava",
+        "p": "U nekoliko sekundi zabilježite mučninu, umor, slab apetit i drugo, zajedno s jačinom; nakon svake injekcije pogledajte svoj tjedni obrazac."
+      },
+      {
+        "icon": "chart",
+        "h": "Napredak bez osuđivanja",
+        "p": "Trendovi, a ne jedan broj: tjedni prosjek, promjena od početka, mjere i neobavezne fotografije koje ostaju na vašem telefonu."
+      },
+      {
+        "icon": "spark",
+        "h": "Proteini i voda",
+        "p": "Brzo dodavanje, prstenovi dnevnog cilja i nizovi; widgeti za početni zaslon i zaključani zaslon."
+      },
+      {
+        "icon": "mail",
+        "h": "Izvješće za liječnika",
+        "p": "Zabilježene doze, tjelesna težina i nuspojave u PDF-u od jedne stranice – za ispis ili dijeljenje."
+      },
+      {
+        "icon": "lock",
+        "h": "Vaši podaci ostaju vaši",
+        "p": "Bez računa, bez poslužitelja. Zapisi ostaju na vašem telefonu; Face ID zaključavanje, bez oglasa, bez prodaje podataka. 17 jezika."
+      }
+    ],
+    "note": "Shotday je aplikacija za praćenje i podsjetnike, a ne medicinski proizvod. Ne postavlja dijagnozu, ne liječi, ne predlaže niti mijenja doze. O svakoj odluci o liječenju razgovarajte sa svojim liječnikom."
+  },
+  "privacy": {
+    "title": "Pravila o privatnosti za Shotday · Puhu Software",
+    "description": "Pravila o privatnosti za Shotday: što aplikacija pohranjuje, gdje to pohranjuje i koji podaci napuštaju vaš uređaj.",
+    "kicker": "Privatnost",
+    "h1": "Pravila o privatnosti za Shotday",
+    "intro": "Ova pravila objašnjavaju kako mobilna aplikacija Shotday (iOS i Android), koju je razvio Puhu Software, obrađuje osobne podatke, u skladu s čl. 10. turskog Zakona o zaštiti osobnih podataka (KVKK) i čl. 13. Opće uredbe EU-a o zaštiti podataka (GDPR). Ukratko: nema računa ni našeg poslužitelja; zdravstveni podaci koje unesete ostaju na vašem uređaju i nikada ne stižu do nas.",
+    "sections": [
+      {
+        "h": "Razvojni programer",
+        "company": true
+      },
+      {
+        "h": "Podaci pohranjeni na vašem uređaju",
+        "list": [
+          "Podaci o lijeku: naziv lijeka, doza, dan i vrijeme injekcije, koraci doze koje vam je odredio liječnik, brizgalice na zalihi.",
+          "Vaši zapisi: injekcije i mjesta injekcije, tjelesna težina, visina i mjere, nuspojave i njihova jačina, bilješke, unos proteina i vode, ciljevi.",
+          "Neobavezne fotografije napretka: čuvaju se samo u vlastitoj mapi aplikacije; nikada se ne dodaju u sigurnosnu kopiju uređaja ni u vašu fototeku.",
+          "Postavke: jezik, mjerne jedinice, tema, vremena podsjetnika, Face ID/biometrijsko zaključavanje i postavke sinkronizacije zdravstvenih podataka."
+        ],
+        "p": [
+          "Ti se podaci pohranjuju u lokalnu bazu podataka aplikacije; ne šalju se nama ni na bilo koji drugi poslužitelj. Podsjetnici se zakazuju na vašem uređaju. Provjeru putem Face ID-a ili otiska prsta obavlja operacijski sustav; vaši biometrijski podaci nikada ne stižu do aplikacije."
+        ]
+      },
+      {
+        "h": "Zdravlje i Health Connect",
+        "p": [
+          "Ako to dopustite, Shotday čita vašu tjelesnu težinu i visinu iz aplikacije Zdravlje (iPhone) ili Health Connecta (Android) i onamo upisuje vaganja koja zabilježite. Ta dopuštenja možete u bilo kojem trenutku povući u postavkama sustava.",
+          "Zdravstveni podaci koriste se samo na vašem uređaju kako bi aplikacija radila; nikada se ne koriste za oglašavanje ili marketing, nikada se ne prodaju i nikada se ne dijele s trećim stranama."
+        ]
+      },
+      {
+        "h": "Jedini podaci koji napuštaju vaš uređaj: pretplate",
+        "p": [
+          "Plaćanja za Shotday Plus obrađuje Apple (App Store) ili Google (Google Play); podaci vaše kartice nikada ne stižu do nas.",
+          "Kako bismo provjerili je li vaša pretplata aktivna, koristimo RevenueCat, Inc. (USA). RevenueCat prima nasumično generiran anonimni korisnički ID, podatke o kupnji i obnovi (proizvod, datumi, potvrda trgovine), platformu uređaja i zemlju. Vaše ime, e-adresa i zdravstveni zapisi ne šalju se.",
+          "Pravna osnova: izvršenje ugovora (čl. 5/2-c KVKK-a, čl. 6. st. 1. t. (b) GDPR-a). Prijenosi u inozemstvo temelje se na čl. 9. KVKK-a i standardnim ugovornim klauzulama iz GDPR-a."
+        ]
+      },
+      {
+        "h": "Analitika, oglašavanje i praćenje",
+        "p": [
+          "Shotday ne sadrži alate za analitiku, oglašavanje ni praćenje; ne prati kako ga koristite i ne prati vas u drugim aplikacijama ili na web-stranicama. U aplikaciji nema oglasa."
+        ]
+      },
+      {
+        "h": "Dijeljenje koje sami pokrećete",
+        "p": [
+          "Izvješće za liječnika (PDF) i CSV izvoz izrađuju se samo kada ih odlučite podijeliti ili ispisati; vi odlučujete kamo datoteka ide.",
+          "Ako je uključena sigurnosna kopija uređaja (iCloud ili Google), baza podataka aplikacije može biti uključena u tu kopiju; fotografije napretka su izuzete. Na te sigurnosne kopije primjenjuju se uvjeti vašeg Apple ili Google računa."
+        ]
+      },
+      {
+        "h": "Čuvanje i brisanje",
+        "p": [
+          "Vaši podaci ostaju na vašem uređaju dok ih ne izbrišete. Sve zapise možete ukloniti putem Ja › Izbriši sve podatke ili brisanjem aplikacije. Budući da ne čuvamo kopije, ne postoji zapis na poslužitelju koji bismo mogli izbrisati u vaše ime.",
+          "Ako želite da se izbriše anonimni zapis o pretplati kod RevenueCata, pošaljite nam e-poruku; zapisi o naplati u trgovinama podliježu zakonskim rokovima čuvanja tvrtke Apple ili Google."
+        ]
+      },
+      {
+        "h": "Djeca",
+        "p": [
+          "Shotday nije namijenjen osobama mlađima od 18 godina i svjesno ne prikuplja podatke o djeci."
+        ]
+      },
+      {
+        "h": "Vaša prava",
+        "p": [
+          "Prema čl. 11. KVKK-a i GDPR-u imate pravo znati obrađuju li se vaši podaci, zatražiti informacije, ispravak, brisanje ili ograničenje obrade, uložiti prigovor i tražiti naknadu štete.",
+          "Zahtjeve šaljite na support@puhuworks.com; odgovaramo u roku od 30 dana. Pritužbu možete podnijeti i turskom Tijelu za zaštitu osobnih podataka ili nadzornom tijelu svoje države članice EU-a."
+        ]
+      },
+      {
+        "h": "Izmjene",
+        "p": [
+          "Ako izmijenimo ova pravila, novu ćemo verziju objaviti na ovoj stranici i ažurirati njezin datum."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Uvjeti korištenja za Shotday · Puhu Software",
+    "description": "Uvjeti korištenja aplikacije Shotday i pretplate Shotday Plus.",
+    "kicker": "Uvjeti korištenja",
+    "h1": "Uvjeti korištenja za Shotday",
+    "intro": "Korištenjem Shotdaya prihvaćate uvjete u nastavku. Ako ste aplikaciju preuzeli s App Storea, primjenjuje se i Appleov standardni licencni ugovor s krajnjim korisnikom (standardni EULA); u slučaju proturječja prednost ima Appleov ugovor.",
+    "eulaLink": "Appleov standardni EULA",
+    "sections": [
+      {
+        "h": "Usluga",
+        "p": [
+          "Shotday je aplikacija za praćenje koja osobama na tjednoj GLP-1 injekciji pomaže bilježiti injekcije, nuspojave, tjelesnu težinu i prehranu te primati podsjetnike. Zapisi se čuvaju na vašem uređaju."
+        ]
+      },
+      {
+        "h": "Nije medicinski proizvod",
+        "list": [
+          "Shotday nije medicinski proizvod; ne postavlja dijagnozu, ne liječi, ne predlaže niti mijenja doze i ne zamjenjuje savjet vašeg liječnika.",
+          "Grafikon „Procijenjena razina lijeka” grubi je model temeljen na injekcijama koje zabilježite, a ne mjerenje, i služi samo za informaciju; nemojte ga koristiti za odluke o liječenju.",
+          "Lijek uvijek primjenjujte prema uputama svog liječnika i kako je opisano u uputi o lijeku. U hitnom slučaju nazovite lokalni broj za hitne slučajeve.",
+          "Pravodobno stizanje podsjetnika ovisi o postavkama obavijesti, fokusa i baterije na vašem uređaju; nemojte se oslanjati samo na podsjetnike."
+        ]
+      },
+      {
+        "h": "Pretplata Shotday Plus",
+        "list": [
+          "Bilježenje injekcija i zaslon Danas besplatni su. Izvješće za liječnika, obrasci nuspojava, brzo dodavanje iz widgeta i privatne fotografije zahtijevaju Shotday Plus.",
+          "Nude se godišnji i tjedni plan; aktualne cijene prikazane su u aplikaciji i u trgovini u vašoj lokalnoj valuti. Godišnji plan za nove pretplatnike može započeti besplatnim probnim razdobljem od 7 dana; ako ne otkažete prije isteka probnog razdoblja, plan se naplaćuje.",
+          "Plaćanje se naplaćuje s vašeg Apple ID-a ili Google računa pri potvrdi kupnje. Pretplate se automatski obnavljaju, osim ako se ne otkažu najmanje 24 sata prije isteka tekućeg razdoblja.",
+          "Pretplatom možete upravljati i otkazati je u postavkama pretplata na App Storeu ili Google Playu. Povrati novca podliježu pravilima trgovine i traže se putem trgovine."
+        ]
+      },
+      {
+        "h": "Vaši podaci i sigurnosne kopije",
+        "p": [
+          "Budući da se vaši zapisi čuvaju na vašem uređaju, gubitak uređaja ili brisanje aplikacije može dovesti do gubitka podataka. Preporučujemo da važne zapise izvezete kao CSV ili da sigurnosno kopiranje uređaja ostavite uključeno."
+        ]
+      },
+      {
+        "h": "Žigovi i neovisnost",
+        "p": [
+          "Shotday nije povezan ni s jednim proizvođačem lijekova niti ga je on odobrio. Nazivi lijekova prikazani u aplikaciji registrirani su žigovi svojih vlasnika i koriste se samo kako biste mogli odabrati svoj lijek. Apple, Google i RevenueCat nisu odgovorni za ovu uslugu."
+        ]
+      },
+      {
+        "h": "Prihvatljivo korištenje",
+        "list": [
+          "Koristite aplikaciju zakonito i za osobno praćenje.",
+          "Nemojte kopirati aplikaciju, primjenjivati obrnuti inženjering niti pokušavati zaobići njezine zaštitne mjere."
+        ]
+      },
+      {
+        "h": "Ograničenje odgovornosti",
+        "p": [
+          "Shotday se pruža „takav kakav jest”. U mjeri u kojoj to zakon dopušta, nismo odgovorni za štetu nastalu zbog odluka o liječenju donesenih na temelju aplikacije, podsjetnika koji nisu stigli ili gubitka podataka na vašem uređaju. Vaša zakonska prava kao potrošača time nisu dirnuta."
+        ]
+      },
+      {
+        "h": "Izmjene i kontakt",
+        "p": [
+          "Ako izmijenimo ove uvjete, aktualnu ćemo verziju objaviti na ovoj stranici. Za sva pitanja obratite nam se."
+        ]
+      },
+      {
+        "h": "Pružatelj usluge",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Podrška za Shotday · Puhu Software",
+    "description": "Podsjetnici u Shotdayu, Zdravlje i Health Connect, pretplate, vaši podaci i česta pitanja.",
+    "kicker": "Podrška",
+    "h1": "Podrška za Shotday",
+    "intro": "Ako zapnete, pogledajte odgovore u nastavku. Ako ne pronađete svoj, pošaljite nam e-poruku; ako navedete model telefona, verziju aplikacije (piše na stranici u trgovini) i ono što vidite, brže ćemo vam pomoći. Medicinska pitanja postavite svom liječniku.",
+    "contactHead": "Kontakt",
+    "contactText": "E-pošta:",
+    "faqHead": "Česta pitanja",
+    "faq": [
+      {
+        "q": "Je li Shotday besplatan?",
+        "a": [
+          "Bilježenje injekcija, odbrojavanje i zaslon Danas besplatni su. Izvješće za liječnika, obrasci nuspojava, brzo dodavanje iz widgeta i privatne fotografije dio su paketa Shotday Plus. Godišnji plan može započeti besplatnim probnim razdobljem od 7 dana."
+        ]
+      },
+      {
+        "q": "Gdje su moji podaci? Trebam li račun?",
+        "a": [
+          "Računa nema. Svi vaši zapisi ostaju na telefonu i nikada nam se ne šalju. Kada mijenjate telefon, upotrijebite prijenos uređaja putem iClouda ili Googlea ili izradite CSV datoteku putem Ja › Izvezi moje podatke."
+        ]
+      },
+      {
+        "q": "Ne stižu mi podsjetnici",
+        "a": [
+          "U Postavkama provjerite jesu li obavijesti za Shotday dopuštene i blokira li ih način Fokus ili Ne uznemiruj. Na Androidu je za pravodobne podsjetnike za injekciju potrebno i dopuštenje „Alarmi i podsjetnici”. U aplikaciji pod Ja › Podsjetnici vidite koji su podsjetnici uključeni."
+        ]
+      },
+      {
+        "q": "Kako povezati Zdravlje ili Health Connect?",
+        "a": [
+          "Na zaslonu Ja uključite prekidač „Sinkronizacija s aplikacijom Zdravlje” ili „Health Connect sinkronizacija” i u prozoru za dopuštenja dopustite tjelesnu težinu i visinu. Dopuštenja kasnije možete promijeniti u aplikaciji Zdravlje na iPhoneu ili u postavkama Health Connecta na Androidu."
+        ]
+      },
+      {
+        "q": "Predlaže li Shotday doze?",
+        "a": [
+          "Ne. Shotday prikazuje samo doze koje unesete i korake doze koje vam je odredio liječnik; nikada ne predlaže niti mijenja doze. Grafikon „Razina lijeka” procjena je samo informativnog karaktera."
+        ]
+      },
+      {
+        "q": "Kako otkazati pretplatu?",
+        "a": [
+          "Na iPhoneu: Postavke › vaše ime › Pretplate › Shotday. Na Androidu: Google Play › profil › Plaćanja i pretplate › Pretplate › Shotday. Otkaz stupa na snagu na kraju tekućeg razdoblja."
+        ]
+      },
+      {
+        "q": "Promijenio/la sam telefon – gdje je moj Plus?",
+        "a": [
+          "Otvorite Shotday s istim Apple ID-om ili Google računom i dodirnite Ja › Vrati kupnje."
+        ]
+      },
+      {
+        "q": "Kako izbrisati sve svoje podatke?",
+        "a": [
+          "Ja › Izbriši sve podatke trajno uklanja sve zapise s vašeg telefona; to se ne može poništiti. Brisanjem aplikacije također se uklanjaju podaci."
+        ]
+      }
+    ]
+  }
+}

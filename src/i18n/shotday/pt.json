@@ -1,0 +1,266 @@
+{
+  "nav": {
+    "home": "Shotday",
+    "privacy": "Privacidade",
+    "terms": "Termos de uso",
+    "support": "Suporte",
+    "language": "Idioma",
+    "by": "Um produto Puhu Software",
+    "skip": "Pular para o conteúdo",
+    "updated": "Última atualização: 5 de dezembro de 2026",
+    "back": "Voltar à página inicial do Shotday",
+    "contact": "Fale conosco",
+    "copy": "© 2026 Puhu Software. Todos os direitos reservados."
+  },
+  "landing": {
+    "title": "Shotday · Acompanhamento e lembretes da injeção de GLP-1",
+    "description": "Acompanhe sua injeção semanal de GLP-1, efeitos colaterais, peso, proteína e água em um só lugar tranquilo. Sem conta, seus dados ficam no seu celular.",
+    "kicker": "Para iPhone e Android",
+    "h1": "Uma companhia tranquila, toda semana",
+    "lead": "Se você usa uma injeção semanal de GLP-1, como semaglutida ou tirzepatida, o Shotday reúne em um só lugar o dia da injeção, os locais de injeção, os efeitos colaterais, o peso, a proteína e a água. Sem julgamentos: só o que você registra, organizado e fácil de ler.",
+    "badge": "Em breve na App Store e no Google Play",
+    "shotCaption": "Tela Hoje do Shotday (com dados de exemplo)",
+    "featuresHead": "O que ele faz?",
+    "features": [
+      {
+        "icon": "bell",
+        "h": "Nunca perca o dia da injeção",
+        "p": "Contagem regressiva até a próxima injeção, lembretes gentis no dia da injeção e na noite anterior, registro com um toque e sugestão do próximo local."
+      },
+      {
+        "icon": "pen",
+        "h": "Diário de efeitos colaterais",
+        "p": "Registre náusea, cansaço, pouco apetite e mais, com a intensidade, em segundos; veja seu padrão semanal depois de cada injeção."
+      },
+      {
+        "icon": "chart",
+        "h": "Progresso sem julgamentos",
+        "p": "Tendências, não um número isolado: média semanal, mudança desde o início, medidas e fotos opcionais que ficam no seu celular."
+      },
+      {
+        "icon": "spark",
+        "h": "Proteína e água",
+        "p": "Adição rápida, anéis de meta diária e sequências; widgets para a Tela de Início e a Tela Bloqueada."
+      },
+      {
+        "icon": "mail",
+        "h": "Relatório para o médico",
+        "p": "Doses registradas, peso e efeitos colaterais em um PDF de uma página — para imprimir ou compartilhar."
+      },
+      {
+        "icon": "lock",
+        "h": "Seus dados são seus",
+        "p": "Sem conta, sem servidor. Os registros ficam no seu celular; bloqueio com Face ID, sem anúncios, sem venda de dados. 17 idiomas."
+      }
+    ],
+    "note": "O Shotday é um app de acompanhamento e lembretes, não um dispositivo médico. Ele não faz diagnóstico, não trata, não sugere nem altera doses. Converse com seu médico sobre cada decisão do tratamento."
+  },
+  "privacy": {
+    "title": "Política de privacidade do Shotday · Puhu Software",
+    "description": "A política de privacidade do Shotday: o que o app armazena, onde armazena e quais dados saem do seu dispositivo.",
+    "kicker": "Privacidade",
+    "h1": "Política de privacidade do Shotday",
+    "intro": "Esta política explica como o app móvel Shotday (iOS e Android), desenvolvido pela Puhu Software, trata dados pessoais, de acordo com o art. 10 da Lei turca de Proteção de Dados Pessoais (KVKK) e o art. 13 do Regulamento Geral sobre a Proteção de Dados da UE (GDPR). Em resumo: não há conta nem servidor nosso; as informações de saúde que você registra ficam no seu dispositivo e nunca chegam até nós.",
+    "sections": [
+      {
+        "h": "Desenvolvedor",
+        "company": true
+      },
+      {
+        "h": "Dados armazenados no seu dispositivo",
+        "list": [
+          "Dados do medicamento: nome do medicamento, dose, dia e horário da injeção, as etapas de dose passadas pelo seu médico, canetas disponíveis.",
+          "Seus registros: injeções e locais de injeção, peso, altura e medidas, efeitos colaterais e sua intensidade, anotações, consumo de proteína e água, metas.",
+          "Fotos de progresso opcionais: guardadas apenas na pasta do próprio app; nunca são incluídas no backup do dispositivo nem na sua fototeca.",
+          "Preferências: idioma, unidades, tema, horários dos lembretes, bloqueio com Face ID/biométrico e configurações de sincronização de saúde."
+        ],
+        "p": [
+          "Essas informações são armazenadas no banco de dados local do app; não são enviadas para nós nem para nenhum outro servidor. Os lembretes são agendados no seu dispositivo. As verificações por Face ID ou impressão digital são feitas pelo sistema operacional; seus dados biométricos nunca chegam ao app."
+        ]
+      },
+      {
+        "h": "App Saúde e Health Connect",
+        "p": [
+          "Se você permitir, o Shotday lê seu peso e sua altura do app Saúde (iPhone) ou do Health Connect (Android) e grava lá as pesagens que você registra. Você pode revogar essas permissões a qualquer momento nas configurações do sistema.",
+          "Os dados de saúde são usados apenas no seu dispositivo para o funcionamento do app; nunca são usados para publicidade ou marketing, nunca são vendidos e nunca são compartilhados com terceiros."
+        ]
+      },
+      {
+        "h": "Os únicos dados que saem do seu dispositivo: assinaturas",
+        "p": [
+          "Os pagamentos do Shotday Plus são processados pela Apple (App Store) ou pelo Google (Google Play); os dados do seu cartão nunca chegam até nós.",
+          "Para verificar se sua assinatura está ativa, usamos a RevenueCat, Inc. (USA). A RevenueCat recebe um ID de usuário anônimo gerado aleatoriamente, informações de compra e renovação (produto, datas, recibo da loja), a plataforma do dispositivo e o país. Seu nome, seu e-mail e seus registros de saúde não são enviados.",
+          "Base legal: execução de contrato (art. 5/2-c da KVKK, art. 6(1)(b) do GDPR). As transferências internacionais se baseiam no art. 9 da KVKK e nas cláusulas contratuais padrão do GDPR."
+        ]
+      },
+      {
+        "h": "Análise, publicidade e rastreamento",
+        "p": [
+          "O Shotday não contém ferramentas de análise, publicidade ou rastreamento; não monitora como você o usa e não rastreia você em outros apps ou sites. Não há anúncios no app."
+        ]
+      },
+      {
+        "h": "Compartilhamentos iniciados por você",
+        "p": [
+          "O relatório para o médico (PDF) e a exportação em CSV só são criados quando você escolhe compartilhá-los ou imprimi-los; você decide para onde o arquivo vai.",
+          "Se o backup do dispositivo (iCloud ou Google) estiver ativado, o banco de dados do app pode ser incluído nesse backup; as fotos de progresso ficam de fora. Esses backups são regidos pelos termos da sua conta Apple ou Google."
+        ]
+      },
+      {
+        "h": "Retenção e exclusão",
+        "p": [
+          "Seus dados ficam no seu dispositivo até você excluí-los. Você pode remover todos os registros em Eu › Excluir todos os dados ou excluindo o app. Como não guardamos cópias, não existe nenhum registro em servidor que possamos excluir em seu nome.",
+          "Se quiser que o registro anônimo de assinatura na RevenueCat seja excluído, envie-nos um e-mail; os registros de cobrança das lojas estão sujeitos aos prazos legais de retenção da Apple ou do Google."
+        ]
+      },
+      {
+        "h": "Crianças",
+        "p": [
+          "O Shotday não foi criado para menores de 18 anos e não coleta intencionalmente dados de crianças."
+        ]
+      },
+      {
+        "h": "Seus direitos",
+        "p": [
+          "Nos termos do art. 11 da KVKK e do GDPR, você tem o direito de saber se seus dados são tratados, de solicitar informações, retificação, eliminação ou restrição do tratamento, de se opor e de pedir indenização por danos.",
+          "Envie suas solicitações para support@puhuworks.com; respondemos em até 30 dias. Você também pode apresentar uma reclamação à Autoridade turca de Proteção de Dados Pessoais ou à autoridade de controle do seu país da UE."
+        ]
+      },
+      {
+        "h": "Alterações",
+        "p": [
+          "Se alterarmos esta política, publicaremos a nova versão nesta página e atualizaremos sua data."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Termos de uso do Shotday · Puhu Software",
+    "description": "Termos de uso do app Shotday e da assinatura Shotday Plus.",
+    "kicker": "Termos de uso",
+    "h1": "Termos de uso do Shotday",
+    "intro": "Ao usar o Shotday, você aceita os termos abaixo. Se você baixou o app na App Store, o Contrato de Licença de Usuário Final Padrão da Apple (EULA Padrão) também se aplica; em caso de conflito, prevalece o contrato da Apple.",
+    "eulaLink": "EULA Padrão da Apple",
+    "sections": [
+      {
+        "h": "O serviço",
+        "p": [
+          "O Shotday é um app de acompanhamento que ajuda pessoas que usam uma injeção semanal de GLP-1 a registrar suas injeções, efeitos colaterais, peso e alimentação e a receber lembretes. Os registros são mantidos no seu dispositivo."
+        ]
+      },
+      {
+        "h": "Não é um dispositivo médico",
+        "list": [
+          "O Shotday não é um dispositivo médico; não faz diagnóstico, não trata, não sugere nem altera doses e não substitui a orientação do seu médico.",
+          "O gráfico “nível estimado do medicamento” é um modelo aproximado baseado nas injeções que você registra, não uma medição, e serve apenas como informação; não o use para decisões de tratamento.",
+          "Use sempre seu medicamento conforme a orientação do seu médico e a bula. Em caso de emergência, ligue para o número de emergência local.",
+          "A chegada dos lembretes no horário depende das configurações de notificações, Foco e bateria do seu dispositivo; não confie apenas nos lembretes."
+        ]
+      },
+      {
+        "h": "Assinatura Shotday Plus",
+        "list": [
+          "O registro de injeções e a tela Hoje são gratuitos. O relatório para o médico, os padrões de efeitos colaterais, a adição rápida pelos widgets e as fotos privadas exigem o Shotday Plus.",
+          "São oferecidos planos anual e semanal; os preços atuais são exibidos no app e na loja na sua moeda local. O plano anual pode começar com um teste gratuito de 7 dias para novos assinantes; se você não cancelar antes do fim do teste, o plano será cobrado.",
+          "O pagamento é cobrado no seu ID Apple ou na sua conta Google na confirmação da compra. As assinaturas são renovadas automaticamente, a menos que sejam canceladas pelo menos 24 horas antes do fim do período atual.",
+          "Você pode gerenciar e cancelar sua assinatura nas configurações de assinaturas da App Store ou do Google Play. Os reembolsos seguem as regras da loja e são solicitados pela loja."
+        ]
+      },
+      {
+        "h": "Seus dados e backups",
+        "p": [
+          "Como seus registros ficam no seu dispositivo, perder o aparelho ou excluir o app pode fazer você perder seus dados. Recomendamos exportar os registros importantes em CSV ou manter o backup do dispositivo ativado."
+        ]
+      },
+      {
+        "h": "Marcas e independência",
+        "p": [
+          "O Shotday não é afiliado a nenhum fabricante de medicamentos nem endossado por eles. Os nomes de medicamentos exibidos no app são marcas registradas de seus titulares e são usados apenas para que você possa selecionar seu próprio medicamento. Apple, Google e RevenueCat não são responsáveis por este serviço."
+        ]
+      },
+      {
+        "h": "Uso aceitável",
+        "list": [
+          "Use o app de forma lícita e para acompanhamento pessoal.",
+          "Não copie o app, não faça engenharia reversa nem tente contornar as medidas de proteção do app."
+        ]
+      },
+      {
+        "h": "Limitação de responsabilidade",
+        "p": [
+          "O Shotday é fornecido “no estado em que se encontra”. Na medida permitida por lei, não somos responsáveis por danos decorrentes de decisões de tratamento tomadas com base no app, de lembretes que não chegam ou de perda de dados no seu dispositivo. Seus direitos legais como consumidor não são afetados."
+        ]
+      },
+      {
+        "h": "Alterações e contato",
+        "p": [
+          "Se alterarmos estes termos, publicaremos a versão atual nesta página. Em caso de dúvidas, fale conosco."
+        ]
+      },
+      {
+        "h": "Fornecido por",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Suporte do Shotday · Puhu Software",
+    "description": "Lembretes do Shotday, app Saúde e Health Connect, assinaturas, seus dados e perguntas frequentes.",
+    "kicker": "Suporte",
+    "h1": "Suporte do Shotday",
+    "intro": "Se tiver alguma dificuldade, confira as respostas abaixo. Se não encontrar a sua, envie-nos um e-mail; informar o modelo do seu celular, a versão do app (aparece na página da loja) e o que você está vendo nos ajuda a ajudar você mais rápido. Tire suas dúvidas médicas com seu médico.",
+    "contactHead": "Contato",
+    "contactText": "E-mail:",
+    "faqHead": "Perguntas frequentes",
+    "faq": [
+      {
+        "q": "O Shotday é gratuito?",
+        "a": [
+          "O registro de injeções, a contagem regressiva e a tela Hoje são gratuitos. O relatório para o médico, os padrões de efeitos colaterais, a adição rápida pelos widgets e as fotos privadas estão incluídos no Shotday Plus. O plano anual pode começar com um teste gratuito de 7 dias."
+        ]
+      },
+      {
+        "q": "Onde estão meus dados? Preciso de uma conta?",
+        "a": [
+          "Não há conta. Todos os seus registros ficam no seu celular e nunca são enviados para nós. Ao trocar de celular, use a transferência de dispositivo do iCloud ou do Google, ou gere um arquivo CSV em Eu › Exportar meus dados."
+        ]
+      },
+      {
+        "q": "Não estou recebendo lembretes",
+        "a": [
+          "Verifique em Ajustes se as notificações estão permitidas para o Shotday e se um modo Foco ou Não Perturbe não está bloqueando o app. No Android, a permissão “Alarmes e lembretes” também é necessária para lembretes de injeção no horário certo. No app, Eu › Lembretes mostra quais lembretes estão ativados."
+        ]
+      },
+      {
+        "q": "Como conecto o app Saúde ou o Health Connect?",
+        "a": [
+          "Ative a opção “Sincronizar com o app Saúde” ou “Sincronizar com o Health Connect” na tela Eu e permita peso e altura na janela de permissões. Depois, você pode alterar as permissões no app Saúde do iPhone ou nas configurações do Health Connect no Android."
+        ]
+      },
+      {
+        "q": "O Shotday sugere doses?",
+        "a": [
+          "Não. O Shotday mostra apenas as doses que você registra e as etapas de dose passadas pelo seu médico; ele nunca sugere nem altera doses. O gráfico “Nível do medicamento” é uma estimativa apenas informativa."
+        ]
+      },
+      {
+        "q": "Como cancelo minha assinatura?",
+        "a": [
+          "No iPhone: Ajustes › seu nome › Assinaturas › Shotday. No Android: Google Play › perfil › Pagamentos e assinaturas › Assinaturas › Shotday. O cancelamento vale a partir do fim do período atual."
+        ]
+      },
+      {
+        "q": "Troquei de celular — cadê meu Plus?",
+        "a": [
+          "Abra o Shotday com o mesmo ID Apple ou a mesma conta Google e toque em Eu › Restaurar compras."
+        ]
+      },
+      {
+        "q": "Como excluo todos os meus dados?",
+        "a": [
+          "Eu › Excluir todos os dados remove permanentemente todos os registros do seu celular; não é possível desfazer. Excluir o app também remove os dados."
+        ]
+      }
+    ]
+  }
+}

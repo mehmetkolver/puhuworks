@@ -1,0 +1,266 @@
+{
+  "nav": {
+    "home": "Shotday",
+    "privacy": "Gizlilik",
+    "terms": "Kullanım koşulları",
+    "support": "Destek",
+    "language": "Dil",
+    "by": "Puhu Software ürünü",
+    "skip": "İçeriğe geç",
+    "updated": "Son güncelleme: 5 Aralık 2026",
+    "back": "Shotday ana sayfasına dön",
+    "contact": "Bize yazın",
+    "copy": "© 2026 Puhu Software. Tüm hakları saklıdır."
+  },
+  "landing": {
+    "title": "Shotday · GLP-1 iğne takibi ve hatırlatma",
+    "description": "Haftalık GLP-1 iğneni, yan etkilerini, kilonu, protein ve suyunu tek sakin yerde takip et. Hesap yok, veriler telefonunda.",
+    "kicker": "iPhone ve Android için",
+    "h1": "Her hafta, yanında sakin bir yardımcı",
+    "lead": "Semaglutid ya da tirzepatid gibi haftalık GLP-1 iğnesi kullanıyorsan Shotday iğne gününü, enjeksiyon bölgelerini, yan etkileri, kiloyu, protein ve suyu tek yerde tutar. Yargılamaz; yalnızca senin girdiklerini düzenli gösterir.",
+    "badge": "Yakında App Store ve Google Play'de",
+    "shotCaption": "Shotday Bugün ekranı (örnek verilerle)",
+    "featuresHead": "Neler yapar?",
+    "features": [
+      {
+        "icon": "bell",
+        "h": "İğne gününü kaçırma",
+        "p": "Sıradaki iğneye geri sayım, iğne günü ve bir gece önce nazik hatırlatma, tek dokunuşla kayıt ve sıradaki bölge önerisi."
+      },
+      {
+        "icon": "pen",
+        "h": "Yan etki günlüğü",
+        "p": "Bulantı, yorgunluk, iştahsızlık gibi yan etkileri şiddetiyle saniyeler içinde kaydet; iğne gününden sonraki haftalık örüntüyü gör."
+      },
+      {
+        "icon": "chart",
+        "h": "Yargısız ilerleme",
+        "p": "Tek sayı değil eğilim: haftalık ortalama, başlangıçtan bu yana değişim, ölçüler ve istersen yalnız telefonunda kalan fotoğraflar."
+      },
+      {
+        "icon": "spark",
+        "h": "Protein ve su",
+        "p": "Hızlı ekleme, günlük hedef halkaları ve seriler; ana ekran ve kilit ekranı widget'ları."
+      },
+      {
+        "icon": "mail",
+        "h": "Doktor raporu",
+        "p": "Kaydedilen dozlar, kilo ve yan etkiler tek sayfalık PDF'te; yazdır ya da paylaş."
+      },
+      {
+        "icon": "lock",
+        "h": "Verilerin sende",
+        "p": "Hesap yok, sunucu yok. Kayıtlar telefonunda kalır; Face ID kilidi, reklam yok, veri satışı yok. 17 dil."
+      }
+    ],
+    "note": "Shotday bir takip ve hatırlatma uygulamasıdır, tıbbi cihaz değildir. Teşhis koymaz, tedavi etmez, doz önermez ya da değiştirmez. Tedavinle ilgili her karar için hekimine danış."
+  },
+  "privacy": {
+    "title": "Shotday gizlilik politikası · Puhu Software",
+    "description": "Shotday uygulamasının hangi verileri nerede tuttuğunu ve hangi verilerin cihazınızdan çıktığını anlatan gizlilik politikası.",
+    "kicker": "Gizlilik",
+    "h1": "Shotday gizlilik politikası",
+    "intro": "Bu metin, Puhu Software tarafından geliştirilen Shotday mobil uygulamasının (iOS ve Android) kişisel verileri nasıl işlediğini 6698 sayılı KVKK md. 10 ve AB Genel Veri Koruma Tüzüğü (GDPR) md. 13 uyarınca açıklar. Kısaca: hesap yok, sunucumuz yok; girdiğiniz sağlık bilgileri yalnızca cihazınızda kalır ve bize ulaşmaz.",
+    "sections": [
+      {
+        "h": "Uygulamayı geliştiren",
+        "company": true
+      },
+      {
+        "h": "Cihazınızda tutulan veriler",
+        "list": [
+          "İlaç bilgileri: ilaç adı, doz, iğne günü ve saati, doktorunuzdan aldığınız doz adımları, kalem sayısı.",
+          "Kayıtlarınız: iğneler ve enjeksiyon bölgeleri, kilo, boy ve ölçüler, yan etkiler ve şiddetleri, notlar, protein ve su alımı, hedefler.",
+          "İsteğe bağlı ilerleme fotoğrafları: yalnızca uygulamanın kendi klasöründe; cihaz yedeğine ve fotoğraf arşivinize eklenmez.",
+          "Tercihler: dil, birimler, tema, hatırlatma saatleri, Face ID/biyometrik kilit ve Sağlık eşitleme ayarı."
+        ],
+        "p": [
+          "Bu bilgiler uygulamanın yerel veritabanında saklanır; bize ya da başka bir sunucuya gönderilmez. Hatırlatmalar cihazınızda zamanlanır. Face ID ya da parmak izi doğrulamasını işletim sistemi yapar; biyometrik veriniz uygulamaya ulaşmaz."
+        ]
+      },
+      {
+        "h": "Apple Sağlık ve Health Connect",
+        "p": [
+          "İzin verirseniz Shotday, Apple Sağlık'tan (iPhone) ya da Health Connect'ten (Android) kilonuzu ve boyunuzu okur ve uygulamada girdiğiniz tartıları oraya yazar. Bu izinleri istediğiniz an sistem ayarlarından geri alabilirsiniz.",
+          "Sağlık verileri yalnızca uygulamanın çalışması için cihazınızda kullanılır; reklam ya da pazarlama için kullanılmaz, satılmaz ve üçüncü taraflarla paylaşılmaz."
+        ]
+      },
+      {
+        "h": "Cihazınızdan çıkan tek veri: abonelik",
+        "p": [
+          "Shotday Plus aboneliğinin ödemesini Apple (App Store) ya da Google (Google Play) alır; kart bilgileriniz bize ulaşmaz.",
+          "Aboneliğinizin geçerli olup olmadığını doğrulamak için RevenueCat, Inc. (ABD) hizmetini kullanırız. RevenueCat'e rastgele üretilmiş anonim bir kullanıcı kimliği, satın alma ve yenileme bilgileri (ürün, tarih, mağaza makbuzu), cihaz platformu ve ülke bilgisi iletilir. Adınız, e-postanız ya da sağlık kayıtlarınız iletilmez.",
+          "Hukuki sebep: sözleşmenin kurulması ve ifası (KVKK md. 5/2-c, GDPR md. 6/1-b). Yurt dışına aktarım KVKK md. 9 ve GDPR'daki standart sözleşme hükümlerine dayanır."
+        ]
+      },
+      {
+        "h": "Analiz, reklam ve izleme",
+        "p": [
+          "Shotday analiz, reklam ya da izleme aracı içermez; kullanımınızı izlemez ve sizi başka uygulama ya da sitelerde takip etmez. Uygulama içinde reklam yoktur."
+        ]
+      },
+      {
+        "h": "Sizin başlattığınız paylaşımlar",
+        "p": [
+          "Doktor raporu (PDF) ve CSV dışa aktarımı yalnızca siz paylaş ya da yazdır dediğinizde oluşturulur; dosyanın kime gideceğini siz seçersiniz.",
+          "Cihaz yedeklemeyi (iCloud ya da Google) açtıysanız uygulamanın veritabanı bu yedeğe dahil olabilir; ilerleme fotoğrafları yedeğe alınmaz. Bu yedekler Apple ya da Google hesabınızın koşullarına tabidir."
+        ]
+      },
+      {
+        "h": "Saklama ve silme",
+        "p": [
+          "Verileriniz siz silene kadar cihazınızda kalır. Uygulamada Ben › Tüm verileri sil ile ya da uygulamayı silerek tüm kayıtları kaldırabilirsiniz. Bizde kopyaları olmadığı için sizin adınıza silebileceğimiz bir sunucu kaydı yoktur.",
+          "RevenueCat'teki anonim abonelik kaydının silinmesini isterseniz bize yazın; mağaza fatura kayıtları Apple ya da Google'ın yasal saklama sürelerine tabidir."
+        ]
+      },
+      {
+        "h": "Çocuklar",
+        "p": [
+          "Shotday 18 yaşından küçükler için tasarlanmamıştır ve bilerek çocuklardan veri toplamaz."
+        ]
+      },
+      {
+        "h": "Haklarınız",
+        "p": [
+          "KVKK md. 11 ve GDPR uyarınca verilerinizin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini, silinmesini ya da işlemenin kısıtlanmasını isteme, itiraz etme ve zarara uğramanız hâlinde giderim talep etme haklarına sahipsiniz.",
+          "Başvurularınızı support@puhuworks.com adresine iletebilirsiniz; en geç 30 gün içinde yanıtlarız. Kişisel Verileri Koruma Kurulu'na ya da bulunduğunuz AB ülkesinin denetim makamına şikâyette bulunma hakkınız saklıdır."
+        ]
+      },
+      {
+        "h": "Değişiklikler",
+        "p": [
+          "Bu politikayı değiştirirsek güncel sürümü bu sayfada yayımlar ve tarihini güncelleriz."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Shotday kullanım koşulları · Puhu Software",
+    "description": "Shotday uygulamasının ve Shotday Plus aboneliğinin kullanım koşulları.",
+    "kicker": "Kullanım koşulları",
+    "h1": "Shotday kullanım koşulları",
+    "intro": "Shotday'i kullanarak aşağıdaki koşulları kabul etmiş olursunuz. Uygulamayı App Store'dan indirdiyseniz Apple'ın Standart Son Kullanıcı Lisans Sözleşmesi (Standart EULA) de geçerlidir; bu koşullarla çelişirse Apple'ın sözleşmesi uygulanır.",
+    "eulaLink": "Apple Standart EULA",
+    "sections": [
+      {
+        "h": "Hizmet",
+        "p": [
+          "Shotday, haftalık GLP-1 iğnesi kullananların iğnelerini, yan etkilerini, kilolarını ve beslenmelerini kaydetmelerine ve hatırlatma almalarına yardım eden bir takip uygulamasıdır. Kayıtlar cihazınızda tutulur."
+        ]
+      },
+      {
+        "h": "Tıbbi cihaz değildir",
+        "list": [
+          "Shotday tıbbi cihaz değildir; teşhis koymaz, tedavi etmez, doz önermez ya da değiştirmez ve hekim tavsiyesinin yerini tutmaz.",
+          "\"Tahmini ilaç düzeyi\" grafiği girdiğiniz iğnelere dayalı kaba bir modeldir, ölçüm değildir ve yalnızca bilgi amaçlıdır; tedavi kararlarında kullanılmamalıdır.",
+          "İlacınızı her zaman hekiminizin talimatına ve prospektüsüne göre kullanın. Acil bir durumda bulunduğunuz yerin acil numarasını arayın.",
+          "Hatırlatmaların zamanında ulaşması cihazınızın bildirim, odak ve pil ayarlarına bağlıdır; hatırlatmalar tek başına güvenceniz olmamalıdır."
+        ]
+      },
+      {
+        "h": "Shotday Plus aboneliği",
+        "list": [
+          "İğne kaydı ve Bugün ekranı ücretsizdir. Doktor raporu, yan etki örüntüsü, widget'tan hızlı ekleme ve özel fotoğraflar Shotday Plus gerektirir.",
+          "Yıllık ve haftalık planlar sunulur; güncel fiyatlar uygulamada ve mağazada yerel para biriminizle gösterilir. Yıllık plan yeni abonelere 7 günlük ücretsiz denemeyle başlayabilir; deneme bitmeden iptal etmezseniz plan ücretlendirilir.",
+          "Ödeme, satın alma onaylandığında Apple Kimliğinize ya da Google hesabınıza yansıtılır. Abonelik, dönem bitmeden en az 24 saat önce iptal edilmedikçe kendiliğinden yenilenir.",
+          "Aboneliğinizi App Store ya da Google Play'deki abonelik ayarlarından yönetebilir ve iptal edebilirsiniz. İadeler mağazanın kurallarına tabidir ve mağaza üzerinden istenir."
+        ]
+      },
+      {
+        "h": "Verileriniz ve yedek",
+        "p": [
+          "Kayıtlarınız cihazınızda tutulduğu için cihazın kaybolması ya da uygulamanın silinmesi verilerin kaybolmasına yol açabilir. Önemli kayıtlarınızı CSV olarak dışa aktarmanızı ya da cihaz yedeklemesini açık tutmanızı öneririz."
+        ]
+      },
+      {
+        "h": "Markalar ve bağımsızlık",
+        "p": [
+          "Shotday hiçbir ilaç üreticisiyle bağlantılı değildir ve onlar tarafından onaylanmamıştır. Uygulamada geçen ilaç adları sahiplerinin tescilli markalarıdır ve yalnızca kullanıcının kendi ilacını seçebilmesi için kullanılır. Apple, Google ve RevenueCat de bu hizmetten sorumlu değildir."
+        ]
+      },
+      {
+        "h": "Kabul edilebilir kullanım",
+        "list": [
+          "Uygulamayı yasalara uygun ve kişisel takip amacıyla kullanın.",
+          "Uygulamayı kopyalamayın, tersine mühendislik uygulamayın ya da koruma önlemlerini aşmaya çalışmayın."
+        ]
+      },
+      {
+        "h": "Sorumluluğun sınırı",
+        "p": [
+          "Shotday \"olduğu gibi\" sunulur. Yasaların izin verdiği ölçüde, uygulamaya dayanarak alınan tedavi kararlarından, ulaşmayan hatırlatmalardan ve cihazdaki veri kayıplarından doğan zararlardan sorumlu değiliz. Tüketici olarak yasalardan doğan haklarınız saklıdır."
+        ]
+      },
+      {
+        "h": "Değişiklikler ve iletişim",
+        "p": [
+          "Bu koşulları değiştirirsek güncel sürümü bu sayfada yayımlarız. Sorularınız için bize yazabilirsiniz."
+        ]
+      },
+      {
+        "h": "Uygulamayı sunan",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Shotday destek · Puhu Software",
+    "description": "Shotday hatırlatmaları, Apple Sağlık ve Health Connect, abonelik, veriler ve sık sorulan sorular.",
+    "kicker": "Destek",
+    "h1": "Shotday destek",
+    "intro": "Takıldığınız yerde aşağıdaki yanıtlara bakın. Bulamazsanız bize yazın; telefon modelinizi, uygulama sürümünü (mağazadaki sayfada yazar) ve gördüğünüz durumu eklemeniz işimizi hızlandırır. Tıbbi sorularınızı hekiminize sorun.",
+    "contactHead": "İletişim",
+    "contactText": "E-posta:",
+    "faqHead": "Sık sorulan sorular",
+    "faq": [
+      {
+        "q": "Shotday ücretsiz mi?",
+        "a": [
+          "İğne kaydı, geri sayım ve Bugün ekranı ücretsizdir. Doktor raporu, yan etki örüntüsü, widget'tan hızlı ekleme ve özel fotoğraflar Shotday Plus ile açılır. Yıllık plan 7 günlük ücretsiz denemeyle başlayabilir."
+        ]
+      },
+      {
+        "q": "Verilerim nerede? Hesap açmam gerekiyor mu?",
+        "a": [
+          "Hesap yok. Tüm kayıtlarınız telefonunuzda kalır, bize gönderilmez. Telefon değiştirirken iCloud ya da Google cihaz aktarımını kullanabilir ya da Ben › Verilerimi dışa aktar ile CSV dosyası alabilirsiniz."
+        ]
+      },
+      {
+        "q": "Hatırlatmalar gelmiyor",
+        "a": [
+          "Ayarlar'da Shotday için bildirim izninin açık olduğunu, Odak ya da Rahatsız Etmeyin modunun Shotday'i engellemediğini kontrol edin. Android'de ayrıca \"Alarmlar ve hatırlatıcılar\" izni tam saatinde hatırlatma için gerekir. Uygulamada Ben › Hatırlatmalar bölümünden hangi hatırlatmaların açık olduğunu görebilirsiniz."
+        ]
+      },
+      {
+        "q": "Apple Sağlık ya da Health Connect nasıl bağlanır?",
+        "a": [
+          "Ben sayfasındaki Sağlık eşitleme anahtarını açın ve izin penceresinde kilo ve boy izinlerini verin. İzinleri daha sonra iPhone'da Sağlık uygulamasından, Android'de Health Connect ayarlarından değiştirebilirsiniz."
+        ]
+      },
+      {
+        "q": "Shotday doz önerir mi?",
+        "a": [
+          "Hayır. Shotday yalnızca sizin girdiğiniz dozları ve hekiminizden aldığınız doz adımlarını gösterir; doz önermez ya da değiştirmez. İlaç düzeyi grafiği yalnızca bilgi amaçlı bir tahmindir."
+        ]
+      },
+      {
+        "q": "Aboneliğimi nasıl iptal ederim?",
+        "a": [
+          "iPhone'da Ayarlar › adınız › Abonelikler › Shotday. Android'de Google Play › profil › Ödemeler ve abonelikler › Abonelikler › Shotday. İptal, mevcut dönemin sonunda geçerli olur."
+        ]
+      },
+      {
+        "q": "Telefonu değiştirdim, Plus'ım nerede?",
+        "a": [
+          "Aynı Apple Kimliği ya da Google hesabıyla Shotday'i açın ve Ben › Satın alımları geri yükle'ye dokunun."
+        ]
+      },
+      {
+        "q": "Tüm verilerimi nasıl silerim?",
+        "a": [
+          "Ben › Tüm verileri sil ile tüm kayıtlarınız telefonunuzdan kalıcı olarak silinir; bu işlem geri alınamaz. Uygulamayı silmek de verileri kaldırır."
+        ]
+      }
+    ]
+  }
+}

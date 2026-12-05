@@ -1,0 +1,266 @@
+{
+  "nav": {
+    "home": "Shotday",
+    "privacy": "Integritet",
+    "terms": "Användarvillkor",
+    "support": "Support",
+    "language": "Språk",
+    "by": "En produkt från Puhu Software",
+    "skip": "Hoppa till innehållet",
+    "updated": "Senast uppdaterad: 5 december 2026",
+    "back": "Tillbaka till Shotdays startsida",
+    "contact": "Kontakta oss",
+    "copy": "© 2026 Puhu Software. Alla rättigheter förbehållna."
+  },
+  "landing": {
+    "title": "Shotday · Logg och påminnelser för GLP-1-injektioner",
+    "description": "Följ din veckovisa GLP-1-injektion, biverkningar, vikt, protein och vatten på ett lugnt ställe. Inget konto, dina data stannar i din telefon.",
+    "kicker": "För iPhone och Android",
+    "h1": "Ett lugnt stöd, vecka efter vecka",
+    "lead": "Om du tar en GLP-1-injektion varje vecka, till exempel semaglutid eller tirzepatid, samlar Shotday din injektionsdag, dina injektionsställen, biverkningar, vikt, protein och vatten på ett ställe. Inget dömande – bara det du matar in, ordnat och lätt att läsa.",
+    "badge": "Snart i App Store och på Google Play",
+    "shotCaption": "Shotdays Idag-skärm (med exempeldata)",
+    "featuresHead": "Vad gör appen?",
+    "features": [
+      {
+        "icon": "bell",
+        "h": "Missa aldrig en injektionsdag",
+        "p": "Nedräkning till nästa injektion, varsamma påminnelser på injektionsdagen och kvällen innan, loggning med ett tryck och ett föreslaget nästa injektionsställe."
+      },
+      {
+        "icon": "pen",
+        "h": "Biverkningsdagbok",
+        "p": "Logga illamående, trötthet, dålig aptit och mer med svårighetsgrad på några sekunder; se ditt veckomönster efter varje injektion."
+      },
+      {
+        "icon": "chart",
+        "h": "Framsteg utan dömande",
+        "p": "Trender, inte en enskild siffra: veckogenomsnitt, förändring sedan start, mått och valfria foton som stannar i din telefon."
+      },
+      {
+        "icon": "spark",
+        "h": "Protein och vatten",
+        "p": "Snabbtillägg, ringar för dagliga mål och sviter; widgetar för hemskärmen och låsskärmen."
+      },
+      {
+        "icon": "mail",
+        "h": "Läkarrapport",
+        "p": "Loggade doser, vikt och biverkningar i en PDF på en sida – skriv ut eller dela."
+      },
+      {
+        "icon": "lock",
+        "h": "Dina data förblir dina",
+        "p": "Inget konto, ingen server. Dina uppgifter stannar i din telefon; Face ID-lås, inga annonser, ingen försäljning av data. 17 språk."
+      }
+    ],
+    "note": "Shotday är en app för loggning och påminnelser, ingen medicinteknisk produkt. Den ställer inga diagnoser, behandlar inte och föreslår eller ändrar inte doser. Prata med din läkare om varje beslut om din behandling."
+  },
+  "privacy": {
+    "title": "Shotdays integritetspolicy · Puhu Software",
+    "description": "Shotdays integritetspolicy: vad appen sparar, var den sparar det och vilka data som lämnar din enhet.",
+    "kicker": "Integritet",
+    "h1": "Shotdays integritetspolicy",
+    "intro": "Den här policyn förklarar hur mobilappen Shotday (iOS och Android), utvecklad av Puhu Software, hanterar personuppgifter, i enlighet med artikel 10 i den turkiska lagen om skydd av personuppgifter (KVKK) och artikel 13 i EU:s dataskyddsförordning (GDPR). Kort sagt: det finns inget konto och ingen server hos oss; de hälsouppgifter du matar in stannar på din enhet och når aldrig oss.",
+    "sections": [
+      {
+        "h": "Utvecklare",
+        "company": true
+      },
+      {
+        "h": "Data som sparas på din enhet",
+        "list": [
+          "Läkemedelsuppgifter: läkemedlets namn, dos, injektionsdag och tid, de dossteg som din läkare har gett dig, pennor hemma.",
+          "Dina loggar: injektioner och injektionsställen, vikt, längd och mått, biverkningar och deras svårighetsgrad, anteckningar, intag av protein och vatten, mål.",
+          "Valfria framstegsfoton: sparas endast i appens egen mapp; läggs aldrig till i enhetens säkerhetskopia eller i ditt bildbibliotek.",
+          "Inställningar: språk, enheter, tema, påminnelsetider, Face ID-/biometriskt lås och inställningar för hälsosynk."
+        ],
+        "p": [
+          "Uppgifterna sparas i appens lokala databas; de skickas inte till oss eller till någon annan server. Påminnelser schemaläggs på din enhet. Kontroller med Face ID eller fingeravtryck utförs av operativsystemet; dina biometriska data når aldrig appen."
+        ]
+      },
+      {
+        "h": "Apple Hälsa och Health Connect",
+        "p": [
+          "Om du tillåter det läser Shotday din vikt och längd från Apple Hälsa (iPhone) eller Health Connect (Android) och skriver dit de vägningar du loggar. Du kan när som helst återkalla behörigheterna i systeminställningarna.",
+          "Hälsodata används bara på din enhet för att appen ska fungera; de används aldrig för reklam eller marknadsföring, säljs aldrig och delas aldrig med tredje part."
+        ]
+      },
+      {
+        "h": "De enda data som lämnar din enhet: prenumerationer",
+        "p": [
+          "Betalningar för Shotday Plus hanteras av Apple (App Store) eller Google (Google Play); dina kortuppgifter når aldrig oss.",
+          "För att kontrollera om din prenumeration är aktiv använder vi RevenueCat, Inc. (USA). RevenueCat får ett slumpmässigt genererat anonymt användar-ID, köp- och förnyelseinformation (produkt, datum, kvitto från butiken), enhetens plattform och land. Ditt namn, din e-postadress och dina hälsouppgifter skickas inte.",
+          "Rättslig grund: fullgörande av avtal (art. 5/2-c KVKK, art. 6.1 b GDPR). Överföringar till andra länder grundar sig på art. 9 KVKK och GDPR:s standardavtalsklausuler."
+        ]
+      },
+      {
+        "h": "Analys, reklam och spårning",
+        "p": [
+          "Shotday innehåller inga verktyg för analys, reklam eller spårning; appen övervakar inte hur du använder den och spårar dig inte i andra appar eller på andra webbplatser. Det finns inga annonser i appen."
+        ]
+      },
+      {
+        "h": "Delning som du startar",
+        "p": [
+          "Läkarrapporten (PDF) och CSV-exporten skapas bara när du väljer att dela eller skriva ut dem; du bestämmer vart filen går.",
+          "Om enhetens säkerhetskopiering (iCloud eller Google) är på kan appens databas ingå i den säkerhetskopian; framstegsfoton är undantagna. Dessa säkerhetskopior omfattas av villkoren för ditt Apple- eller Google-konto."
+        ]
+      },
+      {
+        "h": "Lagring och radering",
+        "p": [
+          "Dina data stannar på din enhet tills du raderar dem. Du kan ta bort alla uppgifter med Jag › Radera all data eller genom att radera appen. Eftersom vi inte sparar några kopior finns det ingen serverpost som vi skulle kunna radera åt dig.",
+          "Om du vill att den anonyma prenumerationsposten hos RevenueCat raderas kan du mejla oss; butikernas faktureringsuppgifter omfattas av Apples eller Googles lagstadgade lagringstider."
+        ]
+      },
+      {
+        "h": "Barn",
+        "p": [
+          "Shotday är inte utformad för personer under 18 år och samlar inte medvetet in uppgifter om barn."
+        ]
+      },
+      {
+        "h": "Dina rättigheter",
+        "p": [
+          "Enligt art. 11 KVKK och GDPR har du rätt att få veta om dina uppgifter behandlas, att begära information, rättelse, radering eller begränsning av behandlingen, att invända och att begära ersättning för skada.",
+          "Skicka dina förfrågningar till support@puhuworks.com; vi svarar inom 30 dagar. Du kan också lämna in ett klagomål till den turkiska dataskyddsmyndigheten eller till tillsynsmyndigheten i ditt EU-land."
+        ]
+      },
+      {
+        "h": "Ändringar",
+        "p": [
+          "Om vi ändrar den här policyn publicerar vi den nya versionen på den här sidan och uppdaterar datumet."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Shotdays användarvillkor · Puhu Software",
+    "description": "Användarvillkor för appen Shotday och prenumerationen Shotday Plus.",
+    "kicker": "Användarvillkor",
+    "h1": "Shotdays användarvillkor",
+    "intro": "Genom att använda Shotday godkänner du villkoren nedan. Om du har laddat ner appen från App Store gäller även Apples licensavtal för slutanvändare (standard-EULA); om de står i strid med varandra har Apples avtal företräde.",
+    "eulaLink": "Apples standard-EULA",
+    "sections": [
+      {
+        "h": "Tjänsten",
+        "p": [
+          "Shotday är en app som hjälper personer som tar en GLP-1-injektion varje vecka att logga sina injektioner, biverkningar, vikt och kost och att få påminnelser. Uppgifterna sparas på din enhet."
+        ]
+      },
+      {
+        "h": "Ingen medicinteknisk produkt",
+        "list": [
+          "Shotday är ingen medicinteknisk produkt; appen ställer inga diagnoser, behandlar inte, föreslår eller ändrar inte doser och ersätter inte råd från din läkare.",
+          "Diagrammet ”uppskattad läkemedelsnivå” är en grov modell baserad på de injektioner du loggar, inte en mätning, och är endast avsett som information; använd det inte för behandlingsbeslut.",
+          "Använd alltid ditt läkemedel enligt din läkares anvisningar och enligt bipacksedeln. Ring ditt lokala larmnummer vid en nödsituation.",
+          "Att påminnelser kommer i tid beror på enhetens inställningar för notiser, fokus och batteri; förlita dig inte enbart på påminnelser."
+        ]
+      },
+      {
+        "h": "Prenumerationen Shotday Plus",
+        "list": [
+          "Loggning av injektioner och Idag-skärmen är gratis. Läkarrapport, biverkningsmönster, snabbtillägg från widgetar och privata foton kräver Shotday Plus.",
+          "Års- och veckoplaner erbjuds; aktuella priser visas i appen och i butiken i din lokala valuta. Årsplanen kan börja med en 7 dagars gratis provperiod för nya prenumeranter; om du inte avslutar innan provperioden tar slut debiteras planen.",
+          "Betalningen debiteras ditt Apple-ID eller Google-konto när köpet bekräftas. Prenumerationer förnyas automatiskt om de inte avslutas minst 24 timmar innan den aktuella perioden tar slut.",
+          "Du kan hantera och avsluta din prenumeration i prenumerationsinställningarna i App Store eller Google Play. Återbetalningar följer butikens regler och begärs via butiken."
+        ]
+      },
+      {
+        "h": "Dina data och säkerhetskopior",
+        "p": [
+          "Eftersom dina uppgifter sparas på din enhet kan du förlora dina data om du tappar bort enheten eller raderar appen. Vi rekommenderar att du exporterar viktiga uppgifter som CSV eller låter enhetens säkerhetskopiering vara på."
+        ]
+      },
+      {
+        "h": "Varumärken och oberoende",
+        "p": [
+          "Shotday är inte knuten till eller godkänd av någon läkemedelstillverkare. Läkemedelsnamn som visas i appen är registrerade varumärken som tillhör sina ägare och används bara för att du ska kunna välja ditt eget läkemedel. Apple, Google och RevenueCat ansvarar inte för den här tjänsten."
+        ]
+      },
+      {
+        "h": "Godtagbar användning",
+        "list": [
+          "Använd appen lagligt och för personlig loggning.",
+          "Kopiera inte appen, bakåtkompilera den inte och försök inte kringgå appens skyddsåtgärder."
+        ]
+      },
+      {
+        "h": "Ansvarsbegränsning",
+        "p": [
+          "Shotday tillhandahålls ”i befintligt skick”. I den utsträckning lagen tillåter ansvarar vi inte för skador som uppstår till följd av behandlingsbeslut som fattats utifrån appen, påminnelser som inte kommer fram eller dataförlust på din enhet. Dina lagstadgade rättigheter som konsument påverkas inte."
+        ]
+      },
+      {
+        "h": "Ändringar och kontakt",
+        "p": [
+          "Om vi ändrar dessa villkor publicerar vi den aktuella versionen på den här sidan. Kontakta oss om du har frågor."
+        ]
+      },
+      {
+        "h": "Tillhandahålls av",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Shotday-support · Puhu Software",
+    "description": "Påminnelser i Shotday, Apple Hälsa och Health Connect, prenumerationer, dina data och vanliga frågor.",
+    "kicker": "Support",
+    "h1": "Shotday-support",
+    "intro": "Om du kör fast kan du titta på svaren nedan. Hittar du inte ditt svar kan du mejla oss; om du anger telefonmodell, appversion (står på sidan i butiken) och vad du ser kan vi hjälpa dig snabbare. Ställ medicinska frågor till din läkare.",
+    "contactHead": "Kontakt",
+    "contactText": "E-post:",
+    "faqHead": "Vanliga frågor",
+    "faq": [
+      {
+        "q": "Är Shotday gratis?",
+        "a": [
+          "Loggning av injektioner, nedräkningen och Idag-skärmen är gratis. Läkarrapport, biverkningsmönster, snabbtillägg från widgetar och privata foton ingår i Shotday Plus. Årsplanen kan börja med en 7 dagars gratis provperiod."
+        ]
+      },
+      {
+        "q": "Var finns mina data? Behöver jag ett konto?",
+        "a": [
+          "Det finns inget konto. Alla dina uppgifter stannar i din telefon och skickas aldrig till oss. När du byter telefon kan du använda enhetsöverföringen i iCloud eller Google, eller skapa en CSV-fil med Jag › Exportera mina data."
+        ]
+      },
+      {
+        "q": "Jag får inga påminnelser",
+        "a": [
+          "Kontrollera i Inställningar att notiser är tillåtna för Shotday och att ett fokusläge eller Stör ej inte blockerar dem. På Android krävs även behörigheten ”Alarm och påminnelser” för att injektionspåminnelser ska komma i tid. I appen visar Jag › Påminnelser vilka påminnelser som är på."
+        ]
+      },
+      {
+        "q": "Hur kopplar jag Apple Hälsa eller Health Connect?",
+        "a": [
+          "Slå på reglaget ”Synk med Apple Hälsa” eller ”Synk med Health Connect” på Jag-skärmen och tillåt vikt och längd i behörighetsrutan. Du kan ändra behörigheterna senare i appen Hälsa på iPhone eller i inställningarna för Health Connect på Android."
+        ]
+      },
+      {
+        "q": "Föreslår Shotday doser?",
+        "a": [
+          "Nej. Shotday visar bara de doser du matar in och de dossteg som din läkare har gett dig; appen föreslår eller ändrar aldrig doser. Diagrammet ”Läkemedelsnivå” är en uppskattning som endast är avsedd som information."
+        ]
+      },
+      {
+        "q": "Hur avslutar jag min prenumeration?",
+        "a": [
+          "På iPhone: Inställningar › ditt namn › Prenumerationer › Shotday. På Android: Google Play › profil › Betalningar och prenumerationer › Prenumerationer › Shotday. Avslutet gäller från slutet av den aktuella perioden."
+        ]
+      },
+      {
+        "q": "Jag har bytt telefon – var är mitt Plus?",
+        "a": [
+          "Öppna Shotday med samma Apple-ID eller Google-konto och tryck på Jag › Återställ köp."
+        ]
+      },
+      {
+        "q": "Hur raderar jag alla mina data?",
+        "a": [
+          "Jag › Radera all data tar permanent bort alla uppgifter från din telefon; det går inte att ångra. Om du raderar appen tas också dina data bort."
+        ]
+      }
+    ]
+  }
+}

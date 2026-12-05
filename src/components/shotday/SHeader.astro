@@ -1,0 +1,27 @@
+---
+/** Shotday başlığı: Puhu Software logosu, Shotday bağlantıları ve 17 dilli dil seçici (JavaScript'siz). */
+import Logo from '../Logo.astro';
+import { SAVAILABLE, spath, getS, hreflang, type SPage } from '../../i18n/shotday';
+
+interface Props { lang: string; page: SPage }
+const { lang, page } = Astro.props;
+const t = getS(lang);
+const current = SAVAILABLE.find((l) => l.code === lang)?.native ?? lang;
+const links: { page: SPage; label: string }[] = [
+  { page: '', label: t.nav.home }, { page: 'support', label: t.nav.support }, { page: 'privacy', label: t.nav.privacy }, { page: 'terms', label: t.nav.terms },
+];
+---
+<header class="pw-wrap pw-header k-header">
+  <Logo href={lang === 'tr' ? '/' : '/en/'} />
+  <nav class="pw-header__nav k-header__nav" aria-label="Shotday">
+    {links.map((l) => <a class="pw-navlink" href={spath(lang, l.page)} aria-current={l.page === page ? 'page' : undefined}>{l.label}</a>)}
+  </nav>
+  <details class="k-lang">
+    <summary class="pw-btn pw-btn--ghost pw-btn--sm" aria-label={t.nav.language}>{current}</summary>
+    <ul class="k-lang__list">
+      {SAVAILABLE.map((l) => (
+        <li><a href={spath(l.code, page)} hreflang={hreflang(l.code)} lang={hreflang(l.code)} aria-current={l.code === lang ? 'true' : undefined}>{l.native}</a></li>
+      ))}
+    </ul>
+  </details>
+</header>

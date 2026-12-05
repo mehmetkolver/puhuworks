@@ -1,0 +1,266 @@
+{
+  "nav": {
+    "home": "Shotday",
+    "privacy": "Soukromí",
+    "terms": "Podmínky používání",
+    "support": "Podpora",
+    "language": "Jazyk",
+    "by": "Produkt společnosti Puhu Software",
+    "skip": "Přejít k obsahu",
+    "updated": "Poslední aktualizace: 5. prosince 2026",
+    "back": "Zpět na domovskou stránku Shotday",
+    "contact": "Napište nám",
+    "copy": "© 2026 Puhu Software. Všechna práva vyhrazena."
+  },
+  "landing": {
+    "title": "Shotday · Sledování injekcí GLP-1 a připomínky",
+    "description": "Sledujte týdenní injekci GLP-1, vedlejší účinky, váhu, bílkoviny a vodu na jednom klidném místě. Bez účtu, vaše data zůstávají v telefonu.",
+    "kicker": "Pro iPhone a Android",
+    "h1": "Klidný společník, týden co týden",
+    "lead": "Pokud si jednou týdně aplikujete injekci GLP-1, například semaglutid nebo tirzepatid, Shotday uchová den injekce, místa vpichu, vedlejší účinky, váhu, bílkoviny a vodu na jednom místě. Bez hodnocení – jen to, co zadáte, přehledně a srozumitelně.",
+    "badge": "Brzy v App Storu a na Google Play",
+    "shotCaption": "Obrazovka Dnes v aplikaci Shotday (s ukázkovými daty)",
+    "featuresHead": "Co aplikace umí?",
+    "features": [
+      {
+        "icon": "bell",
+        "h": "Už nikdy nezmeškejte den injekce",
+        "p": "Odpočet do další injekce, jemné připomínky v den injekce a večer předtím, zápis jedním klepnutím a návrh dalšího místa vpichu."
+      },
+      {
+        "icon": "pen",
+        "h": "Deník vedlejších účinků",
+        "p": "Během pár sekund zapište nevolnost, únavu, nechutenství a další potíže i s jejich intenzitou; po každé injekci uvidíte svůj týdenní vzorec."
+      },
+      {
+        "icon": "chart",
+        "h": "Pokrok bez hodnocení",
+        "p": "Trendy, ne jedno číslo: týdenní průměr, změna od začátku, míry a volitelné fotky, které zůstávají ve vašem telefonu."
+      },
+      {
+        "icon": "spark",
+        "h": "Bílkoviny a voda",
+        "p": "Rychlé přidání, kroužky denního cíle a série; widgety na plochu a zamčenou obrazovku."
+      },
+      {
+        "icon": "mail",
+        "h": "Zpráva pro lékaře",
+        "p": "Zapsané dávky, váha a vedlejší účinky v jednostránkovém PDF – k vytištění nebo sdílení."
+      },
+      {
+        "icon": "lock",
+        "h": "Vaše data patří vám",
+        "p": "Žádný účet, žádný server. Záznamy zůstávají ve vašem telefonu; zámek Face ID, žádné reklamy, žádný prodej dat. 17 jazyků."
+      }
+    ],
+    "note": "Shotday je aplikace pro sledování a připomínky, nikoli zdravotnický prostředek. Nestanovuje diagnózu, neléčí, nenavrhuje ani nemění dávky. Každé rozhodnutí o léčbě konzultujte se svým lékařem."
+  },
+  "privacy": {
+    "title": "Zásady ochrany osobních údajů Shotday · Puhu Software",
+    "description": "Zásady ochrany osobních údajů aplikace Shotday: co aplikace ukládá, kam to ukládá a která data opouštějí vaše zařízení.",
+    "kicker": "Soukromí",
+    "h1": "Zásady ochrany osobních údajů Shotday",
+    "intro": "Tyto zásady vysvětlují, jak mobilní aplikace Shotday (iOS a Android) vyvinutá společností Puhu Software zpracovává osobní údaje, v souladu s čl. 10 tureckého zákona o ochraně osobních údajů (KVKK) a čl. 13 obecného nařízení EU o ochraně osobních údajů (GDPR). Stručně: neexistuje žádný účet ani náš server; zdravotní údaje, které zadáte, zůstávají ve vašem zařízení a nikdy se k nám nedostanou.",
+    "sections": [
+      {
+        "h": "Vývojář",
+        "company": true
+      },
+      {
+        "h": "Data uložená ve vašem zařízení",
+        "list": [
+          "Údaje o léku: název léku, dávka, den a čas injekce, kroky dávky, které vám určil lékař, pera v zásobě.",
+          "Vaše záznamy: injekce a místa vpichu, váha, výška a míry, vedlejší účinky a jejich intenzita, poznámky, příjem bílkovin a vody, cíle.",
+          "Volitelné fotky pokroku: ukládají se pouze do vlastní složky aplikace; nikdy se nepřidávají do zálohy zařízení ani do vaší knihovny fotek.",
+          "Předvolby: jazyk, jednotky, motiv, časy připomínek, zámek Face ID/biometrický zámek a nastavení synchronizace zdravotních dat."
+        ],
+        "p": [
+          "Tyto informace se ukládají do místní databáze aplikace; neodesílají se nám ani na žádný jiný server. Připomínky se plánují ve vašem zařízení. Ověření pomocí Face ID nebo otisku prstu provádí operační systém; vaše biometrické údaje se do aplikace nikdy nedostanou."
+        ]
+      },
+      {
+        "h": "Zdraví a Health Connect",
+        "p": [
+          "Pokud to povolíte, Shotday čte vaši váhu a výšku z aplikace Zdraví (iPhone) nebo z Health Connect (Android) a zapisuje tam vážení, která zaznamenáte. Tato oprávnění můžete kdykoli odvolat v nastavení systému.",
+          "Zdravotní údaje se používají pouze ve vašem zařízení, aby aplikace fungovala; nikdy se nepoužívají k reklamě ani marketingu, nikdy se neprodávají a nikdy se nesdílejí se třetími stranami."
+        ]
+      },
+      {
+        "h": "Jediná data, která opouštějí vaše zařízení: předplatné",
+        "p": [
+          "Platby za Shotday Plus zpracovává Apple (App Store) nebo Google (Google Play); údaje o vaší kartě se k nám nikdy nedostanou.",
+          "K ověření, zda je vaše předplatné aktivní, používáme RevenueCat, Inc. (USA). RevenueCat dostává náhodně vygenerované anonymní ID uživatele, informace o nákupu a obnovení (produkt, data, potvrzení z obchodu), platformu zařízení a zemi. Vaše jméno, e-mail ani zdravotní záznamy se neodesílají.",
+          "Právní základ: plnění smlouvy (čl. 5/2-c KVKK, čl. 6 odst. 1 písm. b) GDPR). Předávání do zahraničí se opírá o čl. 9 KVKK a o standardní smluvní doložky podle GDPR."
+        ]
+      },
+      {
+        "h": "Analytika, reklama a sledování",
+        "p": [
+          "Shotday neobsahuje žádné analytické, reklamní ani sledovací nástroje; nesleduje, jak aplikaci používáte, a nesleduje vás v jiných aplikacích ani na webech. V aplikaci nejsou žádné reklamy."
+        ]
+      },
+      {
+        "h": "Sdílení, které spustíte vy",
+        "p": [
+          "Zpráva pro lékaře (PDF) a export do CSV se vytvoří pouze tehdy, když se je rozhodnete sdílet nebo vytisknout; o tom, kam soubor půjde, rozhodujete vy.",
+          "Pokud máte zapnuté zálohování zařízení (iCloud nebo Google), může být databáze aplikace součástí této zálohy; fotky pokroku jsou vyloučeny. Tyto zálohy se řídí podmínkami vašeho účtu Apple nebo Google."
+        ]
+      },
+      {
+        "h": "Uchovávání a mazání",
+        "p": [
+          "Vaše data zůstávají ve vašem zařízení, dokud je nesmažete. Všechny záznamy můžete odstranit volbou Já › Smazat všechna data nebo smazáním aplikace. Protože si neuchováváme žádné kopie, neexistuje žádný záznam na serveru, který bychom mohli smazat vaším jménem.",
+          "Pokud chcete smazat anonymní záznam o předplatném u RevenueCat, napište nám e-mail; záznamy o platbách v obchodech podléhají zákonným lhůtám pro uchovávání u společnosti Apple nebo Google."
+        ]
+      },
+      {
+        "h": "Děti",
+        "p": [
+          "Shotday není určen osobám mladším 18 let a vědomě neshromažďuje údaje o dětech."
+        ]
+      },
+      {
+        "h": "Vaše práva",
+        "p": [
+          "Podle čl. 11 KVKK a GDPR máte právo vědět, zda jsou vaše údaje zpracovávány, požadovat informace, opravu, výmaz nebo omezení zpracování, vznést námitku a požadovat náhradu škody.",
+          "Své žádosti posílejte na support@puhuworks.com; odpovíme do 30 dnů. Stížnost můžete podat také u tureckého Úřadu pro ochranu osobních údajů nebo u dozorového úřadu ve vaší zemi EU."
+        ]
+      },
+      {
+        "h": "Změny",
+        "p": [
+          "Pokud tyto zásady změníme, zveřejníme novou verzi na této stránce a aktualizujeme její datum."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Podmínky používání Shotday · Puhu Software",
+    "description": "Podmínky používání aplikace Shotday a předplatného Shotday Plus.",
+    "kicker": "Podmínky používání",
+    "h1": "Podmínky používání Shotday",
+    "intro": "Používáním aplikace Shotday přijímáte níže uvedené podmínky. Pokud jste aplikaci stáhli z App Storu, platí také standardní licenční smlouva Apple s koncovým uživatelem (standardní EULA); v případě rozporu má přednost smlouva společnosti Apple.",
+    "eulaLink": "Standardní EULA společnosti Apple",
+    "sections": [
+      {
+        "h": "Služba",
+        "p": [
+          "Shotday je aplikace pro sledování, která lidem užívajícím týdenní injekci GLP-1 pomáhá zapisovat injekce, vedlejší účinky, váhu a stravu a dostávat připomínky. Záznamy se uchovávají ve vašem zařízení."
+        ]
+      },
+      {
+        "h": "Nejde o zdravotnický prostředek",
+        "list": [
+          "Shotday není zdravotnický prostředek; nestanovuje diagnózu, neléčí, nenavrhuje ani nemění dávky a nenahrazuje radu vašeho lékaře.",
+          "Graf „Odhadovaná hladina léku“ je hrubý model založený na injekcích, které zapíšete, nikoli měření, a slouží pouze pro informaci; nepoužívejte jej k rozhodování o léčbě.",
+          "Lék vždy užívejte podle pokynů svého lékaře a podle příbalové informace. V naléhavém případě volejte místní číslo tísňového volání.",
+          "Včasné doručení připomínek závisí na nastavení oznámení, režimu soustředění a baterie ve vašem zařízení; nespoléhejte se pouze na připomínky."
+        ]
+      },
+      {
+        "h": "Předplatné Shotday Plus",
+        "list": [
+          "Zapisování injekcí a obrazovka Dnes jsou zdarma. Zpráva pro lékaře, vzorce vedlejších účinků, rychlé přidání z widgetů a soukromé fotky vyžadují Shotday Plus.",
+          "Nabízíme roční a týdenní plán; aktuální ceny jsou uvedeny v aplikaci a v obchodě ve vaší místní měně. Roční plán může pro nové předplatitele začínat 7denní bezplatnou zkušební verzí; pokud ji nezrušíte před jejím koncem, bude plán zpoplatněn.",
+          "Platba se při potvrzení nákupu strhne z vašeho Apple ID nebo účtu Google. Předplatné se automaticky obnovuje, pokud není zrušeno alespoň 24 hodin před koncem aktuálního období.",
+          "Předplatné můžete spravovat a zrušit v nastavení předplatného v App Storu nebo na Google Play. Vrácení peněz se řídí pravidly obchodu a žádá se o ně prostřednictvím obchodu."
+        ]
+      },
+      {
+        "h": "Vaše data a zálohy",
+        "p": [
+          "Protože se vaše záznamy uchovávají ve vašem zařízení, může ztráta zařízení nebo smazání aplikace vést ke ztrátě dat. Doporučujeme důležité záznamy exportovat do CSV nebo mít zapnuté zálohování zařízení."
+        ]
+      },
+      {
+        "h": "Ochranné známky a nezávislost",
+        "p": [
+          "Shotday není spojen s žádným výrobcem léčiv ani jím není schválen. Názvy léků zobrazené v aplikaci jsou registrované ochranné známky jejich vlastníků a používají se pouze proto, abyste si mohli vybrat svůj lék. Apple, Google a RevenueCat za tuto službu neodpovídají."
+        ]
+      },
+      {
+        "h": "Přijatelné používání",
+        "list": [
+          "Používejte aplikaci v souladu se zákonem a k osobnímu sledování.",
+          "Aplikaci nekopírujte, neprovádějte její zpětnou analýzu a nepokoušejte se obejít její ochranná opatření."
+        ]
+      },
+      {
+        "h": "Omezení odpovědnosti",
+        "p": [
+          "Shotday se poskytuje „tak, jak je“. V rozsahu povoleném zákonem neodpovídáme za škody vzniklé v důsledku rozhodnutí o léčbě učiněných na základě aplikace, nedoručených připomínek nebo ztráty dat ve vašem zařízení. Vaše zákonná práva spotřebitele tím nejsou dotčena."
+        ]
+      },
+      {
+        "h": "Změny a kontakt",
+        "p": [
+          "Pokud tyto podmínky změníme, zveřejníme aktuální verzi na této stránce. S jakýmikoli dotazy se na nás obraťte."
+        ]
+      },
+      {
+        "h": "Poskytovatel",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Podpora Shotday · Puhu Software",
+    "description": "Připomínky Shotday, Zdraví a Health Connect, předplatné, vaše data a časté dotazy.",
+    "kicker": "Podpora",
+    "h1": "Podpora Shotday",
+    "intro": "Pokud si nevíte rady, podívejte se na odpovědi níže. Pokud tu svou nenajdete, napište nám e-mail; uvedete-li model telefonu, verzi aplikace (najdete ji na stránce v obchodě) a co vidíte, pomůžete nám vyřešit váš problém rychleji. Zdravotní dotazy prosím směřujte na svého lékaře.",
+    "contactHead": "Kontakt",
+    "contactText": "E-mail:",
+    "faqHead": "Časté dotazy",
+    "faq": [
+      {
+        "q": "Je Shotday zdarma?",
+        "a": [
+          "Zapisování injekcí, odpočet a obrazovka Dnes jsou zdarma. Zpráva pro lékaře, vzorce vedlejších účinků, rychlé přidání z widgetů a soukromé fotky jsou součástí Shotday Plus. Roční plán může začínat 7denní bezplatnou zkušební verzí."
+        ]
+      },
+      {
+        "q": "Kde jsou moje data? Potřebuji účet?",
+        "a": [
+          "Žádný účet není. Všechny vaše záznamy zůstávají v telefonu a nikdy se nám neodesílají. Při výměně telefonu použijte přenos zařízení přes iCloud nebo Google, nebo si vytvořte soubor CSV volbou Já › Exportovat moje data."
+        ]
+      },
+      {
+        "q": "Nechodí mi připomínky",
+        "a": [
+          "V Nastavení zkontrolujte, zda jsou pro Shotday povolena oznámení a zda je neblokuje režim soustředění nebo Nerušit. V Androidu je pro včasné připomínky injekce potřeba také oprávnění „Budíky a připomenutí“. V aplikaci v části Já › Připomínky uvidíte, které připomínky jsou zapnuté."
+        ]
+      },
+      {
+        "q": "Jak připojím Zdraví nebo Health Connect?",
+        "a": [
+          "Na obrazovce Já zapněte přepínač „Synchronizace s aplikací Zdraví“ nebo „Synchronizace s Health Connect“ a v okně oprávnění povolte váhu a výšku. Oprávnění můžete později změnit v aplikaci Zdraví na iPhonu nebo v nastavení Health Connect v Androidu."
+        ]
+      },
+      {
+        "q": "Navrhuje Shotday dávky?",
+        "a": [
+          "Ne. Shotday zobrazuje pouze dávky, které zadáte, a kroky dávky, které vám určil lékař; nikdy dávky nenavrhuje ani nemění. Graf „Hladina léku“ je odhad sloužící pouze pro informaci."
+        ]
+      },
+      {
+        "q": "Jak zruším předplatné?",
+        "a": [
+          "Na iPhonu: Nastavení › vaše jméno › Předplatné › Shotday. V Androidu: Google Play › profil › Platby a předplatné › Předplatné › Shotday. Zrušení nabývá účinnosti na konci aktuálního období."
+        ]
+      },
+      {
+        "q": "Vyměnil(a) jsem telefon – kde je moje Plus?",
+        "a": [
+          "Otevřete Shotday se stejným Apple ID nebo účtem Google a klepněte na Já › Obnovit nákupy."
+        ]
+      },
+      {
+        "q": "Jak smažu všechna svá data?",
+        "a": [
+          "Já › Smazat všechna data trvale odstraní z telefonu všechny záznamy; tuto akci nelze vrátit zpět. Smazáním aplikace se data také odstraní."
+        ]
+      }
+    ]
+  }
+}
