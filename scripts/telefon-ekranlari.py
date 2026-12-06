@@ -13,7 +13,9 @@ durunca üstleri kayık görünüyordu. Bu betik scripts/ekran-ham/ içindeki ha
   3. Tüm ekranlara (Stocky dahil) kamera adası, alt şeridi boş olanlara ana ekran çizgisi çizer.
 
 Ham dosyalar: golden testlerden 600 × 1298 (durum çubuğu yok) ya da gerçek cihaz/simülatör çekiminden 600 × 1304
-(durum çubuğu var; g-charging ve g-request 2026-12-04'te 360garaj-app tanıtım çekiminden, g10 ve g13).
+(durum çubuğu var; g-charging ve g-request 2026-12-04'te 360garaj-app tanıtım çekiminden, g10 ve g13). Shotday (sd-*,
+2026-12-06) glp1-app golden altyapısıyla 393 × 854 pt, 600/393 piksel oranında, üstte 54 pt güvenli alanla çizildi;
+üst bandı boş olduğu için yalnız saat ve simgeler eklenir.
 
 Çalıştırma: python3 scripts/telefon-ekranlari.py   (Pillow gerekir; ham dosyalar değişmez, tekrar çalıştırılabilir)
 """
@@ -54,6 +56,12 @@ def duz_mu(im, satir=6, esik=10):
     bolge = im.crop((0, 0, im.width, satir)).convert('L')
     lo, hi = bolge.getextrema()
     return hi - lo <= esik
+
+
+def ust_bant_bos(im):
+    """Durum çubuğu yüksekliğindeki üst bant tamamen tek renk mi (saat/simge yok)?"""
+    lo, hi = im.crop((0, 0, W, 80)).convert('L').getextrema()
+    return hi - lo <= 4
 
 
 def duz_satirlar(im, y0, y1):
@@ -169,8 +177,13 @@ def main():
     for yol in sorted(HAM.glob('*.webp')):
         im = Image.open(yol).convert('RGB')
         if im.size == (W, H):
-            # 600 × 1304 ham = cihazın kendi durum çubuğuyla çekilmiş (Stocky, simülatör çekimleri).
+            # 600 × 1304 ham: ya cihazın kendi durum çubuğuyla çekilmiş (Stocky, simülatör çekimleri) ya da güvenli alan
+            # payıyla çizilmiş ama üstü boş (Shotday golden çekimleri). Boşsa yalnız saat ve simgeler basılır.
             sonuc = im.copy()
+            if ust_bant_bos(im):
+                zemin = ust_renk(im)
+                murekkep = (255, 255, 255) if luma(zemin) < 128 else (17, 17, 17)
+                sonuc.paste(Image.new('RGB', (W, BANT), murekkep), (0, 0), maske)
         else:
             sonuc = durum_cubugu_ekle(im, maske)
         sonuc = ada_ve_cizgi(sonuc)
