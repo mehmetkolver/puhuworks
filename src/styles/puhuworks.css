@@ -137,7 +137,7 @@
 .pw-product__head{display:grid;grid-template-columns:minmax(0, 1.05fr) minmax(0, 1fr);gap:32px 56px;align-items:start}
 .pw-product__intro{display:flex;flex-direction:column;gap:20px;min-width:0}
 .pw-product__id{display:flex;align-items:center;gap:14px}
-.pw-product__logos{display:flex}
+.pw-product__logos{display:flex;flex:none}
 .pw-product__logo{width:56px;height:56px;border-radius:16px;display:block}
 .pw-product__logo + .pw-product__logo{margin-left:-20px;box-shadow:0 0 0 3px var(--surface)}
 .pw-product__tagline{font:600 14px/1.3 var(--font-sans);color:var(--accent)}
@@ -238,6 +238,10 @@ textarea.pw-input{resize:vertical}
  .pw-statrow{gap:10px}
  .pw-statrow .pw-stat__label{font-size:12px}
  .pw-cta-row > a,.pw-cta-row > button{width:100%}
+ /* Ürün kimliği telefonda (2026-12-06): logo ezilmez, ad tek satıra sığar, logo adın hizasında durur. */
+ .pw-product__id{align-items:flex-start;gap:12px}
+ .pw-product__logo{width:48px;height:48px;border-radius:14px}
+ .pw-product__id .pw-h3{font-size:26px;line-height:1.1;padding-top:10px}
  .pw-tabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0, 1fr);width:100%;align-self:stretch;border-radius:18px}
  .pw-tab{white-space:normal;padding:6px 8px;font-size:13px;line-height:1.25;border-radius:14px;text-align:center}
  .pw-phones{justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(-1 * clamp(20px, 12.6px + 1.9cqw, 40px));padding:4px clamp(20px, 12.6px + 1.9cqw, 40px) 24px}
