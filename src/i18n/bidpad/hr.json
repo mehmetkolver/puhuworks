@@ -1,6 +1,8 @@
 {
   "nav": {
     "privacy": "Privatnost",
+    "terms": "Uvjeti korištenja",
+    "support": "Podrška",
     "language": "Jezik",
     "skip": "Preskoči na sadržaj",
     "updated": "Zadnje ažuriranje: 7. prosinca 2026.",
@@ -120,6 +122,185 @@
         "h": "Izmjene",
         "p": [
           "Ako promijenimo ova pravila, objavit ćemo novu verziju na ovoj stranici i ažurirati njezin datum."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Uvjeti korištenja za Bidpad · Puhu Software",
+    "description": "Uvjeti korištenja aplikacije Bidpad i pretplate Bidpad Pro.",
+    "kicker": "Uvjeti korištenja",
+    "h1": "Uvjeti korištenja za Bidpad",
+    "intro": "Upotrebom aplikacije Bidpad prihvaćate uvjete u nastavku. Ako ste aplikaciju preuzeli iz trgovine App Store, primjenjuje se i Appleov standardni licencni ugovor s krajnjim korisnikom (Standard EULA); u slučaju proturječja prednost ima Appleov ugovor.",
+    "eulaLink": "Apple Standard EULA",
+    "sections": [
+      {
+        "h": "Usluga",
+        "p": [
+          "Bidpad je aplikacija za obrtnike i male tvrtke. Ponude i račune izrađujete tako da posao opišete naglas, fotografirate rukom pisanu bilješku ili tipkate, šaljete ih svojim klijentima kao PDF datoteke, bilježite plaćanja i dobivate podsjetnike za naknadne kontakte. Vaši se zapisi čuvaju na vašem uređaju; ako se prijavite, sinkroniziraju se i putem poslužitelja aplikacije Bidpad."
+        ]
+      },
+      {
+        "h": "Za svoje dokumente odgovarate vi",
+        "list": [
+          "Vi odlučujete što ulazi u svaku ponudu i svaki račun: podaci o vašoj tvrtki, cijene, količine, porezna stopa, uvjeti i upute za plaćanje. Provjerite svaki dokument prije nego što ga pošaljete.",
+          "Nacrte izrađene iz vašeg glasa ili iz fotografije piše usluga umjetne inteligencije. Ona može pogrešno čuti, pogrešno pročitati ili nešto izostaviti. Smatrajte ih polazištem i pregledajte svaki redak.",
+          "Bidpad ne pruža pravne, porezne ni računovodstvene savjete. Porezna stopa na dokumentu ona je koju unesete; Bidpad ne utvrđuje koji se porezi primjenjuju na vas. Izvještaji i izvozi sažeci su vaših vlastitih zapisa, a ne porezne prijave.",
+          "U nekim državama račun mora sadržavati određene podatke ili se mora izdati putem državnog sustava e-računa. Bidpad se ne povezuje s takvim sustavima. Provjerite koja se pravila primjenjuju na vašu tvrtku.",
+          "Bidpad nije strana u ugovorima između vas i vaših klijenata. Ne obrađuje plaćanja niti naplaćuje novac za vas; plaćanja se bilježe onako kako ih unesete. Je li prihvaćanje ili potpis zabilježen u aplikaciji pravno dostatan, ovisi o pravu mjesta u kojem radite.",
+          "Pravodobno pristizanje podsjetnika ovisi o postavkama obavijesti, fokusa i baterije na vašem uređaju; nemojte se oslanjati samo na podsjetnike."
+        ]
+      },
+      {
+        "h": "Pretplata Bidpad Pro",
+        "list": [
+          "Izrada ponuda i računa besplatna je, a prva 3 dokumenta (ponude i računi zajedno) možete poslati besplatno. Nakon toga za slanje dokumenta potreban je Bidpad Pro. Pro uključuje i PDF-ove bez retka „Izrađeno u Bidpadu”, automatske podsjetnike za račune, potpune izvještaje i izvoze. Nacrti iz glasa i iz fotografije imaju dnevno ograničenje, koje je uz Pro veće.",
+          "Nude se mjesečni i godišnji plan; trenutačne cijene prikazane su u aplikaciji i u trgovini u vašoj lokalnoj valuti. Godišnji plan može za nove pretplatnike započeti besplatnim probnim razdobljem od 7 dana; ako ne otkažete prije isteka probnog razdoblja, plan se naplaćuje.",
+          "Plaćanje se pri potvrdi kupnje naplaćuje putem vašeg Apple ID-a ili korisničkog računa Google. Pretplate se automatski obnavljaju ako se ne otkažu najmanje 24 sata prije kraja tekućeg razdoblja.",
+          "Pretplatom možete upravljati i otkazati je u postavkama pretplata u trgovini App Store ili Google Play. Povrati novca slijede pravila trgovine i traže se putem trgovine.",
+          "Kada pretplata završi, vaši zapisi ostaju na vašem uređaju i dalje ih možete otvarati, uređivati i izvoziti kao sigurnosnu kopiju; značajke Pro prestaju biti dostupne."
+        ]
+      },
+      {
+        "h": "Korisnički račun i sinkronizacija",
+        "list": [
+          "Prijava je neobavezna. Ako se prijavite, odgovorni ste za to da zadržite pristup načinu prijave koji ste upotrijebili.",
+          "Sinkronizirani podaci imaju ograničenje prostora za pohranu. Kada se prostor popuni, novi rad ostaje na vašem telefonu i aplikacija vas o tome obavještava.",
+          "Sinkronizacija održava vaše telefone usklađenima; ona nije zajamčena sigurnosna kopija. Čuvajte vlastitu kopiju uz Postavke › Tvoji podaci › Napravi sigurnosnu kopiju.",
+          "Svoj korisnički račun možete izbrisati u bilo kojem trenutku uz Postavke › Račun korisnika › Obriši korisnički račun. Možemo ograničiti ili zatvoriti korisnički račun koji se upotrebljava za zlouporabu ili preopterećivanje usluge."
+        ]
+      },
+      {
+        "h": "Nacrti iz glasa i iz fotografije",
+        "p": [
+          "Radi pisanja nacrta, tekst koji ste izgovorili ili upisali, odnosno fotografija vaše bilješke, šalje se na poslužitelj aplikacije Bidpad i usluzi umjetne inteligencije, kako je opisano u pravilima privatnosti. Nemojte uključivati podatke koje ne smijete dijeliti. Dnevna ograničenja štite uslugu i mogu se promijeniti."
+        ]
+      },
+      {
+        "h": "Podaci o vašim klijentima",
+        "p": [
+          "Odgovorni ste za to da imate pravo čuvati i upotrebljavati podatke o klijentima koje unosite te za poruke koje šaljete svojim klijentima. Dokumenti i poruke šalju se iz vaše vlastite aplikacije za e-poštu ili poruke, u vaše ime. Nemojte upotrebljavati Bidpad za slanje poruka koje ljudi nisu tražili."
+        ]
+      },
+      {
+        "h": "Vaši podaci i sigurnosne kopije",
+        "p": [
+          "Ako se ne prijavite, vaši zapisi postoje samo na vašem uređaju: gubitkom uređaja ili brisanjem aplikacije gubite i njih. Preporučujemo da se prijavite radi sinkronizacije ili da redovito spremate datoteku sigurnosne kopije."
+        ]
+      },
+      {
+        "h": "Prihvatljiva upotreba",
+        "list": [
+          "Upotrebljavajte aplikaciju zakonito i za vlastitu tvrtku.",
+          "Nemojte izrađivati lažne ili obmanjujuće dokumente i nemojte se predstavljati kao druga tvrtka.",
+          "Nemojte kopirati aplikaciju, provoditi obrnuti inženjering nad njom niti pokušavati zaobići njezine mjere zaštite te nemojte slati automatizirane zahtjeve usluzi za izradu nacrta."
+        ]
+      },
+      {
+        "h": "Treće strane",
+        "p": [
+          "Apple, Google, OpenAI i RevenueCat nisu odgovorni za ovu uslugu. Njihovi nazivi žigovi su njihovih vlasnika."
+        ]
+      },
+      {
+        "h": "Ograničenje odgovornosti",
+        "p": [
+          "Bidpad se pruža „kakav jest”. U mjeri u kojoj je to dopušteno zakonom, ne odgovaramo za pogreške u dokumentima, iznosima ili porezima, za pogreške u nacrtima umjetne inteligencije, za sporove s vašim klijentima, za izgubljeni prihod, za podsjetnike koji ne stignu ni za gubitak podataka na vašem uređaju. To ne utječe na vaša zakonska prava kao potrošača."
+        ]
+      },
+      {
+        "h": "Izmjene i kontakt",
+        "p": [
+          "Ako promijenimo ove uvjete, objavit ćemo važeću verziju na ovoj stranici i ažurirati njezin datum. Obratite nam se sa svim pitanjima."
+        ]
+      },
+      {
+        "h": "Pružatelj usluge",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Podrška za Bidpad · Puhu Software",
+    "description": "Pomoć za Bidpad: glasovne ponude, slanje dokumenata, prelazak na novi telefon, podsjetnici, pretplate, vaši podaci i česta pitanja.",
+    "kicker": "Podrška",
+    "h1": "Podrška za Bidpad",
+    "intro": "Ako zapnete, pogledajte odgovore u nastavku. Ako ne pronađete svoj, pošaljite nam e-poruku; ako navedete model telefona, verziju aplikacije (prikazana je na stranici u trgovini) i ono što vidite, moći ćemo vam brže pomoći.",
+    "contactHead": "Kontakt",
+    "contactText": "E-pošta:",
+    "faqHead": "Česta pitanja",
+    "faq": [
+      {
+        "q": "Je li Bidpad besplatan?",
+        "a": [
+          "Izrada ponuda i računa besplatna je, a prva 3 dokumenta možete poslati besplatno. Bidpad Pro uklanja ograničenje, miče redak „Izrađeno u Bidpadu” s vaših PDF-ova i dodaje automatske podsjetnike za račune, potpune izvještaje i izvoze. Godišnji plan može započeti besplatnim probnim razdobljem od 7 dana."
+        ]
+      },
+      {
+        "q": "Gdje su moji podaci? Trebam li korisnički račun?",
+        "a": [
+          "Ne trebate korisnički račun. Vaši klijenti, ponude i računi čuvaju se na vašem telefonu. Ako ih želite i na drugom telefonu, otvorite Postavke › Račun korisnika › Prijavi se za sinkronizaciju."
+        ]
+      },
+      {
+        "q": "Kako prijeći na novi telefon?",
+        "a": [
+          "Jednostavan način: prijavite se na starom telefonu, a zatim se istim korisničkim računom prijavite na novom. Vaš će se rad ondje pojaviti.",
+          "Bez korisničkog računa: na starom telefonu otvorite Postavke › Tvoji podaci › Napravi sigurnosnu kopiju i spremite datoteku na iCloud Drive, na Google Drive ili na računalo. Na novom telefonu otvorite Postavke › Tvoji podaci › Vrati iz sigurnosne kopije i odaberite tu datoteku. Vraćanje zamjenjuje ono što se nalazi na tom telefonu."
+        ]
+      },
+      {
+        "q": "Glasovna ponuda ne radi",
+        "a": [
+          "Provjerite jesu li u postavkama telefona za Bidpad dopušteni mikrofon i prepoznavanje govora te jeste li povezani s internetom. Glasovni nacrti imaju dnevno ograničenje; kada ga dosegnete, ponovno su dostupni sljedeći dan. Umjesto toga uvijek možete upisati retke ili upotrijebiti fotografiju svoje bilješke."
+        ]
+      },
+      {
+        "q": "U nacrtu je pogrešna cijena ili stavka",
+        "a": [
+          "Nacrte piše usluga umjetne inteligencije i ona može pogrešno čuti. Dodirnite bilo koji redak da biste ga ispravili prije slanja. Pomaže ako usluge i materijale koje često upotrebljavate spremite pod Više › Artikli: nacrt odande uzima cijene."
+        ]
+      },
+      {
+        "q": "Treba li moj klijent aplikaciju?",
+        "a": [
+          "Ne. Vaš klijent prima PDF putem aplikacije koju odaberete pri slanju, primjerice pošte ili poruka."
+        ]
+      },
+      {
+        "q": "Kako postaviti ili promijeniti porez?",
+        "a": [
+          "Otvorite Postavke › Porez i odaberite stopu ili odaberite Druga stopa i upišite vlastitu (do tri decimale, na primjer 8.875). To je zadana vrijednost za nove dokumente; stopu na pojedinom dokumentu možete promijeniti u njegovim pojedinostima."
+        ]
+      },
+      {
+        "q": "Mogu li slati dokumente na drugom jeziku?",
+        "a": [
+          "Da. Postavke › Jezik dokumenata određuje jezik vaših ponuda, računa i poruke vašem klijentu. Za pojedinog klijenta možete odabrati i drugi jezik na stranici tog klijenta."
+        ]
+      },
+      {
+        "q": "Ne dobivam podsjetnike",
+        "a": [
+          "Provjerite jesu li u postavkama telefona za Bidpad dopuštene obavijesti i ne blokira li ih način rada Fokus ili Ne uznemiravaj. Podsjetnici se šalju vama, a ne vašem klijentu. Automatski podsjetnici prije i nakon datuma dospijeća računa dio su pretplate Bidpad Pro."
+        ]
+      },
+      {
+        "q": "Kako otkazati pretplatu?",
+        "a": [
+          "Na uređaju iPhone: Postavke › vaše ime › Pretplate › Bidpad. Na sustavu Android: Google Play › profil › Plaćanja i pretplate › Pretplate › Bidpad. Otkazivanje stupa na snagu na kraju tekućeg razdoblja."
+        ]
+      },
+      {
+        "q": "Imam novi telefon. Gdje je moj Pro?",
+        "a": [
+          "Otvorite Bidpad s istim Apple ID-om ili istim korisničkim računom Google i dodirnite Postavke › Vrati kupnje."
+        ]
+      },
+      {
+        "q": "Kako izbrisati svoj korisnički račun i podatke?",
+        "a": [
+          "Postavke › Račun korisnika › Obriši korisnički račun odmah uklanja vaš korisnički račun i kopiju vaših podataka na poslužitelju aplikacije Bidpad. Ono što je na vašem telefonu ostaje dok ne izbrišete aplikaciju."
         ]
       }
     ]

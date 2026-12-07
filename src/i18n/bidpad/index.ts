@@ -1,7 +1,8 @@
 /**
- * Bidpad (iOS + Android, sesle teklif ve fatura) gizlilik sayfası (2026-12-07).
- * Uygulama 17 dilde olduğu için sayfa da 17 dilde; metinler <dil>.json içinde (kaynak en.json).
- * Uygulamadaki bağlantı: /bidpad/<dil>/privacy/ (bidpad apps/bidpad/lib/core/legal.dart).
+ * Bidpad (iOS + Android, sesle teklif ve fatura) sayfaları: gizlilik, kullanım koşulları, destek (2026-12-07).
+ * Uygulama 17 dilde olduğu için sayfalar da 17 dilde; metinler <dil>.json içinde (kaynak en.json).
+ * Uygulamadaki ve mağaza kayıtlarındaki bağlantılar: /bidpad/<dil>/privacy/, /terms/, /support/
+ * (bidpad apps/bidpad/lib/core/legal.dart).
  * Shotday sayfalarının (src/i18n/shotday) düzenini izler. Yasal metindir: değişiklikte avukat görüşü alınır.
  * Metin uygulamanın gerçekte yaptığını anlatır; veri akışı değişirse (bidpad docs/PLAN.md) burası da değişir.
  */
@@ -11,8 +12,10 @@ export { COMPANY };
 
 export interface BSection { h: string; p?: string[]; list?: string[]; company?: boolean }
 export interface BDict {
-  nav: { privacy: string; language: string; skip: string; updated: string; contact: string; copy: string };
+  nav: { privacy: string; terms: string; support: string; language: string; skip: string; updated: string; contact: string; copy: string };
   privacy: { title: string; description: string; kicker: string; h1: string; intro: string; sections: BSection[] };
+  terms: { title: string; description: string; kicker: string; h1: string; intro: string; eulaLink: string; sections: BSection[] };
+  support: { title: string; description: string; kicker: string; h1: string; intro: string; contactHead: string; contactText: string; faqHead: string; faq: { q: string; a: string[] }[] };
 }
 
 /** Uygulamanın dilleri (bidpad apps/bidpad/lib/core/languages.dart). Adresteki kod küçük harf. */
@@ -42,7 +45,7 @@ export function getB(lang: string): BDict {
   return files[`./${lang}.json`] ?? files['./en.json'];
 }
 
-export type BPage = 'privacy';
+export type BPage = 'privacy' | 'terms' | 'support';
 export function bpath(lang: string, page: BPage = 'privacy'): string { return `/bidpad/${lang}/${page}/`; }
 export function bdir(lang: string): 'rtl' | 'ltr' { return lang === 'ar' ? 'rtl' : 'ltr'; }
 
@@ -62,3 +65,6 @@ export function companyLines(lang: string): string[] {
   const [a, t, e] = COMPANY_LABELS[lang] ?? COMPANY_LABELS.en;
   return [COMPANY.name, `${a}: ${COMPANY.address}`, `${t}: ${COMPANY.taxOffice}, ${COMPANY.taxNo}`, `${e}: ${COMPANY.email}`];
 }
+
+/** Apple Standart EULA (abonelik koşullarında bağlantı verilir). */
+export const APPLE_EULA = 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';

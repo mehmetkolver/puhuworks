@@ -1,6 +1,8 @@
 {
   "nav": {
     "privacy": "Privacy",
+    "terms": "Terms of use",
+    "support": "Support",
     "language": "Language",
     "skip": "Skip to content",
     "updated": "Last updated: December 7, 2026",
@@ -120,6 +122,185 @@
         "h": "Changes",
         "p": [
           "If we change this policy we will publish the new version on this page and update its date."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Bidpad terms of use · Puhu Software",
+    "description": "Terms of use for the Bidpad app and the Bidpad Pro subscription.",
+    "kicker": "Terms of use",
+    "h1": "Bidpad terms of use",
+    "intro": "By using Bidpad you accept the terms below. If you downloaded the app from the App Store, Apple's Standard End User License Agreement (Standard EULA) also applies; where they conflict, Apple's agreement prevails.",
+    "eulaLink": "Apple Standard EULA",
+    "sections": [
+      {
+        "h": "The service",
+        "p": [
+          "Bidpad is an app for tradespeople and small businesses. You create estimates and invoices by describing the job out loud, by taking a photo of a handwritten note or by typing, send them to your clients as PDF files, record payments and get follow-up reminders. Your records are kept on your device; if you sign in, they are also synced through Bidpad's server."
+        ]
+      },
+      {
+        "h": "Your documents are your responsibility",
+        "list": [
+          "You decide what goes into every estimate and invoice: your business details, prices, quantities, tax rate, terms and payment instructions. Check each document before you send it.",
+          "Drafts made from your voice or from a photo are written by an AI service. They can mishear, misread or leave things out. Treat them as a starting point and review every line.",
+          "Bidpad does not provide legal, tax or accounting advice. The tax rate on a document is the one you enter; Bidpad does not work out which taxes apply to you. Reports and exports are summaries of your own records, not tax filings.",
+          "In some countries an invoice must contain specific information or be issued through a government e-invoicing system. Bidpad does not connect to such systems. Check which rules apply to your business.",
+          "Bidpad is not a party to the agreements between you and your clients. It does not process payments or collect money for you; payments are recorded as you enter them. Whether an approval or a signature captured in the app is legally sufficient depends on the law where you work.",
+          "Timely reminders depend on your device's notification, Focus and battery settings; do not rely on reminders alone."
+        ]
+      },
+      {
+        "h": "Bidpad Pro subscription",
+        "list": [
+          "Creating estimates and invoices is free, and you can send your first 3 documents (estimates and invoices together) for free. After that, sending a document requires Bidpad Pro. Pro also includes PDFs without the “Made with Bidpad” line, automatic invoice reminders, full reports and exports. Voice and photo drafts have a daily limit, which is higher with Pro.",
+          "Monthly and yearly plans are offered; current prices are shown in the app and the store in your local currency. The yearly plan may start with a 7-day free trial for new subscribers; if you do not cancel before the trial ends, the plan is charged.",
+          "Payment is charged to your Apple ID or Google account at confirmation of purchase. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period.",
+          "You can manage and cancel your subscription in your App Store or Google Play subscription settings. Refunds follow the store's rules and are requested through the store.",
+          "When a subscription ends, your records stay on your device and you can still open, edit and export them as a backup; the Pro features stop."
+        ]
+      },
+      {
+        "h": "Account and sync",
+        "list": [
+          "Signing in is optional. If you sign in, you are responsible for keeping access to the sign-in method you used.",
+          "Synced data has a storage limit. When it is full, new work stays on your phone and the app tells you.",
+          "Sync keeps your phones in step; it is not a guaranteed backup. Keep your own copy with Settings › Your data › Back up now.",
+          "You can delete your account at any time with Settings › Account › Delete account. We may limit or close an account that is used to abuse or overload the service."
+        ]
+      },
+      {
+        "h": "Voice and photo drafts",
+        "p": [
+          "To write a draft, the text you spoke or typed, or the photo of your note, is sent to Bidpad's server and to an AI service, as described in the privacy policy. Do not include information you are not allowed to share. The daily limits protect the service and may change."
+        ]
+      },
+      {
+        "h": "Your clients' information",
+        "p": [
+          "You are responsible for having the right to keep and use the client details you enter, and for the messages you send to your clients. Documents and messages are sent from your own mail or messaging app, in your name. Do not use Bidpad to send messages people have not asked for."
+        ]
+      },
+      {
+        "h": "Your data and backups",
+        "p": [
+          "If you do not sign in, your records exist only on your device: losing the device or deleting the app loses them. We recommend signing in to sync, or saving a backup file regularly."
+        ]
+      },
+      {
+        "h": "Acceptable use",
+        "list": [
+          "Use the app lawfully and for your own business.",
+          "Do not create false or misleading documents, and do not pretend to be another business.",
+          "Do not copy, reverse engineer or attempt to bypass protection measures of the app, and do not send automated requests to the drafting service."
+        ]
+      },
+      {
+        "h": "Third parties",
+        "p": [
+          "Apple, Google, OpenAI and RevenueCat are not responsible for this service. Their names are trademarks of their owners."
+        ]
+      },
+      {
+        "h": "Limitation of liability",
+        "p": [
+          "Bidpad is provided “as is”. To the extent permitted by law, we are not liable for errors in documents, amounts or taxes, for mistakes in AI drafts, for disputes with your clients, for lost income, for reminders that do not arrive, or for data loss on your device. Your statutory rights as a consumer are not affected."
+        ]
+      },
+      {
+        "h": "Changes and contact",
+        "p": [
+          "If we change these terms we will publish the current version on this page and update its date. Contact us with any questions."
+        ]
+      },
+      {
+        "h": "Provided by",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Bidpad support · Puhu Software",
+    "description": "Bidpad help: voice estimates, sending documents, moving to a new phone, reminders, subscriptions, your data and frequently asked questions.",
+    "kicker": "Support",
+    "h1": "Bidpad support",
+    "intro": "If you get stuck, check the answers below. If you can't find yours, email us; including your phone model, the app version (shown on the store page) and what you see helps us help you faster.",
+    "contactHead": "Contact",
+    "contactText": "Email:",
+    "faqHead": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Is Bidpad free?",
+        "a": [
+          "Creating estimates and invoices is free, and you can send your first 3 documents for free. Bidpad Pro removes the limit, takes the “Made with Bidpad” line off your PDFs and adds automatic invoice reminders, full reports and exports. The yearly plan can start with a 7-day free trial."
+        ]
+      },
+      {
+        "q": "Where is my data? Do I need an account?",
+        "a": [
+          "You don't need an account. Your clients, estimates and invoices are kept on your phone. If you want them on another phone too, open Settings › Account › Sign in to sync."
+        ]
+      },
+      {
+        "q": "How do I move to a new phone?",
+        "a": [
+          "The easy way: sign in on the old phone, then sign in with the same account on the new one. Your work shows up there.",
+          "Without an account: on the old phone open Settings › Your data › Back up now and save the file to iCloud Drive, Google Drive or your computer. On the new phone open Settings › Your data › Restore from a backup and pick that file. Restoring replaces what is on that phone."
+        ]
+      },
+      {
+        "q": "The voice estimate doesn't work",
+        "a": [
+          "Check that the microphone and speech recognition are allowed for Bidpad in your phone's settings and that you are online. Voice drafts have a daily limit; when you reach it, they come back the next day. You can always type the lines or use a photo of your note instead."
+        ]
+      },
+      {
+        "q": "The draft got a price or an item wrong",
+        "a": [
+          "Drafts are written by an AI service and can mishear. Tap any line to fix it before you send. Saving the services and materials you use often under More › Items helps: the draft takes its prices from there."
+        ]
+      },
+      {
+        "q": "Does my client need the app?",
+        "a": [
+          "No. Your client receives a PDF through the app you choose when sending, such as mail or messages."
+        ]
+      },
+      {
+        "q": "How do I set or change sales tax?",
+        "a": [
+          "Open Settings › Sales tax and pick a rate, or choose Other rate and type your own (up to three decimals, for example 8.875). This is the default for new documents; you can change the rate on a single document in its details."
+        ]
+      },
+      {
+        "q": "Can I send documents in another language?",
+        "a": [
+          "Yes. Settings › Document language sets the language of your estimates, invoices and the message to your client. You can also choose a different language for a single client on that client's page."
+        ]
+      },
+      {
+        "q": "I'm not getting reminders",
+        "a": [
+          "Check that notifications are allowed for Bidpad in your phone's settings and that a Focus or Do Not Disturb mode isn't blocking them. Reminders are sent to you, not to your client. Automatic reminders before and after an invoice's due date are part of Bidpad Pro."
+        ]
+      },
+      {
+        "q": "How do I cancel my subscription?",
+        "a": [
+          "On iPhone: Settings › your name › Subscriptions › Bidpad. On Android: Google Play › profile › Payments & subscriptions › Subscriptions › Bidpad. Cancellation takes effect at the end of the current period."
+        ]
+      },
+      {
+        "q": "I changed phones. Where is my Pro?",
+        "a": [
+          "Open Bidpad with the same Apple ID or Google account and tap Settings › Restore purchases."
+        ]
+      },
+      {
+        "q": "How do I delete my account and my data?",
+        "a": [
+          "Settings › Account › Delete account removes your account and the copy of your data on Bidpad's server straight away. What is on your phone stays until you delete the app."
         ]
       }
     ]

@@ -1,6 +1,8 @@
 {
   "nav": {
     "privacy": "Prywatność",
+    "terms": "Warunki korzystania",
+    "support": "Pomoc",
     "language": "Język",
     "skip": "Przejdź do treści",
     "updated": "Ostatnia aktualizacja: 7 grudnia 2026 r.",
@@ -120,6 +122,185 @@
         "h": "Zmiany",
         "p": [
           "Jeśli zmienimy niniejszą politykę, opublikujemy nową wersję na tej stronie i zaktualizujemy jej datę."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Warunki korzystania z Bidpad · Puhu Software",
+    "description": "Warunki korzystania z aplikacji Bidpad i subskrypcji Bidpad Pro.",
+    "kicker": "Warunki korzystania",
+    "h1": "Warunki korzystania z Bidpad",
+    "intro": "Korzystając z Bidpad, akceptują Państwo poniższe warunki. Jeśli pobrali Państwo aplikację z App Store, zastosowanie ma również standardowa umowa licencyjna użytkownika końcowego Apple (standardowa umowa EULA); w razie sprzeczności pierwszeństwo ma umowa Apple.",
+    "eulaLink": "Standardowa umowa EULA Apple (Apple Standard EULA)",
+    "sections": [
+      {
+        "h": "Usługa",
+        "p": [
+          "Bidpad to aplikacja dla fachowców i małych firm. Tworzą Państwo wyceny i faktury, opisując zlecenie na głos, robiąc zdjęcie odręcznej notatki lub wpisując tekst, wysyłają je Państwo swoim klientom jako pliki PDF, rejestrują płatności i otrzymują przypomnienia o zaplanowanych kontaktach. Państwa zapisy są przechowywane na Państwa urządzeniu; jeśli się Państwo zalogują, są również synchronizowane za pośrednictwem serwera Bidpad."
+        ]
+      },
+      {
+        "h": "Za swoje dokumenty odpowiadają Państwo sami",
+        "list": [
+          "To Państwo decydują, co znajdzie się w każdej wycenie i fakturze: dane Państwa firmy, ceny, ilości, stawka podatku, warunki i dane do płatności. Każdy dokument należy sprawdzić przed wysłaniem.",
+          "Projekty przygotowane na podstawie Państwa głosu lub zdjęcia są pisane przez usługę AI. Usługa ta może coś źle usłyszeć, źle odczytać lub pominąć. Projekty należy traktować jako punkt wyjścia i sprawdzić każdą pozycję.",
+          "Bidpad nie udziela porad prawnych, podatkowych ani księgowych. Stawka podatku na dokumencie to stawka, którą Państwo wprowadzają; Bidpad nie ustala, jakie podatki mają do Państwa zastosowanie. Raporty i eksporty są podsumowaniami Państwa własnych zapisów, a nie deklaracjami podatkowymi.",
+          "W niektórych krajach faktura musi zawierać określone informacje lub zostać wystawiona za pośrednictwem państwowego systemu e-fakturowania. Bidpad nie łączy się z takimi systemami. Należy sprawdzić, jakie przepisy obowiązują Państwa firmę.",
+          "Bidpad nie jest stroną umów zawieranych między Państwem a Państwa klientami. Nie przetwarza płatności ani nie pobiera pieniędzy w Państwa imieniu; płatności są rejestrowane tak, jak je Państwo wprowadzają. To, czy zatwierdzenie lub podpis złożony w aplikacji jest prawnie wystarczający, zależy od prawa obowiązującego w miejscu, w którym Państwo pracują.",
+          "Terminowość przypomnień zależy od ustawień powiadomień, trybu skupienia i baterii na Państwa urządzeniu; nie należy polegać wyłącznie na przypomnieniach."
+        ]
+      },
+      {
+        "h": "Subskrypcja Bidpad Pro",
+        "list": [
+          "Tworzenie wycen i faktur jest bezpłatne, a pierwsze 3 dokumenty (wyceny i faktury łącznie) mogą Państwo wysłać bezpłatnie. Później wysłanie dokumentu wymaga Bidpad Pro. Pro obejmuje także pliki PDF bez linijki „Wykonano w Bidpad”, automatyczne przypomnienia o fakturach, pełne raporty i eksporty. Projekty głosowe i projekty ze zdjęć mają dzienny limit, który w Pro jest wyższy.",
+          "Dostępne są plany miesięczny i roczny; aktualne ceny są wyświetlane w aplikacji i w sklepie w Państwa lokalnej walucie. Plan roczny może dla nowych subskrybentów rozpoczynać się od 7-dniowego bezpłatnego okresu próbnego; jeśli nie anulują Państwo subskrypcji przed końcem okresu próbnego, opłata za plan zostanie pobrana.",
+          "Płatność obciąża Państwa Apple ID lub konto Google w momencie potwierdzenia zakupu. Subskrypcje odnawiają się automatycznie, chyba że zostaną anulowane co najmniej 24 godziny przed końcem bieżącego okresu.",
+          "Subskrypcją mogą Państwo zarządzać i mogą ją Państwo anulować w ustawieniach subskrypcji App Store lub Google Play. Zwroty podlegają zasadom sklepu i należy o nie wnioskować za pośrednictwem sklepu.",
+          "Gdy subskrypcja się kończy, Państwa zapisy pozostają na Państwa urządzeniu i nadal mogą je Państwo otwierać, edytować i eksportować jako kopię zapasową; funkcje Pro przestają działać."
+        ]
+      },
+      {
+        "h": "Konto i synchronizacja",
+        "list": [
+          "Logowanie jest opcjonalne. Jeśli się Państwo zalogują, odpowiadają Państwo za zachowanie dostępu do użytej metody logowania.",
+          "Zsynchronizowane dane mają limit miejsca. Gdy miejsce się wyczerpie, nowa praca pozostaje na Państwa telefonie, a aplikacja o tym informuje.",
+          "Synchronizacja utrzymuje zgodność danych na Państwa telefonach; nie jest gwarantowaną kopią zapasową. Prosimy przechowywać własną kopię, korzystając z opcji Ustawienia › Twoje dane › Utwórz kopię teraz.",
+          "Konto mogą Państwo usunąć w dowolnym momencie za pomocą opcji Ustawienia › Konto › Usuń konto. Możemy ograniczyć lub zamknąć konto, które jest wykorzystywane do nadużywania lub przeciążania usługi."
+        ]
+      },
+      {
+        "h": "Projekty głosowe i ze zdjęć",
+        "p": [
+          "Aby napisać projekt, tekst, który Państwo wypowiedzieli lub wpisali, albo zdjęcie Państwa notatki jest wysyłane na serwer Bidpad i do usługi AI, zgodnie z opisem w polityce prywatności. Prosimy nie podawać informacji, których nie wolno Państwu udostępniać. Dzienne limity chronią usługę i mogą ulec zmianie."
+        ]
+      },
+      {
+        "h": "Informacje o Państwa klientach",
+        "p": [
+          "Odpowiadają Państwo za posiadanie prawa do przechowywania i wykorzystywania wprowadzanych danych klientów oraz za wiadomości wysyłane do Państwa klientów. Dokumenty i wiadomości są wysyłane z Państwa własnej aplikacji pocztowej lub komunikatora, w Państwa imieniu. Prosimy nie używać Bidpad do wysyłania wiadomości, o które odbiorcy nie prosili."
+        ]
+      },
+      {
+        "h": "Państwa dane i kopie zapasowe",
+        "p": [
+          "Jeśli się Państwo nie zalogują, Państwa zapisy istnieją wyłącznie na Państwa urządzeniu: utrata urządzenia lub usunięcie aplikacji oznacza ich utratę. Zalecamy zalogowanie się w celu synchronizacji lub regularne zapisywanie pliku kopii zapasowej."
+        ]
+      },
+      {
+        "h": "Dozwolone korzystanie",
+        "list": [
+          "Z aplikacji należy korzystać zgodnie z prawem i na potrzeby własnej firmy.",
+          "Nie wolno tworzyć fałszywych ani wprowadzających w błąd dokumentów ani podszywać się pod inną firmę.",
+          "Nie wolno kopiować aplikacji, poddawać jej inżynierii wstecznej ani próbować obchodzić jej zabezpieczeń; nie wolno też wysyłać zautomatyzowanych żądań do usługi przygotowywania projektów."
+        ]
+      },
+      {
+        "h": "Podmioty trzecie",
+        "p": [
+          "Apple, Google, OpenAI i RevenueCat nie odpowiadają za tę usługę. Ich nazwy są znakami towarowymi ich właścicieli."
+        ]
+      },
+      {
+        "h": "Ograniczenie odpowiedzialności",
+        "p": [
+          "Bidpad jest udostępniany „w stanie, w jakim jest”. W zakresie dozwolonym przez prawo nie ponosimy odpowiedzialności za błędy w dokumentach, kwotach lub podatkach, za pomyłki w projektach AI, za spory z Państwa klientami, za utracone dochody, za przypomnienia, które nie dotrą, ani za utratę danych na Państwa urządzeniu. Nie narusza to praw przysługujących Państwu jako konsumentom na mocy przepisów prawa."
+        ]
+      },
+      {
+        "h": "Zmiany i kontakt",
+        "p": [
+          "Jeśli zmienimy niniejsze warunki, opublikujemy aktualną wersję na tej stronie i zaktualizujemy jej datę. W razie jakichkolwiek pytań prosimy o kontakt."
+        ]
+      },
+      {
+        "h": "Usługodawca",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Pomoc Bidpad · Puhu Software",
+    "description": "Pomoc Bidpad: wyceny głosowe, wysyłanie dokumentów, przenoszenie na nowy telefon, przypomnienia, subskrypcje, Państwa dane i najczęściej zadawane pytania.",
+    "kicker": "Pomoc",
+    "h1": "Pomoc Bidpad",
+    "intro": "W razie trudności prosimy sprawdzić poniższe odpowiedzi. Jeśli nie ma wśród nich odpowiedzi na Państwa pytanie, prosimy o wiadomość e-mail; podanie modelu telefonu, wersji aplikacji (widocznej na stronie w sklepie) oraz tego, co Państwo widzą, pozwoli nam szybciej pomóc.",
+    "contactHead": "Kontakt",
+    "contactText": "E-mail:",
+    "faqHead": "Najczęściej zadawane pytania",
+    "faq": [
+      {
+        "q": "Czy Bidpad jest bezpłatny?",
+        "a": [
+          "Tworzenie wycen i faktur jest bezpłatne, a pierwsze 3 dokumenty mogą Państwo wysłać bezpłatnie. Bidpad Pro znosi ten limit, usuwa z Państwa plików PDF linijkę „Wykonano w Bidpad” oraz dodaje automatyczne przypomnienia o fakturach, pełne raporty i eksporty. Plan roczny może rozpoczynać się od 7-dniowego bezpłatnego okresu próbnego."
+        ]
+      },
+      {
+        "q": "Gdzie są moje dane? Czy potrzebuję konta?",
+        "a": [
+          "Konto nie jest potrzebne. Państwa klienci, wyceny i faktury są przechowywane na Państwa telefonie. Jeśli chcą je Państwo mieć także na innym telefonie, należy otworzyć Ustawienia › Konto › Zaloguj się, aby synchronizować."
+        ]
+      },
+      {
+        "q": "Jak przenieść się na nowy telefon?",
+        "a": [
+          "Prosty sposób: należy zalogować się na starym telefonie, a następnie zalogować się na to samo konto na nowym. Państwa praca pojawi się tam.",
+          "Bez konta: na starym telefonie należy otworzyć Ustawienia › Twoje dane › Utwórz kopię teraz i zapisać plik w iCloud Drive, na Google Drive lub na komputerze. Na nowym telefonie należy otworzyć Ustawienia › Twoje dane › Przywróć z kopii i wybrać ten plik. Przywrócenie zastępuje to, co znajduje się na tym telefonie."
+        ]
+      },
+      {
+        "q": "Wycena głosowa nie działa",
+        "a": [
+          "Prosimy sprawdzić, czy w ustawieniach telefonu mikrofon i rozpoznawanie mowy są dozwolone dla Bidpad oraz czy mają Państwo połączenie z internetem. Projekty głosowe mają dzienny limit; po jego osiągnięciu są ponownie dostępne następnego dnia. Zawsze mogą Państwo zamiast tego wpisać pozycje lub użyć zdjęcia swojej notatki."
+        ]
+      },
+      {
+        "q": "W projekcie jest błędna cena lub pozycja",
+        "a": [
+          "Projekty są pisane przez usługę AI, która może coś źle usłyszeć. Przed wysłaniem należy dotknąć dowolnej pozycji, aby ją poprawić. Pomaga zapisanie często używanych usług i materiałów w Więcej › Pozycje: projekt pobiera stamtąd ceny."
+        ]
+      },
+      {
+        "q": "Czy mój klient potrzebuje aplikacji?",
+        "a": [
+          "Nie. Państwa klient otrzymuje plik PDF przez aplikację wybraną przez Państwa przy wysyłaniu, na przykład pocztę lub wiadomości."
+        ]
+      },
+      {
+        "q": "Jak ustawić lub zmienić podatek?",
+        "a": [
+          "Należy otworzyć Ustawienia › Podatek i wybrać stawkę albo wybrać opcję Inna stawka i wpisać własną (do trzech miejsc dziesiętnych, na przykład 8.875). Jest to stawka domyślna dla nowych dokumentów; stawkę w pojedynczym dokumencie można zmienić w jego szczegółach."
+        ]
+      },
+      {
+        "q": "Czy mogę wysyłać dokumenty w innym języku?",
+        "a": [
+          "Tak. Opcja Ustawienia › Język dokumentów ustawia język Państwa wycen, faktur i wiadomości do klienta. Dla pojedynczego klienta mogą Państwo również wybrać inny język na stronie tego klienta."
+        ]
+      },
+      {
+        "q": "Nie dostaję przypomnień",
+        "a": [
+          "Prosimy sprawdzić, czy w ustawieniach telefonu powiadomienia są dozwolone dla Bidpad oraz czy nie blokuje ich tryb skupienia lub tryb Nie przeszkadzać. Przypomnienia są wysyłane do Państwa, a nie do Państwa klienta. Automatyczne przypomnienia przed terminem płatności faktury i po nim są częścią Bidpad Pro."
+        ]
+      },
+      {
+        "q": "Jak anulować subskrypcję?",
+        "a": [
+          "Na urządzeniu iPhone: Ustawienia › Państwa imię i nazwisko › Subskrypcje › Bidpad. W systemie Android: Google Play › profil › Płatności i subskrypcje › Subskrypcje › Bidpad. Anulowanie zaczyna obowiązywać z końcem bieżącego okresu."
+        ]
+      },
+      {
+        "q": "Mam nowy telefon. Gdzie jest moje Pro?",
+        "a": [
+          "Należy otworzyć Bidpad z tym samym Apple ID lub kontem Google i dotknąć Ustawienia › Przywróć zakupy."
+        ]
+      },
+      {
+        "q": "Jak usunąć konto i dane?",
+        "a": [
+          "Opcja Ustawienia › Konto › Usuń konto natychmiast usuwa Państwa konto oraz kopię Państwa danych na serwerze Bidpad. To, co znajduje się na Państwa telefonie, pozostaje do czasu usunięcia aplikacji."
         ]
       }
     ]

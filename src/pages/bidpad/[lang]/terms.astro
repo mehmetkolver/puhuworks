@@ -1,0 +1,16 @@
+---
+import BidpadBase from '../../../layouts/BidpadBase.astro';
+import BHeader from '../../../components/bidpad/BHeader.astro';
+import BFooter from '../../../components/bidpad/BFooter.astro';
+import BLegal from '../../../components/bidpad/BLegal.astro';
+import { BAVAILABLE, getB } from '../../../i18n/bidpad';
+
+export function getStaticPaths() { return BAVAILABLE.map((l) => ({ params: { lang: l.code } })); }
+const { lang } = Astro.params as { lang: string };
+const t = getB(lang).terms;
+---
+<BidpadBase lang={lang} page={'terms'} title={t.title} description={t.description}>
+  <BHeader lang={lang} page={'terms'} />
+  <BLegal lang={lang} kind="terms" />
+  <BFooter lang={lang} />
+</BidpadBase>

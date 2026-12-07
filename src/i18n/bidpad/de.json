@@ -1,6 +1,8 @@
 {
   "nav": {
     "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "support": "Support",
     "language": "Sprache",
     "skip": "Zum Inhalt springen",
     "updated": "Zuletzt aktualisiert: 7. Dezember 2026",
@@ -120,6 +122,185 @@
         "h": "Änderungen",
         "p": [
           "Wenn wir diese Datenschutzerklärung ändern, veröffentlichen wir die neue Fassung auf dieser Seite und aktualisieren ihr Datum."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Nutzungsbedingungen von Bidpad · Puhu Software",
+    "description": "Nutzungsbedingungen für die App Bidpad und das Abonnement Bidpad Pro.",
+    "kicker": "Nutzungsbedingungen",
+    "h1": "Nutzungsbedingungen von Bidpad",
+    "intro": "Mit der Nutzung von Bidpad akzeptieren Sie die folgenden Bedingungen. Wenn Sie die App aus dem App Store geladen haben, gilt zusätzlich der Standard-Endbenutzer-Lizenzvertrag von Apple (Standard EULA); bei Widersprüchen hat der Vertrag von Apple Vorrang.",
+    "eulaLink": "Apple Standard EULA",
+    "sections": [
+      {
+        "h": "Der Dienst",
+        "p": [
+          "Bidpad ist eine App für Handwerker und kleine Unternehmen. Sie erstellen Angebote und Rechnungen, indem Sie den Auftrag laut beschreiben, eine handschriftliche Notiz fotografieren oder tippen, senden sie als PDF-Dateien an Ihre Kunden, erfassen Zahlungen und erhalten Erinnerungen zum Nachfassen. Ihre Datensätze werden auf Ihrem Gerät gespeichert; wenn Sie sich anmelden, werden sie zusätzlich über den Server von Bidpad abgeglichen."
+        ]
+      },
+      {
+        "h": "Für Ihre Dokumente sind Sie verantwortlich",
+        "list": [
+          "Sie entscheiden, was in jedem Angebot und jeder Rechnung steht: Ihre Unternehmensangaben, Preise, Mengen, Steuersatz, Bedingungen und Zahlungshinweise. Prüfen Sie jedes Dokument, bevor Sie es senden.",
+          "Entwürfe aus Ihrer Sprache oder aus einem Foto werden von einem KI-Dienst geschrieben. Dieser kann sich verhören, verlesen oder etwas auslassen. Betrachten Sie die Entwürfe als Ausgangspunkt und prüfen Sie jede Zeile.",
+          "Bidpad leistet keine Rechts-, Steuer- oder Buchhaltungsberatung. Der Steuersatz auf einem Dokument ist der, den Sie eingeben; Bidpad ermittelt nicht, welche Steuern für Sie gelten. Berichte und Exporte sind Zusammenfassungen Ihrer eigenen Datensätze, keine Steuererklärungen.",
+          "In manchen Ländern muss eine Rechnung bestimmte Angaben enthalten oder über ein staatliches E-Rechnungssystem ausgestellt werden. Bidpad ist an solche Systeme nicht angebunden. Prüfen Sie, welche Vorschriften für Ihr Unternehmen gelten.",
+          "Bidpad ist nicht Partei der Vereinbarungen zwischen Ihnen und Ihren Kunden. Bidpad wickelt keine Zahlungen ab und zieht kein Geld für Sie ein; Zahlungen werden so erfasst, wie Sie sie eingeben. Ob eine in der App erfasste Annahme oder Unterschrift rechtlich ausreicht, hängt vom Recht an dem Ort ab, an dem Sie arbeiten.",
+          "Ob Erinnerungen rechtzeitig ankommen, hängt von den Mitteilungs-, Fokus- und Batterieeinstellungen Ihres Geräts ab; verlassen Sie sich nicht allein auf Erinnerungen."
+        ]
+      },
+      {
+        "h": "Abonnement Bidpad Pro",
+        "list": [
+          "Das Erstellen von Angeboten und Rechnungen ist kostenlos, und Ihre ersten 3 Dokumente (Angebote und Rechnungen zusammengerechnet) können Sie kostenlos senden. Danach ist zum Senden eines Dokuments Bidpad Pro erforderlich. Pro umfasst außerdem PDFs ohne die Zeile „Erstellt mit Bidpad“, automatische Rechnungserinnerungen, vollständige Berichte und Exporte. Für Entwürfe aus Sprache und Foto gilt ein Tageslimit, das mit Pro höher ist.",
+          "Es werden ein Monats- und ein Jahresabonnement angeboten; die aktuellen Preise werden in der App und im Store in Ihrer Landeswährung angezeigt. Das Jahresabonnement kann für neue Abonnenten mit einem 7-tägigen kostenlosen Probezeitraum beginnen; wenn Sie nicht vor Ende des Probezeitraums kündigen, wird das Abonnement berechnet.",
+          "Die Zahlung wird bei Bestätigung des Kaufs Ihrer Apple ID oder Ihrem Google-Konto belastet. Abonnements verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums gekündigt werden.",
+          "Sie können Ihr Abonnement in den Abo-Einstellungen des App Store oder von Google Play verwalten und kündigen. Erstattungen richten sich nach den Regeln des Stores und werden über den Store beantragt.",
+          "Wenn ein Abonnement endet, bleiben Ihre Datensätze auf Ihrem Gerät, und Sie können sie weiterhin öffnen, bearbeiten und als Sicherung exportieren; die Pro-Funktionen stehen nicht mehr zur Verfügung."
+        ]
+      },
+      {
+        "h": "Konto und Abgleich",
+        "list": [
+          "Die Anmeldung ist optional. Wenn Sie sich anmelden, sind Sie dafür verantwortlich, den Zugang zu der von Ihnen verwendeten Anmeldemethode zu behalten.",
+          "Für abgeglichene Daten gilt ein Speicherlimit. Wenn der Speicher voll ist, bleibt neue Arbeit auf Ihrem Telefon, und die App weist Sie darauf hin.",
+          "Der Abgleich hält Ihre Telefone auf demselben Stand; er ist keine garantierte Sicherung. Bewahren Sie eine eigene Kopie auf: Einstellungen › Deine Daten › Jetzt sichern.",
+          "Sie können Ihr Konto jederzeit löschen: Einstellungen › Konto › Konto löschen. Wir können ein Konto einschränken oder schließen, das dazu verwendet wird, den Dienst zu missbrauchen oder zu überlasten."
+        ]
+      },
+      {
+        "h": "Entwürfe aus Sprache und Foto",
+        "p": [
+          "Um einen Entwurf zu schreiben, wird der von Ihnen gesprochene oder eingegebene Text oder das Foto Ihrer Notiz an den Server von Bidpad und an einen KI-Dienst gesendet, wie in der Datenschutzerklärung beschrieben. Nehmen Sie keine Informationen auf, die Sie nicht weitergeben dürfen. Die Tageslimits schützen den Dienst und können sich ändern."
+        ]
+      },
+      {
+        "h": "Informationen Ihrer Kunden",
+        "p": [
+          "Sie sind dafür verantwortlich, dass Sie berechtigt sind, die von Ihnen eingegebenen Kundendaten aufzubewahren und zu verwenden, sowie für die Nachrichten, die Sie an Ihre Kunden senden. Dokumente und Nachrichten werden aus Ihrer eigenen Mail- oder Nachrichten-App in Ihrem Namen gesendet. Verwenden Sie Bidpad nicht, um Nachrichten zu senden, die die Empfänger nicht gewünscht haben."
+        ]
+      },
+      {
+        "h": "Ihre Daten und Sicherungen",
+        "p": [
+          "Wenn Sie sich nicht anmelden, existieren Ihre Datensätze nur auf Ihrem Gerät: Wenn Sie das Gerät verlieren oder die App löschen, gehen sie verloren. Wir empfehlen, sich zum Abgleich anzumelden oder regelmäßig eine Sicherungsdatei zu speichern."
+        ]
+      },
+      {
+        "h": "Zulässige Nutzung",
+        "list": [
+          "Nutzen Sie die App rechtmäßig und für Ihr eigenes Unternehmen.",
+          "Erstellen Sie keine falschen oder irreführenden Dokumente und geben Sie sich nicht als ein anderes Unternehmen aus.",
+          "Kopieren Sie die App nicht, unterziehen Sie sie keinem Reverse Engineering und versuchen Sie nicht, ihre Schutzmaßnahmen zu umgehen; senden Sie keine automatisierten Anfragen an den Entwurfsdienst."
+        ]
+      },
+      {
+        "h": "Dritte",
+        "p": [
+          "Apple, Google, OpenAI und RevenueCat sind für diesen Dienst nicht verantwortlich. Ihre Namen sind Marken der jeweiligen Inhaber."
+        ]
+      },
+      {
+        "h": "Haftungsbeschränkung",
+        "p": [
+          "Bidpad wird „wie besehen“ bereitgestellt. Soweit gesetzlich zulässig, haften wir nicht für Fehler in Dokumenten, Beträgen oder Steuern, für Fehler in KI-Entwürfen, für Streitigkeiten mit Ihren Kunden, für entgangene Einnahmen, für Erinnerungen, die nicht ankommen, oder für Datenverlust auf Ihrem Gerät. Ihre gesetzlichen Rechte als Verbraucher bleiben unberührt."
+        ]
+      },
+      {
+        "h": "Änderungen und Kontakt",
+        "p": [
+          "Wenn wir diese Bedingungen ändern, veröffentlichen wir die aktuelle Fassung auf dieser Seite und aktualisieren ihr Datum. Bei Fragen wenden Sie sich bitte an uns."
+        ]
+      },
+      {
+        "h": "Anbieter",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Bidpad-Support · Puhu Software",
+    "description": "Hilfe zu Bidpad: Sprachangebote, Dokumente senden, Umzug auf ein neues Telefon, Erinnerungen, Abonnements, Ihre Daten und häufig gestellte Fragen.",
+    "kicker": "Support",
+    "h1": "Bidpad-Support",
+    "intro": "Wenn Sie nicht weiterkommen, sehen Sie sich die Antworten unten an. Wenn Ihre Frage nicht dabei ist, schreiben Sie uns eine E-Mail; wenn Sie Ihr Telefonmodell, die App-Version (steht auf der Store-Seite) und das, was Sie sehen, angeben, können wir Ihnen schneller helfen.",
+    "contactHead": "Kontakt",
+    "contactText": "E-Mail:",
+    "faqHead": "Häufig gestellte Fragen",
+    "faq": [
+      {
+        "q": "Ist Bidpad kostenlos?",
+        "a": [
+          "Das Erstellen von Angeboten und Rechnungen ist kostenlos, und Ihre ersten 3 Dokumente können Sie kostenlos senden. Bidpad Pro hebt das Limit auf, entfernt die Zeile „Erstellt mit Bidpad“ aus Ihren PDFs und ergänzt automatische Rechnungserinnerungen, vollständige Berichte und Exporte. Das Jahresabonnement kann mit einem 7-tägigen kostenlosen Probezeitraum beginnen."
+        ]
+      },
+      {
+        "q": "Wo sind meine Daten? Brauche ich ein Konto?",
+        "a": [
+          "Sie brauchen kein Konto. Ihre Kunden, Angebote und Rechnungen werden auf Ihrem Telefon gespeichert. Wenn Sie sie auch auf einem anderen Telefon haben möchten, öffnen Sie Einstellungen › Konto › Anmelden zum Abgleich."
+        ]
+      },
+      {
+        "q": "Wie ziehe ich auf ein neues Telefon um?",
+        "a": [
+          "Der einfache Weg: Melden Sie sich auf dem alten Telefon an und dann mit demselben Konto auf dem neuen. Ihre Arbeit erscheint dort.",
+          "Ohne Konto: Öffnen Sie auf dem alten Telefon Einstellungen › Deine Daten › Jetzt sichern und speichern Sie die Datei in iCloud Drive, in Google Drive oder auf Ihrem Computer. Öffnen Sie auf dem neuen Telefon Einstellungen › Deine Daten › Aus Sicherung wiederherstellen und wählen Sie diese Datei aus. Das Wiederherstellen ersetzt, was sich auf diesem Telefon befindet."
+        ]
+      },
+      {
+        "q": "Das Sprachangebot funktioniert nicht",
+        "a": [
+          "Prüfen Sie, ob Mikrofon und Spracherkennung in den Einstellungen Ihres Telefons für Bidpad erlaubt sind und ob Sie online sind. Für Sprachentwürfe gilt ein Tageslimit; wenn Sie es erreichen, stehen sie am nächsten Tag wieder zur Verfügung. Sie können die Zeilen stattdessen jederzeit tippen oder ein Foto Ihrer Notiz verwenden."
+        ]
+      },
+      {
+        "q": "Im Entwurf stimmt ein Preis oder ein Artikel nicht",
+        "a": [
+          "Entwürfe werden von einem KI-Dienst geschrieben, der sich verhören kann. Tippen Sie auf eine beliebige Zeile, um sie vor dem Senden zu korrigieren. Es hilft, häufig genutzte Leistungen und Materialien unter Mehr › Artikel zu speichern: Der Entwurf übernimmt seine Preise von dort."
+        ]
+      },
+      {
+        "q": "Braucht mein Kunde die App?",
+        "a": [
+          "Nein. Ihr Kunde erhält ein PDF über die App, die Sie beim Senden auswählen, zum Beispiel Mail oder Nachrichten."
+        ]
+      },
+      {
+        "q": "Wie lege ich die MwSt. fest oder ändere sie?",
+        "a": [
+          "Öffnen Sie Einstellungen › MwSt. und wählen Sie einen Satz, oder wählen Sie Anderer Satz und geben Sie Ihren eigenen ein (bis zu drei Nachkommastellen, zum Beispiel 8.875). Das ist der Standard für neue Dokumente; den Satz eines einzelnen Dokuments können Sie in dessen Details ändern."
+        ]
+      },
+      {
+        "q": "Kann ich Dokumente in einer anderen Sprache senden?",
+        "a": [
+          "Ja. Einstellungen › Sprache der Dokumente legt die Sprache Ihrer Angebote, Ihrer Rechnungen und der Nachricht an Ihren Kunden fest. Für einen einzelnen Kunden können Sie auf dessen Seite auch eine andere Sprache wählen."
+        ]
+      },
+      {
+        "q": "Ich bekomme keine Erinnerungen",
+        "a": [
+          "Prüfen Sie, ob Mitteilungen in den Einstellungen Ihres Telefons für Bidpad erlaubt sind und ob kein Fokus und kein Nicht-stören-Modus sie blockiert. Erinnerungen gehen an Sie, nicht an Ihren Kunden. Automatische Erinnerungen vor und nach dem Fälligkeitsdatum einer Rechnung sind Teil von Bidpad Pro."
+        ]
+      },
+      {
+        "q": "Wie kündige ich mein Abonnement?",
+        "a": [
+          "Auf dem iPhone: Einstellungen › Ihr Name › Abonnements › Bidpad. Auf Android: Google Play › Profil › Zahlungen & Abos › Abos › Bidpad. Die Kündigung wird zum Ende des laufenden Zeitraums wirksam."
+        ]
+      },
+      {
+        "q": "Ich habe das Telefon gewechselt. Wo ist mein Pro?",
+        "a": [
+          "Öffnen Sie Bidpad mit derselben Apple ID oder demselben Google-Konto und tippen Sie auf Einstellungen › Käufe wiederherstellen."
+        ]
+      },
+      {
+        "q": "Wie lösche ich mein Konto und meine Daten?",
+        "a": [
+          "Einstellungen › Konto › Konto löschen entfernt Ihr Konto und die Kopie Ihrer Daten auf dem Server von Bidpad sofort. Was auf Ihrem Telefon ist, bleibt, bis Sie die App löschen."
         ]
       }
     ]

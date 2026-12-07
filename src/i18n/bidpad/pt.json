@@ -1,6 +1,8 @@
 {
   "nav": {
     "privacy": "Privacidade",
+    "terms": "Termos de uso",
+    "support": "Suporte",
     "language": "Idioma",
     "skip": "Ir para o conteúdo",
     "updated": "Última atualização: 7 de dezembro de 2026",
@@ -120,6 +122,185 @@
         "h": "Alterações",
         "p": [
           "Se alterarmos esta política, publicaremos a nova versão nesta página e atualizaremos a data dela."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Termos de uso do Bidpad · Puhu Software",
+    "description": "Termos de uso do aplicativo Bidpad e da assinatura Bidpad Pro.",
+    "kicker": "Termos de uso",
+    "h1": "Termos de uso do Bidpad",
+    "intro": "Ao usar o Bidpad, você aceita os termos abaixo. Se você baixou o aplicativo na App Store, o Contrato de Licença de Usuário Final Padrão da Apple (EULA padrão) também se aplica; em caso de conflito, prevalece o contrato da Apple.",
+    "eulaLink": "EULA padrão da Apple (Apple Standard EULA)",
+    "sections": [
+      {
+        "h": "O serviço",
+        "p": [
+          "O Bidpad é um aplicativo para prestadores de serviços e pequenas empresas. Você cria orçamentos e faturas descrevendo o serviço em voz alta, tirando uma foto de uma anotação manuscrita ou digitando, envia-os aos seus clientes como arquivos PDF, registra pagamentos e recebe lembretes de acompanhamento. Seus registros ficam guardados no seu dispositivo; se você entrar na conta, eles também são sincronizados por meio do servidor do Bidpad."
+        ]
+      },
+      {
+        "h": "Seus documentos são de sua responsabilidade",
+        "list": [
+          "Você decide o que entra em cada orçamento e fatura: os dados da sua empresa, preços, quantidades, alíquota de imposto, condições e instruções de pagamento. Confira cada documento antes de enviá-lo.",
+          "Os rascunhos feitos a partir da sua voz ou de uma foto são escritos por um serviço de IA. Esse serviço pode ouvir errado, ler errado ou deixar coisas de fora. Trate os rascunhos como um ponto de partida e revise cada linha.",
+          "O Bidpad não presta consultoria jurídica, tributária ou contábil. A alíquota de imposto de um documento é a que você informa; o Bidpad não determina quais impostos se aplicam a você. Relatórios e exportações são resumos dos seus próprios registros, não declarações fiscais.",
+          "Em alguns países, a fatura precisa conter informações específicas ou ser emitida por meio de um sistema governamental de faturamento eletrônico. O Bidpad não se conecta a esses sistemas. Verifique quais regras se aplicam à sua empresa.",
+          "O Bidpad não é parte nos contratos entre você e seus clientes. Ele não processa pagamentos nem recebe dinheiro por você; os pagamentos são registrados conforme você os informa. Se uma aprovação ou assinatura coletada no aplicativo é juridicamente suficiente depende da lei do lugar onde você trabalha.",
+          "A pontualidade dos lembretes depende dos ajustes de notificações, Foco e bateria do seu dispositivo; não confie apenas nos lembretes."
+        ]
+      },
+      {
+        "h": "Assinatura Bidpad Pro",
+        "list": [
+          "Criar orçamentos e faturas é gratuito, e você pode enviar seus 3 primeiros documentos (orçamentos e faturas somados) gratuitamente. Depois disso, enviar um documento exige o Bidpad Pro. O Pro também inclui PDFs sem a linha “Feito com Bidpad”, lembretes automáticos de faturas, relatórios completos e exportações. Os rascunhos por voz e por foto têm um limite diário, que é maior com o Pro.",
+          "São oferecidos planos mensal e anual; os preços atuais são exibidos no aplicativo e na loja, na sua moeda local. O plano anual pode começar com um teste grátis de 7 dias para novos assinantes; se você não cancelar antes do fim do período de teste, o plano será cobrado.",
+          "O pagamento é cobrado no seu Apple ID ou na sua conta do Google na confirmação da compra. As assinaturas são renovadas automaticamente, a menos que sejam canceladas pelo menos 24 horas antes do fim do período atual.",
+          "Você pode gerenciar e cancelar sua assinatura nos ajustes de assinaturas da App Store ou do Google Play. Os reembolsos seguem as regras da loja e são solicitados por meio dela.",
+          "Quando uma assinatura termina, seus registros permanecem no seu dispositivo e você ainda pode abri-los, editá-los e exportá-los como backup; os recursos do Pro deixam de funcionar."
+        ]
+      },
+      {
+        "h": "Conta e sincronização",
+        "list": [
+          "Entrar na conta é opcional. Se você entrar, é responsável por manter o acesso ao método de login que usou.",
+          "Os dados sincronizados têm um limite de armazenamento. Quando ele é atingido, o trabalho novo fica no seu telefone e o aplicativo avisa você.",
+          "A sincronização mantém seus telefones iguais entre si; ela não é um backup garantido. Mantenha sua própria cópia com Ajustes › Seus dados › Fazer backup agora.",
+          "Você pode excluir sua conta a qualquer momento em Ajustes › Conta › Excluir conta. Podemos limitar ou encerrar uma conta que seja usada para abusar do serviço ou sobrecarregá-lo."
+        ]
+      },
+      {
+        "h": "Rascunhos por voz e por foto",
+        "p": [
+          "Para escrever um rascunho, o texto que você falou ou digitou, ou a foto da sua anotação, é enviado ao servidor do Bidpad e a um serviço de IA, conforme descrito na política de privacidade. Não inclua informações que você não tem permissão para compartilhar. Os limites diários protegem o serviço e podem mudar."
+        ]
+      },
+      {
+        "h": "Informações dos seus clientes",
+        "p": [
+          "Você é responsável por ter o direito de manter e usar os dados de clientes que insere, e pelas mensagens que envia aos seus clientes. Os documentos e as mensagens são enviados do seu próprio aplicativo de e-mail ou de mensagens, em seu nome. Não use o Bidpad para enviar mensagens que as pessoas não solicitaram."
+        ]
+      },
+      {
+        "h": "Seus dados e backups",
+        "p": [
+          "Se você não entrar na conta, seus registros existem apenas no seu dispositivo: se você perder o dispositivo ou excluir o aplicativo, eles serão perdidos. Recomendamos entrar na conta para sincronizar ou salvar um arquivo de backup regularmente."
+        ]
+      },
+      {
+        "h": "Uso aceitável",
+        "list": [
+          "Use o aplicativo de forma lícita e para a sua própria empresa.",
+          "Não crie documentos falsos ou enganosos e não se faça passar por outra empresa.",
+          "Não copie o aplicativo, não faça engenharia reversa dele nem tente burlar suas medidas de proteção, e não envie solicitações automatizadas ao serviço de elaboração de rascunhos."
+        ]
+      },
+      {
+        "h": "Terceiros",
+        "p": [
+          "Apple, Google, OpenAI e RevenueCat não são responsáveis por este serviço. Seus nomes são marcas comerciais de seus proprietários."
+        ]
+      },
+      {
+        "h": "Limitação de responsabilidade",
+        "p": [
+          "O Bidpad é fornecido “no estado em que se encontra”. Na medida permitida pela lei, não nos responsabilizamos por erros em documentos, valores ou impostos, por falhas nos rascunhos de IA, por disputas com seus clientes, por perda de receita, por lembretes que não chegam ou por perda de dados no seu dispositivo. Seus direitos legais como consumidor não são afetados."
+        ]
+      },
+      {
+        "h": "Alterações e contato",
+        "p": [
+          "Se alterarmos estes termos, publicaremos a versão atual nesta página e atualizaremos a data dela. Fale conosco se tiver qualquer dúvida."
+        ]
+      },
+      {
+        "h": "Fornecido por",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Suporte do Bidpad · Puhu Software",
+    "description": "Ajuda do Bidpad: orçamentos por voz, envio de documentos, mudança para um telefone novo, lembretes, assinaturas, seus dados e perguntas frequentes.",
+    "kicker": "Suporte",
+    "h1": "Suporte do Bidpad",
+    "intro": "Se você tiver alguma dificuldade, confira as respostas abaixo. Se não encontrar a sua, envie um e-mail para nós; informar o modelo do seu telefone, a versão do aplicativo (exibida na página da loja) e o que você vê nos ajuda a atender você mais rápido.",
+    "contactHead": "Contato",
+    "contactText": "E-mail:",
+    "faqHead": "Perguntas frequentes",
+    "faq": [
+      {
+        "q": "O Bidpad é gratuito?",
+        "a": [
+          "Criar orçamentos e faturas é gratuito, e você pode enviar seus 3 primeiros documentos gratuitamente. O Bidpad Pro remove o limite, tira a linha “Feito com Bidpad” dos seus PDFs e adiciona lembretes automáticos de faturas, relatórios completos e exportações. O plano anual pode começar com um teste grátis de 7 dias."
+        ]
+      },
+      {
+        "q": "Onde ficam meus dados? Preciso de uma conta?",
+        "a": [
+          "Você não precisa de uma conta. Seus clientes, orçamentos e faturas ficam guardados no seu telefone. Se quiser tê-los também em outro telefone, abra Ajustes › Conta › Entre para sincronizar."
+        ]
+      },
+      {
+        "q": "Como mudo para um telefone novo?",
+        "a": [
+          "O jeito fácil: entre na conta no telefone antigo e depois entre com a mesma conta no novo. Seu trabalho aparece lá.",
+          "Sem conta: no telefone antigo, abra Ajustes › Seus dados › Fazer backup agora e salve o arquivo no iCloud Drive, no Google Drive ou no seu computador. No telefone novo, abra Ajustes › Seus dados › Restaurar de um backup e escolha esse arquivo. A restauração substitui o que está naquele telefone."
+        ]
+      },
+      {
+        "q": "O orçamento por voz não funciona",
+        "a": [
+          "Verifique se o microfone e o reconhecimento de fala estão permitidos para o Bidpad nos ajustes do seu telefone e se você está conectado à internet. Os rascunhos por voz têm um limite diário; quando você o atinge, eles voltam no dia seguinte. Você sempre pode digitar as linhas ou usar uma foto da sua anotação."
+        ]
+      },
+      {
+        "q": "O rascunho errou um preço ou um item",
+        "a": [
+          "Os rascunhos são escritos por um serviço de IA, que pode ouvir errado. Toque em qualquer linha para corrigi-la antes de enviar. Salvar os serviços e materiais que você usa com frequência em Mais › Itens ajuda: o rascunho busca os preços ali."
+        ]
+      },
+      {
+        "q": "Meu cliente precisa do aplicativo?",
+        "a": [
+          "Não. Seu cliente recebe um PDF pelo aplicativo que você escolher ao enviar, como e-mail ou mensagens."
+        ]
+      },
+      {
+        "q": "Como defino ou altero o imposto?",
+        "a": [
+          "Abra Ajustes › Imposto e escolha uma alíquota, ou escolha Outra alíquota e digite a sua (até três casas decimais, por exemplo 8.875). Esse é o padrão para novos documentos; você pode alterar a alíquota de um único documento nos detalhes dele."
+        ]
+      },
+      {
+        "q": "Posso enviar documentos em outro idioma?",
+        "a": [
+          "Sim. Ajustes › Idioma dos documentos define o idioma dos seus orçamentos, das suas faturas e da mensagem ao seu cliente. Você também pode escolher um idioma diferente para um único cliente na página desse cliente."
+        ]
+      },
+      {
+        "q": "Não estou recebendo lembretes",
+        "a": [
+          "Verifique se as notificações estão permitidas para o Bidpad nos ajustes do seu telefone e se um modo Foco ou Não Perturbe não as está bloqueando. Os lembretes são enviados a você, não ao seu cliente. Os lembretes automáticos antes e depois do vencimento de uma fatura fazem parte do Bidpad Pro."
+        ]
+      },
+      {
+        "q": "Como cancelo minha assinatura?",
+        "a": [
+          "No iPhone: Ajustes › seu nome › Assinaturas › Bidpad. No Android: Google Play › perfil › Pagamentos e assinaturas › Assinaturas › Bidpad. O cancelamento passa a valer no fim do período atual."
+        ]
+      },
+      {
+        "q": "Troquei de telefone. Onde está o meu Pro?",
+        "a": [
+          "Abra o Bidpad com o mesmo Apple ID ou a mesma conta do Google e toque em Ajustes › Restaurar compras."
+        ]
+      },
+      {
+        "q": "Como excluo minha conta e meus dados?",
+        "a": [
+          "Ajustes › Conta › Excluir conta remove imediatamente a sua conta e a cópia dos seus dados no servidor do Bidpad. O que está no seu telefone permanece até que você exclua o aplicativo."
         ]
       }
     ]

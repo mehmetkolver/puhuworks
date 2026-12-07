@@ -1,16 +1,18 @@
 ---
-/** Bidpad gizlilik sayfası (Shotday ile aynı düzen; sitenin .legal stilleri). */
-import { getB, companyLines } from '../../i18n/bidpad';
-interface Props { lang: string }
-const { lang } = Astro.props;
+/** Bidpad gizlilik ve kullanım koşulları sayfası (Shotday ile aynı düzen; sitenin .legal stilleri). */
+import { getB, companyLines, APPLE_EULA } from '../../i18n/bidpad';
+interface Props { lang: string; kind?: 'privacy' | 'terms' }
+const { lang, kind = 'privacy' } = Astro.props;
 const t = getB(lang);
-const P = t.privacy;
+const P = t[kind];
+const eula = kind === 'terms' ? t.terms.eulaLink : null;
 ---
 <main id="icerik" class="pw-wrap legal">
   <p class="pw-overline">{P.kicker}</p>
   <h1 class="pw-h2">{P.h1}</h1>
   <p class="legal__updated">{t.nav.updated}</p>
   <p class="pw-lead">{P.intro}</p>
+  {eula && <p><a href={APPLE_EULA} rel="noopener">{eula}</a></p>}
   {P.sections.map((s) => (
     <section class="legal__section">
       <h2>{s.h}</h2>

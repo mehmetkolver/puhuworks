@@ -1,6 +1,8 @@
 {
   "nav": {
     "privacy": "Privacidad",
+    "terms": "Condiciones de uso",
+    "support": "Soporte",
     "language": "Idioma",
     "skip": "Saltar al contenido",
     "updated": "Última actualización: 7 de diciembre de 2026",
@@ -120,6 +122,185 @@
         "h": "Cambios",
         "p": [
           "Si modificamos esta política, publicaremos la nueva versión en esta página y actualizaremos su fecha."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Condiciones de uso de Bidpad · Puhu Software",
+    "description": "Condiciones de uso de la aplicación Bidpad y de la suscripción Bidpad Pro.",
+    "kicker": "Condiciones de uso",
+    "h1": "Condiciones de uso de Bidpad",
+    "intro": "Al usar Bidpad, usted acepta las condiciones que figuran a continuación. Si descargó la aplicación desde el App Store, también se aplica el Contrato de licencia de usuario final estándar de Apple (Standard EULA); en caso de conflicto entre ambos, prevalece el contrato de Apple.",
+    "eulaLink": "Apple Standard EULA",
+    "sections": [
+      {
+        "h": "El servicio",
+        "p": [
+          "Bidpad es una aplicación para profesionales de oficios y pequeñas empresas. Usted crea presupuestos y facturas describiendo el trabajo en voz alta, haciendo una foto de una nota manuscrita o escribiendo; los envía a sus clientes como archivos PDF, registra los pagos y recibe recordatorios de seguimiento. Sus registros se guardan en su dispositivo; si inicia sesión, también se sincronizan a través del servidor de Bidpad."
+        ]
+      },
+      {
+        "h": "Sus documentos son responsabilidad suya",
+        "list": [
+          "Usted decide qué incluye cada presupuesto y cada factura: los datos de su empresa, los precios, las cantidades, el tipo impositivo, las condiciones y las instrucciones de pago. Revise cada documento antes de enviarlo.",
+          "Los borradores creados a partir de su voz o de una foto los redacta un servicio de IA. Ese servicio puede oír mal, leer mal u omitir cosas. Tómelos como punto de partida y revise cada línea.",
+          "Bidpad no presta asesoramiento jurídico, fiscal ni contable. El tipo impositivo de un documento es el que usted introduce; Bidpad no determina qué impuestos le son aplicables. Los informes y las exportaciones son resúmenes de sus propios registros, no declaraciones de impuestos.",
+          "En algunos países, una factura debe contener información específica o emitirse a través de un sistema público de facturación electrónica. Bidpad no se conecta a esos sistemas. Compruebe qué normas se aplican a su empresa.",
+          "Bidpad no es parte de los acuerdos entre usted y sus clientes. No procesa pagos ni cobra dinero por usted; los pagos se registran tal como usted los introduce. Que una aprobación o una firma recogida en la aplicación sea jurídicamente suficiente depende de la legislación del lugar donde usted trabaja.",
+          "Que los recordatorios lleguen a tiempo depende de los ajustes de notificaciones, de modos de concentración y de batería de su dispositivo; no confíe únicamente en los recordatorios."
+        ]
+      },
+      {
+        "h": "Suscripción Bidpad Pro",
+        "list": [
+          "Crear presupuestos y facturas es gratis, y puede enviar gratis sus 3 primeros documentos (presupuestos y facturas en conjunto). A partir de ahí, para enviar un documento se necesita Bidpad Pro. Pro incluye además PDF sin la línea «Hecho con Bidpad», recordatorios automáticos de facturas, informes completos y exportaciones. Los borradores por voz y por foto tienen un límite diario, que es mayor con Pro.",
+          "Se ofrecen planes mensual y anual; los precios vigentes se muestran en la aplicación y en la tienda en su moneda local. El plan anual puede comenzar con una prueba gratuita de 7 días para nuevos suscriptores; si no cancela antes de que termine la prueba, se cobra el plan.",
+          "El pago se carga a su Apple ID o a su cuenta de Google al confirmar la compra. Las suscripciones se renuevan automáticamente salvo que se cancelen al menos 24 horas antes de que finalice el periodo en curso.",
+          "Puede gestionar y cancelar su suscripción en los ajustes de suscripciones del App Store o de Google Play. Los reembolsos se rigen por las normas de la tienda y se solicitan a través de ella.",
+          "Cuando una suscripción termina, sus registros permanecen en su dispositivo y usted puede seguir abriéndolos, editándolos y exportándolos como copia de seguridad; las funciones Pro dejan de estar disponibles."
+        ]
+      },
+      {
+        "h": "Cuenta y sincronización",
+        "list": [
+          "Iniciar sesión es opcional. Si inicia sesión, usted es responsable de conservar el acceso al método de inicio de sesión que utilizó.",
+          "Los datos sincronizados tienen un límite de almacenamiento. Cuando está lleno, el trabajo nuevo se queda en su teléfono y la aplicación se lo indica.",
+          "La sincronización mantiene sus teléfonos al día entre sí; no es una copia de seguridad garantizada. Conserve su propia copia con Ajustes › Tus datos › Hacer copia ahora.",
+          "Puede eliminar su cuenta en cualquier momento con Ajustes › Cuenta › Eliminar cuenta. Podemos limitar o cerrar una cuenta que se utilice para abusar del servicio o sobrecargarlo."
+        ]
+      },
+      {
+        "h": "Borradores por voz y por foto",
+        "p": [
+          "Para redactar un borrador, el texto que usted ha dicho o escrito, o la foto de su nota, se envía al servidor de Bidpad y a un servicio de IA, como se describe en la política de privacidad. No incluya información que no esté autorizado a compartir. Los límites diarios protegen el servicio y pueden cambiar."
+        ]
+      },
+      {
+        "h": "Información de sus clientes",
+        "p": [
+          "Usted es responsable de tener derecho a conservar y usar los datos de clientes que introduce, así como de los mensajes que envía a sus clientes. Los documentos y los mensajes se envían desde su propia aplicación de correo o de mensajería, en su nombre. No use Bidpad para enviar mensajes que las personas no hayan solicitado."
+        ]
+      },
+      {
+        "h": "Sus datos y copias de seguridad",
+        "p": [
+          "Si no inicia sesión, sus registros solo existen en su dispositivo: si pierde el dispositivo o elimina la aplicación, los pierde. Le recomendamos iniciar sesión para sincronizar o guardar periódicamente un archivo de copia de seguridad."
+        ]
+      },
+      {
+        "h": "Uso aceptable",
+        "list": [
+          "Use la aplicación de forma lícita y para su propia empresa.",
+          "No cree documentos falsos o engañosos ni se haga pasar por otra empresa.",
+          "No copie la aplicación, no le aplique ingeniería inversa ni intente eludir sus medidas de protección, y no envíe solicitudes automatizadas al servicio de redacción."
+        ]
+      },
+      {
+        "h": "Terceros",
+        "p": [
+          "Apple, Google, OpenAI y RevenueCat no son responsables de este servicio. Sus nombres son marcas comerciales de sus respectivos titulares."
+        ]
+      },
+      {
+        "h": "Limitación de responsabilidad",
+        "p": [
+          "Bidpad se proporciona «tal cual». En la medida en que lo permita la ley, no somos responsables de los errores en documentos, importes o impuestos, de los fallos en los borradores de IA, de las disputas con sus clientes, de la pérdida de ingresos, de los recordatorios que no lleguen ni de la pérdida de datos en su dispositivo. Esto no afecta a los derechos que la ley le reconoce como consumidor."
+        ]
+      },
+      {
+        "h": "Cambios y contacto",
+        "p": [
+          "Si modificamos estas condiciones, publicaremos la versión vigente en esta página y actualizaremos su fecha. Póngase en contacto con nosotros si tiene alguna pregunta."
+        ]
+      },
+      {
+        "h": "Prestador del servicio",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Soporte de Bidpad · Puhu Software",
+    "description": "Ayuda de Bidpad: presupuestos por voz, envío de documentos, cambio a un teléfono nuevo, recordatorios, suscripciones, sus datos y preguntas frecuentes.",
+    "kicker": "Soporte",
+    "h1": "Soporte de Bidpad",
+    "intro": "Si se queda atascado, consulte las respuestas que figuran a continuación. Si no encuentra la suya, escríbanos por correo electrónico; indicar el modelo de su teléfono, la versión de la aplicación (aparece en la página de la tienda) y lo que ve en pantalla nos ayuda a ayudarle más rápido.",
+    "contactHead": "Contacto",
+    "contactText": "Correo electrónico:",
+    "faqHead": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "¿Bidpad es gratis?",
+        "a": [
+          "Crear presupuestos y facturas es gratis, y puede enviar gratis sus 3 primeros documentos. Bidpad Pro elimina el límite, quita la línea «Hecho con Bidpad» de sus PDF y añade recordatorios automáticos de facturas, informes completos y exportaciones. El plan anual puede comenzar con una prueba gratuita de 7 días."
+        ]
+      },
+      {
+        "q": "¿Dónde están mis datos? ¿Necesito una cuenta?",
+        "a": [
+          "No necesita ninguna cuenta. Sus clientes, presupuestos y facturas se guardan en su teléfono. Si también los quiere en otro teléfono, abra Ajustes › Cuenta › Inicia sesión para sincronizar."
+        ]
+      },
+      {
+        "q": "¿Cómo paso a un teléfono nuevo?",
+        "a": [
+          "La forma fácil: inicie sesión en el teléfono antiguo y, después, inicie sesión con la misma cuenta en el nuevo. Su trabajo aparecerá allí.",
+          "Sin cuenta: en el teléfono antiguo, abra Ajustes › Tus datos › Hacer copia ahora y guarde el archivo en iCloud Drive, en Google Drive o en su ordenador. En el teléfono nuevo, abra Ajustes › Tus datos › Restaurar una copia y elija ese archivo. La restauración sustituye lo que haya en ese teléfono."
+        ]
+      },
+      {
+        "q": "El presupuesto por voz no funciona",
+        "a": [
+          "Compruebe que el micrófono y el reconocimiento de voz estén permitidos para Bidpad en los ajustes de su teléfono y que tenga conexión a internet. Los borradores por voz tienen un límite diario; cuando lo alcanza, vuelven a estar disponibles al día siguiente. En su lugar, siempre puede escribir las líneas o usar una foto de su nota."
+        ]
+      },
+      {
+        "q": "El borrador tiene mal un precio o un concepto",
+        "a": [
+          "Los borradores los redacta un servicio de IA, que puede oír mal. Toque cualquier línea para corregirla antes de enviar. Guardar en Más › Conceptos los servicios y materiales que usa a menudo ayuda: el borrador toma los precios de ahí."
+        ]
+      },
+      {
+        "q": "¿Mi cliente necesita la aplicación?",
+        "a": [
+          "No. Su cliente recibe un PDF a través de la aplicación que usted elija al enviar, como el correo o los mensajes."
+        ]
+      },
+      {
+        "q": "¿Cómo configuro o cambio el impuesto sobre ventas?",
+        "a": [
+          "Abra Ajustes › Impuesto sobre ventas y elija un tipo impositivo, o seleccione Otra tasa y escriba el suyo (hasta tres decimales, por ejemplo 8.875). Este es el valor predeterminado para los documentos nuevos; puede cambiar el tipo impositivo de un documento concreto en sus detalles."
+        ]
+      },
+      {
+        "q": "¿Puedo enviar documentos en otro idioma?",
+        "a": [
+          "Sí. Ajustes › Idioma de documentos establece el idioma de sus presupuestos, de sus facturas y del mensaje a su cliente. También puede elegir un idioma distinto para un cliente concreto en la página de ese cliente."
+        ]
+      },
+      {
+        "q": "No recibo recordatorios",
+        "a": [
+          "Compruebe que las notificaciones estén permitidas para Bidpad en los ajustes de su teléfono y que no las esté bloqueando un modo de concentración o el modo No molestar. Los recordatorios se le envían a usted, no a su cliente. Los recordatorios automáticos antes y después de la fecha de vencimiento de una factura forman parte de Bidpad Pro."
+        ]
+      },
+      {
+        "q": "¿Cómo cancelo mi suscripción?",
+        "a": [
+          "En iPhone: Ajustes › su nombre › Suscripciones › Bidpad. En Android: Google Play › perfil › Pagos y suscripciones › Suscripciones › Bidpad. La cancelación surte efecto al final del periodo en curso."
+        ]
+      },
+      {
+        "q": "He cambiado de teléfono. ¿Dónde está mi Pro?",
+        "a": [
+          "Abra Bidpad con el mismo Apple ID o la misma cuenta de Google y toque Ajustes › Restaurar compras."
+        ]
+      },
+      {
+        "q": "¿Cómo elimino mi cuenta y mis datos?",
+        "a": [
+          "Ajustes › Cuenta › Eliminar cuenta elimina de inmediato su cuenta y la copia de sus datos que hay en el servidor de Bidpad. Lo que hay en su teléfono permanece hasta que elimine la aplicación."
         ]
       }
     ]

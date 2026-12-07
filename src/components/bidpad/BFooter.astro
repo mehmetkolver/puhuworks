@@ -9,7 +9,9 @@ const t = getB(lang);
   <div class="pw-wrap pw-footer__in">
     <Logo size="sm" href={lang === 'tr' ? '/' : '/en/'} />
     <nav aria-label="Bidpad">
+      <a class="pw-navlink" href={bpath(lang, 'support')}>{t.nav.support}</a>
       <a class="pw-navlink" href={bpath(lang, 'privacy')}>{t.nav.privacy}</a>
+      <a class="pw-navlink" href={bpath(lang, 'terms')}>{t.nav.terms}</a>
       <a class="pw-navlink" href={`mailto:${COMPANY.email}`}>{t.nav.contact}</a>
     </nav>
     <span>{t.nav.copy}</span>

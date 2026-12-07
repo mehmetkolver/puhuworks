@@ -1,6 +1,8 @@
 {
   "nav": {
     "privacy": "Integritet",
+    "terms": "Användarvillkor",
+    "support": "Support",
     "language": "Språk",
     "skip": "Hoppa till innehåll",
     "updated": "Senast uppdaterad: 7 december 2026",
@@ -120,6 +122,185 @@
         "h": "Ändringar",
         "p": [
           "Om vi ändrar den här policyn publicerar vi den nya versionen på den här sidan och uppdaterar dess datum."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Bidpads användarvillkor · Puhu Software",
+    "description": "Användarvillkor för appen Bidpad och prenumerationen Bidpad Pro.",
+    "kicker": "Användarvillkor",
+    "h1": "Bidpads användarvillkor",
+    "intro": "Genom att använda Bidpad godkänner du villkoren nedan. Om du har laddat ned appen från App Store gäller även Apples standardlicensavtal för slutanvändare (standard-EULA); om villkoren strider mot varandra har Apples avtal företräde.",
+    "eulaLink": "Apples standard-EULA (Apple Standard EULA)",
+    "sections": [
+      {
+        "h": "Tjänsten",
+        "p": [
+          "Bidpad är en app för hantverkare och småföretag. Du skapar offerter och fakturor genom att beskriva jobbet högt, genom att fota en handskriven anteckning eller genom att skriva, skickar dem till dina kunder som PDF-filer, registrerar betalningar och får påminnelser om uppföljning. Dina uppgifter sparas på din enhet; om du loggar in synkroniseras de även via Bidpads server."
+        ]
+      },
+      {
+        "h": "Dina dokument är ditt ansvar",
+        "list": [
+          "Du bestämmer vad som står i varje offert och faktura: dina företagsuppgifter, priser, antal, skattesats, villkor och betalningsinstruktioner. Kontrollera varje dokument innan du skickar det.",
+          "Utkast som görs utifrån din röst eller ett foto skrivs av en AI-tjänst. Den kan höra fel, läsa fel eller utelämna saker. Se utkasten som en utgångspunkt och granska varje rad.",
+          "Bidpad ger ingen juridisk rådgivning, skatterådgivning eller redovisningsrådgivning. Skattesatsen på ett dokument är den du anger; Bidpad avgör inte vilka skatter som gäller för dig. Rapporter och exporter är sammanställningar av dina egna uppgifter, inte skattedeklarationer.",
+          "I vissa länder måste en faktura innehålla särskilda uppgifter eller utfärdas via ett statligt system för e-fakturering. Bidpad ansluter inte till sådana system. Kontrollera vilka regler som gäller för ditt företag.",
+          "Bidpad är inte part i avtalen mellan dig och dina kunder. Bidpad hanterar inga betalningar och tar inte emot pengar åt dig; betalningar registreras så som du anger dem. Om ett godkännande eller en signatur som samlas in i appen är juridiskt tillräcklig beror på lagen där du arbetar.",
+          "Om påminnelser kommer i tid beror på enhetens inställningar för notiser, Fokus och batteri; förlita dig inte enbart på påminnelser."
+        ]
+      },
+      {
+        "h": "Prenumerationen Bidpad Pro",
+        "list": [
+          "Det är gratis att skapa offerter och fakturor, och du kan skicka dina första 3 dokument (offerter och fakturor sammanlagt) gratis. Därefter krävs Bidpad Pro för att skicka ett dokument. Pro omfattar också PDF-filer utan raden ”Gjord med Bidpad”, automatiska fakturapåminnelser, fullständiga rapporter och exporter. Röst- och fotoutkast har en daglig gräns som är högre med Pro.",
+          "Månads- och årsprenumerationer erbjuds; aktuella priser visas i appen och i butiken i din lokala valuta. Årsprenumerationen kan börja med en gratis provperiod på 7 dagar för nya prenumeranter; om du inte säger upp den innan provperioden är slut debiteras prenumerationen.",
+          "Betalningen debiteras ditt Apple ID eller Google-konto när köpet bekräftas. Prenumerationer förnyas automatiskt om de inte sägs upp minst 24 timmar före den aktuella periodens slut.",
+          "Du kan hantera och säga upp din prenumeration i prenumerationsinställningarna i App Store eller Google Play. Återbetalningar följer butikens regler och begärs via butiken.",
+          "När en prenumeration upphör finns dina uppgifter kvar på din enhet och du kan fortfarande öppna, redigera och exportera dem som en säkerhetskopia; Pro-funktionerna slutar fungera."
+        ]
+      },
+      {
+        "h": "Konto och synkronisering",
+        "list": [
+          "Det är valfritt att logga in. Om du loggar in ansvarar du för att behålla åtkomsten till den inloggningsmetod du använde.",
+          "Synkroniserade uppgifter har en lagringsgräns. När den är nådd ligger nytt arbete kvar på din telefon och appen meddelar dig.",
+          "Synkroniseringen håller dina telefoner i takt med varandra; den är ingen garanterad säkerhetskopia. Spara en egen kopia med Inställningar › Dina data › Säkerhetskopiera nu.",
+          "Du kan radera ditt konto när som helst med Inställningar › Konto › Radera konto. Vi kan begränsa eller stänga ett konto som används för att missbruka eller överbelasta tjänsten."
+        ]
+      },
+      {
+        "h": "Röst- och fotoutkast",
+        "p": [
+          "För att skriva ett utkast skickas texten du har sagt eller skrivit, eller fotot av din anteckning, till Bidpads server och till en AI-tjänst, enligt beskrivningen i integritetspolicyn. Ta inte med information som du inte får dela. De dagliga gränserna skyddar tjänsten och kan ändras."
+        ]
+      },
+      {
+        "h": "Dina kunders uppgifter",
+        "p": [
+          "Du ansvarar för att du har rätt att spara och använda de kunduppgifter du anger, och för de meddelanden du skickar till dina kunder. Dokument och meddelanden skickas från din egen e-post- eller meddelandeapp, i ditt namn. Använd inte Bidpad för att skicka meddelanden som mottagarna inte har bett om."
+        ]
+      },
+      {
+        "h": "Dina data och säkerhetskopior",
+        "p": [
+          "Om du inte loggar in finns dina uppgifter bara på din enhet: om du tappar bort enheten eller raderar appen går de förlorade. Vi rekommenderar att du loggar in för att synkronisera, eller sparar en säkerhetskopieringsfil regelbundet."
+        ]
+      },
+      {
+        "h": "Tillåten användning",
+        "list": [
+          "Använd appen lagligt och för din egen verksamhet.",
+          "Skapa inte falska eller vilseledande dokument och utge dig inte för att vara ett annat företag.",
+          "Kopiera inte appen, bakåtkompilera den inte och försök inte kringgå dess skyddsåtgärder, och skicka inte automatiserade förfrågningar till tjänsten som tar fram utkast."
+        ]
+      },
+      {
+        "h": "Tredje parter",
+        "p": [
+          "Apple, Google, OpenAI och RevenueCat ansvarar inte för den här tjänsten. Deras namn är varumärken som tillhör deras ägare."
+        ]
+      },
+      {
+        "h": "Ansvarsbegränsning",
+        "p": [
+          "Bidpad tillhandahålls ”i befintligt skick”. I den utsträckning lagen tillåter ansvarar vi inte för fel i dokument, belopp eller skatter, för misstag i AI-utkast, för tvister med dina kunder, för utebliven inkomst, för påminnelser som inte kommer fram eller för dataförlust på din enhet. Dina lagstadgade rättigheter som konsument påverkas inte."
+        ]
+      },
+      {
+        "h": "Ändringar och kontakt",
+        "p": [
+          "Om vi ändrar de här villkoren publicerar vi den aktuella versionen på den här sidan och uppdaterar dess datum. Kontakta oss om du har frågor."
+        ]
+      },
+      {
+        "h": "Tillhandahålls av",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Support för Bidpad · Puhu Software",
+    "description": "Hjälp med Bidpad: röstofferter, skicka dokument, byta till en ny telefon, påminnelser, prenumerationer, dina data och vanliga frågor.",
+    "kicker": "Support",
+    "h1": "Support för Bidpad",
+    "intro": "Om du kör fast kan du titta bland svaren nedan. Hittar du inte ditt svar kan du mejla oss; om du anger din telefonmodell, appversionen (visas på butikssidan) och vad du ser kan vi hjälpa dig snabbare.",
+    "contactHead": "Kontakt",
+    "contactText": "E-post:",
+    "faqHead": "Vanliga frågor",
+    "faq": [
+      {
+        "q": "Är Bidpad gratis?",
+        "a": [
+          "Det är gratis att skapa offerter och fakturor, och du kan skicka dina första 3 dokument gratis. Bidpad Pro tar bort gränsen, tar bort raden ”Gjord med Bidpad” från dina PDF-filer och lägger till automatiska fakturapåminnelser, fullständiga rapporter och exporter. Årsprenumerationen kan börja med en gratis provperiod på 7 dagar."
+        ]
+      },
+      {
+        "q": "Var finns mina data? Behöver jag ett konto?",
+        "a": [
+          "Du behöver inget konto. Dina kunder, offerter och fakturor sparas på din telefon. Om du vill ha dem på en annan telefon också öppnar du Inställningar › Konto › Logga in för att synkronisera."
+        ]
+      },
+      {
+        "q": "Hur byter jag till en ny telefon?",
+        "a": [
+          "Det enkla sättet: logga in på den gamla telefonen och logga sedan in med samma konto på den nya. Ditt arbete dyker upp där.",
+          "Utan konto: öppna Inställningar › Dina data › Säkerhetskopiera nu på den gamla telefonen och spara filen i iCloud Drive, Google Drive eller på din dator. Öppna Inställningar › Dina data › Återställ från en säkerhetskopia på den nya telefonen och välj den filen. Återställningen ersätter det som finns på den telefonen."
+        ]
+      },
+      {
+        "q": "Röstofferten fungerar inte",
+        "a": [
+          "Kontrollera att mikrofonen och taligenkänning är tillåtna för Bidpad i telefonens inställningar och att du är online. Röstutkast har en daglig gräns; när du når den kommer de tillbaka nästa dag. Du kan alltid skriva raderna eller använda ett foto av din anteckning i stället."
+        ]
+      },
+      {
+        "q": "Utkastet fick ett pris eller en artikel fel",
+        "a": [
+          "Utkast skrivs av en AI-tjänst som kan höra fel. Tryck på en rad för att rätta den innan du skickar. Det hjälper att spara de tjänster och material du ofta använder under Mer › Artiklar: utkastet hämtar priserna därifrån."
+        ]
+      },
+      {
+        "q": "Behöver min kund appen?",
+        "a": [
+          "Nej. Din kund får en PDF via den app du väljer när du skickar, till exempel e-post eller meddelanden."
+        ]
+      },
+      {
+        "q": "Hur ställer jag in eller ändrar moms?",
+        "a": [
+          "Öppna Inställningar › Moms och välj en sats, eller välj Annan sats och skriv din egen (upp till tre decimaler, till exempel 8.875). Detta är standard för nya dokument; du kan ändra satsen för ett enskilt dokument i dess detaljer."
+        ]
+      },
+      {
+        "q": "Kan jag skicka dokument på ett annat språk?",
+        "a": [
+          "Ja. Inställningar › Dokumentspråk anger språket för dina offerter, fakturor och meddelandet till din kund. Du kan också välja ett annat språk för en enskild kund på den kundens sida."
+        ]
+      },
+      {
+        "q": "Jag får inga påminnelser",
+        "a": [
+          "Kontrollera att notiser är tillåtna för Bidpad i telefonens inställningar och att ett fokusläge eller Stör ej inte blockerar dem. Påminnelser skickas till dig, inte till din kund. Automatiska påminnelser före och efter en fakturas förfallodag ingår i Bidpad Pro."
+        ]
+      },
+      {
+        "q": "Hur säger jag upp min prenumeration?",
+        "a": [
+          "På iPhone: Inställningar › ditt namn › Prenumerationer › Bidpad. På Android: Google Play › profil › Betalningar och prenumerationer › Prenumerationer › Bidpad. Uppsägningen börjar gälla när den aktuella perioden är slut."
+        ]
+      },
+      {
+        "q": "Jag har bytt telefon. Var är mitt Pro?",
+        "a": [
+          "Öppna Bidpad med samma Apple ID eller Google-konto och tryck på Inställningar › Återställ köp."
+        ]
+      },
+      {
+        "q": "Hur raderar jag mitt konto och mina data?",
+        "a": [
+          "Inställningar › Konto › Radera konto tar bort ditt konto och kopian av dina data på Bidpads server omedelbart. Det som finns på din telefon ligger kvar tills du raderar appen."
         ]
       }
     ]

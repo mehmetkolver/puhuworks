@@ -1,6 +1,8 @@
 {
   "nav": {
     "privacy": "Soukromí",
+    "terms": "Podmínky použití",
+    "support": "Podpora",
     "language": "Jazyk",
     "skip": "Přejít na obsah",
     "updated": "Poslední aktualizace: 7. prosince 2026",
@@ -120,6 +122,185 @@
         "h": "Změny",
         "p": [
           "Pokud tyto zásady změníme, zveřejníme novou verzi na této stránce a aktualizujeme její datum."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Podmínky použití Bidpad · Puhu Software",
+    "description": "Podmínky použití aplikace Bidpad a předplatného Bidpad Pro.",
+    "kicker": "Podmínky použití",
+    "h1": "Podmínky použití Bidpad",
+    "intro": "Používáním aplikace Bidpad přijímáte níže uvedené podmínky. Pokud jste aplikaci stáhli z App Store, platí také standardní licenční smlouva s koncovým uživatelem společnosti Apple (Standard EULA); v případě rozporu má přednost smlouva společnosti Apple.",
+    "eulaLink": "Apple Standard EULA",
+    "sections": [
+      {
+        "h": "Služba",
+        "p": [
+          "Bidpad je aplikace pro řemeslníky a malé firmy. Nabídky a faktury vytváříte tak, že zakázku popíšete nahlas, vyfotíte ručně psanou poznámku nebo text napíšete, posíláte je svým zákazníkům jako soubory PDF, zaznamenáváte platby a dostáváte připomenutí následných kontaktů. Vaše záznamy jsou uloženy ve vašem zařízení; pokud se přihlásíte, synchronizují se také přes server Bidpad."
+        ]
+      },
+      {
+        "h": "Za své dokumenty odpovídáte vy",
+        "list": [
+          "O tom, co bude v každé nabídce a faktuře, rozhodujete vy: údaje o vaší firmě, ceny, množství, sazba daně, podmínky a platební údaje. Každý dokument před odesláním zkontrolujte.",
+          "Návrhy vytvořené z vašeho hlasu nebo z fotografie píše služba umělé inteligence. Ta se může přeslechnout, něco špatně přečíst nebo něco vynechat. Berte je jako výchozí bod a zkontrolujte každý řádek.",
+          "Bidpad neposkytuje právní, daňové ani účetní poradenství. Sazba daně v dokumentu je ta, kterou zadáte; Bidpad nezjišťuje, které daně se na vás vztahují. Přehledy a exporty jsou souhrny vašich vlastních záznamů, nikoli daňová přiznání.",
+          "V některých zemích musí faktura obsahovat určité údaje nebo být vystavena prostřednictvím státního systému elektronické fakturace. Bidpad se k takovým systémům nepřipojuje. Ověřte si, která pravidla platí pro vaši firmu.",
+          "Bidpad není stranou dohod mezi vámi a vašimi zákazníky. Nezpracovává platby ani za vás nevybírá peníze; platby se zaznamenávají tak, jak je zadáte. Zda je schválení nebo podpis pořízený v aplikaci právně dostačující, závisí na právu místa, kde pracujete.",
+          "Včasné doručení připomenutí závisí na nastavení oznámení, režimů soustředění a baterie ve vašem zařízení; nespoléhejte se pouze na připomenutí."
+        ]
+      },
+      {
+        "h": "Předplatné Bidpad Pro",
+        "list": [
+          "Vytváření nabídek a faktur je zdarma a první 3 dokumenty (nabídky a faktury dohromady) můžete odeslat zdarma. Poté je k odeslání dokumentu potřeba Bidpad Pro. Pro zahrnuje také soubory PDF bez řádku „Vytvořeno v Bidpad“, automatická připomenutí faktur, úplné přehledy a exporty. Návrhy z hlasu a z fotografie mají denní limit, který je s Pro vyšší.",
+          "K dispozici je měsíční a roční tarif; aktuální ceny se zobrazují v aplikaci a v obchodě ve vaší místní měně. Roční tarif může pro nové předplatitele začínat 7denním bezplatným zkušebním obdobím; pokud předplatné nezrušíte před koncem zkušebního období, bude tarif naúčtován.",
+          "Platba je při potvrzení nákupu stržena z vašeho Apple ID nebo účtu Google. Předplatné se automaticky obnovuje, pokud není zrušeno nejméně 24 hodin před koncem aktuálního období.",
+          "Předplatné můžete spravovat a zrušit v nastavení předplatného v App Store nebo Google Play. Vrácení peněz se řídí pravidly obchodu a žádá se o ně prostřednictvím obchodu.",
+          "Když předplatné skončí, vaše záznamy zůstanou ve vašem zařízení a můžete je dál otevírat, upravovat a exportovat jako zálohu; funkce Pro přestanou být dostupné."
+        ]
+      },
+      {
+        "h": "Účet a synchronizace",
+        "list": [
+          "Přihlášení je volitelné. Pokud se přihlásíte, odpovídáte za to, že si zachováte přístup ke způsobu přihlášení, který jste použili.",
+          "Synchronizovaná data mají limit úložiště. Když je úložiště plné, nová práce zůstane ve vašem telefonu a aplikace vás na to upozorní.",
+          "Synchronizace udržuje vaše telefony ve stejném stavu; není to zaručená záloha. Uchovávejte si vlastní kopii pomocí Nastavení › Vaše data › Zálohovat teď.",
+          "Svůj účet můžete kdykoli smazat pomocí Nastavení › Účet › Smazat účet. Účet, který je používán ke zneužívání nebo přetěžování služby, můžeme omezit nebo zrušit."
+        ]
+      },
+      {
+        "h": "Návrhy z hlasu a z fotografie",
+        "p": [
+          "K napsání návrhu se text, který jste vyslovili nebo napsali, nebo fotografie vaší poznámky odešle na server Bidpad a službě umělé inteligence, jak je popsáno v zásadách ochrany osobních údajů. Neuvádějte informace, které nesmíte sdílet. Denní limity chrání službu a mohou se měnit."
+        ]
+      },
+      {
+        "h": "Informace o vašich zákaznících",
+        "p": [
+          "Odpovídáte za to, že máte právo uchovávat a používat údaje o zákaznících, které zadáte, a za zprávy, které svým zákazníkům posíláte. Dokumenty a zprávy se odesílají z vaší vlastní poštovní aplikace nebo aplikace pro zprávy, vaším jménem. Nepoužívejte Bidpad k odesílání zpráv, o které lidé nepožádali."
+        ]
+      },
+      {
+        "h": "Vaše data a zálohy",
+        "p": [
+          "Pokud se nepřihlásíte, vaše záznamy existují pouze ve vašem zařízení: ztrátou zařízení nebo smazáním aplikace o ně přijdete. Doporučujeme přihlásit se k synchronizaci nebo si pravidelně ukládat soubor zálohy."
+        ]
+      },
+      {
+        "h": "Přípustné používání",
+        "list": [
+          "Používejte aplikaci v souladu se zákonem a pro svou vlastní firmu.",
+          "Nevytvářejte nepravdivé ani zavádějící dokumenty a nevydávejte se za jinou firmu.",
+          "Aplikaci nekopírujte, neprovádějte její zpětnou analýzu a nepokoušejte se obejít její ochranná opatření; službě pro přípravu návrhů neposílejte automatizované požadavky."
+        ]
+      },
+      {
+        "h": "Třetí strany",
+        "p": [
+          "Apple, Google, OpenAI a RevenueCat za tuto službu neodpovídají. Jejich názvy jsou ochrannými známkami příslušných vlastníků."
+        ]
+      },
+      {
+        "h": "Omezení odpovědnosti",
+        "p": [
+          "Bidpad je poskytován „tak, jak je“. V rozsahu povoleném zákonem neodpovídáme za chyby v dokumentech, částkách nebo daních, za chyby v návrzích umělé inteligence, za spory s vašimi zákazníky, za ušlý příjem, za připomenutí, která nedorazí, ani za ztrátu dat ve vašem zařízení. Vaše zákonná práva spotřebitele tím nejsou dotčena."
+        ]
+      },
+      {
+        "h": "Změny a kontakt",
+        "p": [
+          "Pokud tyto podmínky změníme, zveřejníme aktuální verzi na této stránce a aktualizujeme její datum. S jakýmikoli dotazy se na nás obraťte."
+        ]
+      },
+      {
+        "h": "Poskytovatel",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Podpora Bidpad · Puhu Software",
+    "description": "Nápověda k aplikaci Bidpad: hlasové nabídky, odesílání dokumentů, přechod na nový telefon, připomenutí, předplatné, vaše data a časté dotazy.",
+    "kicker": "Podpora",
+    "h1": "Podpora Bidpad",
+    "intro": "Pokud si nevíte rady, podívejte se na odpovědi níže. Pokud tu svou nenajdete, napište nám e-mail; když uvedete model telefonu, verzi aplikace (je uvedena na stránce v obchodě) a to, co vidíte, pomůžeme vám rychleji.",
+    "contactHead": "Kontakt",
+    "contactText": "E-mail:",
+    "faqHead": "Časté dotazy",
+    "faq": [
+      {
+        "q": "Je Bidpad zdarma?",
+        "a": [
+          "Vytváření nabídek a faktur je zdarma a první 3 dokumenty můžete odeslat zdarma. Bidpad Pro limit ruší, odstraní z vašich souborů PDF řádek „Vytvořeno v Bidpad“ a přidá automatická připomenutí faktur, úplné přehledy a exporty. Roční tarif může začínat 7denním bezplatným zkušebním obdobím."
+        ]
+      },
+      {
+        "q": "Kde jsou moje data? Potřebuji účet?",
+        "a": [
+          "Účet nepotřebujete. Vaši zákazníci, nabídky a faktury jsou uloženy ve vašem telefonu. Pokud je chcete mít i v jiném telefonu, otevřete Nastavení › Účet › Přihlaste se k synchronizaci."
+        ]
+      },
+      {
+        "q": "Jak přejdu na nový telefon?",
+        "a": [
+          "Jednoduchý způsob: přihlaste se ve starém telefonu a potom se stejným účtem přihlaste v novém. Vaše práce se tam objeví.",
+          "Bez účtu: ve starém telefonu otevřete Nastavení › Vaše data › Zálohovat teď a uložte soubor na iCloud Drive, na Google Drive nebo do počítače. V novém telefonu otevřete Nastavení › Vaše data › Obnovit ze zálohy a vyberte tento soubor. Obnovení nahradí to, co v daném telefonu je."
+        ]
+      },
+      {
+        "q": "Hlasová nabídka nefunguje",
+        "a": [
+          "Zkontrolujte, zda jsou v nastavení telefonu pro Bidpad povoleny mikrofon a rozpoznávání řeči a zda jste online. Hlasové návrhy mají denní limit; když ho dosáhnete, budou znovu k dispozici další den. Místo toho můžete řádky vždy napsat nebo použít fotografii své poznámky."
+        ]
+      },
+      {
+        "q": "V návrhu je špatně cena nebo položka",
+        "a": [
+          "Návrhy píše služba umělé inteligence a může se přeslechnout. Před odesláním klepněte na kterýkoli řádek a opravte ho. Pomáhá uložit si služby a materiály, které často používáte, do Více › Položky: návrh si ceny bere odtud."
+        ]
+      },
+      {
+        "q": "Potřebuje můj zákazník aplikaci?",
+        "a": [
+          "Ne. Váš zákazník dostane soubor PDF prostřednictvím aplikace, kterou při odesílání zvolíte, například pošty nebo zpráv."
+        ]
+      },
+      {
+        "q": "Jak nastavím nebo změním daň?",
+        "a": [
+          "Otevřete Nastavení › Daň a vyberte sazbu, nebo zvolte Jiná sazba a zadejte vlastní (až tři desetinná místa, například 8.875). Toto je výchozí hodnota pro nové dokumenty; sazbu u jednotlivého dokumentu můžete změnit v jeho podrobnostech."
+        ]
+      },
+      {
+        "q": "Mohu posílat dokumenty v jiném jazyce?",
+        "a": [
+          "Ano. Nastavení › Jazyk dokumentů určuje jazyk vašich nabídek, faktur a zprávy vašemu zákazníkovi. Pro jednotlivého zákazníka můžete na jeho stránce zvolit i jiný jazyk."
+        ]
+      },
+      {
+        "q": "Nedostávám připomenutí",
+        "a": [
+          "Zkontrolujte, zda jsou v nastavení telefonu pro Bidpad povolena oznámení a zda je neblokuje režim soustředění nebo režim Nerušit. Připomenutí se posílají vám, ne vašemu zákazníkovi. Automatická připomenutí před datem splatnosti faktury a po něm jsou součástí Bidpad Pro."
+        ]
+      },
+      {
+        "q": "Jak zruším předplatné?",
+        "a": [
+          "V zařízení iPhone: Nastavení › vaše jméno › Předplatné › Bidpad. V systému Android: Google Play › profil › Platby a předplatné › Předplatné › Bidpad. Zrušení nabývá účinnosti na konci aktuálního období."
+        ]
+      },
+      {
+        "q": "Mám nový telefon. Kde je moje Pro?",
+        "a": [
+          "Otevřete Bidpad se stejným Apple ID nebo stejným účtem Google a klepněte na Nastavení › Obnovit nákupy."
+        ]
+      },
+      {
+        "q": "Jak smažu svůj účet a svá data?",
+        "a": [
+          "Nastavení › Účet › Smazat účet okamžitě odstraní váš účet a kopii vašich dat na serveru Bidpad. To, co je ve vašem telefonu, zůstane, dokud aplikaci nesmažete."
         ]
       }
     ]

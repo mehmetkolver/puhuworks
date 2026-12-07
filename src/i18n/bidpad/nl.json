@@ -1,6 +1,8 @@
 {
   "nav": {
     "privacy": "Privacy",
+    "terms": "Gebruiksvoorwaarden",
+    "support": "Ondersteuning",
     "language": "Taal",
     "skip": "Ga naar de inhoud",
     "updated": "Laatst bijgewerkt: 7 december 2026",
@@ -120,6 +122,185 @@
         "h": "Wijzigingen",
         "p": [
           "Als wij dit beleid wijzigen, publiceren wij de nieuwe versie op deze pagina en werken wij de datum ervan bij."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Gebruiksvoorwaarden van Bidpad · Puhu Software",
+    "description": "Gebruiksvoorwaarden voor de app Bidpad en het abonnement Bidpad Pro.",
+    "kicker": "Gebruiksvoorwaarden",
+    "h1": "Gebruiksvoorwaarden van Bidpad",
+    "intro": "Door Bidpad te gebruiken aanvaardt u de onderstaande voorwaarden. Als u de app uit de App Store hebt gedownload, is ook de standaard licentieovereenkomst voor eindgebruikers van Apple (standaard-EULA) van toepassing; waar beide met elkaar in strijd zijn, heeft de overeenkomst van Apple voorrang.",
+    "eulaLink": "Standaard-EULA van Apple (Apple Standard EULA)",
+    "sections": [
+      {
+        "h": "De dienst",
+        "p": [
+          "Bidpad is een app voor vakmensen en kleine bedrijven. U maakt offertes en facturen door de klus hardop te beschrijven, door een foto van een handgeschreven notitie te maken of door te typen, u stuurt ze als PDF-bestand naar uw klanten, u registreert betalingen en u krijgt herinneringen voor opvolging. Uw gegevens worden op uw apparaat bewaard; als u inlogt, worden ze ook via de server van Bidpad gesynchroniseerd."
+        ]
+      },
+      {
+        "h": "Uw documenten zijn uw verantwoordelijkheid",
+        "list": [
+          "U bepaalt wat er in elke offerte en factuur staat: uw bedrijfsgegevens, prijzen, aantallen, belastingtarief, voorwaarden en betaalinstructies. Controleer elk document voordat u het verstuurt.",
+          "Concepten op basis van uw stem of een foto worden geschreven door een AI-dienst. Die kan iets verkeerd verstaan, verkeerd lezen of weglaten. Beschouw een concept als een beginpunt en controleer elke regel.",
+          "Bidpad geeft geen juridisch, fiscaal of boekhoudkundig advies. Het belastingtarief op een document is het tarief dat u invoert; Bidpad bepaalt niet welke belastingen voor u gelden. Rapporten en exports zijn samenvattingen van uw eigen gegevens, geen belastingaangiften.",
+          "In sommige landen moet een factuur specifieke gegevens bevatten of via een e-factureringssysteem van de overheid worden uitgereikt. Bidpad maakt geen verbinding met zulke systemen. Ga na welke regels voor uw bedrijf gelden.",
+          "Bidpad is geen partij bij de overeenkomsten tussen u en uw klanten. Bidpad verwerkt geen betalingen en int geen geld voor u; betalingen worden geregistreerd zoals u ze invoert. Of een akkoord of een handtekening die in de app is vastgelegd juridisch volstaat, hangt af van het recht van de plaats waar u werkt.",
+          "Of herinneringen op tijd komen, hangt af van de instellingen voor meldingen, Focus en batterij op uw apparaat; vertrouw niet alleen op herinneringen."
+        ]
+      },
+      {
+        "h": "Abonnement Bidpad Pro",
+        "list": [
+          "Offertes en facturen maken is gratis, en uw eerste 3 documenten (offertes en facturen samen) kunt u gratis versturen. Daarna hebt u Bidpad Pro nodig om een document te versturen. Pro omvat ook PDF's zonder de regel “Gemaakt met Bidpad”, automatische factuurherinneringen, volledige rapporten en exports. Voor concepten op basis van spraak en foto's geldt een daglimiet, die met Pro hoger is.",
+          "Er worden maand- en jaarabonnementen aangeboden; de actuele prijzen worden in de app en in de winkel in uw lokale valuta getoond. Het jaarabonnement kan voor nieuwe abonnees beginnen met een gratis proefperiode van 7 dagen; als u niet opzegt voordat de proefperiode afloopt, wordt het abonnement in rekening gebracht.",
+          "De betaling wordt bij bevestiging van de aankoop in rekening gebracht via uw Apple ID of Google-account. Abonnementen worden automatisch verlengd, tenzij ze ten minste 24 uur voor het einde van de lopende periode worden opgezegd.",
+          "U kunt uw abonnement beheren en opzeggen in de abonnementsinstellingen van de App Store of Google Play. Voor terugbetalingen gelden de regels van de winkel; ze worden via de winkel aangevraagd.",
+          "Wanneer een abonnement afloopt, blijven uw gegevens op uw apparaat staan en kunt u ze nog steeds openen, bewerken en als back-up exporteren; de Pro-functies stoppen."
+        ]
+      },
+      {
+        "h": "Account en synchronisatie",
+        "list": [
+          "Inloggen is optioneel. Als u inlogt, bent u er zelf voor verantwoordelijk dat u toegang houdt tot de inlogmethode die u hebt gebruikt.",
+          "Voor gesynchroniseerde gegevens geldt een opslaglimiet. Als die is bereikt, blijft nieuw werk op uw telefoon staan en meldt de app u dat.",
+          "Synchronisatie houdt uw telefoons gelijk; het is geen gegarandeerde back-up. Bewaar uw eigen kopie via Instellingen › Je gegevens › Nu een back-up maken.",
+          "U kunt uw account op elk moment verwijderen via Instellingen › Account › Account verwijderen. Wij kunnen een account beperken of sluiten als het wordt gebruikt om de dienst te misbruiken of te overbelasten."
+        ]
+      },
+      {
+        "h": "Concepten op basis van spraak en foto's",
+        "p": [
+          "Om een concept te schrijven wordt de tekst die u hebt ingesproken of getypt, of de foto van uw notitie, naar de server van Bidpad en naar een AI-dienst gestuurd, zoals beschreven in het privacybeleid. Neem geen informatie op die u niet mag delen. De daglimieten beschermen de dienst en kunnen veranderen."
+        ]
+      },
+      {
+        "h": "Gegevens van uw klanten",
+        "p": [
+          "U bent ervoor verantwoordelijk dat u het recht hebt om de klantgegevens die u invoert te bewaren en te gebruiken, en u bent verantwoordelijk voor de berichten die u naar uw klanten stuurt. Documenten en berichten worden verzonden vanuit uw eigen mail- of berichtenapp, op uw naam. Gebruik Bidpad niet om berichten te sturen waar mensen niet om hebben gevraagd."
+        ]
+      },
+      {
+        "h": "Uw gegevens en back-ups",
+        "p": [
+          "Als u niet inlogt, bestaan uw gegevens alleen op uw apparaat: als u het apparaat verliest of de app verwijdert, bent u ze kwijt. Wij raden u aan in te loggen om te synchroniseren, of regelmatig een back-upbestand op te slaan."
+        ]
+      },
+      {
+        "h": "Aanvaardbaar gebruik",
+        "list": [
+          "Gebruik de app op rechtmatige wijze en voor uw eigen bedrijf.",
+          "Maak geen valse of misleidende documenten en doe u niet voor als een ander bedrijf.",
+          "Kopieer de app niet, pas er geen reverse engineering op toe en probeer de beveiligingsmaatregelen van de app niet te omzeilen, en stuur geen geautomatiseerde verzoeken naar de dienst die concepten opstelt."
+        ]
+      },
+      {
+        "h": "Derden",
+        "p": [
+          "Apple, Google, OpenAI en RevenueCat zijn niet verantwoordelijk voor deze dienst. Hun namen zijn handelsmerken van hun eigenaren."
+        ]
+      },
+      {
+        "h": "Beperking van aansprakelijkheid",
+        "p": [
+          "Bidpad wordt geleverd “in de huidige staat”. Voor zover de wet dat toestaat, zijn wij niet aansprakelijk voor fouten in documenten, bedragen of belastingen, voor vergissingen in AI-concepten, voor geschillen met uw klanten, voor gederfde inkomsten, voor herinneringen die niet aankomen of voor gegevensverlies op uw apparaat. Uw wettelijke rechten als consument blijven onverminderd van kracht."
+        ]
+      },
+      {
+        "h": "Wijzigingen en contact",
+        "p": [
+          "Als wij deze voorwaarden wijzigen, publiceren wij de actuele versie op deze pagina en werken wij de datum ervan bij. Neem contact met ons op als u vragen hebt."
+        ]
+      },
+      {
+        "h": "Aangeboden door",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Ondersteuning voor Bidpad · Puhu Software",
+    "description": "Hulp bij Bidpad: ingesproken offertes, documenten versturen, overstappen naar een nieuwe telefoon, herinneringen, abonnementen, uw gegevens en veelgestelde vragen.",
+    "kicker": "Ondersteuning",
+    "h1": "Ondersteuning voor Bidpad",
+    "intro": "Komt u er niet uit, bekijk dan de antwoorden hieronder. Staat uw vraag er niet bij, stuur ons dan een e-mail; als u uw telefoonmodel, de appversie (te zien op de winkelpagina) en wat u ziet vermeldt, kunnen wij u sneller helpen.",
+    "contactHead": "Contact",
+    "contactText": "E-mail:",
+    "faqHead": "Veelgestelde vragen",
+    "faq": [
+      {
+        "q": "Is Bidpad gratis?",
+        "a": [
+          "Offertes en facturen maken is gratis, en uw eerste 3 documenten kunt u gratis versturen. Bidpad Pro heft de limiet op, haalt de regel “Gemaakt met Bidpad” van uw PDF's en voegt automatische factuurherinneringen, volledige rapporten en exports toe. Het jaarabonnement kan beginnen met een gratis proefperiode van 7 dagen."
+        ]
+      },
+      {
+        "q": "Waar staan mijn gegevens? Heb ik een account nodig?",
+        "a": [
+          "U hebt geen account nodig. Uw klanten, offertes en facturen worden op uw telefoon bewaard. Wilt u ze ook op een andere telefoon, open dan Instellingen › Account › Log in om te synchroniseren."
+        ]
+      },
+      {
+        "q": "Hoe stap ik over naar een nieuwe telefoon?",
+        "a": [
+          "De makkelijke manier: log in op de oude telefoon en log daarna met hetzelfde account in op de nieuwe. Uw werk verschijnt daar.",
+          "Zonder account: open op de oude telefoon Instellingen › Je gegevens › Nu een back-up maken en sla het bestand op in iCloud Drive, Google Drive of op uw computer. Open op de nieuwe telefoon Instellingen › Je gegevens › Herstellen uit een back-up en kies dat bestand. Herstellen vervangt wat er op die telefoon staat."
+        ]
+      },
+      {
+        "q": "De ingesproken offerte werkt niet",
+        "a": [
+          "Controleer of de microfoon en spraakherkenning voor Bidpad zijn toegestaan in de instellingen van uw telefoon en of u online bent. Voor spraakconcepten geldt een daglimiet; als u die bereikt, zijn ze de volgende dag weer beschikbaar. U kunt de regels altijd typen of in plaats daarvan een foto van uw notitie gebruiken."
+        ]
+      },
+      {
+        "q": "Er staat een verkeerde prijs of een verkeerd artikel in het concept",
+        "a": [
+          "Concepten worden geschreven door een AI-dienst, die iets verkeerd kan verstaan. Tik op een regel om die te corrigeren voordat u verstuurt. Het helpt om de diensten en materialen die u vaak gebruikt op te slaan onder Meer › Artikelen: het concept haalt daar zijn prijzen vandaan."
+        ]
+      },
+      {
+        "q": "Heeft mijn klant de app nodig?",
+        "a": [
+          "Nee. Uw klant ontvangt een PDF via de app die u bij het versturen kiest, zoals mail of berichten."
+        ]
+      },
+      {
+        "q": "Hoe stel ik de btw in of wijzig ik die?",
+        "a": [
+          "Open Instellingen › Btw en kies een tarief, of kies Ander tarief en typ uw eigen tarief (maximaal drie decimalen, bijvoorbeeld 8.875). Dit is de standaard voor nieuwe documenten; u kunt het tarief voor één document wijzigen in de details ervan."
+        ]
+      },
+      {
+        "q": "Kan ik documenten in een andere taal versturen?",
+        "a": [
+          "Ja. Met Instellingen › Taal van documenten stelt u de taal in van uw offertes, facturen en het bericht aan uw klant. U kunt voor één klant ook een andere taal kiezen op de pagina van die klant."
+        ]
+      },
+      {
+        "q": "Ik krijg geen herinneringen",
+        "a": [
+          "Controleer of meldingen voor Bidpad zijn toegestaan in de instellingen van uw telefoon en of een Focus- of Niet storen-modus ze niet blokkeert. Herinneringen worden naar u gestuurd, niet naar uw klant. Automatische herinneringen voor en na de vervaldatum van een factuur horen bij Bidpad Pro."
+        ]
+      },
+      {
+        "q": "Hoe zeg ik mijn abonnement op?",
+        "a": [
+          "Op iPhone: Instellingen › uw naam › Abonnementen › Bidpad. Op Android: Google Play › profiel › Betalingen en abonnementen › Abonnementen › Bidpad. De opzegging gaat in aan het einde van de lopende periode."
+        ]
+      },
+      {
+        "q": "Ik heb een andere telefoon. Waar is mijn Pro?",
+        "a": [
+          "Open Bidpad met dezelfde Apple ID of hetzelfde Google-account en tik op Instellingen › Aankopen herstellen."
+        ]
+      },
+      {
+        "q": "Hoe verwijder ik mijn account en mijn gegevens?",
+        "a": [
+          "Met Instellingen › Account › Account verwijderen worden uw account en de kopie van uw gegevens op de server van Bidpad direct verwijderd. Wat op uw telefoon staat, blijft daar totdat u de app verwijdert."
         ]
       }
     ]

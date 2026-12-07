@@ -1,6 +1,8 @@
 {
   "nav": {
     "privacy": "Gizlilik",
+    "terms": "Kullanım koşulları",
+    "support": "Destek",
     "language": "Dil",
     "skip": "İçeriğe geç",
     "updated": "Son güncelleme: 7 Aralık 2026",
@@ -120,6 +122,185 @@
         "h": "Değişiklikler",
         "p": [
           "Bu politikayı değiştirirsek yeni sürümü bu sayfada yayımlar ve tarihini güncelleriz."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Bidpad kullanım koşulları · Puhu Software",
+    "description": "Bidpad uygulamasının ve Bidpad Pro aboneliğinin kullanım koşulları.",
+    "kicker": "Kullanım koşulları",
+    "h1": "Bidpad kullanım koşulları",
+    "intro": "Bidpad'i kullanarak aşağıdaki koşulları kabul etmiş olursunuz. Uygulamayı App Store'dan indirdiyseniz Apple'ın Standart Son Kullanıcı Lisans Sözleşmesi (Standart EULA) de geçerlidir; ikisi çeliştiğinde Apple'ın sözleşmesi esas alınır.",
+    "eulaLink": "Apple Standart Lisans Sözleşmesi (Apple Standard EULA)",
+    "sections": [
+      {
+        "h": "Hizmet",
+        "p": [
+          "Bidpad, ustalar ve küçük işletmeler için bir uygulamadır. İşi sesli olarak anlatarak, el yazısı bir notun fotoğrafını çekerek veya yazarak teklif ve fatura oluşturur, bunları müşterilerinize PDF dosyası olarak gönderir, ödemeleri kaydeder ve takip hatırlatıcıları alırsınız. Kayıtlarınız cihazınızda tutulur; giriş yaparsanız Bidpad'in sunucusu üzerinden de eşitlenir."
+        ]
+      },
+      {
+        "h": "Belgeleriniz sizin sorumluluğunuzdadır",
+        "list": [
+          "Her teklife ve faturaya ne yazılacağına siz karar verirsiniz: işletme bilgileriniz, fiyatlar, miktarlar, vergi oranı, koşullar ve ödeme talimatları. Her belgeyi göndermeden önce kontrol edin.",
+          "Sesinizden veya bir fotoğraftan hazırlanan taslakları bir yapay zekâ hizmeti yazar. Bu hizmet yanlış duyabilir, yanlış okuyabilir veya bazı şeyleri atlayabilir. Taslakları bir başlangıç noktası olarak görün ve her satırı gözden geçirin.",
+          "Bidpad hukuk, vergi veya muhasebe danışmanlığı vermez. Bir belgedeki vergi oranı sizin girdiğiniz orandır; Bidpad sizin için hangi vergilerin geçerli olduğunu belirlemez. Raporlar ve dışa aktarımlar kendi kayıtlarınızın özetidir, vergi beyannamesi değildir.",
+          "Bazı ülkelerde bir faturanın belirli bilgileri içermesi veya devletin e-fatura sistemi üzerinden düzenlenmesi gerekir. Bidpad bu tür sistemlere bağlanmaz. İşletmeniz için hangi kuralların geçerli olduğunu kontrol edin.",
+          "Bidpad, sizinle müşterileriniz arasındaki sözleşmelerin tarafı değildir. Ödeme işlemi yapmaz ve sizin adınıza para tahsil etmez; ödemeler sizin girdiğiniz şekliyle kaydedilir. Uygulamada alınan bir onayın veya imzanın hukuken yeterli olup olmadığı, çalıştığınız yerin hukukuna bağlıdır.",
+          "Hatırlatıcıların zamanında gelmesi cihazınızın bildirim, Odak ve pil ayarlarına bağlıdır; yalnızca hatırlatıcılara güvenmeyin."
+        ]
+      },
+      {
+        "h": "Bidpad Pro aboneliği",
+        "list": [
+          "Teklif ve fatura oluşturmak ücretsizdir; ilk 3 belgenizi (teklifler ve faturalar birlikte sayılır) ücretsiz gönderebilirsiniz. Bundan sonra belge göndermek için Bidpad Pro gerekir. Pro ayrıca “Bidpad ile hazırlandı” satırı olmayan PDF'leri, otomatik fatura hatırlatıcılarını, tam raporları ve dışa aktarımları içerir. Sesli ve fotoğraflı taslakların günlük bir sınırı vardır; bu sınır Pro'da daha yüksektir.",
+          "Aylık ve yıllık planlar sunulur; güncel fiyatlar uygulamada ve mağazada yerel para biriminizle gösterilir. Yıllık plan, yeni aboneler için 7 günlük ücretsiz deneme süresiyle başlayabilir; deneme süresi bitmeden iptal etmezseniz planın ücreti tahsil edilir.",
+          "Ödeme, satın alma onaylandığında Apple ID'nizden veya Google hesabınızdan tahsil edilir. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmediği sürece otomatik olarak yenilenir.",
+          "Aboneliğinizi App Store veya Google Play abonelik ayarlarınızdan yönetebilir ve iptal edebilirsiniz. İadeler mağazanın kurallarına tabidir ve mağaza üzerinden talep edilir.",
+          "Abonelik sona erdiğinde kayıtlarınız cihazınızda kalır; bunları açmaya, düzenlemeye ve yedek olarak dışa aktarmaya devam edebilirsiniz. Pro özellikleri durur."
+        ]
+      },
+      {
+        "h": "Hesap ve eşitleme",
+        "list": [
+          "Giriş yapmak isteğe bağlıdır. Giriş yaparsanız, kullandığınız giriş yöntemine erişiminizi korumak sizin sorumluluğunuzdadır.",
+          "Eşitlenen verilerin bir depolama sınırı vardır. Sınır dolduğunda yeni işleriniz telefonunuzda kalır ve uygulama size haber verir.",
+          "Eşitleme telefonlarınızı birbiriyle aynı durumda tutar; garantili bir yedek değildir. Ayarlar › Verileriniz › Şimdi yedekle ile kendi kopyanızı saklayın.",
+          "Hesabınızı istediğiniz zaman Ayarlar › Hesap › Hesabı sil ile silebilirsiniz. Hizmeti kötüye kullanmak veya aşırı yüklemek için kullanılan bir hesabı sınırlayabilir veya kapatabiliriz."
+        ]
+      },
+      {
+        "h": "Sesli ve fotoğraflı taslaklar",
+        "p": [
+          "Taslağın yazılabilmesi için söylediğiniz veya yazdığınız metin ya da notunuzun fotoğrafı, gizlilik politikasında açıklandığı şekilde Bidpad'in sunucusuna ve bir yapay zekâ hizmetine gönderilir. Paylaşma izniniz olmayan bilgileri eklemeyin. Günlük sınırlar hizmeti korur ve değişebilir."
+        ]
+      },
+      {
+        "h": "Müşterilerinizin bilgileri",
+        "p": [
+          "Girdiğiniz müşteri bilgilerini saklama ve kullanma hakkına sahip olmak sizin sorumluluğunuzdadır; müşterilerinize gönderdiğiniz mesajlardan da siz sorumlusunuz. Belgeler ve mesajlar, sizin adınıza, kendi e-posta veya mesajlaşma uygulamanızdan gönderilir. Bidpad'i, kişilerin talep etmediği mesajları göndermek için kullanmayın."
+        ]
+      },
+      {
+        "h": "Verileriniz ve yedekler",
+        "p": [
+          "Giriş yapmazsanız kayıtlarınız yalnızca cihazınızda bulunur: cihazı kaybederseniz veya uygulamayı silerseniz kayıtlarınız da kaybolur. Eşitlemek için giriş yapmanızı veya düzenli olarak bir yedek dosyası kaydetmenizi öneririz."
+        ]
+      },
+      {
+        "h": "Kabul edilebilir kullanım",
+        "list": [
+          "Uygulamayı yasalara uygun biçimde ve kendi işletmeniz için kullanın.",
+          "Sahte veya yanıltıcı belgeler oluşturmayın ve kendinizi başka bir işletme gibi göstermeyin.",
+          "Uygulamayı kopyalamayın, üzerinde tersine mühendislik yapmayın, koruma önlemlerini aşmaya çalışmayın ve taslak hazırlama hizmetine otomatik istekler göndermeyin."
+        ]
+      },
+      {
+        "h": "Üçüncü taraflar",
+        "p": [
+          "Apple, Google, OpenAI ve RevenueCat bu hizmetten sorumlu değildir. Adları, sahiplerinin ticari markalarıdır."
+        ]
+      },
+      {
+        "h": "Sorumluluğun sınırlandırılması",
+        "p": [
+          "Bidpad “olduğu gibi” sunulur. Yasaların izin verdiği ölçüde; belgelerdeki, tutarlardaki veya vergilerdeki hatalardan, yapay zekâ taslaklarındaki yanlışlardan, müşterilerinizle aranızdaki anlaşmazlıklardan, gelir kaybından, ulaşmayan hatırlatıcılardan ve cihazınızdaki veri kaybından sorumlu değiliz. Tüketici olarak yasal haklarınız saklıdır."
+        ]
+      },
+      {
+        "h": "Değişiklikler ve iletişim",
+        "p": [
+          "Bu koşulları değiştirirsek güncel sürümü bu sayfada yayımlar ve tarihini güncelleriz. Sorularınız için bize ulaşın."
+        ]
+      },
+      {
+        "h": "Hizmeti sunan",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Bidpad desteği · Puhu Software",
+    "description": "Bidpad yardım: sesli teklifler, belge gönderme, yeni telefona geçiş, hatırlatıcılar, abonelikler, verileriniz ve sık sorulan sorular.",
+    "kicker": "Destek",
+    "h1": "Bidpad desteği",
+    "intro": "Bir yerde takılırsanız aşağıdaki yanıtlara göz atın. Aradığınızı bulamazsanız bize e-posta gönderin; telefon modelinizi, uygulama sürümünü (mağaza sayfasında gösterilir) ve ekranda ne gördüğünüzü yazmanız size daha hızlı yardımcı olmamızı sağlar.",
+    "contactHead": "İletişim",
+    "contactText": "E-posta:",
+    "faqHead": "Sık sorulan sorular",
+    "faq": [
+      {
+        "q": "Bidpad ücretsiz mi?",
+        "a": [
+          "Teklif ve fatura oluşturmak ücretsizdir; ilk 3 belgenizi ücretsiz gönderebilirsiniz. Bidpad Pro sınırı kaldırır, PDF'lerinizden “Bidpad ile hazırlandı” satırını çıkarır ve otomatik fatura hatırlatıcılarını, tam raporları ve dışa aktarımları ekler. Yıllık plan 7 günlük ücretsiz deneme süresiyle başlayabilir."
+        ]
+      },
+      {
+        "q": "Verilerim nerede? Hesap gerekiyor mu?",
+        "a": [
+          "Hesap gerekmez. Müşterileriniz, teklifleriniz ve faturalarınız telefonunuzda tutulur. Bunları başka bir telefonda da görmek isterseniz Ayarlar › Hesap › Eşitlemek için giriş yapın bölümünü açın."
+        ]
+      },
+      {
+        "q": "Yeni telefona nasıl geçerim?",
+        "a": [
+          "Kolay yol: eski telefonda giriş yapın, ardından yeni telefonda aynı hesapla giriş yapın. İşleriniz orada görünür.",
+          "Hesap olmadan: eski telefonda Ayarlar › Verileriniz › Şimdi yedekle seçeneğini açın ve dosyayı iCloud Drive'a, Google Drive'a veya bilgisayarınıza kaydedin. Yeni telefonda Ayarlar › Verileriniz › Yedekten geri yükle seçeneğini açın ve o dosyayı seçin. Geri yükleme, o telefondaki verilerin yerini alır."
+        ]
+      },
+      {
+        "q": "Sesli teklif çalışmıyor",
+        "a": [
+          "Telefonunuzun ayarlarında Bidpad için mikrofona ve konuşma tanımaya izin verildiğini ve internete bağlı olduğunuzu kontrol edin. Sesli taslakların günlük bir sınırı vardır; sınıra ulaştığınızda ertesi gün yeniden kullanılabilir. Bunun yerine satırları her zaman yazabilir veya notunuzun fotoğrafını kullanabilirsiniz."
+        ]
+      },
+      {
+        "q": "Taslakta bir fiyat veya kalem yanlış çıktı",
+        "a": [
+          "Taslakları bir yapay zekâ hizmeti yazar ve bu hizmet yanlış duyabilir. Göndermeden önce düzeltmek için herhangi bir satıra dokunun. Sık kullandığınız hizmetleri ve malzemeleri Daha Fazla › Kalemler altına kaydetmek işe yarar: taslak fiyatları oradan alır."
+        ]
+      },
+      {
+        "q": "Müşterimin uygulamaya ihtiyacı var mı?",
+        "a": [
+          "Hayır. Müşteriniz, gönderirken seçtiğiniz uygulama (örneğin e-posta veya mesajlar) üzerinden bir PDF alır."
+        ]
+      },
+      {
+        "q": "Satış vergisini nasıl ayarlar veya değiştiririm?",
+        "a": [
+          "Ayarlar › Satış vergisi bölümünü açıp bir oran seçin ya da Başka oran seçeneğini seçip kendi oranınızı yazın (en fazla üç ondalık basamak, örneğin 8.875). Bu, yeni belgeler için varsayılan orandır; tek bir belgenin oranını o belgenin ayrıntılarından değiştirebilirsiniz."
+        ]
+      },
+      {
+        "q": "Belgeleri başka bir dilde gönderebilir miyim?",
+        "a": [
+          "Evet. Ayarlar › Belge dili; tekliflerinizin, faturalarınızın ve müşterinize giden mesajın dilini belirler. Tek bir müşteri için o müşterinin sayfasından farklı bir dil de seçebilirsiniz."
+        ]
+      },
+      {
+        "q": "Hatırlatıcılar gelmiyor",
+        "a": [
+          "Telefonunuzun ayarlarında Bidpad için bildirimlere izin verildiğini ve bir Odak ya da Rahatsız Etme modunun bunları engellemediğini kontrol edin. Hatırlatıcılar müşterinize değil, size gönderilir. Bir faturanın vade tarihinden önceki ve sonraki otomatik hatırlatıcılar Bidpad Pro'ya dahildir."
+        ]
+      },
+      {
+        "q": "Aboneliğimi nasıl iptal ederim?",
+        "a": [
+          "iPhone'da: Ayarlar › adınız › Abonelikler › Bidpad. Android'de: Google Play › profil › Ödemeler ve abonelikler › Abonelikler › Bidpad. İptal, mevcut dönemin sonunda geçerli olur."
+        ]
+      },
+      {
+        "q": "Telefon değiştirdim. Pro'm nerede?",
+        "a": [
+          "Bidpad'i aynı Apple ID veya Google hesabıyla açın ve Ayarlar › Satın alımları geri yükle seçeneğine dokunun."
+        ]
+      },
+      {
+        "q": "Hesabımı ve verilerimi nasıl silerim?",
+        "a": [
+          "Ayarlar › Hesap › Hesabı sil, hesabınızı ve verilerinizin Bidpad'in sunucusundaki kopyasını hemen kaldırır. Telefonunuzdakiler, uygulamayı silene kadar kalır."
         ]
       }
     ]

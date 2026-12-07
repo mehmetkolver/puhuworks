@@ -1,6 +1,8 @@
 {
   "nav": {
     "privacy": "Confidentialité",
+    "terms": "Conditions d'utilisation",
+    "support": "Assistance",
     "language": "Langue",
     "skip": "Aller au contenu",
     "updated": "Dernière mise à jour : 7 décembre 2026",
@@ -120,6 +122,185 @@
         "h": "Modifications",
         "p": [
           "Si nous modifions cette politique, nous publierons la nouvelle version sur cette page et mettrons à jour sa date."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Conditions d'utilisation de Bidpad · Puhu Software",
+    "description": "Conditions d'utilisation de l'application Bidpad et de l'abonnement Bidpad Pro.",
+    "kicker": "Conditions d'utilisation",
+    "h1": "Conditions d'utilisation de Bidpad",
+    "intro": "En utilisant Bidpad, vous acceptez les conditions ci-dessous. Si vous avez téléchargé l'application depuis l'App Store, le contrat de licence utilisateur final standard d'Apple (Standard EULA) s'applique également ; en cas de conflit, le contrat d'Apple prévaut.",
+    "eulaLink": "Apple Standard EULA",
+    "sections": [
+      {
+        "h": "Le service",
+        "p": [
+          "Bidpad est une application destinée aux artisans et aux petites entreprises. Vous créez des devis et des factures en décrivant le chantier à voix haute, en prenant en photo une note manuscrite ou en saisissant le texte, vous les envoyez à vos clients sous forme de fichiers PDF, vous enregistrez les paiements et vous recevez des rappels de relance. Vos données sont conservées sur votre appareil ; si vous vous connectez, elles sont également synchronisées via le serveur de Bidpad."
+        ]
+      },
+      {
+        "h": "Vos documents relèvent de votre responsabilité",
+        "list": [
+          "Vous décidez du contenu de chaque devis et de chaque facture : les informations de votre entreprise, les prix, les quantités, le taux de taxe, les conditions et les instructions de paiement. Vérifiez chaque document avant de l'envoyer.",
+          "Les brouillons créés à partir de votre voix ou d'une photo sont rédigés par un service d'IA. Celui-ci peut mal entendre, mal lire ou omettre des éléments. Considérez-les comme un point de départ et relisez chaque ligne.",
+          "Bidpad ne fournit aucun conseil juridique, fiscal ou comptable. Le taux de taxe figurant sur un document est celui que vous saisissez ; Bidpad ne détermine pas quelles taxes s'appliquent à vous. Les rapports et les exports sont des synthèses de vos propres données, et non des déclarations fiscales.",
+          "Dans certains pays, une facture doit comporter des mentions précises ou être émise via un système public de facturation électronique. Bidpad ne se connecte pas à ces systèmes. Vérifiez quelles règles s'appliquent à votre entreprise.",
+          "Bidpad n'est pas partie aux accords conclus entre vous et vos clients. Bidpad ne traite pas les paiements et n'encaisse pas d'argent pour vous ; les paiements sont enregistrés tels que vous les saisissez. La question de savoir si une acceptation ou une signature recueillie dans l'application est juridiquement suffisante dépend du droit applicable là où vous travaillez.",
+          "L'arrivée des rappels en temps voulu dépend des réglages de notifications, de mode Concentration et de batterie de votre appareil ; ne vous fiez pas uniquement aux rappels."
+        ]
+      },
+      {
+        "h": "Abonnement Bidpad Pro",
+        "list": [
+          "La création de devis et de factures est gratuite, et vous pouvez envoyer gratuitement vos 3 premiers documents (devis et factures confondus). Ensuite, l'envoi d'un document nécessite Bidpad Pro. Pro comprend également des PDF sans la mention « Créé avec Bidpad », des rappels de facture automatiques, des rapports complets et des exports. Les brouillons à la voix et par photo sont soumis à une limite quotidienne, plus élevée avec Pro.",
+          "Des formules mensuelle et annuelle sont proposées ; les prix en vigueur sont affichés dans l'application et dans la boutique, dans votre devise locale. La formule annuelle peut commencer par un essai gratuit de 7 jours pour les nouveaux abonnés ; si vous ne résiliez pas avant la fin de l'essai, la formule est facturée.",
+          "Le paiement est débité de votre Apple ID ou de votre compte Google à la confirmation de l'achat. Les abonnements sont renouvelés automatiquement, sauf résiliation au moins 24 heures avant la fin de la période en cours.",
+          "Vous pouvez gérer et résilier votre abonnement dans les réglages d'abonnement de l'App Store ou de Google Play. Les remboursements suivent les règles de la boutique et se demandent auprès de celle-ci.",
+          "Lorsqu'un abonnement prend fin, vos données restent sur votre appareil et vous pouvez toujours les ouvrir, les modifier et les exporter sous forme de sauvegarde ; les fonctionnalités Pro cessent d'être disponibles."
+        ]
+      },
+      {
+        "h": "Compte et synchronisation",
+        "list": [
+          "La connexion est facultative. Si vous vous connectez, il vous appartient de conserver l'accès au moyen de connexion que vous avez utilisé.",
+          "Les données synchronisées sont soumises à une limite de stockage. Lorsque l'espace est plein, le nouveau travail reste sur votre téléphone et l'application vous en informe.",
+          "La synchronisation maintient vos téléphones à jour entre eux ; ce n'est pas une sauvegarde garantie. Conservez votre propre copie avec Réglages › Vos données › Sauvegarder maintenant.",
+          "Vous pouvez supprimer votre compte à tout moment avec Réglages › Compte › Supprimer le compte. Nous pouvons limiter ou fermer un compte utilisé pour abuser du service ou le surcharger."
+        ]
+      },
+      {
+        "h": "Brouillons à la voix et par photo",
+        "p": [
+          "Pour rédiger un brouillon, le texte que vous avez dicté ou saisi, ou la photo de votre note, est envoyé au serveur de Bidpad et à un service d'IA, comme décrit dans la politique de confidentialité. N'y incluez pas d'informations que vous n'êtes pas autorisé à partager. Les limites quotidiennes protègent le service et peuvent changer."
+        ]
+      },
+      {
+        "h": "Informations de vos clients",
+        "p": [
+          "Il vous appartient d'avoir le droit de conserver et d'utiliser les informations client que vous saisissez, et vous êtes responsable des messages que vous envoyez à vos clients. Les documents et les messages sont envoyés depuis votre propre application d'e-mail ou de messagerie, en votre nom. N'utilisez pas Bidpad pour envoyer des messages que leurs destinataires n'ont pas demandés."
+        ]
+      },
+      {
+        "h": "Vos données et sauvegardes",
+        "p": [
+          "Si vous ne vous connectez pas, vos données n'existent que sur votre appareil : si vous perdez l'appareil ou supprimez l'application, elles sont perdues. Nous vous recommandons de vous connecter pour synchroniser, ou d'enregistrer régulièrement un fichier de sauvegarde."
+        ]
+      },
+      {
+        "h": "Utilisation acceptable",
+        "list": [
+          "Utilisez l'application de manière licite et pour votre propre entreprise.",
+          "Ne créez pas de documents faux ou trompeurs et ne vous faites pas passer pour une autre entreprise.",
+          "Ne copiez pas l'application, ne procédez pas à sa rétro-ingénierie et ne tentez pas de contourner ses mesures de protection ; n'envoyez pas de requêtes automatisées au service de rédaction."
+        ]
+      },
+      {
+        "h": "Tiers",
+        "p": [
+          "Apple, Google, OpenAI et RevenueCat ne sont pas responsables de ce service. Leurs noms sont des marques de leurs propriétaires respectifs."
+        ]
+      },
+      {
+        "h": "Limitation de responsabilité",
+        "p": [
+          "Bidpad est fourni « en l'état ». Dans la mesure permise par la loi, nous ne sommes pas responsables des erreurs dans les documents, les montants ou les taxes, des erreurs dans les brouillons d'IA, des litiges avec vos clients, de la perte de revenus, des rappels qui n'arrivent pas ni de la perte de données sur votre appareil. Vos droits légaux en tant que consommateur ne sont pas affectés."
+        ]
+      },
+      {
+        "h": "Modifications et contact",
+        "p": [
+          "Si nous modifions ces conditions, nous publierons la version en vigueur sur cette page et mettrons à jour sa date. Contactez-nous pour toute question."
+        ]
+      },
+      {
+        "h": "Fourni par",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Assistance Bidpad · Puhu Software",
+    "description": "Aide Bidpad : devis à la voix, envoi de documents, passage à un nouveau téléphone, rappels, abonnements, vos données et questions fréquentes.",
+    "kicker": "Assistance",
+    "h1": "Assistance Bidpad",
+    "intro": "Si vous êtes bloqué, consultez les réponses ci-dessous. Si vous ne trouvez pas la vôtre, écrivez-nous par e-mail ; indiquer le modèle de votre téléphone, la version de l'application (affichée sur la page de la boutique) et ce que vous voyez nous aide à vous aider plus vite.",
+    "contactHead": "Contact",
+    "contactText": "E-mail :",
+    "faqHead": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Bidpad est-il gratuit ?",
+        "a": [
+          "La création de devis et de factures est gratuite, et vous pouvez envoyer gratuitement vos 3 premiers documents. Bidpad Pro supprime la limite, retire la mention « Créé avec Bidpad » de vos PDF et ajoute des rappels de facture automatiques, des rapports complets et des exports. La formule annuelle peut commencer par un essai gratuit de 7 jours."
+        ]
+      },
+      {
+        "q": "Où sont mes données ? Ai-je besoin d'un compte ?",
+        "a": [
+          "Vous n'avez pas besoin de compte. Vos clients, devis et factures sont conservés sur votre téléphone. Si vous les voulez aussi sur un autre téléphone, ouvrez Réglages › Compte › Connectez-vous pour synchroniser."
+        ]
+      },
+      {
+        "q": "Comment passer à un nouveau téléphone ?",
+        "a": [
+          "La méthode simple : connectez-vous sur l'ancien téléphone, puis connectez-vous avec le même compte sur le nouveau. Votre travail y apparaît.",
+          "Sans compte : sur l'ancien téléphone, ouvrez Réglages › Vos données › Sauvegarder maintenant et enregistrez le fichier sur iCloud Drive, sur Google Drive ou sur votre ordinateur. Sur le nouveau téléphone, ouvrez Réglages › Vos données › Restaurer une sauvegarde et choisissez ce fichier. La restauration remplace ce qui se trouve sur ce téléphone."
+        ]
+      },
+      {
+        "q": "Le devis à la voix ne fonctionne pas",
+        "a": [
+          "Vérifiez que le microphone et la reconnaissance vocale sont autorisés pour Bidpad dans les réglages de votre téléphone et que vous êtes connecté à Internet. Les brouillons à la voix sont soumis à une limite quotidienne ; lorsque vous l'atteignez, ils sont de nouveau disponibles le lendemain. Vous pouvez toujours saisir les lignes ou utiliser une photo de votre note à la place."
+        ]
+      },
+      {
+        "q": "Le brouillon contient un prix ou un article erroné",
+        "a": [
+          "Les brouillons sont rédigés par un service d'IA, qui peut mal entendre. Touchez n'importe quelle ligne pour la corriger avant l'envoi. Enregistrer dans Plus › Articles les prestations et les matériaux que vous utilisez souvent aide : le brouillon y reprend ses prix."
+        ]
+      },
+      {
+        "q": "Mon client a-t-il besoin de l'application ?",
+        "a": [
+          "Non. Votre client reçoit un PDF via l'application que vous choisissez au moment de l'envoi, par exemple l'e-mail ou les messages."
+        ]
+      },
+      {
+        "q": "Comment définir ou modifier la taxe ?",
+        "a": [
+          "Ouvrez Réglages › Taxe et choisissez un taux, ou sélectionnez Autre taux et saisissez le vôtre (jusqu'à trois décimales, par exemple 8.875). C'est la valeur par défaut des nouveaux documents ; vous pouvez modifier le taux d'un document en particulier dans ses détails."
+        ]
+      },
+      {
+        "q": "Puis-je envoyer des documents dans une autre langue ?",
+        "a": [
+          "Oui. Réglages › Langue des documents définit la langue de vos devis, de vos factures et du message adressé à votre client. Vous pouvez aussi choisir une autre langue pour un client en particulier, sur la page de ce client."
+        ]
+      },
+      {
+        "q": "Je ne reçois pas de rappels",
+        "a": [
+          "Vérifiez que les notifications sont autorisées pour Bidpad dans les réglages de votre téléphone et qu'un mode Concentration ou Ne pas déranger ne les bloque pas. Les rappels vous sont envoyés à vous, pas à votre client. Les rappels automatiques avant et après la date d'échéance d'une facture font partie de Bidpad Pro."
+        ]
+      },
+      {
+        "q": "Comment résilier mon abonnement ?",
+        "a": [
+          "Sur iPhone : Réglages › votre nom › Abonnements › Bidpad. Sur Android : Google Play › profil › Paiements et abonnements › Abonnements › Bidpad. La résiliation prend effet à la fin de la période en cours."
+        ]
+      },
+      {
+        "q": "J'ai changé de téléphone. Où est mon Pro ?",
+        "a": [
+          "Ouvrez Bidpad avec le même Apple ID ou le même compte Google et touchez Réglages › Restaurer les achats."
+        ]
+      },
+      {
+        "q": "Comment supprimer mon compte et mes données ?",
+        "a": [
+          "Réglages › Compte › Supprimer le compte supprime immédiatement votre compte et la copie de vos données présente sur le serveur de Bidpad. Ce qui se trouve sur votre téléphone y reste jusqu'à ce que vous supprimiez l'application."
         ]
       }
     ]
