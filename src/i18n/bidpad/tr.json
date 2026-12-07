@@ -11,10 +11,10 @@
   },
   "privacy": {
     "title": "Bidpad gizlilik politikası · Puhu Software",
-    "description": "Bidpad gizlilik politikası: uygulamanın cihazınızda neleri sakladığı, giriş yaptığınızda sunucumuzda nelerin tutulduğu ve hangi verilerin başka hizmetlere gittiği.",
+    "description": "Bidpad gizlilik politikası: uygulamanın cihazınızda neleri sakladığı, giriş yaptığınızda veya bir bağlantı paylaştığınızda sunucumuzda nelerin tutulduğu ve hangi verilerin başka hizmetlere gittiği.",
     "kicker": "Gizlilik",
     "h1": "Bidpad gizlilik politikası",
-    "intro": "Bu politika, Puhu Software tarafından geliştirilen Bidpad mobil uygulamasının (iOS ve Android) kişisel verileri nasıl işlediğini, Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi ve AB Genel Veri Koruma Tüzüğü'nün (GDPR) 13. maddesi uyarınca açıklar. Kısaca: Bidpad cihazınızda çalışır ve hesap gerektirmez. Kayıtlarınız cihazınızdan yalnızca eşitlemek için giriş yaptığınızda, Bidpad'den sesinizden veya bir fotoğraftan teklif taslağı hazırlamasını istediğinizde ya da bir belgeyi kendiniz paylaştığınızda çıkar. Müşterileriniz, teklifleriniz, faturalarınız ve tutarlarınız hiçbir zaman reklamverenlerle paylaşılmaz.",
+    "intro": "Bu politika, Puhu Software tarafından geliştirilen Bidpad mobil uygulamasının (iOS ve Android) kişisel verileri nasıl işlediğini, Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi ve AB Genel Veri Koruma Tüzüğü'nün (GDPR) 13. maddesi uyarınca açıklar. Kısaca: Bidpad cihazınızda çalışır ve hesap gerektirmez. Kayıtlarınız cihazınızdan yalnızca eşitlemek için giriş yaptığınızda, Bidpad'den sesinizden veya bir fotoğraftan teklif taslağı hazırlamasını istediğinizde, bir fişi taradığınızda, bir belge için bağlantı oluşturduğunuzda ya da bir belgeyi kendiniz paylaştığınızda çıkar. Müşterileriniz, teklifleriniz, faturalarınız, masraflarınız ve tutarlarınız hiçbir zaman reklamverenlerle paylaşılmaz.",
     "sections": [
       {
         "h": "Geliştirici",
@@ -23,32 +23,43 @@
       {
         "h": "Cihazınızda saklanan veriler",
         "list": [
-          "İşletme profiliniz: işletme adı, adınız, mesleğiniz, ruhsat numarası, telefon, e-posta, adres, logo, imza, saatlik ücret, vergi oranı, ödeme talimatları ve varsayılan koşullar.",
-          "Müşterileriniz: ad, şirket, telefon, e-posta, adres ve notlarınız, sizin girdiğiniz şekliyle.",
-          "Fiyat listeniz, teklifleriniz ve faturalarınız: kalemler, fiyatlar, notlar, iş fotoğrafları, imzalar, ödemeler ve takip tarihleri.",
+          "İşletme profiliniz: işletme adı, adınız, mesleğiniz, ruhsat numarası, telefon, e-posta, adres, logo, imza, saatlik ücret, vergi oranı, para birimi ve biçim ayarları, ödeme talimatları, ödeme bağlantısı ve varsayılan koşullar.",
+          "Müşterileriniz: ad, şirket, telefon, e-posta, adres ve notlarınız, sizin girdiğiniz şekliyle. Rehberinizden bir müşteri aktarırsanız sistemin kişi seçicisi Bidpad'e yalnızca seçtiğiniz kişiyi verir; Bidpad rehberinize erişim istemez.",
+          "Fiyat listeniz, teklifleriniz ve faturalarınız: kalemler, fiyatlar, notlar, iş fotoğrafları, imzalar, ödemeler, ödeme planları, tekrarlayan fatura takvimleri, kaydedilen sürümler ve takip tarihleri.",
+          "Masraflarınız: tarih, satıcı, kategori, tutar, vergi, notunuz ve fiş fotoğrafı, sizin girdiğiniz şekliyle.",
           "Tercihler: dil, tema ve hatırlatıcı ayarları."
         ],
         "p": [
-          "Bu bilgiler, uygulamanın cihazınızdaki yerel veritabanında tutulur. Hatırlatıcılar cihazınızda zamanlanır. Giriş yapmazsanız bunların hiçbiri bize gönderilmez.",
-          "PDF belgeleri cihazınızda oluşturulur. Gereken yazı tipleri uygulamanın bir parçasıdır; bu nedenle belge oluşturmak hiçbir sunucuyla bağlantı kurmaz."
+          "Bu bilgiler, uygulamanın cihazınızdaki yerel veritabanında tutulur. Hatırlatıcılar cihazınızda zamanlanır ve tekrarlayan faturalar orada taslak olarak hazırlanır; müşterilerinize hiçbir şey kendiliğinden gönderilmez. Giriş yapmazsanız bunların hiçbiri sunucumuzda saklanmaz.",
+          "PDF belgeleri cihazınızda oluşturulur. Gereken yazı tipleri uygulamanın bir parçasıdır; bu nedenle belge oluşturmak hiçbir sunucuyla bağlantı kurmaz. Profilinize eklediğiniz ödeme bağlantısı, faturalarınıza bağlantı ve QR kodu olarak basılır; bu bağlantı kendi ödeme sağlayıcınıza götürür ve Bidpad ödemeyi görmez ve işlemez."
         ]
       },
       {
         "h": "İsteğe bağlı hesap ve eşitleme",
         "p": [
           "Giriş yapmak isteğe bağlıdır. Apple ile ya da, bu seçeneğin sunulduğu yerlerde, e-posta adresinize gönderilen tek kullanımlık kodla giriş yapabilirsiniz. Hesabınız için e-posta adresinizi (veya Apple'ın bize verdiği aktarma adresini), girişinizin tanımlayıcısını ve oturum anahtarınızın karıştırılmış bir kopyasını tutarız.",
-          "Giriş yapmış olduğunuz sürece işletme profiliniz, müşterileriniz, fiyat listeniz, teklifleriniz, faturalarınız, ödemeleriniz, takipleriniz ve görselleriniz (logo, iş fotoğrafları, imzalar), bunlara başka bir telefondan ulaşabilmeniz için Bidpad'in sunucusunda saklanır. Sunucu, Almanya'da Hetzner Online GmbH tarafından barındırılır. Bağlantılar şifrelidir ve bizim adımıza ağ trafiğini yöneten Cloudflare, Inc. üzerinden geçer.",
+          "Giriş yapmış olduğunuz sürece işletme profiliniz, müşterileriniz, fiyat listeniz, teklifleriniz, faturalarınız, ödemeleriniz, takipleriniz, tekrarlayan fatura takvimleriniz, kaydedilen sürümleriniz, masraflarınız ve görselleriniz (logo, iş fotoğrafları, imzalar, fiş fotoğrafları), bunlara başka bir telefondan ulaşabilmeniz için Bidpad'in sunucusunda saklanır. Sunucu, Almanya'da Hetzner Online GmbH tarafından barındırılır. Bağlantılar şifrelidir ve bizim adımıza ağ trafiğini yöneten Cloudflare, Inc. üzerinden geçer.",
           "Bu verileri yalnızca cihazlarınızı eşitlenmiş tutmak için kullanırız. Reklam için kullanmayız, satmayız ve başka kimseyle paylaşmayız. Sunucu günlüğümüz yalnızca olayları ve sayıları kaydeder; kayıtlarınızın içeriğini, e-posta adresinizi veya oturum anahtarınızı kaydetmez.",
-          "Çıkış yapmak eşitlemeyi durdurur ve verileri cihazınızda bırakır. Hesabınızı silmek için Ayarlar › Hesap › Hesabı sil yolunu kullanın: hesabınız ve onun için saklanan her kayıt ve görsel sunucumuzdan hemen kaldırılır. Cihazınızdaki veriler, siz orada silene kadar kalır."
+          "Çıkış yapmak eşitlemeyi durdurur ve verileri cihazınızda bırakır. Hesabınızı silmek için Ayarlar › Hesap › Hesabı sil yolunu kullanın: hesabınız ve onun için saklanan her kayıt, görsel ve paylaşılan bağlantı sunucumuzdan hemen kaldırılır. Cihazınızdaki veriler, siz orada silene kadar kalır."
         ]
       },
       {
-        "h": "Sesli teklifler ve hızlı notlar",
+        "h": "Sesli teklifler, hızlı notlar ve fiş taramaları",
         "p": [
           "Bir işi sesli olarak anlattığınızda, telefonunuzun kendi konuşma hizmeti (iPhone'da Apple, Android'de Google) sesinizi metne çevirir. Cihazınıza bağlı olarak bu hizmet, sesi kendi koşulları çerçevesinde kendi sunucularında işleyebilir. Bidpad ses kaydını almaz ve saklamaz.",
           "Kalemlerin taslağını hazırlamak için söylediğiniz veya yazdığınız metin; belge dili, mesleğiniz, saatlik ücretiniz ve fiyat listenizdeki adlar ve fiyatlarla birlikte Bidpad'in sunucusuna gönderilir. Hızlı notta, çektiğiniz veya seçtiğiniz el yazısı notun fotoğrafı aynı şekilde gönderilir. Sunucumuz bunu OpenAI'a (ABD) iletir, o da taslağı döndürür. Söylediğiniz veya fotoğrafını çektiğiniz her şey buna dahildir; dolayısıyla andığınız bir müşteri adı da gönderilir. Müşteri listeniz, kayıtlı belgeleriniz ve iş fotoğraflarınız gönderilmez.",
-          "Sunucumuz metni veya fotoğrafı saklamaz ve bunları günlüğüne yazmaz; yalnızca bir isteğin gerçekleştiğini, ne kadar sürdüğünü ve ne kadar büyük olduğunu kaydeder. OpenAI'dan isteği saklamamasını isteriz. OpenAI'ın kurumsal hizmetlerine ilişkin koşullarına göre OpenAI bu verileri modellerini eğitmek için kullanmaz ve kötüye kullanımı tespit etmek için 30 güne kadar tutabilir.",
+          "Bir fişi taradığınızda, çektiğiniz veya seçtiğiniz fotoğraf uygulama diliyle birlikte Bidpad'in sunucusuna gönderilir ve OpenAI'a iletilir; OpenAI, sizin kontrol etmeniz için satıcıyı, tarihi, toplamı, vergiyi ve bir kategoriyi okur. Kayıtlarınızdan başka hiçbir şey bununla birlikte gönderilmez.",
+          "Sunucumuz metni, fotoğrafları veya bunlardan okunanları saklamaz ve bunları günlüğüne yazmaz; yalnızca bir isteğin gerçekleştiğini, ne kadar sürdüğünü ve ne kadar büyük olduğunu kaydeder. OpenAI'dan isteği saklamamasını isteriz. OpenAI'ın kurumsal hizmetlerine ilişkin koşullarına göre OpenAI bu verileri modellerini eğitmek için kullanmaz ve kötüye kullanımı tespit etmek için 30 güne kadar tutabilir.",
           "Günlük sınırı uygulayabilmemiz için her istek rastgele bir kurulum ID'si ve varsa anonim abonelik ID'nizi taşır. IP adresiniz, kötüye kullanımı sınırlamak için kısa süreliğine bellekte kullanılır ve kaydedilmez. Uygulama, siz herhangi bir şey göndermeden önce bunu ekranda size bildirir."
+        ]
+      },
+      {
+        "h": "Belgelerinizin bağlantıları",
+        "p": [
+          "Bağlantı paylaşmak isteğe bağlıdır ve hesap gerektirir. Bir belge için Bağlantı paylaş seçeneğini seçtiğinizde Bidpad o belgenin PDF'ini, dosya adını, ID'sini ve dilini Bidpad'in sunucusuna (Hetzner, Almanya) yükler. Siz o belge için bağlantı istemedikçe hiçbir şey yüklenmez.",
+          "Bağlantıya sahip olan herkes belgeyi açabilir ve indirebilir; parola yoktur. Bağlantı uzun ve rastgeledir, tahmin edilemez ve arama motorlarına kapalıdır. Dosya adı sayfada gösterilir ve bir mesajlaşma uygulamasının bağlantı önizlemesinde görünebilir.",
+          "Uygulamanın size bağlantının açıldığını gösterebilmesi için her bağlantıda ilk ve son ne zaman açıldığını ve kaç kez açıldığını kaydederiz. Kimin açtığını bilmeyiz; ziyaretçinin IP adresini, tarayıcısını, konumunu veya çerezlerini saklamayız. Sayfada izleyici, analiz aracı ve başka sitelerden gelen içerik yoktur. Bağlantıyı kendiniz açmanız da sayılır.",
+          "Bir bağlantı, onu son güncellemenizden sonra 90 gün açık kalır. Bağlantıyı istediğiniz zaman belgenin üzerinden kapatabilirsiniz. Bağlantıyı kapatmak veya hesabınızı silmek dosyayı sunucumuzdan kaldırır; çıkış yapmak bağlantılarınızı kapatmaz. Biri var olmayan bağlantı adreslerini denerse IP adresi en fazla üç gün boyunca bir kötüye kullanım sayacında tutulur."
         ]
       },
       {
@@ -69,7 +80,7 @@
       {
         "h": "Sizin başlattığınız paylaşımlar",
         "p": [
-          "Bir teklif veya fatura gönderdiğinizde PDF, seçtiğiniz uygulamaya (e-posta, mesajlar veya başka bir uygulama) aktarılır ve o uygulamanın koşullarına tabi olur. Yedek dosyası yalnızca siz dışa aktardığınızda oluşturulur; nereye gideceğine siz karar verirsiniz.",
+          "Bir teklif veya fatura gönderdiğinizde PDF, seçtiğiniz uygulamaya (e-posta, mesajlar veya başka bir uygulama) aktarılır ve o uygulamanın koşullarına tabi olur. Bunun yerine bir bağlantı paylaşırsanız yukarıdaki “Belgelerinizin bağlantıları” bölümü geçerlidir. Yedek dosyası yalnızca siz dışa aktardığınızda oluşturulur; nereye gideceğine siz karar verirsiniz.",
           "Cihaz yedeklemesi (iCloud veya Google) açıksa uygulamanın verileri bu yedeğe dahil edilebilir. Bu yedekler Apple veya Google hesabınızın koşullarına tabidir."
         ]
       },
@@ -77,31 +88,32 @@
         "h": "İzinler",
         "list": [
           "Mikrofon ve konuşma tanıma: bir işi anlatmanızı metne çevirmek için.",
-          "Kamera ve fotoğraflar: logonuz, iş fotoğrafları, imzalar ve el yazısı notların fotoğrafları için.",
-          "Bildirimler: takip, ödeme ve deneme süresi hatırlatıcıları için. Bunlar cihazınızda zamanlanır.",
+          "Kamera ve fotoğraflar: logonuz, iş fotoğrafları, imzalar, fişler ve el yazısı notların fotoğrafları için.",
+          "Bildirimler: takip, ödeme, tekrarlayan fatura ve deneme süresi hatırlatıcıları için. Bunlar cihazınızda zamanlanır.",
           "İzleme (iPhone): yukarıda açıklandığı üzere reklam ölçümü için."
         ],
         "p": [
-          "Her izin isteğe bağlıdır ve sistem ayarlarınızdan istediğiniz zaman geri alınabilir. Uygulama bunlar olmadan da çalışmaya devam eder; yalnızca ilgili özellik kullanılamaz."
+          "Her izin isteğe bağlıdır ve sistem ayarlarınızdan istediğiniz zaman geri alınabilir. Uygulama bunlar olmadan da çalışmaya devam eder; yalnızca ilgili özellik kullanılamaz.",
+          "Bidpad rehberinize erişim istemez. Müşteri aktarma işlemi sistemin kişi seçicisini kullanır; bu seçici uygulamaya yalnızca seçtiğiniz kişiyi verir."
         ]
       },
       {
         "h": "Müşterilerinizin bilgileri",
         "p": [
-          "Bidpad'e hangi müşteri bilgilerini gireceğinize siz karar verirsiniz. Bunları saklama ve kullanma hakkına sahip olmak sizin sorumluluğunuzdadır. Eşitleme açıkken bunları sizin adınıza ve yalnızca size hizmeti sunmak için saklarız."
+          "Bidpad'e hangi müşteri bilgilerini gireceğinize siz karar verirsiniz. Bunları saklama ve kullanma hakkına sahip olmak sizin sorumluluğunuzdadır. Eşitleme açıkken bunları sizin adınıza ve yalnızca size hizmeti sunmak için saklarız. Bir belgenin bağlantısını paylaştığınızda belge, üzerinde yazılı müşteri bilgileriyle birlikte sunucumuzda saklanır ve bağlantıya sahip olan herkes tarafından açılabilir."
         ]
       },
       {
         "h": "Hukuki dayanak ve yurt dışına aktarım",
         "p": [
-          "Hesap, eşitleme, taslak hazırlama ve abonelik verilerini talep ettiğiniz hizmeti sunmak için işleriz (KVKK md. 5/2-c, GDPR md. 6(1)(b)). Tanımlayıcınızı kullanan reklam ölçümü açık rızanıza dayanır (KVKK md. 5/1, GDPR md. 6(1)(a)). Kötüye kullanıma karşı sınırlamalar, hizmeti güvende tutmaya yönelik meşru menfaatimize dayanır (KVKK md. 5/2-f, GDPR md. 6(1)(f)).",
-          "Eşitlenen veriler Almanya'da saklanır. OpenAI, RevenueCat, Cloudflare ve Meta verileri Amerika Birleşik Devletleri'nde işleyebilir; bu aktarımlar KVKK md. 9'a ve GDPR standart sözleşme maddelerine dayanır."
+          "Hesap, eşitleme, taslak hazırlama, fiş tarama, bağlantı paylaşma ve abonelik verilerini talep ettiğiniz hizmeti sunmak için işleriz (KVKK md. 5/2-c, GDPR md. 6(1)(b)). Tanımlayıcınızı kullanan reklam ölçümü açık rızanıza dayanır (KVKK md. 5/1, GDPR md. 6(1)(a)). Kötüye kullanıma karşı sınırlamalar, hizmeti güvende tutmaya yönelik meşru menfaatimize dayanır (KVKK md. 5/2-f, GDPR md. 6(1)(f)).",
+          "Eşitlenen veriler ve paylaşılan belgeler Almanya'da saklanır. OpenAI, RevenueCat, Cloudflare ve Meta verileri Amerika Birleşik Devletleri'nde işleyebilir; bu aktarımlar KVKK md. 9'a ve GDPR standart sözleşme maddelerine dayanır."
         ]
       },
       {
         "h": "Saklama ve silme",
         "p": [
-          "Cihazınızdaki veriler, siz silene veya uygulamayı kaldırana kadar orada kalır. Eşitlenen veriler, hesabınızı silene kadar sunucumuzda kalır. Taslak hazırlama için gönderilen metin ve fotoğraflar tarafımızca saklanmaz.",
+          "Cihazınızdaki veriler, siz silene veya uygulamayı kaldırana kadar orada kalır. Eşitlenen veriler, hesabınızı silene kadar sunucumuzda kalır. Paylaşılan bir belge, siz bağlantısını kapatana kadar ve onu son güncellemenizden sonra en fazla 90 gün sunucumuzda kalır. Taslak hazırlama veya fiş tarama için gönderilen metin ve fotoğraflar tarafımızca saklanmaz.",
           "RevenueCat'teki anonim abonelik kaydının silinmesini isterseniz bize e-posta gönderin. Mağaza faturalandırma kayıtları Apple'ın veya Google'ın yasal saklama sürelerine tabidir."
         ]
       },
@@ -137,18 +149,19 @@
       {
         "h": "Hizmet",
         "p": [
-          "Bidpad, ustalar ve küçük işletmeler için bir uygulamadır. İşi sesli olarak anlatarak, el yazısı bir notun fotoğrafını çekerek veya yazarak teklif ve fatura oluşturur, bunları müşterilerinize PDF dosyası olarak gönderir, ödemeleri kaydeder ve takip hatırlatıcıları alırsınız. Kayıtlarınız cihazınızda tutulur; giriş yaparsanız Bidpad'in sunucusu üzerinden de eşitlenir."
+          "Bidpad, ustalar ve küçük işletmeler için bir uygulamadır. İşi sesli olarak anlatarak, el yazısı bir notun fotoğrafını çekerek veya yazarak teklif ve fatura oluşturur, bunları müşterilerinize PDF dosyası veya bağlantı olarak gönderir, ödemeleri ve masrafları kaydeder ve takip hatırlatıcıları alırsınız. Kayıtlarınız cihazınızda tutulur; giriş yaparsanız Bidpad'in sunucusu üzerinden de eşitlenir."
         ]
       },
       {
         "h": "Belgeleriniz sizin sorumluluğunuzdadır",
         "list": [
           "Her teklife ve faturaya ne yazılacağına siz karar verirsiniz: işletme bilgileriniz, fiyatlar, miktarlar, vergi oranı, koşullar ve ödeme talimatları. Her belgeyi göndermeden önce kontrol edin.",
-          "Sesinizden veya bir fotoğraftan hazırlanan taslakları bir yapay zekâ hizmeti yazar. Bu hizmet yanlış duyabilir, yanlış okuyabilir veya bazı şeyleri atlayabilir. Taslakları bir başlangıç noktası olarak görün ve her satırı gözden geçirin.",
-          "Bidpad hukuk, vergi veya muhasebe danışmanlığı vermez. Bir belgedeki vergi oranı sizin girdiğiniz orandır; Bidpad sizin için hangi vergilerin geçerli olduğunu belirlemez. Raporlar ve dışa aktarımlar kendi kayıtlarınızın özetidir, vergi beyannamesi değildir.",
+          "Sesinizden veya bir fotoğraftan hazırlanan taslakları ve bir fişten okunan bilgileri bir yapay zekâ hizmeti yazar. Bu hizmet yanlış duyabilir, yanlış okuyabilir veya bazı şeyleri atlayabilir. Taslakları bir başlangıç noktası olarak görün ve her satırı ve her tutarı gözden geçirin.",
+          "Bidpad hukuk, vergi veya muhasebe danışmanlığı vermez. Bir belgedeki vergi oranı sizin girdiğiniz orandır; Bidpad sizin için hangi vergilerin geçerli olduğunu belirlemez. Raporlar, dışa aktarımlar, masraf toplamları ve kâr rakamları kendi kayıtlarınızın özetidir; vergi beyannamesi veya muhasebe kaydı değildir.",
+          "Bidpad tutarları seçtiğiniz para biriminde gösterir ve bunları dönüştürmez. Para birimini değiştirmek belgelerinizdeki rakamları değiştirmez.",
           "Bazı ülkelerde bir faturanın belirli bilgileri içermesi veya devletin e-fatura sistemi üzerinden düzenlenmesi gerekir. Bidpad bu tür sistemlere bağlanmaz. İşletmeniz için hangi kuralların geçerli olduğunu kontrol edin.",
-          "Bidpad, sizinle müşterileriniz arasındaki sözleşmelerin tarafı değildir. Ödeme işlemi yapmaz ve sizin adınıza para tahsil etmez; ödemeler sizin girdiğiniz şekliyle kaydedilir. Uygulamada alınan bir onayın veya imzanın hukuken yeterli olup olmadığı, çalıştığınız yerin hukukuna bağlıdır.",
-          "Hatırlatıcıların zamanında gelmesi cihazınızın bildirim, Odak ve pil ayarlarına bağlıdır; yalnızca hatırlatıcılara güvenmeyin."
+          "Bidpad, sizinle müşterileriniz arasındaki sözleşmelerin tarafı değildir. Ödeme işlemi yapmaz ve sizin adınıza para tahsil etmez; ödemeler sizin girdiğiniz şekliyle kaydedilir. Faturanızdaki bir ödeme bağlantısı veya QR kodu, o sağlayıcının koşulları çerçevesinde kendi ödeme sağlayıcınıza götürür; Bidpad bu ödemede yer almaz ve bağlantıyı denetlemez. Uygulamada alınan bir onayın veya imzanın hukuken yeterli olup olmadığı, çalıştığınız yerin hukukuna bağlıdır.",
+          "Hatırlatıcıların zamanında gelmesi cihazınızın bildirim, Odak ve pil ayarlarına bağlıdır; yalnızca hatırlatıcılara güvenmeyin. Tekrarlayan faturalar, uygulamayı açtığınızda taslak olarak hazırlanır; Bidpad hiçbir zaman müşterinize kendiliğinden belge göndermez."
         ]
       },
       {
@@ -171,15 +184,24 @@
         ]
       },
       {
-        "h": "Sesli ve fotoğraflı taslaklar",
+        "h": "Sesli ve fotoğraflı taslaklar, fiş taramaları",
         "p": [
-          "Taslağın yazılabilmesi için söylediğiniz veya yazdığınız metin ya da notunuzun fotoğrafı, gizlilik politikasında açıklandığı şekilde Bidpad'in sunucusuna ve bir yapay zekâ hizmetine gönderilir. Paylaşma izniniz olmayan bilgileri eklemeyin. Günlük sınırlar hizmeti korur ve değişebilir."
+          "Taslağın yazılabilmesi veya fişin okunabilmesi için söylediğiniz veya yazdığınız metin ya da çektiğiniz fotoğraf, gizlilik politikasında açıklandığı şekilde Bidpad'in sunucusuna ve bir yapay zekâ hizmetine gönderilir. Paylaşma izniniz olmayan bilgileri eklemeyin. Taslaklar ve fiş taramaları tek bir günlük sınırı paylaşır; sınırlar hizmeti korur ve değişebilir."
         ]
       },
       {
         "h": "Müşterilerinizin bilgileri",
         "p": [
           "Girdiğiniz müşteri bilgilerini saklama ve kullanma hakkına sahip olmak sizin sorumluluğunuzdadır; müşterilerinize gönderdiğiniz mesajlardan da siz sorumlusunuz. Belgeler ve mesajlar, sizin adınıza, kendi e-posta veya mesajlaşma uygulamanızdan gönderilir. Bidpad'i, kişilerin talep etmediği mesajları göndermek için kullanmayın."
+        ]
+      },
+      {
+        "h": "Paylaşılan bağlantılar",
+        "list": [
+          "Bağlantı paylaşmak hesap gerektirir. Bağlantıya sahip olan herkes belgeyi açabilir ve indirebilir; bu nedenle bağlantıyı yalnızca belgenin muhatabı olan kişilere gönderin.",
+          "Bir bağlantı, onu son güncellemenizden 90 gün sonra, siz kapattığınızda veya hesabınızı sildiğinizde kapanır. Bir bağlantıyı belgenizin tek kopyası olarak kullanmayın.",
+          "“Açıldı”, bağlantının sayfasının bir tarayıcıda açıldığı anlamına gelir. Kimin açtığını göstermez ve müşterinizin belgeyi okuduğunun veya kabul ettiğinin kanıtı değildir.",
+          "Paylaşılan dosyalar depolama sınırınıza dahildir. Hukuka aykırı içerik paylaşmak veya hizmeti kötüye kullanmak için kullanılan bir bağlantıyı kaldırabiliriz."
         ]
       },
       {
@@ -277,6 +299,48 @@
         "q": "Belgeleri başka bir dilde gönderebilir miyim?",
         "a": [
           "Evet. Ayarlar › Belge dili; tekliflerinizin, faturalarınızın ve müşterinize giden mesajın dilini belirler. Tek bir müşteri için o müşterinin sayfasından farklı bir dil de seçebilirsiniz."
+        ]
+      },
+      {
+        "q": "Para birimini veya tarih biçimini nasıl değiştiririm?",
+        "a": [
+          "Ayarlar › Para birimi ve bölge bölümünü açın. Para biriminizi, sayıların ve tarihlerin nasıl yazılacağını ve mali yılınızın başladığı ayı seçebilirsiniz. Para birimini değiştirmek, belgelerinizde zaten bulunan tutarları dönüştürmez."
+        ]
+      },
+      {
+        "q": "Müşterim internetten ödeme yapabilir mi?",
+        "a": [
+          "Ayarlar bölümündeki işletme profilinize kendi ödeme bağlantınızı ekleyin (örneğin PayPal.Me, bir Stripe ödeme bağlantısı, Square veya Venmo). Bundan sonra faturalarınızda bağlantı ve bir QR kodu görünür, fatura mesajında da bağlantı yer alır. Ödeme Bidpad üzerinden değil, sağlayıcınız üzerinden yapılır; para geldiğinde ödemeyi faturaya kaydedin."
+        ]
+      },
+      {
+        "q": "Bir faturayı birkaç ödemeye nasıl bölerim?",
+        "a": [
+          "Faturanın ayrıntılarını açın ve Ödeme planı seçeneğine dokunun. Toplamı eşit bölün ya da her tarihi ve tutarı kendiniz belirleyin. Plan faturaya basılır ve kaydettiğiniz ödemeler önce en erken tarihli bölüme sayılır."
+        ]
+      },
+      {
+        "q": "Tekrarlayan faturalar nasıl çalışır?",
+        "a": [
+          "Bir faturayı açın, Diğer işlemler › Tekrarlayan yap seçeneğine dokunun ve ne sıklıkla tekrarlanacağını seçin. Bidpad her tarihte bir taslak hazırlar ve size hatırlatır; siz göndermeden hiçbir şey gönderilmez. Bir takvimi Daha Fazla › Tekrarlayan faturalar bölümünden duraklatabilir veya silebilirsiniz."
+        ]
+      },
+      {
+        "q": "Bir belgenin önceki bir sürümüne dönebilir miyim?",
+        "a": [
+          "Bidpad, bir belgeyi her gönderdiğinizde bir sürüm kaydeder; Diğer işlemler › Sürüm kaydet ile kendiniz de bir sürüm kaydedebilirsiniz. Önceki bir sürüme bakmak ve onu geri yüklemek için Diğer işlemler › Geçmiş bölümünü açın. Son 10 sürüm saklanır."
+        ]
+      },
+      {
+        "q": "Masrafları nasıl takip ederim?",
+        "a": [
+          "Daha Fazla › Masraflar bölümünü açıp bir masraf ekleyin ya da bir fotoğraftan doldurmak için Fişi tara seçeneğine dokunun. Kaydetmeden önce okunanları kontrol edin. Bidpad Pro ile raporlar, o yılın masraflarınızı ve kârınızı gösterir."
+        ]
+      },
+      {
+        "q": "PDF yerine nasıl bağlantı gönderirim?",
+        "a": [
+          "Bir belgeyi gönderirken Bağlantı paylaş seçeneğini seçin. Giriş yapmış olmanız gerekir. Bağlantıya sahip olan herkes belgeyi açabilir; bağlantıyı istediğiniz zaman belgenin üzerinden kapatabilirsiniz. Bağlantı açıldıktan sonra belgede Açıldı görünür."
         ]
       },
       {

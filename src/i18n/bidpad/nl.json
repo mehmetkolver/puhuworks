@@ -11,10 +11,10 @@
   },
   "privacy": {
     "title": "Privacybeleid van Bidpad · Puhu Software",
-    "description": "Het privacybeleid van Bidpad: wat de app op uw apparaat opslaat, wat op onze server wordt bewaard wanneer u inlogt, en welke gegevens naar andere diensten gaan.",
+    "description": "Het privacybeleid van Bidpad: wat de app op uw apparaat opslaat, wat op onze server wordt bewaard wanneer u inlogt of een link deelt, en welke gegevens naar andere diensten gaan.",
     "kicker": "Privacy",
     "h1": "Privacybeleid van Bidpad",
-    "intro": "Dit beleid legt uit hoe de mobiele app Bidpad (iOS en Android), ontwikkeld door Puhu Software, omgaat met persoonsgegevens, in overeenstemming met artikel 10 van de Turkse wet op de bescherming van persoonsgegevens (KVKK) en artikel 13 van de Algemene Verordening Gegevensbescherming van de EU (AVG). Kort gezegd: Bidpad werkt op uw apparaat en heeft geen account nodig. Uw gegevens verlaten uw apparaat alleen wanneer u inlogt om ze te synchroniseren, wanneer u Bidpad vraagt een offerte op te stellen op basis van uw stem of een foto, of wanneer u zelf een document deelt. Uw klanten, offertes, facturen en bedragen worden nooit gedeeld met adverteerders.",
+    "intro": "Dit beleid legt uit hoe de mobiele app Bidpad (iOS en Android), ontwikkeld door Puhu Software, omgaat met persoonsgegevens, in overeenstemming met artikel 10 van de Turkse wet op de bescherming van persoonsgegevens (KVKK) en artikel 13 van de Algemene Verordening Gegevensbescherming van de EU (AVG). Kort gezegd: Bidpad werkt op uw apparaat en heeft geen account nodig. Uw gegevens verlaten uw apparaat alleen wanneer u inlogt om ze te synchroniseren, wanneer u Bidpad vraagt een offerte op te stellen op basis van uw stem of een foto, wanneer u een bon scant, wanneer u een link naar een document maakt, of wanneer u zelf een document deelt. Uw klanten, offertes, facturen, uitgaven en bedragen worden nooit gedeeld met adverteerders.",
     "sections": [
       {
         "h": "Ontwikkelaar",
@@ -23,32 +23,43 @@
       {
         "h": "Gegevens die op uw apparaat worden opgeslagen",
         "list": [
-          "Uw bedrijfsprofiel: bedrijfsnaam, uw naam, vak, vergunningsnummer, telefoon, e-mail, adres, logo, handtekening, uurtarief, belastingtarief, betaalinstructies en standaardvoorwaarden.",
-          "Uw klanten: naam, bedrijf, telefoon, e-mail, adres en uw notities, zoals u ze invoert.",
-          "Uw prijslijst, offertes en facturen: regels, prijzen, notities, foto's van het werk, handtekeningen, betalingen en opvolgdata.",
+          "Uw bedrijfsprofiel: bedrijfsnaam, uw naam, vak, vergunningsnummer, telefoon, e-mail, adres, logo, handtekening, uurtarief, belastingtarief, valuta- en notatie-instellingen, betaalinstructies, betaallink en standaardvoorwaarden.",
+          "Uw klanten: naam, bedrijf, telefoon, e-mail, adres en uw notities, zoals u ze invoert. Als u een klant uit uw contacten haalt, geeft de contactkiezer van het systeem alleen het contact dat u kiest aan Bidpad door; Bidpad vraagt niet om toegang tot uw adresboek.",
+          "Uw prijslijst, offertes en facturen: regels, prijzen, notities, foto's van het werk, handtekeningen, betalingen, betalingsplannen, schema's voor terugkerende facturen, opgeslagen versies en opvolgdata.",
+          "Uw uitgaven: datum, verkoper, categorie, bedrag, belasting, uw notitie en de foto van de bon, zoals u ze invoert.",
           "Voorkeuren: taal, thema en instellingen voor herinneringen."
         ],
         "p": [
-          "Deze informatie wordt bewaard in de lokale database van de app op uw apparaat. Herinneringen worden op uw apparaat ingepland. Als u niet inlogt, wordt niets daarvan naar ons verzonden.",
-          "PDF-documenten worden op uw apparaat gemaakt. De benodigde lettertypen maken deel uit van de app, dus bij het maken van een document wordt met geen enkele server contact gelegd."
+          "Deze informatie wordt bewaard in de lokale database van de app op uw apparaat. Herinneringen worden op uw apparaat ingepland, en terugkerende facturen worden daar als concept klaargezet; er wordt niets automatisch naar uw klanten verstuurd. Als u niet inlogt, wordt niets daarvan op onze server opgeslagen.",
+          "PDF-documenten worden op uw apparaat gemaakt. De benodigde lettertypen maken deel uit van de app, dus bij het maken van een document wordt met geen enkele server contact gelegd. Een betaallink die u aan uw profiel toevoegt, wordt als link en als QR-code op uw facturen afgedrukt; hij leidt naar uw eigen betaalprovider, en Bidpad ziet de betaling niet en handelt deze niet af."
         ]
       },
       {
         "h": "Optioneel account en synchronisatie",
         "p": [
           "Inloggen is optioneel. U kunt inloggen met Apple, of met een eenmalige code die naar uw e-mailadres wordt gestuurd, waar die mogelijkheid wordt aangeboden. Voor uw account bewaren wij uw e-mailadres (of het doorstuuradres dat Apple ons geeft), de identificatie van uw login en een onleesbaar gemaakte kopie van uw sessiesleutel.",
-          "Zolang u bent ingelogd, worden uw bedrijfsprofiel, klanten, prijslijst, offertes, facturen, betalingen, opvolgingen en afbeeldingen (logo, foto's van het werk, handtekeningen) op de server van Bidpad opgeslagen, zodat u er vanaf een andere telefoon bij kunt. De server wordt gehost door Hetzner Online GmbH in Duitsland. Verbindingen zijn versleuteld en lopen via Cloudflare, Inc., dat het netwerkverkeer voor ons afhandelt.",
+          "Zolang u bent ingelogd, worden uw bedrijfsprofiel, klanten, prijslijst, offertes, facturen, betalingen, opvolgingen, schema's voor terugkerende facturen, opgeslagen versies, uitgaven en afbeeldingen (logo, foto's van het werk, handtekeningen, foto's van bonnen) op de server van Bidpad opgeslagen, zodat u er vanaf een andere telefoon bij kunt. De server wordt gehost door Hetzner Online GmbH in Duitsland. Verbindingen zijn versleuteld en lopen via Cloudflare, Inc., dat het netwerkverkeer voor ons afhandelt.",
           "Wij gebruiken deze gegevens alleen om uw apparaten gesynchroniseerd te houden. Wij gebruiken ze niet voor advertenties, wij verkopen ze niet en wij delen ze met niemand anders. Ons serverlogboek registreert alleen gebeurtenissen en aantallen; het registreert niet de inhoud van uw gegevens, uw e-mailadres of uw sessiesleutel.",
-          "Uitloggen stopt de synchronisatie en laat de gegevens op uw apparaat staan. Om uw account te verwijderen gebruikt u Instellingen › Account › Account verwijderen: uw account en alle gegevens en afbeeldingen die daarvoor zijn opgeslagen, worden direct van onze server verwijderd. De gegevens op uw apparaat blijven staan totdat u ze daar verwijdert."
+          "Uitloggen stopt de synchronisatie en laat de gegevens op uw apparaat staan. Om uw account te verwijderen gebruikt u Instellingen › Account › Account verwijderen: uw account en alle gegevens, afbeeldingen en gedeelde links die daarvoor zijn opgeslagen, worden direct van onze server verwijderd. De gegevens op uw apparaat blijven staan totdat u ze daar verwijdert."
         ]
       },
       {
-        "h": "Ingesproken offertes en snelle notities",
+        "h": "Ingesproken offertes, snelle notities en bonscans",
         "p": [
           "Wanneer u een klus hardop beschrijft, zet de eigen spraakdienst van uw telefoon (Apple op iPhone, Google op Android) uw stem om in tekst. Afhankelijk van uw apparaat kan die dienst de audio op zijn eigen servers verwerken onder zijn eigen voorwaarden. Bidpad ontvangt de opname niet en slaat deze niet op.",
           "Om de regels op te stellen wordt de tekst die u hebt ingesproken of getypt naar de server van Bidpad gestuurd, samen met de documenttaal, uw vak, uw uurtarief en de namen en prijzen uit uw prijslijst. Bij een snelle notitie wordt de foto van de handgeschreven notitie die u maakt of kiest op dezelfde manier verzonden. Onze server geeft dit door aan OpenAI (VS), dat het concept terugstuurt. Alles wat u zegt of fotografeert wordt meegestuurd, dus een klantnaam die u noemt wordt ook verzonden. Uw klantenlijst, uw opgeslagen documenten en uw foto's van het werk worden niet verzonden.",
-          "Onze server slaat de tekst of de foto niet op en schrijft ze niet naar zijn logboek; hij registreert alleen dat er een verzoek is geweest, hoe lang het duurde en hoe groot het was. Wij vragen OpenAI het verzoek niet op te slaan. Volgens de voorwaarden van OpenAI voor zijn zakelijke diensten gebruikt OpenAI deze gegevens niet om zijn modellen te trainen en mag het ze maximaal 30 dagen bewaren om misbruik op te sporen.",
+          "Wanneer u een bon scant, wordt de foto die u maakt of kiest samen met de app-taal naar de server van Bidpad gestuurd en doorgegeven aan OpenAI, dat de verkoper, de datum, het totaal, de belasting en een categorie uitleest, zodat u die kunt controleren. Verder wordt er niets uit uw gegevens meegestuurd.",
+          "Onze server slaat de tekst, de foto's of wat eruit is gelezen niet op en schrijft ze niet naar zijn logboek; hij registreert alleen dat er een verzoek is geweest, hoe lang het duurde en hoe groot het was. Wij vragen OpenAI het verzoek niet op te slaan. Volgens de voorwaarden van OpenAI voor zijn zakelijke diensten gebruikt OpenAI deze gegevens niet om zijn modellen te trainen en mag het ze maximaal 30 dagen bewaren om misbruik op te sporen.",
           "Elk verzoek bevat een willekeurige installatie-ID en, indien beschikbaar, uw anonieme abonnements-ID, zodat wij de daglimiet kunnen toepassen. Uw IP-adres wordt kort in het geheugen gebruikt om misbruik te beperken en wordt niet opgeslagen. De app meldt u dit op het scherm voordat u iets verzendt."
+        ]
+      },
+      {
+        "h": "Links naar uw documenten",
+        "p": [
+          "Een link delen is optioneel en vereist een account. Wanneer u voor een document Link delen kiest, uploadt Bidpad de PDF van dat document, de bestandsnaam, de ID en de taal ervan naar de server van Bidpad (Hetzner, Duitsland). Er wordt niets geüpload tenzij u om een link voor dat document vraagt.",
+          "Iedereen die de link heeft, kan het document openen en downloaden; er is geen wachtwoord. De link is lang en willekeurig, kan niet worden geraden en is afgesloten voor zoekmachines. De bestandsnaam wordt op de pagina getoond en kan in de linkvoorvertoning van een berichtenapp verschijnen.",
+          "Voor elke link registreren wij wanneer deze voor het eerst en voor het laatst is geopend en hoe vaak, zodat de app u kan laten zien dat de link is geopend. Wij weten niet wie de link heeft geopend, en wij slaan het IP-adres, de browser, de locatie of cookies van de bezoeker niet op. De pagina bevat geen trackers, geen analytics en geen inhoud van andere sites. Als u de link zelf opent, telt dat ook mee.",
+          "Een link blijft 90 dagen open nadat u deze voor het laatst hebt bijgewerkt. U kunt de link op elk moment bij het document uitschakelen. Door de link uit te schakelen of uw account te verwijderen, wordt het bestand van onze server verwijderd; uitloggen sluit uw links niet. Als iemand linkadressen probeert die niet bestaan, wordt zijn IP-adres maximaal drie dagen in een misbruikteller bewaard."
         ]
       },
       {
@@ -69,7 +80,7 @@
       {
         "h": "Delen dat u zelf start",
         "p": [
-          "Wanneer u een offerte of factuur verstuurt, wordt de PDF overgedragen aan de app die u kiest (mail, berichten of een andere app) en valt deze onder de voorwaarden van die app. Een back-upbestand wordt alleen gemaakt wanneer u het exporteert; u bepaalt waar het naartoe gaat.",
+          "Wanneer u een offerte of factuur verstuurt, wordt de PDF overgedragen aan de app die u kiest (mail, berichten of een andere app) en valt deze onder de voorwaarden van die app. Als u in plaats daarvan een link deelt, geldt het onderdeel “Links naar uw documenten” hierboven. Een back-upbestand wordt alleen gemaakt wanneer u het exporteert; u bepaalt waar het naartoe gaat.",
           "Als de apparaatback-up (iCloud of Google) aan staat, kunnen de gegevens van de app in die back-up worden opgenomen. Deze back-ups vallen onder de voorwaarden van uw Apple- of Google-account."
         ]
       },
@@ -77,31 +88,32 @@
         "h": "Machtigingen",
         "list": [
           "Microfoon en spraakherkenning: om uw beschrijving van een klus om te zetten in tekst.",
-          "Camera en foto's: voor uw logo, foto's van het werk, handtekeningen en foto's van handgeschreven notities.",
-          "Meldingen: voor herinneringen aan opvolging, betaling en proefperiode. Ze worden op uw apparaat ingepland.",
+          "Camera en foto's: voor uw logo, foto's van het werk, handtekeningen, bonnen en foto's van handgeschreven notities.",
+          "Meldingen: voor herinneringen aan opvolging, betaling, terugkerende facturen en proefperiode. Ze worden op uw apparaat ingepland.",
           "Tracking (iPhone): voor advertentiemeting, zoals hierboven beschreven."
         ],
         "p": [
-          "Elke machtiging is optioneel en kan op elk moment worden ingetrokken in uw systeeminstellingen. De app blijft zonder deze machtigingen werken; alleen de bijbehorende functie is niet beschikbaar."
+          "Elke machtiging is optioneel en kan op elk moment worden ingetrokken in uw systeeminstellingen. De app blijft zonder deze machtigingen werken; alleen de bijbehorende functie is niet beschikbaar.",
+          "Bidpad vraagt niet om toegang tot uw contacten. Bij het ophalen van een klant wordt de contactkiezer van het systeem gebruikt, die de app alleen het contact geeft dat u kiest."
         ]
       },
       {
         "h": "Gegevens van uw klanten",
         "p": [
-          "U bepaalt welke klantgegevens u in Bidpad invoert. U bent ervoor verantwoordelijk dat u het recht hebt om ze te bewaren en te gebruiken. Wanneer synchronisatie aan staat, slaan wij ze namens u op en alleen om de dienst aan u te leveren."
+          "U bepaalt welke klantgegevens u in Bidpad invoert. U bent ervoor verantwoordelijk dat u het recht hebt om ze te bewaren en te gebruiken. Wanneer synchronisatie aan staat, slaan wij ze namens u op en alleen om de dienst aan u te leveren. Wanneer u een link naar een document deelt, wordt het document, inclusief de klantgegevens die erop staan, op onze server opgeslagen en kan iedereen die de link heeft het openen."
         ]
       },
       {
         "h": "Rechtsgrond en internationale doorgiften",
         "p": [
-          "Wij verwerken account-, synchronisatie-, concept- en abonnementsgegevens om de dienst te leveren waar u om vraagt (KVKK Art. 5/2-c, AVG Art. 6(1)(b)). Advertentiemeting die uw identificatie gebruikt, berust op uw toestemming (KVKK Art. 5/1, AVG Art. 6(1)(a)). Beperkingen tegen misbruik berusten op ons gerechtvaardigd belang om de dienst veilig te houden (KVKK Art. 5/2-f, AVG Art. 6(1)(f)).",
-          "Gesynchroniseerde gegevens worden in Duitsland opgeslagen. OpenAI, RevenueCat, Cloudflare en Meta kunnen gegevens in de Verenigde Staten verwerken; deze doorgiften berusten op KVKK Art. 9 en de standaardcontractbepalingen van de AVG."
+          "Wij verwerken gegevens over account, synchronisatie, concepten, bonscans, het delen van links en abonnementen om de dienst te leveren waar u om vraagt (KVKK Art. 5/2-c, AVG Art. 6(1)(b)). Advertentiemeting die uw identificatie gebruikt, berust op uw toestemming (KVKK Art. 5/1, AVG Art. 6(1)(a)). Beperkingen tegen misbruik berusten op ons gerechtvaardigd belang om de dienst veilig te houden (KVKK Art. 5/2-f, AVG Art. 6(1)(f)).",
+          "Gesynchroniseerde gegevens en gedeelde documenten worden in Duitsland opgeslagen. OpenAI, RevenueCat, Cloudflare en Meta kunnen gegevens in de Verenigde Staten verwerken; deze doorgiften berusten op KVKK Art. 9 en de standaardcontractbepalingen van de AVG."
         ]
       },
       {
         "h": "Bewaring en verwijdering",
         "p": [
-          "Gegevens op uw apparaat blijven daar totdat u ze verwijdert of de app verwijdert. Gesynchroniseerde gegevens blijven op onze server totdat u uw account verwijdert. Tekst en foto's die voor het opstellen worden verzonden, worden door ons niet opgeslagen.",
+          "Gegevens op uw apparaat blijven daar totdat u ze verwijdert of de app verwijdert. Gesynchroniseerde gegevens blijven op onze server totdat u uw account verwijdert. Een gedeeld document blijft op onze server totdat u de link ervan uitschakelt, en ten hoogste 90 dagen nadat u het voor het laatst hebt bijgewerkt. Tekst en foto's die voor het opstellen of voor het scannen van bonnen worden verzonden, worden door ons niet opgeslagen.",
           "Als u wilt dat het anonieme abonnementsrecord bij RevenueCat wordt verwijderd, stuur ons dan een e-mail. Factureringsgegevens van de winkels vallen onder de wettelijke bewaartermijnen van Apple of Google."
         ]
       },
@@ -137,18 +149,19 @@
       {
         "h": "De dienst",
         "p": [
-          "Bidpad is een app voor vakmensen en kleine bedrijven. U maakt offertes en facturen door de klus hardop te beschrijven, door een foto van een handgeschreven notitie te maken of door te typen, u stuurt ze als PDF-bestand naar uw klanten, u registreert betalingen en u krijgt herinneringen voor opvolging. Uw gegevens worden op uw apparaat bewaard; als u inlogt, worden ze ook via de server van Bidpad gesynchroniseerd."
+          "Bidpad is een app voor vakmensen en kleine bedrijven. U maakt offertes en facturen door de klus hardop te beschrijven, door een foto van een handgeschreven notitie te maken of door te typen, u stuurt ze als PDF-bestand of als link naar uw klanten, u registreert betalingen en uitgaven, en u krijgt herinneringen voor opvolging. Uw gegevens worden op uw apparaat bewaard; als u inlogt, worden ze ook via de server van Bidpad gesynchroniseerd."
         ]
       },
       {
         "h": "Uw documenten zijn uw verantwoordelijkheid",
         "list": [
           "U bepaalt wat er in elke offerte en factuur staat: uw bedrijfsgegevens, prijzen, aantallen, belastingtarief, voorwaarden en betaalinstructies. Controleer elk document voordat u het verstuurt.",
-          "Concepten op basis van uw stem of een foto worden geschreven door een AI-dienst. Die kan iets verkeerd verstaan, verkeerd lezen of weglaten. Beschouw een concept als een beginpunt en controleer elke regel.",
-          "Bidpad geeft geen juridisch, fiscaal of boekhoudkundig advies. Het belastingtarief op een document is het tarief dat u invoert; Bidpad bepaalt niet welke belastingen voor u gelden. Rapporten en exports zijn samenvattingen van uw eigen gegevens, geen belastingaangiften.",
+          "Concepten op basis van uw stem of een foto, en de gegevens die van een bon worden gelezen, worden geschreven door een AI-dienst. Die kan iets verkeerd verstaan, verkeerd lezen of weglaten. Beschouw een concept als een beginpunt en controleer elke regel en elk bedrag.",
+          "Bidpad geeft geen juridisch, fiscaal of boekhoudkundig advies. Het belastingtarief op een document is het tarief dat u invoert; Bidpad bepaalt niet welke belastingen voor u gelden. Rapporten, exports, uitgaventotalen en winstcijfers zijn samenvattingen van uw eigen gegevens, geen belastingaangiften of boekhouding.",
+          "Bidpad toont bedragen in de valuta die u kiest en rekent ze niet om. Het wijzigen van de valuta verandert de getallen op uw documenten niet.",
           "In sommige landen moet een factuur specifieke gegevens bevatten of via een e-factureringssysteem van de overheid worden uitgereikt. Bidpad maakt geen verbinding met zulke systemen. Ga na welke regels voor uw bedrijf gelden.",
-          "Bidpad is geen partij bij de overeenkomsten tussen u en uw klanten. Bidpad verwerkt geen betalingen en int geen geld voor u; betalingen worden geregistreerd zoals u ze invoert. Of een akkoord of een handtekening die in de app is vastgelegd juridisch volstaat, hangt af van het recht van de plaats waar u werkt.",
-          "Of herinneringen op tijd komen, hangt af van de instellingen voor meldingen, Focus en batterij op uw apparaat; vertrouw niet alleen op herinneringen."
+          "Bidpad is geen partij bij de overeenkomsten tussen u en uw klanten. Bidpad verwerkt geen betalingen en int geen geld voor u; betalingen worden geregistreerd zoals u ze invoert. Een betaallink of QR-code op uw factuur leidt naar uw eigen betaalprovider, onder de voorwaarden van die provider; Bidpad is niet betrokken bij die betaling en controleert de link niet. Of een akkoord of een handtekening die in de app is vastgelegd juridisch volstaat, hangt af van het recht van de plaats waar u werkt.",
+          "Of herinneringen op tijd komen, hangt af van de instellingen voor meldingen, Focus en batterij op uw apparaat; vertrouw niet alleen op herinneringen. Terugkerende facturen worden als concept klaargezet wanneer u de app opent; Bidpad stuurt nooit uit zichzelf een document naar uw klant."
         ]
       },
       {
@@ -171,15 +184,24 @@
         ]
       },
       {
-        "h": "Concepten op basis van spraak en foto's",
+        "h": "Concepten op basis van spraak en foto's, bonscans",
         "p": [
-          "Om een concept te schrijven wordt de tekst die u hebt ingesproken of getypt, of de foto van uw notitie, naar de server van Bidpad en naar een AI-dienst gestuurd, zoals beschreven in het privacybeleid. Neem geen informatie op die u niet mag delen. De daglimieten beschermen de dienst en kunnen veranderen."
+          "Om een concept te schrijven of een bon te lezen wordt de tekst die u hebt ingesproken of getypt, of de foto die u hebt gemaakt, naar de server van Bidpad en naar een AI-dienst gestuurd, zoals beschreven in het privacybeleid. Neem geen informatie op die u niet mag delen. Concepten en bonscans delen één daglimiet; de limieten beschermen de dienst en kunnen veranderen."
         ]
       },
       {
         "h": "Gegevens van uw klanten",
         "p": [
           "U bent ervoor verantwoordelijk dat u het recht hebt om de klantgegevens die u invoert te bewaren en te gebruiken, en u bent verantwoordelijk voor de berichten die u naar uw klanten stuurt. Documenten en berichten worden verzonden vanuit uw eigen mail- of berichtenapp, op uw naam. Gebruik Bidpad niet om berichten te sturen waar mensen niet om hebben gevraagd."
+        ]
+      },
+      {
+        "h": "Gedeelde links",
+        "list": [
+          "Een link delen vereist een account. Iedereen die de link heeft, kan het document openen en downloaden; stuur de link dus alleen naar de mensen voor wie het document bedoeld is.",
+          "Een link sluit 90 dagen nadat u deze voor het laatst hebt bijgewerkt, wanneer u de link uitschakelt of wanneer u uw account verwijdert. Gebruik een link niet als uw enige kopie van een document.",
+          "“Geopend” betekent dat de pagina van de link in een browser is geopend. Het laat niet zien wie de pagina heeft geopend, en het is geen bewijs dat uw klant het document heeft gelezen of geaccepteerd.",
+          "Gedeelde bestanden tellen mee voor uw opslaglimiet. Wij kunnen een link verwijderen die wordt gebruikt om onrechtmatige inhoud te delen of om de dienst te misbruiken."
         ]
       },
       {
@@ -277,6 +299,48 @@
         "q": "Kan ik documenten in een andere taal versturen?",
         "a": [
           "Ja. Met Instellingen › Taal van documenten stelt u de taal in van uw offertes, facturen en het bericht aan uw klant. U kunt voor één klant ook een andere taal kiezen op de pagina van die klant."
+        ]
+      },
+      {
+        "q": "Hoe wijzig ik de valuta of de datumnotatie?",
+        "a": [
+          "Open Instellingen › Valuta en regio. U kunt uw valuta kiezen, hoe getallen en datums worden geschreven en in welke maand uw boekjaar begint. Het wijzigen van de valuta rekent de bedragen die al op uw documenten staan niet om."
+        ]
+      },
+      {
+        "q": "Kan mijn klant online betalen?",
+        "a": [
+          "Voeg onder Instellingen uw eigen betaallink (bijvoorbeeld PayPal.Me, een Stripe-betaallink, Square of Venmo) toe aan uw bedrijfsprofiel. Uw facturen tonen dan de link en een QR-code, en de link staat ook in het bericht bij de factuur. De betaling loopt via uw provider, niet via Bidpad; registreer de betaling op de factuur wanneer het geld binnen is."
+        ]
+      },
+      {
+        "q": "Hoe splits ik een factuur in meerdere betalingen?",
+        "a": [
+          "Open de details van de factuur en tik op Betalingsplan. Verdeel het totaal gelijk of stel elke datum en elk bedrag zelf in. Het schema wordt op de factuur afgedrukt, en de betalingen die u registreert, tellen eerst mee voor het vroegste deel."
+        ]
+      },
+      {
+        "q": "Hoe werken terugkerende facturen?",
+        "a": [
+          "Open een factuur, tik op Meer acties › Terugkerend maken en kies hoe vaak. Op elke datum zet Bidpad een concept klaar en herinnert het u eraan; er wordt niets verstuurd totdat u het verstuurt. U kunt een schema pauzeren of verwijderen onder Meer › Terugkerende facturen."
+        ]
+      },
+      {
+        "q": "Kan ik terug naar een eerdere versie van een document?",
+        "a": [
+          "Bidpad slaat een versie op telkens wanneer u een document verstuurt, en u kunt er zelf een opslaan met Meer acties › Versie opslaan. Open Meer acties › Geschiedenis om een eerdere versie te bekijken en te herstellen. De laatste 10 versies worden bewaard."
+        ]
+      },
+      {
+        "q": "Hoe houd ik mijn uitgaven bij?",
+        "a": [
+          "Open Meer › Uitgaven en voeg een uitgave toe, of tik op Bon scannen om deze op basis van een foto in te vullen. Controleer wat er is gelezen voordat u opslaat. Met Bidpad Pro tonen rapporten uw uitgaven en uw winst over het jaar."
+        ]
+      },
+      {
+        "q": "Hoe stuur ik een link in plaats van een PDF?",
+        "a": [
+          "Kies Link delen wanneer u een document verstuurt. U moet ingelogd zijn. Iedereen die de link heeft, kan het document openen, en u kunt de link op elk moment bij het document uitschakelen. Zodra de link is geopend, toont het document Geopend."
         ]
       },
       {

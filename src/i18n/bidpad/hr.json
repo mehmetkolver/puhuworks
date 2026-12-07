@@ -11,10 +11,10 @@
   },
   "privacy": {
     "title": "Pravila privatnosti za Bidpad · Puhu Software",
-    "description": "Pravila privatnosti za Bidpad: što aplikacija sprema na vaš uređaj, što se čuva na našem poslužitelju kada se prijavite i koji podaci odlaze drugim uslugama.",
+    "description": "Pravila privatnosti za Bidpad: što aplikacija sprema na vaš uređaj, što se čuva na našem poslužitelju kada se prijavite ili podijelite poveznicu i koji podaci odlaze drugim uslugama.",
     "kicker": "Privatnost",
     "h1": "Pravila privatnosti za Bidpad",
-    "intro": "Ova pravila objašnjavaju kako mobilna aplikacija Bidpad (iOS i Android), koju je razvio Puhu Software, postupa s osobnim podacima, u skladu s člankom 10. turskog Zakona o zaštiti osobnih podataka (KVKK) i člankom 13. Opće uredbe EU-a o zaštiti podataka (GDPR). Ukratko: Bidpad radi na vašem uređaju i ne treba korisnički račun. Vaši zapisi napuštaju vaš uređaj samo kada se prijavite radi njihove sinkronizacije, kada od aplikacije Bidpad zatražite da iz vašeg glasa ili iz fotografije izradi nacrt ponude ili kada sami podijelite dokument. Vaši klijenti, ponude, računi i iznosi nikada se ne dijele s oglašivačima.",
+    "intro": "Ova pravila objašnjavaju kako mobilna aplikacija Bidpad (iOS i Android), koju je razvio Puhu Software, postupa s osobnim podacima, u skladu s člankom 10. turskog Zakona o zaštiti osobnih podataka (KVKK) i člankom 13. Opće uredbe EU-a o zaštiti podataka (GDPR). Ukratko: Bidpad radi na vašem uređaju i ne treba korisnički račun. Vaši zapisi napuštaju vaš uređaj samo kada se prijavite radi njihove sinkronizacije, kada od aplikacije Bidpad zatražite da iz vašeg glasa ili iz fotografije izradi nacrt ponude, kada skenirate račun za trošak, kada izradite poveznicu na dokument ili kada sami podijelite dokument. Vaši klijenti, ponude, računi, troškovi i iznosi nikada se ne dijele s oglašivačima.",
     "sections": [
       {
         "h": "Razvojni programer",
@@ -23,32 +23,43 @@
       {
         "h": "Podaci pohranjeni na vašem uređaju",
         "list": [
-          "Vaš profil tvrtke: naziv tvrtke, vaše ime, obrt, broj licence, telefon, e-pošta, adresa, logotip, potpis, cijena sata, porezna stopa, upute za plaćanje i zadani uvjeti.",
-          "Vaši klijenti: ime, tvrtka, telefon, e-pošta, adresa i vaše bilješke, onako kako ih unesete.",
-          "Vaš cjenik, ponude i računi: stavke, cijene, bilješke, fotografije posla, potpisi, plaćanja i datumi naknadnih kontakata.",
+          "Vaš profil tvrtke: naziv tvrtke, vaše ime, obrt, broj licence, telefon, e-pošta, adresa, logotip, potpis, cijena sata, porezna stopa, postavke valute i formata, upute za plaćanje, poveznica za plaćanje i zadani uvjeti.",
+          "Vaši klijenti: ime, tvrtka, telefon, e-pošta, adresa i vaše bilješke, onako kako ih unesete. Ako klijenta uvezete iz svojih kontakata, sistemski birač kontakata aplikaciji Bidpad predaje samo kontakt koji odaberete; Bidpad ne traži pristup vašem adresaru.",
+          "Vaš cjenik, ponude i računi: stavke, cijene, bilješke, fotografije posla, potpisi, plaćanja, planovi otplate, rasporedi ponavljajućih računa, spremljene verzije i datumi naknadnih kontakata.",
+          "Vaši troškovi: datum, prodavač, kategorija, iznos, porez, vaša bilješka i fotografija računa za trošak, onako kako ih unesete.",
           "Preferencije: jezik, tema i postavke podsjetnika."
         ],
         "p": [
-          "Ti se podaci čuvaju u lokalnoj bazi podataka aplikacije na vašem uređaju. Podsjetnici se zakazuju na vašem uređaju. Ako se ne prijavite, ništa od toga ne šalje se nama.",
-          "PDF dokumenti izrađuju se na vašem uređaju. Fontovi koji su im potrebni dio su aplikacije, pa se pri izradi dokumenta ne kontaktira nijedan poslužitelj."
+          "Ti se podaci čuvaju u lokalnoj bazi podataka aplikacije na vašem uređaju. Podsjetnici se zakazuju na vašem uređaju, a ponavljajući računi ondje se pripremaju kao nacrti; vašim klijentima ništa se ne šalje automatski. Ako se ne prijavite, ništa od toga ne pohranjuje se na našem poslužitelju.",
+          "PDF dokumenti izrađuju se na vašem uređaju. Fontovi koji su im potrebni dio su aplikacije, pa se pri izradi dokumenta ne kontaktira nijedan poslužitelj. Poveznica za plaćanje koju dodate u svoj profil ispisuje se na vašim računima kao poveznica i QR kod; vodi do vašeg vlastitog pružatelja usluga plaćanja, a Bidpad to plaćanje ne vidi niti ga obrađuje."
         ]
       },
       {
         "h": "Neobavezni korisnički račun i sinkronizacija",
         "p": [
           "Prijava je neobavezna. Možete se prijaviti putem usluge Apple ili jednokratnim kodom poslanim na vašu adresu e-pošte, ondje gdje je ta mogućnost ponuđena. Za vaš korisnički račun čuvamo vašu adresu e-pošte (ili relejnu adresu koju nam daje Apple), identifikator vaše prijave i kopiju vašeg ključa sesije pretvorenu u nečitljiv oblik.",
-          "Dok ste prijavljeni, vaš profil tvrtke, klijenti, cjenik, ponude, računi, plaćanja, naknadni kontakti i slike (logotip, fotografije posla, potpisi) pohranjuju se na poslužitelju aplikacije Bidpad kako biste im mogli pristupiti s drugog telefona. Poslužitelj je smješten kod tvrtke Hetzner Online GmbH u Njemačkoj. Veze su šifrirane i prolaze kroz Cloudflare, Inc., koji za nas upravlja mrežnim prometom.",
+          "Dok ste prijavljeni, vaš profil tvrtke, klijenti, cjenik, ponude, računi, plaćanja, naknadni kontakti, rasporedi ponavljajućih računa, spremljene verzije, troškovi i slike (logotip, fotografije posla, potpisi, fotografije računa za troškove) pohranjuju se na poslužitelju aplikacije Bidpad kako biste im mogli pristupiti s drugog telefona. Poslužitelj je smješten kod tvrtke Hetzner Online GmbH u Njemačkoj. Veze su šifrirane i prolaze kroz Cloudflare, Inc., koji za nas upravlja mrežnim prometom.",
           "Te podatke upotrebljavamo samo kako bi vaši uređaji ostali sinkronizirani. Ne upotrebljavamo ih za oglašavanje, ne prodajemo ih i ne dijelimo ih ni s kim drugim. Zapisnik našeg poslužitelja bilježi samo događaje i brojeve; ne bilježi sadržaj vaših zapisa, vašu adresu e-pošte ni vaš ključ sesije.",
-          "Odjavom se sinkronizacija zaustavlja, a podaci ostaju na vašem uređaju. Da biste izbrisali svoj korisnički račun, upotrijebite Postavke › Račun korisnika › Obriši korisnički račun: vaš korisnički račun te svaki zapis i slika pohranjeni za njega odmah se uklanjaju s našeg poslužitelja. Podaci na vašem uređaju ostaju dok ih ondje ne izbrišete."
+          "Odjavom se sinkronizacija zaustavlja, a podaci ostaju na vašem uređaju. Da biste izbrisali svoj korisnički račun, upotrijebite Postavke › Račun korisnika › Obriši korisnički račun: vaš korisnički račun te svaki zapis, slika i podijeljena poveznica pohranjeni za njega odmah se uklanjaju s našeg poslužitelja. Podaci na vašem uređaju ostaju dok ih ondje ne izbrišete."
         ]
       },
       {
-        "h": "Glasovne ponude i brze bilješke",
+        "h": "Glasovne ponude, brze bilješke i skeniranje računa za troškove",
         "p": [
           "Kada posao opišete naglas, vlastita govorna usluga vašeg telefona (Apple na uređaju iPhone, Google na sustavu Android) pretvara vaš glas u tekst. Ovisno o vašem uređaju, ta usluga može obrađivati zvuk na vlastitim poslužiteljima prema vlastitim uvjetima. Bidpad ne prima niti pohranjuje snimku.",
           "Radi izrade nacrta stavki, tekst koji ste izgovorili ili upisali šalje se na poslužitelj aplikacije Bidpad zajedno s jezikom dokumenta, vašim obrtom, vašom cijenom sata te nazivima i cijenama iz vašeg cjenika. Za brzu bilješku na isti se način šalje fotografija rukom pisane bilješke koju snimite ili odaberete. Naš poslužitelj to prosljeđuje tvrtki OpenAI (SAD), koja vraća nacrt. Uključeno je sve što kažete ili fotografirate, pa se šalje i ime klijenta koje spomenete. Vaš popis klijenata, vaši spremljeni dokumenti i vaše fotografije posla ne šalju se.",
-          "Naš poslužitelj ne pohranjuje tekst ni fotografiju i ne zapisuje ih u svoj zapisnik; bilježi samo da se zahtjev dogodio, koliko je trajao i koliko je bio velik. Od tvrtke OpenAI tražimo da ne pohranjuje zahtjev. Prema uvjetima tvrtke OpenAI za njezine poslovne usluge, ona te podatke ne upotrebljava za treniranje svojih modela i može ih čuvati do 30 dana radi otkrivanja zlouporabe.",
+          "Kada skenirate račun za trošak, fotografija koju snimite ili odaberete šalje se na poslužitelj aplikacije Bidpad zajedno s jezikom aplikacije i prosljeđuje tvrtki OpenAI, koja očitava prodavača, datum, ukupni iznos, porez i kategoriju kako biste ih mogli provjeriti. Ništa drugo iz vaših zapisa ne šalje se s njom.",
+          "Naš poslužitelj ne pohranjuje tekst, fotografije ni ono što je iz njih očitano i ne zapisuje ih u svoj zapisnik; bilježi samo da se zahtjev dogodio, koliko je trajao i koliko je bio velik. Od tvrtke OpenAI tražimo da ne pohranjuje zahtjev. Prema uvjetima tvrtke OpenAI za njezine poslovne usluge, ona te podatke ne upotrebljava za treniranje svojih modela i može ih čuvati do 30 dana radi otkrivanja zlouporabe.",
           "Svaki zahtjev nosi nasumični ID instalacije i, ako je dostupan, vaš anonimni ID pretplate, kako bismo mogli primijeniti dnevno ograničenje. Vaša IP adresa kratko se upotrebljava u memoriji radi ograničavanja zlouporabe i ne sprema se. Aplikacija vas o tome obavještava na zaslonu prije nego što išta pošaljete."
+        ]
+      },
+      {
+        "h": "Poveznice na vaše dokumente",
+        "p": [
+          "Dijeljenje poveznice neobavezno je i za njega je potreban korisnički račun. Kada za dokument odaberete opciju Podijeli poveznicu, Bidpad prenosi PDF tog dokumenta, naziv datoteke, njegov ID i njegov jezik na poslužitelj aplikacije Bidpad (Hetzner, Njemačka). Ništa se ne prenosi ako ne zatražite poveznicu za taj dokument.",
+          "Svatko tko ima poveznicu može otvoriti i preuzeti dokument; nema lozinke. Poveznica je duga i nasumična, ne može se pogoditi i zatvorena je za tražilice. Naziv datoteke prikazuje se na stranici i može se pojaviti u pregledu poveznice u aplikaciji za poruke.",
+          "Za svaku poveznicu bilježimo kada je prvi i zadnji put otvorena i koliko puta, kako bi vam aplikacija mogla pokazati da je poveznica otvorena. Ne znamo tko ju je otvorio i ne pohranjujemo IP adresu, preglednik, lokaciju ni kolačiće posjetitelja. Stranica nema alate za praćenje, analitiku ni sadržaj s drugih web-mjesta. Broji se i kada poveznicu otvorite sami.",
+          "Poveznica ostaje otvorena 90 dana nakon što ste je zadnji put ažurirali. Možete je isključiti u bilo kojem trenutku na dokumentu. Isključivanjem poveznice ili brisanjem korisničkog računa datoteka se uklanja s našeg poslužitelja; odjava ne zatvara vaše poveznice. Ako netko isprobava adrese poveznica koje ne postoje, njegova IP adresa čuva se u brojaču zlouporabe najdulje tri dana."
         ]
       },
       {
@@ -69,7 +80,7 @@
       {
         "h": "Dijeljenje koje sami pokrenete",
         "p": [
-          "Kada pošaljete ponudu ili račun, PDF se predaje aplikaciji koju odaberete (pošta, poruke ili druga aplikacija) i na njega se primjenjuju uvjeti te aplikacije. Datoteka sigurnosne kopije izrađuje se samo kada je izvezete; vi odlučujete kamo će otići.",
+          "Kada pošaljete ponudu ili račun, PDF se predaje aplikaciji koju odaberete (pošta, poruke ili druga aplikacija) i na njega se primjenjuju uvjeti te aplikacije. Ako umjesto toga podijelite poveznicu, primjenjuje se gornji odjeljak „Poveznice na vaše dokumente”. Datoteka sigurnosne kopije izrađuje se samo kada je izvezete; vi odlučujete kamo će otići.",
           "Ako je uključena sigurnosna kopija uređaja (iCloud ili Google), podaci aplikacije mogu biti uključeni u tu sigurnosnu kopiju. Na te sigurnosne kopije primjenjuju se uvjeti vašeg korisničkog računa Apple ili Google."
         ]
       },
@@ -77,31 +88,32 @@
         "h": "Dopuštenja",
         "list": [
           "Mikrofon i prepoznavanje govora: za pretvaranje vašeg opisa posla u tekst.",
-          "Kamera i fotografije: za vaš logotip, fotografije posla, potpise i fotografije rukom pisanih bilješki.",
-          "Obavijesti: za podsjetnike o naknadnim kontaktima, plaćanjima i probnom razdoblju. Zakazuju se na vašem uređaju.",
+          "Kamera i fotografije: za vaš logotip, fotografije posla, potpise, račune za troškove i fotografije rukom pisanih bilješki.",
+          "Obavijesti: za podsjetnike o naknadnim kontaktima, plaćanjima, ponavljajućim računima i probnom razdoblju. Zakazuju se na vašem uređaju.",
           "Praćenje (iPhone): za mjerenje oglasa, kako je gore opisano."
         ],
         "p": [
-          "Svako je dopuštenje neobavezno i može se povući u bilo kojem trenutku u postavkama sustava. Aplikacija i bez njih nastavlja raditi; nedostupna je samo povezana značajka."
+          "Svako je dopuštenje neobavezno i može se povući u bilo kojem trenutku u postavkama sustava. Aplikacija i bez njih nastavlja raditi; nedostupna je samo povezana značajka.",
+          "Bidpad ne traži pristup vašim kontaktima. Za uvoz klijenta upotrebljava se sistemski birač kontakata, koji aplikaciji daje samo kontakt koji odaberete."
         ]
       },
       {
         "h": "Podaci o vašim klijentima",
         "p": [
-          "Vi odlučujete koje podatke o klijentima unosite u Bidpad. Odgovorni ste za to da imate pravo čuvati ih i upotrebljavati. Kada je sinkronizacija uključena, pohranjujemo ih u vaše ime i samo radi pružanja usluge vama."
+          "Vi odlučujete koje podatke o klijentima unosite u Bidpad. Odgovorni ste za to da imate pravo čuvati ih i upotrebljavati. Kada je sinkronizacija uključena, pohranjujemo ih u vaše ime i samo radi pružanja usluge vama. Kada podijelite poveznicu na dokument, dokument se, zajedno s podacima o klijentu ispisanima na njemu, pohranjuje na našem poslužitelju i može ga otvoriti svatko tko ima poveznicu."
         ]
       },
       {
         "h": "Pravna osnova i međunarodni prijenosi",
         "p": [
-          "Podatke o korisničkom računu, sinkronizaciji, izradi nacrta i pretplati obrađujemo kako bismo pružili uslugu koju tražite (KVKK čl. 5/2-c, GDPR čl. 6(1)(b)). Mjerenje oglasa koje upotrebljava vaš identifikator temelji se na vašoj privoli (KVKK čl. 5/1, GDPR čl. 6(1)(a)). Ograničenja protiv zlouporabe temelje se na našem legitimnom interesu da usluga ostane sigurna (KVKK čl. 5/2-f, GDPR čl. 6(1)(f)).",
-          "Sinkronizirani podaci pohranjuju se u Njemačkoj. OpenAI, RevenueCat, Cloudflare i Meta mogu obrađivati podatke u Sjedinjenim Američkim Državama; ti se prijenosi temelje na KVKK čl. 9 i standardnim ugovornim klauzulama prema uredbi GDPR."
+          "Podatke o korisničkom računu, sinkronizaciji, izradi nacrta, skeniranju računa za troškove, dijeljenju poveznica i pretplati obrađujemo kako bismo pružili uslugu koju tražite (KVKK čl. 5/2-c, GDPR čl. 6(1)(b)). Mjerenje oglasa koje upotrebljava vaš identifikator temelji se na vašoj privoli (KVKK čl. 5/1, GDPR čl. 6(1)(a)). Ograničenja protiv zlouporabe temelje se na našem legitimnom interesu da usluga ostane sigurna (KVKK čl. 5/2-f, GDPR čl. 6(1)(f)).",
+          "Sinkronizirani podaci i podijeljeni dokumenti pohranjuju se u Njemačkoj. OpenAI, RevenueCat, Cloudflare i Meta mogu obrađivati podatke u Sjedinjenim Američkim Državama; ti se prijenosi temelje na KVKK čl. 9 i standardnim ugovornim klauzulama prema uredbi GDPR."
         ]
       },
       {
         "h": "Čuvanje i brisanje",
         "p": [
-          "Podaci na vašem uređaju ostaju ondje dok ih ne izbrišete ili ne uklonite aplikaciju. Sinkronizirani podaci ostaju na našem poslužitelju dok ne izbrišete svoj korisnički račun. Tekst i fotografije poslane radi izrade nacrta ne pohranjujemo.",
+          "Podaci na vašem uređaju ostaju ondje dok ih ne izbrišete ili ne uklonite aplikaciju. Sinkronizirani podaci ostaju na našem poslužitelju dok ne izbrišete svoj korisnički račun. Podijeljeni dokument ostaje na našem poslužitelju dok ne isključite njegovu poveznicu, a najdulje 90 dana nakon što ste ga zadnji put ažurirali. Tekst i fotografije poslane radi izrade nacrta ili skeniranja računa za trošak ne pohranjujemo.",
           "Ako želite da se anonimni zapis o pretplati kod tvrtke RevenueCat izbriše, pošaljite nam e-poruku. Evidencije naplate trgovine podliježu zakonskim rokovima čuvanja koji vrijede za Apple ili Google."
         ]
       },
@@ -137,18 +149,19 @@
       {
         "h": "Usluga",
         "p": [
-          "Bidpad je aplikacija za obrtnike i male tvrtke. Ponude i račune izrađujete tako da posao opišete naglas, fotografirate rukom pisanu bilješku ili tipkate, šaljete ih svojim klijentima kao PDF datoteke, bilježite plaćanja i dobivate podsjetnike za naknadne kontakte. Vaši se zapisi čuvaju na vašem uređaju; ako se prijavite, sinkroniziraju se i putem poslužitelja aplikacije Bidpad."
+          "Bidpad je aplikacija za obrtnike i male tvrtke. Ponude i račune izrađujete tako da posao opišete naglas, fotografirate rukom pisanu bilješku ili tipkate, šaljete ih svojim klijentima kao PDF datoteke ili kao poveznicu, bilježite plaćanja i troškove te dobivate podsjetnike za naknadne kontakte. Vaši se zapisi čuvaju na vašem uređaju; ako se prijavite, sinkroniziraju se i putem poslužitelja aplikacije Bidpad."
         ]
       },
       {
         "h": "Za svoje dokumente odgovarate vi",
         "list": [
           "Vi odlučujete što ulazi u svaku ponudu i svaki račun: podaci o vašoj tvrtki, cijene, količine, porezna stopa, uvjeti i upute za plaćanje. Provjerite svaki dokument prije nego što ga pošaljete.",
-          "Nacrte izrađene iz vašeg glasa ili iz fotografije piše usluga umjetne inteligencije. Ona može pogrešno čuti, pogrešno pročitati ili nešto izostaviti. Smatrajte ih polazištem i pregledajte svaki redak.",
-          "Bidpad ne pruža pravne, porezne ni računovodstvene savjete. Porezna stopa na dokumentu ona je koju unesete; Bidpad ne utvrđuje koji se porezi primjenjuju na vas. Izvještaji i izvozi sažeci su vaših vlastitih zapisa, a ne porezne prijave.",
+          "Nacrte izrađene iz vašeg glasa ili iz fotografije te podatke očitane s računa za trošak piše usluga umjetne inteligencije. Ona može pogrešno čuti, pogrešno pročitati ili nešto izostaviti. Smatrajte ih polazištem i pregledajte svaki redak i svaki iznos.",
+          "Bidpad ne pruža pravne, porezne ni računovodstvene savjete. Porezna stopa na dokumentu ona je koju unesete; Bidpad ne utvrđuje koji se porezi primjenjuju na vas. Izvještaji, izvozi, zbrojevi troškova i iznosi dobiti sažeci su vaših vlastitih zapisa, a ne porezne prijave ni financijski izvještaji.",
+          "Bidpad prikazuje iznose u valuti koju odaberete i ne preračunava ih. Promjena valute ne mijenja brojke na vašim dokumentima.",
           "U nekim državama račun mora sadržavati određene podatke ili se mora izdati putem državnog sustava e-računa. Bidpad se ne povezuje s takvim sustavima. Provjerite koja se pravila primjenjuju na vašu tvrtku.",
-          "Bidpad nije strana u ugovorima između vas i vaših klijenata. Ne obrađuje plaćanja niti naplaćuje novac za vas; plaćanja se bilježe onako kako ih unesete. Je li prihvaćanje ili potpis zabilježen u aplikaciji pravno dostatan, ovisi o pravu mjesta u kojem radite.",
-          "Pravodobno pristizanje podsjetnika ovisi o postavkama obavijesti, fokusa i baterije na vašem uređaju; nemojte se oslanjati samo na podsjetnike."
+          "Bidpad nije strana u ugovorima između vas i vaših klijenata. Ne obrađuje plaćanja niti naplaćuje novac za vas; plaćanja se bilježe onako kako ih unesete. Poveznica za plaćanje ili QR kod na vašem računu vodi do vašeg vlastitog pružatelja usluga plaćanja, prema uvjetima tog pružatelja; Bidpad ne sudjeluje u tom plaćanju i ne provjerava poveznicu. Je li prihvaćanje ili potpis zabilježen u aplikaciji pravno dostatan, ovisi o pravu mjesta u kojem radite.",
+          "Pravodobno pristizanje podsjetnika ovisi o postavkama obavijesti, fokusa i baterije na vašem uređaju; nemojte se oslanjati samo na podsjetnike. Ponavljajući računi pripremaju se kao nacrti kada otvorite aplikaciju; Bidpad nikada sam ne šalje dokument vašem klijentu."
         ]
       },
       {
@@ -171,15 +184,24 @@
         ]
       },
       {
-        "h": "Nacrti iz glasa i iz fotografije",
+        "h": "Nacrti iz glasa i iz fotografije, skeniranje računa za troškove",
         "p": [
-          "Radi pisanja nacrta, tekst koji ste izgovorili ili upisali, odnosno fotografija vaše bilješke, šalje se na poslužitelj aplikacije Bidpad i usluzi umjetne inteligencije, kako je opisano u pravilima privatnosti. Nemojte uključivati podatke koje ne smijete dijeliti. Dnevna ograničenja štite uslugu i mogu se promijeniti."
+          "Radi pisanja nacrta ili očitavanja računa za trošak, tekst koji ste izgovorili ili upisali, odnosno fotografija koju ste snimili, šalje se na poslužitelj aplikacije Bidpad i usluzi umjetne inteligencije, kako je opisano u pravilima privatnosti. Nemojte uključivati podatke koje ne smijete dijeliti. Nacrti i skeniranja računa za troškove dijele jedno dnevno ograničenje; ograničenja štite uslugu i mogu se promijeniti."
         ]
       },
       {
         "h": "Podaci o vašim klijentima",
         "p": [
           "Odgovorni ste za to da imate pravo čuvati i upotrebljavati podatke o klijentima koje unosite te za poruke koje šaljete svojim klijentima. Dokumenti i poruke šalju se iz vaše vlastite aplikacije za e-poštu ili poruke, u vaše ime. Nemojte upotrebljavati Bidpad za slanje poruka koje ljudi nisu tražili."
+        ]
+      },
+      {
+        "h": "Podijeljene poveznice",
+        "list": [
+          "Za dijeljenje poveznice potreban je korisnički račun. Svatko tko ima poveznicu može otvoriti i preuzeti dokument, stoga je šaljite samo osobama kojima je dokument namijenjen.",
+          "Poveznica se zatvara 90 dana nakon što ste je zadnji put ažurirali, kada je isključite ili kada izbrišete svoj korisnički račun. Nemojte upotrebljavati poveznicu kao jedinu kopiju dokumenta.",
+          "„Otvoreno” znači da je stranica poveznice otvorena u pregledniku. Ne pokazuje tko ju je otvorio i nije dokaz da je vaš klijent pročitao ili prihvatio dokument.",
+          "Podijeljene datoteke ubrajaju se u vaše ograničenje prostora za pohranu. Možemo ukloniti poveznicu koja se upotrebljava za dijeljenje nezakonitog sadržaja ili za zlouporabu usluge."
         ]
       },
       {
@@ -277,6 +299,48 @@
         "q": "Mogu li slati dokumente na drugom jeziku?",
         "a": [
           "Da. Postavke › Jezik dokumenata određuje jezik vaših ponuda, računa i poruke vašem klijentu. Za pojedinog klijenta možete odabrati i drugi jezik na stranici tog klijenta."
+        ]
+      },
+      {
+        "q": "Kako promijeniti valutu ili format datuma?",
+        "a": [
+          "Otvorite Postavke › Valuta i regija. Možete odabrati valutu, način pisanja brojeva i datuma te mjesec u kojem počinje vaša poslovna godina. Promjena valute ne preračunava iznose koji su već na vašim dokumentima."
+        ]
+      },
+      {
+        "q": "Može li moj klijent platiti putem interneta?",
+        "a": [
+          "U profil tvrtke, koji se nalazi pod Postavke, dodajte vlastitu poveznicu za plaćanje (na primjer PayPal.Me, poveznicu za plaćanje Stripe, Square ili Venmo). Vaši računi tada prikazuju poveznicu i QR kod, a poveznica je i u poruci uz račun. Plaćanje ide preko vašeg pružatelja usluga, a ne preko aplikacije Bidpad; kada novac stigne, zabilježite plaćanje na računu."
+        ]
+      },
+      {
+        "q": "Kako podijeliti račun na više plaćanja?",
+        "a": [
+          "Otvorite pojedinosti računa i dodirnite Plan otplate. Podijelite ukupni iznos na jednake dijelove ili sami postavite svaki datum i iznos. Raspored se ispisuje na računu, a plaćanja koja zabilježite pribrajaju se najprije najranijem dijelu."
+        ]
+      },
+      {
+        "q": "Kako rade ponavljajući računi?",
+        "a": [
+          "Otvorite račun, dodirnite Više radnji › Ponavljaj redovito i odaberite koliko često. Na svaki datum Bidpad priprema nacrt i podsjeća vas; ništa se ne šalje dok to sami ne pošaljete. Raspored možete pauzirati ili izbrisati pod Više › Ponavljajući računi."
+        ]
+      },
+      {
+        "q": "Mogu li se vratiti na raniju verziju dokumenta?",
+        "a": [
+          "Bidpad sprema verziju svaki put kada pošaljete dokument, a možete je spremiti i sami uz Više radnji › Spremi verziju. Otvorite Više radnji › Povijest da biste pogledali raniju verziju i vratili je. Čuva se zadnjih 10 verzija."
+        ]
+      },
+      {
+        "q": "Kako pratiti troškove?",
+        "a": [
+          "Otvorite Više › Troškovi i dodajte trošak ili dodirnite Skeniraj račun da biste ga ispunili iz fotografije. Prije spremanja provjerite što je očitano. Uz Bidpad Pro izvještaji prikazuju vaše troškove i vašu dobit za godinu."
+        ]
+      },
+      {
+        "q": "Kako poslati poveznicu umjesto PDF-a?",
+        "a": [
+          "Kada šaljete dokument, odaberite opciju Podijeli poveznicu. Morate biti prijavljeni. Svatko tko ima poveznicu može otvoriti dokument, a poveznicu možete isključiti na dokumentu u bilo kojem trenutku. Nakon što je poveznica otvorena, na dokumentu se prikazuje Otvoreno."
         ]
       },
       {

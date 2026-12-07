@@ -11,10 +11,10 @@
   },
   "privacy": {
     "title": "Datenschutzerklärung von Bidpad · Puhu Software",
-    "description": "Die Datenschutzerklärung von Bidpad: was die App auf Ihrem Gerät speichert, was auf unserem Server aufbewahrt wird, wenn Sie sich anmelden, und welche Daten an andere Dienste gehen.",
+    "description": "Die Datenschutzerklärung von Bidpad: was die App auf Ihrem Gerät speichert, was auf unserem Server aufbewahrt wird, wenn Sie sich anmelden oder einen Link teilen, und welche Daten an andere Dienste gehen.",
     "kicker": "Datenschutz",
     "h1": "Datenschutzerklärung von Bidpad",
-    "intro": "Diese Datenschutzerklärung erläutert, wie die von Puhu Software entwickelte mobile App Bidpad (iOS und Android) mit personenbezogenen Daten umgeht, im Einklang mit Artikel 10 des türkischen Gesetzes zum Schutz personenbezogener Daten (KVKK) und Artikel 13 der EU-Datenschutz-Grundverordnung (DSGVO). Kurz gesagt: Bidpad arbeitet auf Ihrem Gerät und benötigt kein Konto. Ihre Datensätze verlassen Ihr Gerät nur, wenn Sie sich anmelden, um sie abzugleichen, wenn Sie Bidpad bitten, aus Ihrer Sprache oder aus einem Foto ein Angebot zu entwerfen, oder wenn Sie selbst ein Dokument teilen. Ihre Kunden, Angebote, Rechnungen und Beträge werden niemals an Werbetreibende weitergegeben.",
+    "intro": "Diese Datenschutzerklärung erläutert, wie die von Puhu Software entwickelte mobile App Bidpad (iOS und Android) mit personenbezogenen Daten umgeht, im Einklang mit Artikel 10 des türkischen Gesetzes zum Schutz personenbezogener Daten (KVKK) und Artikel 13 der EU-Datenschutz-Grundverordnung (DSGVO). Kurz gesagt: Bidpad arbeitet auf Ihrem Gerät und benötigt kein Konto. Ihre Datensätze verlassen Ihr Gerät nur, wenn Sie sich anmelden, um sie abzugleichen, wenn Sie Bidpad bitten, aus Ihrer Sprache oder aus einem Foto ein Angebot zu entwerfen, wenn Sie einen Beleg scannen, wenn Sie einen Link zu einem Dokument erstellen oder wenn Sie selbst ein Dokument teilen. Ihre Kunden, Angebote, Rechnungen, Ausgaben und Beträge werden niemals an Werbetreibende weitergegeben.",
     "sections": [
       {
         "h": "Entwickler",
@@ -23,32 +23,43 @@
       {
         "h": "Auf Ihrem Gerät gespeicherte Daten",
         "list": [
-          "Ihr Unternehmensprofil: Firmenname, Ihr Name, Gewerk, Lizenznummer, Telefon, E-Mail, Adresse, Logo, Unterschrift, Stundensatz, Steuersatz, Zahlungshinweise und Standardbedingungen.",
-          "Ihre Kunden: Name, Firma, Telefon, E-Mail, Adresse und Ihre Notizen, so wie Sie sie eingeben.",
-          "Ihre Preisliste, Angebote und Rechnungen: Positionen, Preise, Notizen, Auftragsfotos, Unterschriften, Zahlungen und Nachfasstermine.",
+          "Ihr Unternehmensprofil: Firmenname, Ihr Name, Gewerk, Lizenznummer, Telefon, E-Mail, Adresse, Logo, Unterschrift, Stundensatz, Steuersatz, Währungs- und Formateinstellungen, Zahlungshinweise, Zahlungslink und Standardbedingungen.",
+          "Ihre Kunden: Name, Firma, Telefon, E-Mail, Adresse und Ihre Notizen, so wie Sie sie eingeben. Wenn Sie einen Kunden aus Ihren Kontakten übernehmen, übergibt die Kontaktauswahl des Systems Bidpad nur den Kontakt, den Sie auswählen; Bidpad fragt nicht nach Zugriff auf Ihr Adressbuch.",
+          "Ihre Preisliste, Angebote und Rechnungen: Positionen, Preise, Notizen, Auftragsfotos, Unterschriften, Zahlungen, Zahlungspläne, Zeitpläne für wiederkehrende Rechnungen, gespeicherte Versionen und Nachfasstermine.",
+          "Ihre Ausgaben: Datum, Händler, Kategorie, Betrag, Steuer, Ihre Notiz und das Belegfoto, so wie Sie sie eingeben.",
           "Einstellungen: Sprache, Design und Erinnerungseinstellungen."
         ],
         "p": [
-          "Diese Informationen werden in der lokalen Datenbank der App auf Ihrem Gerät gespeichert. Erinnerungen werden auf Ihrem Gerät geplant. Wenn Sie sich nicht anmelden, wird nichts davon an uns gesendet.",
-          "PDF-Dokumente werden auf Ihrem Gerät erstellt. Die dafür benötigten Schriftarten sind Teil der App, sodass beim Erstellen eines Dokuments kein Server kontaktiert wird."
+          "Diese Informationen werden in der lokalen Datenbank der App auf Ihrem Gerät gespeichert. Erinnerungen werden auf Ihrem Gerät geplant, und wiederkehrende Rechnungen werden dort als Entwürfe vorbereitet; nichts wird automatisch an Ihre Kunden gesendet. Wenn Sie sich nicht anmelden, wird nichts davon auf unserem Server gespeichert.",
+          "PDF-Dokumente werden auf Ihrem Gerät erstellt. Die dafür benötigten Schriftarten sind Teil der App, sodass beim Erstellen eines Dokuments kein Server kontaktiert wird. Ein Zahlungslink, den Sie Ihrem Profil hinzufügen, wird als Link und als QR-Code auf Ihre Rechnungen gedruckt; er führt zu Ihrem eigenen Zahlungsanbieter, und Bidpad sieht die Zahlung nicht und wickelt sie nicht ab."
         ]
       },
       {
         "h": "Optionales Konto und Abgleich",
         "p": [
           "Die Anmeldung ist optional. Sie können sich mit Apple anmelden oder, wo diese Möglichkeit angeboten wird, mit einem Einmalcode, der an Ihre E-Mail-Adresse gesendet wird. Für Ihr Konto speichern wir Ihre E-Mail-Adresse (oder die Relay-Adresse, die Apple uns gibt), die Kennung Ihrer Anmeldung und eine unkenntlich gemachte Kopie Ihres Sitzungsschlüssels.",
-          "Solange Sie angemeldet sind, werden Ihr Unternehmensprofil, Ihre Kunden, Ihre Preisliste, Angebote, Rechnungen, Zahlungen, Nachfassaktionen und Bilder (Logo, Auftragsfotos, Unterschriften) auf dem Server von Bidpad gespeichert, damit Sie von einem anderen Telefon aus darauf zugreifen können. Der Server wird von Hetzner Online GmbH in Deutschland gehostet. Verbindungen sind verschlüsselt und laufen über Cloudflare, Inc., das den Netzwerkverkehr für uns abwickelt.",
+          "Solange Sie angemeldet sind, werden Ihr Unternehmensprofil, Ihre Kunden, Ihre Preisliste, Angebote, Rechnungen, Zahlungen, Nachfassaktionen, Zeitpläne für wiederkehrende Rechnungen, gespeicherte Versionen, Ausgaben und Bilder (Logo, Auftragsfotos, Unterschriften, Belegfotos) auf dem Server von Bidpad gespeichert, damit Sie von einem anderen Telefon aus darauf zugreifen können. Der Server wird von Hetzner Online GmbH in Deutschland gehostet. Verbindungen sind verschlüsselt und laufen über Cloudflare, Inc., das den Netzwerkverkehr für uns abwickelt.",
           "Wir verwenden diese Daten ausschließlich, um Ihre Geräte abgeglichen zu halten. Wir verwenden sie nicht für Werbung, wir verkaufen sie nicht und wir geben sie an niemanden sonst weiter. Unser Serverprotokoll erfasst nur Ereignisse und Zählwerte; es erfasst weder den Inhalt Ihrer Datensätze noch Ihre E-Mail-Adresse oder Ihren Sitzungsschlüssel.",
-          "Wenn Sie sich abmelden, endet der Abgleich und die Daten bleiben auf Ihrem Gerät. Um Ihr Konto zu löschen, nutzen Sie Einstellungen › Konto › Konto löschen: Ihr Konto sowie alle dafür gespeicherten Datensätze und Bilder werden sofort von unserem Server entfernt. Die Daten auf Ihrem Gerät bleiben erhalten, bis Sie sie dort löschen."
+          "Wenn Sie sich abmelden, endet der Abgleich und die Daten bleiben auf Ihrem Gerät. Um Ihr Konto zu löschen, nutzen Sie Einstellungen › Konto › Konto löschen: Ihr Konto sowie alle dafür gespeicherten Datensätze, Bilder und geteilten Links werden sofort von unserem Server entfernt. Die Daten auf Ihrem Gerät bleiben erhalten, bis Sie sie dort löschen."
         ]
       },
       {
-        "h": "Sprachangebote und Schnellnotizen",
+        "h": "Sprachangebote, Schnellnotizen und Belegscans",
         "p": [
           "Wenn Sie einen Auftrag laut beschreiben, wandelt der eigene Sprachdienst Ihres Telefons (Apple auf dem iPhone, Google auf Android) Ihre Stimme in Text um. Je nach Gerät kann dieser Dienst die Audiodaten auf seinen eigenen Servern zu seinen eigenen Bedingungen verarbeiten. Bidpad empfängt und speichert die Aufnahme nicht.",
           "Um die Positionen zu entwerfen, wird der von Ihnen gesprochene oder eingegebene Text zusammen mit der Dokumentsprache, Ihrem Gewerk, Ihrem Stundensatz sowie den Namen und Preisen aus Ihrer Preisliste an den Server von Bidpad gesendet. Bei einer Schnellnotiz wird das Foto der handschriftlichen Notiz, das Sie aufnehmen oder auswählen, auf dieselbe Weise gesendet. Unser Server gibt dies an OpenAI (USA) weiter, das den Entwurf zurückliefert. Alles, was Sie sagen oder fotografieren, ist enthalten, sodass auch ein von Ihnen erwähnter Kundenname gesendet wird. Ihre Kundenliste, Ihre gespeicherten Dokumente und Ihre Auftragsfotos werden nicht gesendet.",
-          "Unser Server speichert weder den Text noch das Foto und schreibt sie nicht in sein Protokoll; er erfasst nur, dass eine Anfrage stattgefunden hat, wie lange sie gedauert hat und wie groß sie war. Wir bitten OpenAI, die Anfrage nicht zu speichern. Nach den Bedingungen von OpenAI für seine Dienste für Geschäftskunden verwendet OpenAI diese Daten nicht zum Training seiner Modelle und darf sie bis zu 30 Tage aufbewahren, um Missbrauch zu erkennen.",
+          "Wenn Sie einen Beleg scannen, wird das Foto, das Sie aufnehmen oder auswählen, zusammen mit der App-Sprache an den Server von Bidpad gesendet und an OpenAI weitergegeben, das den Händler, das Datum, die Gesamtsumme, die Steuer und eine Kategorie ausliest, damit Sie sie prüfen können. Sonst wird nichts aus Ihren Datensätzen mitgesendet.",
+          "Unser Server speichert weder den Text noch die Fotos noch das, was daraus gelesen wurde, und schreibt sie nicht in sein Protokoll; er erfasst nur, dass eine Anfrage stattgefunden hat, wie lange sie gedauert hat und wie groß sie war. Wir bitten OpenAI, die Anfrage nicht zu speichern. Nach den Bedingungen von OpenAI für seine Dienste für Geschäftskunden verwendet OpenAI diese Daten nicht zum Training seiner Modelle und darf sie bis zu 30 Tage aufbewahren, um Missbrauch zu erkennen.",
           "Jede Anfrage enthält eine zufällige Installations-ID und, sofern vorhanden, Ihre anonyme Abonnement-ID, damit wir das Tageslimit anwenden können. Ihre IP-Adresse wird kurzzeitig im Arbeitsspeicher verwendet, um Missbrauch zu begrenzen, und wird nicht gespeichert. Die App weist Sie auf dem Bildschirm darauf hin, bevor Sie etwas senden."
+        ]
+      },
+      {
+        "h": "Links zu Ihren Dokumenten",
+        "p": [
+          "Das Teilen eines Links ist optional und erfordert ein Konto. Wenn Sie für ein Dokument Link teilen wählen, lädt Bidpad das PDF dieses Dokuments, seinen Dateinamen, seine ID und seine Sprache auf den Server von Bidpad (Hetzner, Deutschland) hoch. Es wird nichts hochgeladen, solange Sie für dieses Dokument keinen Link anfordern.",
+          "Jeder, der den Link hat, kann das Dokument öffnen und herunterladen; es gibt kein Passwort. Der Link ist lang und zufällig, kann nicht erraten werden und ist für Suchmaschinen gesperrt. Der Dateiname wird auf der Seite angezeigt und kann in der Linkvorschau einer Messaging-App erscheinen.",
+          "Für jeden Link erfassen wir, wann er zum ersten und zum letzten Mal geöffnet wurde und wie oft, damit die App Ihnen anzeigen kann, dass der Link geöffnet wurde. Wir wissen nicht, wer ihn geöffnet hat, und wir speichern weder die IP-Adresse noch den Browser, den Standort oder Cookies des Besuchers. Die Seite enthält keine Tracker, keine Analysedienste und keine Inhalte von anderen Websites. Wenn Sie den Link selbst öffnen, wird das ebenfalls gezählt.",
+          "Ein Link bleibt 90 Tage lang geöffnet, nachdem Sie ihn zuletzt aktualisiert haben. Sie können ihn jederzeit am Dokument deaktivieren. Wenn Sie ihn deaktivieren oder Ihr Konto löschen, wird die Datei von unserem Server entfernt; durch das Abmelden werden Ihre Links nicht geschlossen. Wenn jemand Linkadressen ausprobiert, die es nicht gibt, wird seine IP-Adresse bis zu drei Tage lang in einem Missbrauchszähler gespeichert."
         ]
       },
       {
@@ -69,7 +80,7 @@
       {
         "h": "Von Ihnen veranlasstes Teilen",
         "p": [
-          "Wenn Sie ein Angebot oder eine Rechnung senden, wird das PDF an die von Ihnen gewählte App übergeben (Mail, Nachrichten oder eine andere App) und unterliegt den Bedingungen dieser App. Eine Sicherungsdatei wird nur erstellt, wenn Sie sie exportieren; Sie entscheiden, wohin sie geht.",
+          "Wenn Sie ein Angebot oder eine Rechnung senden, wird das PDF an die von Ihnen gewählte App übergeben (Mail, Nachrichten oder eine andere App) und unterliegt den Bedingungen dieser App. Wenn Sie stattdessen einen Link teilen, gilt der Abschnitt „Links zu Ihren Dokumenten“ oben. Eine Sicherungsdatei wird nur erstellt, wenn Sie sie exportieren; Sie entscheiden, wohin sie geht.",
           "Wenn die Gerätesicherung (iCloud oder Google) eingeschaltet ist, können die Daten der App in dieser Sicherung enthalten sein. Diese Sicherungen unterliegen den Bedingungen Ihres Apple- oder Google-Kontos."
         ]
       },
@@ -77,31 +88,32 @@
         "h": "Berechtigungen",
         "list": [
           "Mikrofon und Spracherkennung: um Ihre Beschreibung eines Auftrags in Text umzuwandeln.",
-          "Kamera und Fotos: für Ihr Logo, Auftragsfotos, Unterschriften und Fotos handschriftlicher Notizen.",
-          "Mitteilungen: für Erinnerungen an Nachfassaktionen, Zahlungen und den Probezeitraum. Sie werden auf Ihrem Gerät geplant.",
+          "Kamera und Fotos: für Ihr Logo, Auftragsfotos, Unterschriften, Belege und Fotos handschriftlicher Notizen.",
+          "Mitteilungen: für Erinnerungen an Nachfassaktionen, Zahlungen, wiederkehrende Rechnungen und den Probezeitraum. Sie werden auf Ihrem Gerät geplant.",
           "Tracking (iPhone): für die Werbemessung, wie oben beschrieben."
         ],
         "p": [
-          "Jede Berechtigung ist optional und kann jederzeit in Ihren Systemeinstellungen widerrufen werden. Die App funktioniert auch ohne sie weiter; nur die zugehörige Funktion steht dann nicht zur Verfügung."
+          "Jede Berechtigung ist optional und kann jederzeit in Ihren Systemeinstellungen widerrufen werden. Die App funktioniert auch ohne sie weiter; nur die zugehörige Funktion steht dann nicht zur Verfügung.",
+          "Bidpad fragt nicht nach Zugriff auf Ihre Kontakte. Beim Übernehmen eines Kunden wird die Kontaktauswahl des Systems verwendet, die der App nur den Kontakt übergibt, den Sie auswählen."
         ]
       },
       {
         "h": "Informationen Ihrer Kunden",
         "p": [
-          "Sie entscheiden, welche Kundendaten Sie in Bidpad eingeben. Sie sind dafür verantwortlich, dass Sie berechtigt sind, diese aufzubewahren und zu verwenden. Wenn der Abgleich eingeschaltet ist, speichern wir sie in Ihrem Auftrag und nur, um Ihnen den Dienst bereitzustellen."
+          "Sie entscheiden, welche Kundendaten Sie in Bidpad eingeben. Sie sind dafür verantwortlich, dass Sie berechtigt sind, diese aufzubewahren und zu verwenden. Wenn der Abgleich eingeschaltet ist, speichern wir sie in Ihrem Auftrag und nur, um Ihnen den Dienst bereitzustellen. Wenn Sie einen Link zu einem Dokument teilen, wird das Dokument einschließlich der darauf gedruckten Kundendaten auf unserem Server gespeichert und kann von jedem geöffnet werden, der den Link hat."
         ]
       },
       {
         "h": "Rechtsgrundlage und internationale Übermittlungen",
         "p": [
-          "Wir verarbeiten Konto-, Abgleichs-, Entwurfs- und Abonnementdaten, um den von Ihnen gewünschten Dienst bereitzustellen (KVKK Art. 5/2-c, DSGVO Art. 6(1)(b)). Werbemessung, die Ihre Kennung verwendet, beruht auf Ihrer Einwilligung (KVKK Art. 5/1, DSGVO Art. 6(1)(a)). Begrenzungen gegen Missbrauch beruhen auf unserem berechtigten Interesse, den Dienst sicher zu halten (KVKK Art. 5/2-f, DSGVO Art. 6(1)(f)).",
-          "Abgeglichene Daten werden in Deutschland gespeichert. OpenAI, RevenueCat, Cloudflare und Meta können Daten in den Vereinigten Staaten verarbeiten; diese Übermittlungen stützen sich auf KVKK Art. 9 und die Standardvertragsklauseln der DSGVO."
+          "Wir verarbeiten Konto-, Abgleichs-, Entwurfs-, Belegscan-, Linkfreigabe- und Abonnementdaten, um den von Ihnen gewünschten Dienst bereitzustellen (KVKK Art. 5/2-c, DSGVO Art. 6(1)(b)). Werbemessung, die Ihre Kennung verwendet, beruht auf Ihrer Einwilligung (KVKK Art. 5/1, DSGVO Art. 6(1)(a)). Begrenzungen gegen Missbrauch beruhen auf unserem berechtigten Interesse, den Dienst sicher zu halten (KVKK Art. 5/2-f, DSGVO Art. 6(1)(f)).",
+          "Abgeglichene Daten und geteilte Dokumente werden in Deutschland gespeichert. OpenAI, RevenueCat, Cloudflare und Meta können Daten in den Vereinigten Staaten verarbeiten; diese Übermittlungen stützen sich auf KVKK Art. 9 und die Standardvertragsklauseln der DSGVO."
         ]
       },
       {
         "h": "Aufbewahrung und Löschung",
         "p": [
-          "Daten auf Ihrem Gerät bleiben dort, bis Sie sie löschen oder die App entfernen. Abgeglichene Daten bleiben auf unserem Server, bis Sie Ihr Konto löschen. Texte und Fotos, die zum Entwerfen gesendet werden, werden von uns nicht gespeichert.",
+          "Daten auf Ihrem Gerät bleiben dort, bis Sie sie löschen oder die App entfernen. Abgeglichene Daten bleiben auf unserem Server, bis Sie Ihr Konto löschen. Ein geteiltes Dokument bleibt auf unserem Server, bis Sie seinen Link deaktivieren, und höchstens 90 Tage, nachdem Sie es zuletzt aktualisiert haben. Texte und Fotos, die zum Entwerfen oder zum Scannen von Belegen gesendet werden, werden von uns nicht gespeichert.",
           "Wenn Sie möchten, dass der anonyme Abonnementdatensatz bei RevenueCat gelöscht wird, schreiben Sie uns eine E-Mail. Abrechnungsunterlagen der Stores unterliegen den gesetzlichen Aufbewahrungsfristen von Apple oder Google."
         ]
       },
@@ -137,18 +149,19 @@
       {
         "h": "Der Dienst",
         "p": [
-          "Bidpad ist eine App für Handwerker und kleine Unternehmen. Sie erstellen Angebote und Rechnungen, indem Sie den Auftrag laut beschreiben, eine handschriftliche Notiz fotografieren oder tippen, senden sie als PDF-Dateien an Ihre Kunden, erfassen Zahlungen und erhalten Erinnerungen zum Nachfassen. Ihre Datensätze werden auf Ihrem Gerät gespeichert; wenn Sie sich anmelden, werden sie zusätzlich über den Server von Bidpad abgeglichen."
+          "Bidpad ist eine App für Handwerker und kleine Unternehmen. Sie erstellen Angebote und Rechnungen, indem Sie den Auftrag laut beschreiben, eine handschriftliche Notiz fotografieren oder tippen, senden sie als PDF-Dateien oder als Link an Ihre Kunden, erfassen Zahlungen und Ausgaben und erhalten Erinnerungen zum Nachfassen. Ihre Datensätze werden auf Ihrem Gerät gespeichert; wenn Sie sich anmelden, werden sie zusätzlich über den Server von Bidpad abgeglichen."
         ]
       },
       {
         "h": "Für Ihre Dokumente sind Sie verantwortlich",
         "list": [
           "Sie entscheiden, was in jedem Angebot und jeder Rechnung steht: Ihre Unternehmensangaben, Preise, Mengen, Steuersatz, Bedingungen und Zahlungshinweise. Prüfen Sie jedes Dokument, bevor Sie es senden.",
-          "Entwürfe aus Ihrer Sprache oder aus einem Foto werden von einem KI-Dienst geschrieben. Dieser kann sich verhören, verlesen oder etwas auslassen. Betrachten Sie die Entwürfe als Ausgangspunkt und prüfen Sie jede Zeile.",
-          "Bidpad leistet keine Rechts-, Steuer- oder Buchhaltungsberatung. Der Steuersatz auf einem Dokument ist der, den Sie eingeben; Bidpad ermittelt nicht, welche Steuern für Sie gelten. Berichte und Exporte sind Zusammenfassungen Ihrer eigenen Datensätze, keine Steuererklärungen.",
+          "Entwürfe aus Ihrer Sprache oder aus einem Foto sowie die aus einem Beleg gelesenen Angaben werden von einem KI-Dienst geschrieben. Dieser kann sich verhören, verlesen oder etwas auslassen. Betrachten Sie die Entwürfe als Ausgangspunkt und prüfen Sie jede Zeile und jeden Betrag.",
+          "Bidpad leistet keine Rechts-, Steuer- oder Buchhaltungsberatung. Der Steuersatz auf einem Dokument ist der, den Sie eingeben; Bidpad ermittelt nicht, welche Steuern für Sie gelten. Berichte, Exporte, Ausgabensummen und Gewinnzahlen sind Zusammenfassungen Ihrer eigenen Datensätze, keine Steuererklärungen und keine Buchführung.",
+          "Bidpad zeigt Beträge in der von Ihnen gewählten Währung an und rechnet sie nicht um. Eine Änderung der Währung ändert die Zahlen auf Ihren Dokumenten nicht.",
           "In manchen Ländern muss eine Rechnung bestimmte Angaben enthalten oder über ein staatliches E-Rechnungssystem ausgestellt werden. Bidpad ist an solche Systeme nicht angebunden. Prüfen Sie, welche Vorschriften für Ihr Unternehmen gelten.",
-          "Bidpad ist nicht Partei der Vereinbarungen zwischen Ihnen und Ihren Kunden. Bidpad wickelt keine Zahlungen ab und zieht kein Geld für Sie ein; Zahlungen werden so erfasst, wie Sie sie eingeben. Ob eine in der App erfasste Annahme oder Unterschrift rechtlich ausreicht, hängt vom Recht an dem Ort ab, an dem Sie arbeiten.",
-          "Ob Erinnerungen rechtzeitig ankommen, hängt von den Mitteilungs-, Fokus- und Batterieeinstellungen Ihres Geräts ab; verlassen Sie sich nicht allein auf Erinnerungen."
+          "Bidpad ist nicht Partei der Vereinbarungen zwischen Ihnen und Ihren Kunden. Bidpad wickelt keine Zahlungen ab und zieht kein Geld für Sie ein; Zahlungen werden so erfasst, wie Sie sie eingeben. Ein Zahlungslink oder QR-Code auf Ihrer Rechnung führt zu Ihrem eigenen Zahlungsanbieter und unterliegt dessen Bedingungen; Bidpad ist an dieser Zahlung nicht beteiligt und prüft den Link nicht. Ob eine in der App erfasste Annahme oder Unterschrift rechtlich ausreicht, hängt vom Recht an dem Ort ab, an dem Sie arbeiten.",
+          "Ob Erinnerungen rechtzeitig ankommen, hängt von den Mitteilungs-, Fokus- und Batterieeinstellungen Ihres Geräts ab; verlassen Sie sich nicht allein auf Erinnerungen. Wiederkehrende Rechnungen werden als Entwürfe vorbereitet, wenn Sie die App öffnen; Bidpad sendet niemals von sich aus ein Dokument an Ihren Kunden."
         ]
       },
       {
@@ -171,15 +184,24 @@
         ]
       },
       {
-        "h": "Entwürfe aus Sprache und Foto",
+        "h": "Entwürfe aus Sprache und Foto, Belegscans",
         "p": [
-          "Um einen Entwurf zu schreiben, wird der von Ihnen gesprochene oder eingegebene Text oder das Foto Ihrer Notiz an den Server von Bidpad und an einen KI-Dienst gesendet, wie in der Datenschutzerklärung beschrieben. Nehmen Sie keine Informationen auf, die Sie nicht weitergeben dürfen. Die Tageslimits schützen den Dienst und können sich ändern."
+          "Um einen Entwurf zu schreiben oder einen Beleg zu lesen, wird der von Ihnen gesprochene oder eingegebene Text oder das von Ihnen aufgenommene Foto an den Server von Bidpad und an einen KI-Dienst gesendet, wie in der Datenschutzerklärung beschrieben. Nehmen Sie keine Informationen auf, die Sie nicht weitergeben dürfen. Entwürfe und Belegscans teilen sich ein Tageslimit; die Limits schützen den Dienst und können sich ändern."
         ]
       },
       {
         "h": "Informationen Ihrer Kunden",
         "p": [
           "Sie sind dafür verantwortlich, dass Sie berechtigt sind, die von Ihnen eingegebenen Kundendaten aufzubewahren und zu verwenden, sowie für die Nachrichten, die Sie an Ihre Kunden senden. Dokumente und Nachrichten werden aus Ihrer eigenen Mail- oder Nachrichten-App in Ihrem Namen gesendet. Verwenden Sie Bidpad nicht, um Nachrichten zu senden, die die Empfänger nicht gewünscht haben."
+        ]
+      },
+      {
+        "h": "Geteilte Links",
+        "list": [
+          "Das Teilen eines Links erfordert ein Konto. Jeder, der den Link hat, kann das Dokument öffnen und herunterladen; senden Sie ihn daher nur an die Personen, für die das Dokument bestimmt ist.",
+          "Ein Link wird geschlossen, wenn seit Ihrer letzten Aktualisierung 90 Tage vergangen sind, wenn Sie ihn deaktivieren oder wenn Sie Ihr Konto löschen. Verwenden Sie einen Link nicht als Ihre einzige Kopie eines Dokuments.",
+          "„Geöffnet“ bedeutet, dass die Seite des Links in einem Browser geöffnet wurde. Es zeigt nicht, wer sie geöffnet hat, und es ist kein Nachweis dafür, dass Ihr Kunde das Dokument gelesen oder angenommen hat.",
+          "Geteilte Dateien werden auf Ihr Speicherlimit angerechnet. Wir können einen Link entfernen, der dazu verwendet wird, rechtswidrige Inhalte zu teilen oder den Dienst zu missbrauchen."
         ]
       },
       {
@@ -277,6 +299,48 @@
         "q": "Kann ich Dokumente in einer anderen Sprache senden?",
         "a": [
           "Ja. Einstellungen › Sprache der Dokumente legt die Sprache Ihrer Angebote, Ihrer Rechnungen und der Nachricht an Ihren Kunden fest. Für einen einzelnen Kunden können Sie auf dessen Seite auch eine andere Sprache wählen."
+        ]
+      },
+      {
+        "q": "Wie ändere ich die Währung oder das Datumsformat?",
+        "a": [
+          "Öffnen Sie Einstellungen › Währung und Region. Sie können Ihre Währung wählen, wie Zahlen und Datumsangaben geschrieben werden und in welchem Monat Ihr Geschäftsjahr beginnt. Eine Änderung der Währung rechnet die Beträge, die bereits auf Ihren Dokumenten stehen, nicht um."
+        ]
+      },
+      {
+        "q": "Kann mein Kunde online bezahlen?",
+        "a": [
+          "Fügen Sie Ihrem Unternehmensprofil unter Einstellungen Ihren eigenen Zahlungslink hinzu (zum Beispiel PayPal.Me, einen Stripe-Zahlungslink, Square oder Venmo). Ihre Rechnungen zeigen dann den Link und einen QR-Code, und die Nachricht zur Rechnung enthält ihn. Die Zahlung läuft über Ihren Anbieter, nicht über Bidpad; wenn das Geld eingeht, erfassen Sie die Zahlung auf der Rechnung."
+        ]
+      },
+      {
+        "q": "Wie teile ich eine Rechnung in mehrere Zahlungen auf?",
+        "a": [
+          "Öffnen Sie die Details der Rechnung und tippen Sie auf Zahlungsplan. Teilen Sie die Gesamtsumme gleichmäßig auf oder legen Sie jedes Datum und jeden Betrag selbst fest. Der Plan wird auf die Rechnung gedruckt, und die Zahlungen, die Sie erfassen, werden zuerst auf den frühesten Teil angerechnet."
+        ]
+      },
+      {
+        "q": "Wie funktionieren wiederkehrende Rechnungen?",
+        "a": [
+          "Öffnen Sie eine Rechnung, tippen Sie auf Weitere Aktionen › Wiederkehrend machen und wählen Sie, wie oft. An jedem Termin bereitet Bidpad einen Entwurf vor und erinnert Sie; nichts wird gesendet, bis Sie es senden. Unter Mehr › Wiederkehrende Rechnungen können Sie einen Zeitplan pausieren oder löschen."
+        ]
+      },
+      {
+        "q": "Kann ich zu einer früheren Version eines Dokuments zurückkehren?",
+        "a": [
+          "Bidpad speichert jedes Mal eine Version, wenn Sie ein Dokument senden, und mit Weitere Aktionen › Version speichern können Sie selbst eine speichern. Öffnen Sie Weitere Aktionen › Verlauf, um eine frühere Version anzusehen und wiederherzustellen. Die letzten 10 Versionen bleiben erhalten."
+        ]
+      },
+      {
+        "q": "Wie behalte ich meine Ausgaben im Blick?",
+        "a": [
+          "Öffnen Sie Mehr › Ausgaben und fügen Sie eine Ausgabe hinzu, oder tippen Sie auf Beleg scannen, um sie aus einem Foto ausfüllen zu lassen. Prüfen Sie vor dem Speichern, was gelesen wurde. Mit Bidpad Pro zeigen Berichte Ihre Ausgaben und Ihren Gewinn für das Jahr."
+        ]
+      },
+      {
+        "q": "Wie sende ich einen Link statt eines PDFs?",
+        "a": [
+          "Wählen Sie beim Senden eines Dokuments Link teilen. Sie müssen angemeldet sein. Jeder, der den Link hat, kann das Dokument öffnen, und Sie können den Link jederzeit am Dokument deaktivieren. Sobald der Link geöffnet wurde, zeigt das Dokument Geöffnet an."
         ]
       },
       {

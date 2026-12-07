@@ -11,10 +11,10 @@
   },
   "privacy": {
     "title": "Bidpad privacy policy · Puhu Software",
-    "description": "The Bidpad privacy policy: what the app stores on your device, what is kept on our server when you sign in, and which data goes to other services.",
+    "description": "The Bidpad privacy policy: what the app stores on your device, what is kept on our server when you sign in or share a link, and which data goes to other services.",
     "kicker": "Privacy",
     "h1": "Bidpad privacy policy",
-    "intro": "This policy explains how the Bidpad mobile app (iOS and Android), developed by Puhu Software, handles personal data, in line with Article 10 of the Turkish Personal Data Protection Law (KVKK) and Article 13 of the EU General Data Protection Regulation (GDPR). In short: Bidpad works on your device and needs no account. Your records leave your device only when you sign in to sync them, when you ask Bidpad to draft an estimate from your voice or from a photo, or when you share a document yourself. Your clients, estimates, invoices and amounts are never shared with advertisers.",
+    "intro": "This policy explains how the Bidpad mobile app (iOS and Android), developed by Puhu Software, handles personal data, in line with Article 10 of the Turkish Personal Data Protection Law (KVKK) and Article 13 of the EU General Data Protection Regulation (GDPR). In short: Bidpad works on your device and needs no account. Your records leave your device only when you sign in to sync them, when you ask Bidpad to draft an estimate from your voice or from a photo, when you scan a receipt, when you create a link to a document, or when you share a document yourself. Your clients, estimates, invoices, expenses and amounts are never shared with advertisers.",
     "sections": [
       {
         "h": "Developer",
@@ -23,32 +23,43 @@
       {
         "h": "Data stored on your device",
         "list": [
-          "Your business profile: business name, your name, trade, license number, phone, email, address, logo, signature, hourly rate, tax rate, payment instructions and default terms.",
-          "Your clients: name, company, phone, email, address and your notes, as you enter them.",
-          "Your price list, estimates and invoices: line items, prices, notes, job photos, signatures, payments and follow-up dates.",
+          "Your business profile: business name, your name, trade, license number, phone, email, address, logo, signature, hourly rate, tax rate, currency and format settings, payment instructions, payment link and default terms.",
+          "Your clients: name, company, phone, email, address and your notes, as you enter them. If you import a client from your contacts, the system's contact picker hands Bidpad only the contact you choose; Bidpad does not ask for access to your address book.",
+          "Your price list, estimates and invoices: line items, prices, notes, job photos, signatures, payments, payment plans, recurring invoice schedules, saved versions and follow-up dates.",
+          "Your expenses: date, seller, category, amount, tax, your note and the receipt photo, as you enter them.",
           "Preferences: language, theme and reminder settings."
         ],
         "p": [
-          "This information is kept in the app's local database on your device. Reminders are scheduled on your device. If you do not sign in, none of it is sent to us.",
-          "PDF documents are created on your device. The fonts they need are part of the app, so creating a document does not contact any server."
+          "This information is kept in the app's local database on your device. Reminders are scheduled on your device, and recurring invoices are prepared there as drafts; nothing is sent to your clients automatically. If you do not sign in, none of it is stored on our server.",
+          "PDF documents are created on your device. The fonts they need are part of the app, so creating a document does not contact any server. A payment link you add to your profile is printed on your invoices as a link and a QR code; it leads to your own payment provider, and Bidpad does not see or handle the payment."
         ]
       },
       {
         "h": "Optional account and sync",
         "p": [
           "Signing in is optional. You can sign in with Apple, or with a one-time code sent to your email address where that option is offered. For your account we keep your email address (or the relay address Apple gives us), the identifier of your sign-in, and a scrambled copy of your session key.",
-          "While you are signed in, your business profile, clients, price list, estimates, invoices, payments, follow-ups and images (logo, job photos, signatures) are stored on Bidpad's server so that you can reach them from another phone. The server is hosted by Hetzner Online GmbH in Germany. Connections are encrypted and pass through Cloudflare, Inc., which handles network traffic for us.",
+          "While you are signed in, your business profile, clients, price list, estimates, invoices, payments, follow-ups, recurring invoice schedules, saved versions, expenses and images (logo, job photos, signatures, receipt photos) are stored on Bidpad's server so that you can reach them from another phone. The server is hosted by Hetzner Online GmbH in Germany. Connections are encrypted and pass through Cloudflare, Inc., which handles network traffic for us.",
           "We use this data only to keep your devices in sync. We do not use it for advertising, we do not sell it and we do not share it with anyone else. Our server log records events and counts only; it does not record the content of your records, your email address or your session key.",
-          "Signing out stops the sync and leaves the data on your device. To delete your account, use Settings › Account › Delete account: your account and every record and image stored for it are removed from our server straight away. The data on your device stays until you delete it there."
+          "Signing out stops the sync and leaves the data on your device. To delete your account, use Settings › Account › Delete account: your account and every record, image and shared link stored for it are removed from our server straight away. The data on your device stays until you delete it there."
         ]
       },
       {
-        "h": "Voice estimates and quick notes",
+        "h": "Voice estimates, quick notes and receipt scans",
         "p": [
           "When you describe a job out loud, your phone's own speech service (Apple on iPhone, Google on Android) turns your voice into text. Depending on your device, that service may process the audio on its own servers under its own terms. Bidpad does not receive or store the recording.",
           "To draft the line items, the text you spoke or typed is sent to Bidpad's server together with the document language, your trade, your hourly rate and the names and prices in your price list. For a quick note, the photo of the handwritten note you take or pick is sent in the same way. Our server passes this to OpenAI (USA), which returns the draft. Anything you say or photograph is included, so a client name you mention is sent too. Your client list, your saved documents and your job photos are not sent.",
-          "Our server does not store the text or the photo and does not write them to its log; it records only that a request happened, how long it took and how large it was. We ask OpenAI not to store the request. According to OpenAI's terms for its business services, it does not use this data to train its models and may keep it for up to 30 days to detect abuse.",
+          "When you scan a receipt, the photo you take or pick is sent to Bidpad's server together with the app language and passed to OpenAI, which reads the seller, the date, the total, the tax and a category for you to check. Nothing else from your records is sent with it.",
+          "Our server does not store the text, the photos or what was read from them, and does not write them to its log; it records only that a request happened, how long it took and how large it was. We ask OpenAI not to store the request. According to OpenAI's terms for its business services, it does not use this data to train its models and may keep it for up to 30 days to detect abuse.",
           "Each request carries a random installation ID and, where available, your anonymous subscription ID, so that we can apply the daily limit. Your IP address is used briefly in memory to limit abuse and is not saved. The app tells you about this on the screen before you send anything."
+        ]
+      },
+      {
+        "h": "Links to your documents",
+        "p": [
+          "Sharing a link is optional and needs an account. When you choose Share a link for a document, Bidpad uploads that document's PDF, its file name, its ID and its language to Bidpad's server (Hetzner, Germany). Nothing is uploaded unless you ask for a link for that document.",
+          "Anyone who has the link can open and download the document; there is no password. The link is long and random, cannot be guessed, and is closed to search engines. The file name is shown on the page and may appear in the link preview of a messaging app.",
+          "For each link we record when it was first and last opened and how many times, so that the app can show you that the link was opened. We do not know who opened it, and we do not store the visitor's IP address, browser, location or cookies. The page has no trackers, no analytics and no content from other sites. Opening the link yourself is counted too.",
+          "A link stays open for 90 days after you last updated it. You can turn it off at any time on the document. Turning it off or deleting your account removes the file from our server; signing out does not close your links. If someone tries link addresses that do not exist, their IP address is kept in an abuse counter for up to three days."
         ]
       },
       {
@@ -69,7 +80,7 @@
       {
         "h": "Sharing you start",
         "p": [
-          "When you send an estimate or invoice, the PDF is handed to the app you choose (mail, messages or another app) and is governed by that app's terms. A backup file is created only when you export it; you decide where it goes.",
+          "When you send an estimate or invoice, the PDF is handed to the app you choose (mail, messages or another app) and is governed by that app's terms. If you share a link instead, the section “Links to your documents” above applies. A backup file is created only when you export it; you decide where it goes.",
           "If device backup (iCloud or Google) is on, the app's data may be included in that backup. These backups are governed by your Apple or Google account terms."
         ]
       },
@@ -77,31 +88,32 @@
         "h": "Permissions",
         "list": [
           "Microphone and speech recognition: to turn your description of a job into text.",
-          "Camera and photos: for your logo, job photos, signatures and photos of handwritten notes.",
-          "Notifications: for follow-up, payment and trial reminders. They are scheduled on your device.",
+          "Camera and photos: for your logo, job photos, signatures, receipts and photos of handwritten notes.",
+          "Notifications: for follow-up, payment, recurring invoice and trial reminders. They are scheduled on your device.",
           "Tracking (iPhone): for ad measurement, as described above."
         ],
         "p": [
-          "Every permission is optional and can be withdrawn at any time in your system settings. The app keeps working without them; only the related feature is unavailable."
+          "Every permission is optional and can be withdrawn at any time in your system settings. The app keeps working without them; only the related feature is unavailable.",
+          "Bidpad does not ask for access to your contacts. Importing a client uses the system's contact picker, which gives the app only the contact you choose."
         ]
       },
       {
         "h": "Your clients' information",
         "p": [
-          "You decide which client details you enter in Bidpad. You are responsible for having the right to keep and use them. When sync is on, we store them on your behalf and only to provide the service to you."
+          "You decide which client details you enter in Bidpad. You are responsible for having the right to keep and use them. When sync is on, we store them on your behalf and only to provide the service to you. When you share a link to a document, the document, including the client details printed on it, is stored on our server and can be opened by anyone who has the link."
         ]
       },
       {
         "h": "Legal basis and international transfers",
         "p": [
-          "We process account, sync, drafting and subscription data to provide the service you ask for (KVKK Art. 5/2-c, GDPR Art. 6(1)(b)). Ad measurement that uses your identifier relies on your consent (KVKK Art. 5/1, GDPR Art. 6(1)(a)). Limits against abuse rely on our legitimate interest in keeping the service secure (KVKK Art. 5/2-f, GDPR Art. 6(1)(f)).",
-          "Synced data is stored in Germany. OpenAI, RevenueCat, Cloudflare and Meta may process data in the United States; these transfers rely on KVKK Art. 9 and the GDPR standard contractual clauses."
+          "We process account, sync, drafting, receipt scanning, link sharing and subscription data to provide the service you ask for (KVKK Art. 5/2-c, GDPR Art. 6(1)(b)). Ad measurement that uses your identifier relies on your consent (KVKK Art. 5/1, GDPR Art. 6(1)(a)). Limits against abuse rely on our legitimate interest in keeping the service secure (KVKK Art. 5/2-f, GDPR Art. 6(1)(f)).",
+          "Synced data and shared documents are stored in Germany. OpenAI, RevenueCat, Cloudflare and Meta may process data in the United States; these transfers rely on KVKK Art. 9 and the GDPR standard contractual clauses."
         ]
       },
       {
         "h": "Retention and deletion",
         "p": [
-          "Data on your device stays there until you delete it or remove the app. Synced data stays on our server until you delete your account. Text and photos sent for drafting are not stored by us.",
+          "Data on your device stays there until you delete it or remove the app. Synced data stays on our server until you delete your account. A shared document stays on our server until you turn its link off, and at most 90 days after you last updated it. Text and photos sent for drafting or receipt scanning are not stored by us.",
           "If you want the anonymous subscription record at RevenueCat deleted, email us. Store billing records are subject to Apple's or Google's legal retention periods."
         ]
       },
@@ -137,18 +149,19 @@
       {
         "h": "The service",
         "p": [
-          "Bidpad is an app for tradespeople and small businesses. You create estimates and invoices by describing the job out loud, by taking a photo of a handwritten note or by typing, send them to your clients as PDF files, record payments and get follow-up reminders. Your records are kept on your device; if you sign in, they are also synced through Bidpad's server."
+          "Bidpad is an app for tradespeople and small businesses. You create estimates and invoices by describing the job out loud, by taking a photo of a handwritten note or by typing, send them to your clients as PDF files or as a link, record payments and expenses, and get follow-up reminders. Your records are kept on your device; if you sign in, they are also synced through Bidpad's server."
         ]
       },
       {
         "h": "Your documents are your responsibility",
         "list": [
           "You decide what goes into every estimate and invoice: your business details, prices, quantities, tax rate, terms and payment instructions. Check each document before you send it.",
-          "Drafts made from your voice or from a photo are written by an AI service. They can mishear, misread or leave things out. Treat them as a starting point and review every line.",
-          "Bidpad does not provide legal, tax or accounting advice. The tax rate on a document is the one you enter; Bidpad does not work out which taxes apply to you. Reports and exports are summaries of your own records, not tax filings.",
+          "Drafts made from your voice or from a photo, and the details read from a receipt, are written by an AI service. They can mishear, misread or leave things out. Treat them as a starting point and review every line and every amount.",
+          "Bidpad does not provide legal, tax or accounting advice. The tax rate on a document is the one you enter; Bidpad does not work out which taxes apply to you. Reports, exports, expense totals and profit figures are summaries of your own records, not tax filings or accounts.",
+          "Bidpad shows amounts in the currency you choose and does not convert them. Changing the currency does not change the numbers on your documents.",
           "In some countries an invoice must contain specific information or be issued through a government e-invoicing system. Bidpad does not connect to such systems. Check which rules apply to your business.",
-          "Bidpad is not a party to the agreements between you and your clients. It does not process payments or collect money for you; payments are recorded as you enter them. Whether an approval or a signature captured in the app is legally sufficient depends on the law where you work.",
-          "Timely reminders depend on your device's notification, Focus and battery settings; do not rely on reminders alone."
+          "Bidpad is not a party to the agreements between you and your clients. It does not process payments or collect money for you; payments are recorded as you enter them. A payment link or QR code on your invoice leads to your own payment provider, under that provider's terms; Bidpad is not involved in that payment and does not check the link. Whether an approval or a signature captured in the app is legally sufficient depends on the law where you work.",
+          "Timely reminders depend on your device's notification, Focus and battery settings; do not rely on reminders alone. Recurring invoices are prepared as drafts when you open the app; Bidpad never sends a document to your client by itself."
         ]
       },
       {
@@ -171,15 +184,24 @@
         ]
       },
       {
-        "h": "Voice and photo drafts",
+        "h": "Voice and photo drafts, receipt scans",
         "p": [
-          "To write a draft, the text you spoke or typed, or the photo of your note, is sent to Bidpad's server and to an AI service, as described in the privacy policy. Do not include information you are not allowed to share. The daily limits protect the service and may change."
+          "To write a draft or read a receipt, the text you spoke or typed, or the photo you took, is sent to Bidpad's server and to an AI service, as described in the privacy policy. Do not include information you are not allowed to share. Drafts and receipt scans share one daily limit; the limits protect the service and may change."
         ]
       },
       {
         "h": "Your clients' information",
         "p": [
           "You are responsible for having the right to keep and use the client details you enter, and for the messages you send to your clients. Documents and messages are sent from your own mail or messaging app, in your name. Do not use Bidpad to send messages people have not asked for."
+        ]
+      },
+      {
+        "h": "Shared links",
+        "list": [
+          "Sharing a link needs an account. Anyone who has the link can open and download the document, so send it only to the people it is meant for.",
+          "A link closes 90 days after you last updated it, when you turn it off, or when you delete your account. Do not use a link as your only copy of a document.",
+          "“Opened” means that the link's page was opened in a browser. It does not show who opened it, and it is not proof that your client read or accepted the document.",
+          "Shared files count toward your storage limit. We may remove a link that is used to share unlawful content or to abuse the service."
         ]
       },
       {
@@ -277,6 +299,48 @@
         "q": "Can I send documents in another language?",
         "a": [
           "Yes. Settings › Document language sets the language of your estimates, invoices and the message to your client. You can also choose a different language for a single client on that client's page."
+        ]
+      },
+      {
+        "q": "How do I change the currency or the date format?",
+        "a": [
+          "Open Settings › Currency and region. You can choose your currency, how numbers and dates are written and the month your fiscal year starts. Changing the currency does not convert the amounts that are already on your documents."
+        ]
+      },
+      {
+        "q": "Can my client pay online?",
+        "a": [
+          "Add your own payment link (for example PayPal.Me, a Stripe payment link, Square or Venmo) to your business profile in Settings. Your invoices then show the link and a QR code, and the invoice message includes it. The payment goes through your provider, not through Bidpad; when the money arrives, record the payment on the invoice."
+        ]
+      },
+      {
+        "q": "How do I split an invoice into several payments?",
+        "a": [
+          "Open the invoice's details and tap Payment plan. Split the total evenly or set each date and amount yourself. The schedule is printed on the invoice, and the payments you record count toward the earliest part first."
+        ]
+      },
+      {
+        "q": "How do recurring invoices work?",
+        "a": [
+          "Open an invoice, tap More actions › Make recurring and choose how often. On each date Bidpad prepares a draft and reminds you; nothing is sent until you send it. You can pause or delete a schedule under More › Recurring invoices."
+        ]
+      },
+      {
+        "q": "Can I go back to an earlier version of a document?",
+        "a": [
+          "Bidpad saves a version each time you send a document, and you can save one yourself with More actions › Save a version. Open More actions › History to look at an earlier version and restore it. The last 10 versions are kept."
+        ]
+      },
+      {
+        "q": "How do I keep track of expenses?",
+        "a": [
+          "Open More › Expenses and add an expense, or tap Scan receipt to fill it in from a photo. Check what was read before you save. With Bidpad Pro, reports show your expenses and your profit for the year."
+        ]
+      },
+      {
+        "q": "How do I send a link instead of a PDF?",
+        "a": [
+          "When you send a document, choose Share a link. You need to be signed in. Anyone who has the link can open the document, and you can turn the link off on the document at any time. Once the link has been opened, the document shows Opened."
         ]
       },
       {

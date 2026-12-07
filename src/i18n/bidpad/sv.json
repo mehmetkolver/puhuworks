@@ -11,10 +11,10 @@
   },
   "privacy": {
     "title": "Bidpads integritetspolicy · Puhu Software",
-    "description": "Bidpads integritetspolicy: vad appen lagrar på din enhet, vad som sparas på vår server när du loggar in och vilka uppgifter som går till andra tjänster.",
+    "description": "Bidpads integritetspolicy: vad appen lagrar på din enhet, vad som sparas på vår server när du loggar in eller delar en länk och vilka uppgifter som går till andra tjänster.",
     "kicker": "Integritet",
     "h1": "Bidpads integritetspolicy",
-    "intro": "Den här policyn förklarar hur mobilappen Bidpad (iOS och Android), utvecklad av Puhu Software, hanterar personuppgifter, i enlighet med artikel 10 i den turkiska lagen om skydd av personuppgifter (KVKK) och artikel 13 i EU:s allmänna dataskyddsförordning (GDPR). I korthet: Bidpad fungerar på din enhet och kräver inget konto. Dina uppgifter lämnar din enhet endast när du loggar in för att synkronisera dem, när du ber Bidpad att ta fram ett utkast till en offert utifrån din röst eller ett foto, eller när du själv delar ett dokument. Dina kunder, offerter, fakturor och belopp delas aldrig med annonsörer.",
+    "intro": "Den här policyn förklarar hur mobilappen Bidpad (iOS och Android), utvecklad av Puhu Software, hanterar personuppgifter, i enlighet med artikel 10 i den turkiska lagen om skydd av personuppgifter (KVKK) och artikel 13 i EU:s allmänna dataskyddsförordning (GDPR). I korthet: Bidpad fungerar på din enhet och kräver inget konto. Dina uppgifter lämnar din enhet endast när du loggar in för att synkronisera dem, när du ber Bidpad att ta fram ett utkast till en offert utifrån din röst eller ett foto, när du skannar ett kvitto, när du skapar en länk till ett dokument, eller när du själv delar ett dokument. Dina kunder, offerter, fakturor, utgifter och belopp delas aldrig med annonsörer.",
     "sections": [
       {
         "h": "Utvecklare",
@@ -23,32 +23,43 @@
       {
         "h": "Uppgifter som lagras på din enhet",
         "list": [
-          "Din företagsprofil: företagsnamn, ditt namn, yrke, behörighetsnummer, telefon, e-post, adress, logotyp, signatur, timpris, skattesats, betalningsinstruktioner och standardvillkor.",
-          "Dina kunder: namn, företag, telefon, e-post, adress och dina anteckningar, så som du anger dem.",
-          "Din prislista, dina offerter och fakturor: rader, priser, anteckningar, jobbfoton, signaturer, betalningar och uppföljningsdatum.",
+          "Din företagsprofil: företagsnamn, ditt namn, yrke, behörighetsnummer, telefon, e-post, adress, logotyp, signatur, timpris, skattesats, inställningar för valuta och format, betalningsinstruktioner, betalningslänk och standardvillkor.",
+          "Dina kunder: namn, företag, telefon, e-post, adress och dina anteckningar, så som du anger dem. Om du hämtar en kund från dina kontakter lämnar systemets kontaktväljare bara över den kontakt du väljer till Bidpad; Bidpad ber inte om åtkomst till din adressbok.",
+          "Din prislista, dina offerter och fakturor: rader, priser, anteckningar, jobbfoton, signaturer, betalningar, betalningsplaner, scheman för återkommande fakturor, sparade versioner och uppföljningsdatum.",
+          "Dina utgifter: datum, säljare, kategori, belopp, skatt, din anteckning och fotot av kvittot, så som du anger dem.",
           "Inställningar: språk, tema och påminnelseinställningar."
         ],
         "p": [
-          "Den här informationen sparas i appens lokala databas på din enhet. Påminnelser schemaläggs på din enhet. Om du inte loggar in skickas inget av detta till oss.",
-          "PDF-dokument skapas på din enhet. Typsnitten som behövs ingår i appen, så när ett dokument skapas kontaktas ingen server."
+          "Den här informationen sparas i appens lokala databas på din enhet. Påminnelser schemaläggs på din enhet, och återkommande fakturor förbereds där som utkast; inget skickas automatiskt till dina kunder. Om du inte loggar in lagras inget av detta på vår server.",
+          "PDF-dokument skapas på din enhet. Typsnitten som behövs ingår i appen, så när ett dokument skapas kontaktas ingen server. En betalningslänk som du lägger till i din profil skrivs ut på dina fakturor som en länk och en QR-kod; den leder till din egen betalningsleverantör, och Bidpad ser inte betalningen och hanterar den inte."
         ]
       },
       {
         "h": "Valfritt konto och synkronisering",
         "p": [
           "Det är valfritt att logga in. Du kan logga in med Apple, eller med en engångskod som skickas till din e-postadress där det alternativet erbjuds. För ditt konto sparar vi din e-postadress (eller den vidarebefordringsadress som Apple ger oss), identifieraren för din inloggning och en förvrängd kopia av din sessionsnyckel.",
-          "Så länge du är inloggad lagras din företagsprofil, dina kunder, din prislista, dina offerter, fakturor, betalningar, uppföljningar och bilder (logotyp, jobbfoton, signaturer) på Bidpads server så att du kan nå dem från en annan telefon. Servern hostas av Hetzner Online GmbH i Tyskland. Anslutningarna är krypterade och går via Cloudflare, Inc., som hanterar nätverkstrafik åt oss.",
+          "Så länge du är inloggad lagras din företagsprofil, dina kunder, din prislista, dina offerter, fakturor, betalningar, uppföljningar, scheman för återkommande fakturor, sparade versioner, utgifter och bilder (logotyp, jobbfoton, signaturer, foton av kvitton) på Bidpads server så att du kan nå dem från en annan telefon. Servern hostas av Hetzner Online GmbH i Tyskland. Anslutningarna är krypterade och går via Cloudflare, Inc., som hanterar nätverkstrafik åt oss.",
           "Vi använder dessa uppgifter enbart för att hålla dina enheter synkroniserade. Vi använder dem inte för annonsering, vi säljer dem inte och vi delar dem inte med någon annan. Vår serverlogg registrerar endast händelser och antal; den registrerar inte innehållet i dina poster, din e-postadress eller din sessionsnyckel.",
-          "När du loggar ut stoppas synkroniseringen och uppgifterna ligger kvar på din enhet. För att radera ditt konto använder du Inställningar › Konto › Radera konto: ditt konto och alla poster och bilder som lagras för det tas bort från vår server omedelbart. Uppgifterna på din enhet finns kvar tills du raderar dem där."
+          "När du loggar ut stoppas synkroniseringen och uppgifterna ligger kvar på din enhet. För att radera ditt konto använder du Inställningar › Konto › Radera konto: ditt konto och alla poster, bilder och delade länkar som lagras för det tas bort från vår server omedelbart. Uppgifterna på din enhet finns kvar tills du raderar dem där."
         ]
       },
       {
-        "h": "Röstofferter och snabbanteckningar",
+        "h": "Röstofferter, snabbanteckningar och kvittoskanningar",
         "p": [
           "När du beskriver ett jobb högt omvandlar telefonens egen taltjänst (Apple på iPhone, Google på Android) din röst till text. Beroende på din enhet kan den tjänsten behandla ljudet på sina egna servrar enligt sina egna villkor. Bidpad tar inte emot och lagrar inte inspelningen.",
           "För att ta fram utkast till raderna skickas texten du har sagt eller skrivit till Bidpads server tillsammans med dokumentspråket, ditt yrke, ditt timpris och namnen och priserna i din prislista. För en snabbanteckning skickas fotot av den handskrivna anteckning som du tar eller väljer på samma sätt. Vår server skickar detta vidare till OpenAI (USA), som returnerar utkastet. Allt du säger eller fotograferar ingår, så ett kundnamn som du nämner skickas också. Din kundlista, dina sparade dokument och dina jobbfoton skickas inte.",
-          "Vår server lagrar inte texten eller fotot och skriver inte in dem i sin logg; den registrerar endast att en förfrågan har skett, hur lång tid den tog och hur stor den var. Vi ber OpenAI att inte lagra förfrågan. Enligt OpenAI:s villkor för dess företagstjänster använder OpenAI inte dessa uppgifter för att träna sina modeller och får behålla dem i upp till 30 dagar för att upptäcka missbruk.",
+          "När du skannar ett kvitto skickas fotot som du tar eller väljer till Bidpads server tillsammans med appens språk och vidare till OpenAI, som läser av säljaren, datumet, totalbeloppet, skatten och en kategori som du kan kontrollera. Inget annat från dina uppgifter skickas med.",
+          "Vår server lagrar inte texten, fotona eller det som lästes från dem, och skriver inte in dem i sin logg; den registrerar endast att en förfrågan har skett, hur lång tid den tog och hur stor den var. Vi ber OpenAI att inte lagra förfrågan. Enligt OpenAI:s villkor för dess företagstjänster använder OpenAI inte dessa uppgifter för att träna sina modeller och får behålla dem i upp till 30 dagar för att upptäcka missbruk.",
           "Varje förfrågan innehåller ett slumpmässigt installations-ID och, om det finns, ditt anonyma prenumerations-ID, så att vi kan tillämpa den dagliga gränsen. Din IP-adress används kortvarigt i minnet för att begränsa missbruk och sparas inte. Appen informerar dig om detta på skärmen innan du skickar något."
+        ]
+      },
+      {
+        "h": "Länkar till dina dokument",
+        "p": [
+          "Det är valfritt att dela en länk, och det kräver ett konto. När du väljer Dela en länk för ett dokument laddar Bidpad upp dokumentets PDF, dess filnamn, dess ID och dess språk till Bidpads server (Hetzner, Tyskland). Inget laddas upp om du inte ber om en länk för det dokumentet.",
+          "Alla som har länken kan öppna och ladda ner dokumentet; det finns inget lösenord. Länken är lång och slumpmässig, går inte att gissa och är stängd för sökmotorer. Filnamnet visas på sidan och kan synas i länkförhandsvisningen i en meddelandeapp.",
+          "För varje länk registrerar vi när den öppnades första och senaste gången och hur många gånger, så att appen kan visa dig att länken har öppnats. Vi vet inte vem som öppnade den, och vi lagrar inte besökarens IP-adress, webbläsare, plats eller cookies. Sidan har inga spårare, ingen analys och inget innehåll från andra webbplatser. Det räknas också när du själv öppnar länken.",
+          "En länk är öppen i 90 dagar efter att du senast uppdaterade den. Du kan stänga av den när som helst på dokumentet. Om du stänger av den eller raderar ditt konto tas filen bort från vår server; att logga ut stänger inte dina länkar. Om någon provar länkadresser som inte finns sparas personens IP-adress i en missbruksräknare i upp till tre dagar."
         ]
       },
       {
@@ -69,7 +80,7 @@
       {
         "h": "Delning som du själv startar",
         "p": [
-          "När du skickar en offert eller faktura lämnas PDF-filen över till den app du väljer (e-post, meddelanden eller en annan app) och omfattas av den appens villkor. En säkerhetskopieringsfil skapas endast när du exporterar den; du bestämmer vart den hamnar.",
+          "När du skickar en offert eller faktura lämnas PDF-filen över till den app du väljer (e-post, meddelanden eller en annan app) och omfattas av den appens villkor. Om du i stället delar en länk gäller avsnittet ”Länkar till dina dokument” ovan. En säkerhetskopieringsfil skapas endast när du exporterar den; du bestämmer vart den hamnar.",
           "Om enhetens säkerhetskopiering (iCloud eller Google) är på kan appens data ingå i den säkerhetskopian. Dessa säkerhetskopior omfattas av villkoren för ditt Apple- eller Google-konto."
         ]
       },
@@ -77,31 +88,32 @@
         "h": "Behörigheter",
         "list": [
           "Mikrofon och taligenkänning: för att omvandla din beskrivning av ett jobb till text.",
-          "Kamera och bilder: för din logotyp, jobbfoton, signaturer och foton av handskrivna anteckningar.",
-          "Notiser: för påminnelser om uppföljning, betalning och provperiod. De schemaläggs på din enhet.",
+          "Kamera och bilder: för din logotyp, jobbfoton, signaturer, kvitton och foton av handskrivna anteckningar.",
+          "Notiser: för påminnelser om uppföljning, betalning, återkommande fakturor och provperiod. De schemaläggs på din enhet.",
           "Spårning (iPhone): för annonsmätning, enligt beskrivningen ovan."
         ],
         "p": [
-          "Varje behörighet är valfri och kan återkallas när som helst i systeminställningarna. Appen fortsätter att fungera utan dem; det är bara den tillhörande funktionen som inte är tillgänglig."
+          "Varje behörighet är valfri och kan återkallas när som helst i systeminställningarna. Appen fortsätter att fungera utan dem; det är bara den tillhörande funktionen som inte är tillgänglig.",
+          "Bidpad ber inte om åtkomst till dina kontakter. När du hämtar en kund används systemets kontaktväljare, som bara ger appen den kontakt du väljer."
         ]
       },
       {
         "h": "Dina kunders uppgifter",
         "p": [
-          "Du bestämmer vilka kunduppgifter du anger i Bidpad. Du ansvarar för att du har rätt att spara och använda dem. När synkronisering är på lagrar vi dem för din räkning och endast för att tillhandahålla tjänsten till dig."
+          "Du bestämmer vilka kunduppgifter du anger i Bidpad. Du ansvarar för att du har rätt att spara och använda dem. När synkronisering är på lagrar vi dem för din räkning och endast för att tillhandahålla tjänsten till dig. När du delar en länk till ett dokument lagras dokumentet, inklusive de kunduppgifter som står på det, på vår server och kan öppnas av alla som har länken."
         ]
       },
       {
         "h": "Rättslig grund och internationella överföringar",
         "p": [
-          "Vi behandlar uppgifter om konto, synkronisering, utkast och prenumeration för att tillhandahålla den tjänst du ber om (KVKK Art. 5/2-c, GDPR Art. 6(1)(b)). Annonsmätning som använder din identifierare grundar sig på ditt samtycke (KVKK Art. 5/1, GDPR Art. 6(1)(a)). Begränsningar mot missbruk grundar sig på vårt berättigade intresse av att hålla tjänsten säker (KVKK Art. 5/2-f, GDPR Art. 6(1)(f)).",
-          "Synkroniserade uppgifter lagras i Tyskland. OpenAI, RevenueCat, Cloudflare och Meta kan behandla uppgifter i USA; dessa överföringar grundar sig på KVKK Art. 9 och GDPR:s standardavtalsklausuler."
+          "Vi behandlar uppgifter om konto, synkronisering, utkast, kvittoskanning, länkdelning och prenumeration för att tillhandahålla den tjänst du ber om (KVKK Art. 5/2-c, GDPR Art. 6(1)(b)). Annonsmätning som använder din identifierare grundar sig på ditt samtycke (KVKK Art. 5/1, GDPR Art. 6(1)(a)). Begränsningar mot missbruk grundar sig på vårt berättigade intresse av att hålla tjänsten säker (KVKK Art. 5/2-f, GDPR Art. 6(1)(f)).",
+          "Synkroniserade uppgifter och delade dokument lagras i Tyskland. OpenAI, RevenueCat, Cloudflare och Meta kan behandla uppgifter i USA; dessa överföringar grundar sig på KVKK Art. 9 och GDPR:s standardavtalsklausuler."
         ]
       },
       {
         "h": "Lagring och radering",
         "p": [
-          "Uppgifter på din enhet finns kvar där tills du raderar dem eller tar bort appen. Synkroniserade uppgifter finns kvar på vår server tills du raderar ditt konto. Text och foton som skickas för att ta fram utkast lagras inte av oss.",
+          "Uppgifter på din enhet finns kvar där tills du raderar dem eller tar bort appen. Synkroniserade uppgifter finns kvar på vår server tills du raderar ditt konto. Ett delat dokument finns kvar på vår server tills du stänger av dess länk, och som längst 90 dagar efter att du senast uppdaterade det. Text och foton som skickas för att ta fram utkast eller skanna kvitton lagras inte av oss.",
           "Om du vill att den anonyma prenumerationsposten hos RevenueCat ska raderas, mejla oss. Butikernas faktureringsuppgifter omfattas av Apples eller Googles lagstadgade lagringstider."
         ]
       },
@@ -137,18 +149,19 @@
       {
         "h": "Tjänsten",
         "p": [
-          "Bidpad är en app för hantverkare och småföretag. Du skapar offerter och fakturor genom att beskriva jobbet högt, genom att fota en handskriven anteckning eller genom att skriva, skickar dem till dina kunder som PDF-filer, registrerar betalningar och får påminnelser om uppföljning. Dina uppgifter sparas på din enhet; om du loggar in synkroniseras de även via Bidpads server."
+          "Bidpad är en app för hantverkare och småföretag. Du skapar offerter och fakturor genom att beskriva jobbet högt, genom att fota en handskriven anteckning eller genom att skriva, skickar dem till dina kunder som PDF-filer eller som en länk, registrerar betalningar och utgifter, och får påminnelser om uppföljning. Dina uppgifter sparas på din enhet; om du loggar in synkroniseras de även via Bidpads server."
         ]
       },
       {
         "h": "Dina dokument är ditt ansvar",
         "list": [
           "Du bestämmer vad som står i varje offert och faktura: dina företagsuppgifter, priser, antal, skattesats, villkor och betalningsinstruktioner. Kontrollera varje dokument innan du skickar det.",
-          "Utkast som görs utifrån din röst eller ett foto skrivs av en AI-tjänst. Den kan höra fel, läsa fel eller utelämna saker. Se utkasten som en utgångspunkt och granska varje rad.",
-          "Bidpad ger ingen juridisk rådgivning, skatterådgivning eller redovisningsrådgivning. Skattesatsen på ett dokument är den du anger; Bidpad avgör inte vilka skatter som gäller för dig. Rapporter och exporter är sammanställningar av dina egna uppgifter, inte skattedeklarationer.",
+          "Utkast som görs utifrån din röst eller ett foto, och uppgifterna som läses från ett kvitto, skrivs av en AI-tjänst. Den kan höra fel, läsa fel eller utelämna saker. Se utkasten som en utgångspunkt och granska varje rad och varje belopp.",
+          "Bidpad ger ingen juridisk rådgivning, skatterådgivning eller redovisningsrådgivning. Skattesatsen på ett dokument är den du anger; Bidpad avgör inte vilka skatter som gäller för dig. Rapporter, exporter, utgiftssummor och vinstsiffror är sammanställningar av dina egna uppgifter, inte skattedeklarationer eller bokföring.",
+          "Bidpad visar belopp i den valuta du väljer och räknar inte om dem. Att byta valuta ändrar inte siffrorna i dina dokument.",
           "I vissa länder måste en faktura innehålla särskilda uppgifter eller utfärdas via ett statligt system för e-fakturering. Bidpad ansluter inte till sådana system. Kontrollera vilka regler som gäller för ditt företag.",
-          "Bidpad är inte part i avtalen mellan dig och dina kunder. Bidpad hanterar inga betalningar och tar inte emot pengar åt dig; betalningar registreras så som du anger dem. Om ett godkännande eller en signatur som samlas in i appen är juridiskt tillräcklig beror på lagen där du arbetar.",
-          "Om påminnelser kommer i tid beror på enhetens inställningar för notiser, Fokus och batteri; förlita dig inte enbart på påminnelser."
+          "Bidpad är inte part i avtalen mellan dig och dina kunder. Bidpad hanterar inga betalningar och tar inte emot pengar åt dig; betalningar registreras så som du anger dem. En betalningslänk eller QR-kod på din faktura leder till din egen betalningsleverantör, enligt den leverantörens villkor; Bidpad är inte inblandat i den betalningen och kontrollerar inte länken. Om ett godkännande eller en signatur som samlas in i appen är juridiskt tillräcklig beror på lagen där du arbetar.",
+          "Om påminnelser kommer i tid beror på enhetens inställningar för notiser, Fokus och batteri; förlita dig inte enbart på påminnelser. Återkommande fakturor förbereds som utkast när du öppnar appen; Bidpad skickar aldrig ett dokument till din kund på egen hand."
         ]
       },
       {
@@ -171,15 +184,24 @@
         ]
       },
       {
-        "h": "Röst- och fotoutkast",
+        "h": "Röst- och fotoutkast, kvittoskanningar",
         "p": [
-          "För att skriva ett utkast skickas texten du har sagt eller skrivit, eller fotot av din anteckning, till Bidpads server och till en AI-tjänst, enligt beskrivningen i integritetspolicyn. Ta inte med information som du inte får dela. De dagliga gränserna skyddar tjänsten och kan ändras."
+          "För att skriva ett utkast eller läsa ett kvitto skickas texten du har sagt eller skrivit, eller fotot du tog, till Bidpads server och till en AI-tjänst, enligt beskrivningen i integritetspolicyn. Ta inte med information som du inte får dela. Utkast och kvittoskanningar delar på en daglig gräns; gränserna skyddar tjänsten och kan ändras."
         ]
       },
       {
         "h": "Dina kunders uppgifter",
         "p": [
           "Du ansvarar för att du har rätt att spara och använda de kunduppgifter du anger, och för de meddelanden du skickar till dina kunder. Dokument och meddelanden skickas från din egen e-post- eller meddelandeapp, i ditt namn. Använd inte Bidpad för att skicka meddelanden som mottagarna inte har bett om."
+        ]
+      },
+      {
+        "h": "Delade länkar",
+        "list": [
+          "Det krävs ett konto för att dela en länk. Alla som har länken kan öppna och ladda ner dokumentet, så skicka den bara till de personer som dokumentet är avsett för.",
+          "En länk stängs 90 dagar efter att du senast uppdaterade den, när du stänger av den eller när du raderar ditt konto. Använd inte en länk som din enda kopia av ett dokument.",
+          "”Öppnad” betyder att länkens sida öppnades i en webbläsare. Det visar inte vem som öppnade den, och det är inget bevis på att din kund har läst eller godkänt dokumentet.",
+          "Delade filer räknas mot din lagringsgräns. Vi kan ta bort en länk som används för att dela olagligt innehåll eller för att missbruka tjänsten."
         ]
       },
       {
@@ -277,6 +299,48 @@
         "q": "Kan jag skicka dokument på ett annat språk?",
         "a": [
           "Ja. Inställningar › Dokumentspråk anger språket för dina offerter, fakturor och meddelandet till din kund. Du kan också välja ett annat språk för en enskild kund på den kundens sida."
+        ]
+      },
+      {
+        "q": "Hur ändrar jag valuta eller datumformat?",
+        "a": [
+          "Öppna Inställningar › Valuta och region. Du kan välja valuta, hur tal och datum skrivs och vilken månad ditt räkenskapsår börjar. Att byta valuta räknar inte om de belopp som redan står i dina dokument."
+        ]
+      },
+      {
+        "q": "Kan min kund betala online?",
+        "a": [
+          "Lägg till din egen betalningslänk (till exempel PayPal.Me, en betalningslänk från Stripe, Square eller Venmo) i din företagsprofil under Inställningar. Dina fakturor visar då länken och en QR-kod, och länken finns med i fakturameddelandet. Betalningen går via din leverantör, inte via Bidpad; när pengarna kommer in registrerar du betalningen på fakturan."
+        ]
+      },
+      {
+        "q": "Hur delar jag upp en faktura i flera betalningar?",
+        "a": [
+          "Öppna fakturans detaljer och tryck på Betalningsplan. Dela totalbeloppet lika eller ange varje datum och belopp själv. Planen skrivs ut på fakturan, och de betalningar du registrerar räknas först av mot den tidigaste delen."
+        ]
+      },
+      {
+        "q": "Hur fungerar återkommande fakturor?",
+        "a": [
+          "Öppna en faktura, tryck på Fler åtgärder › Gör återkommande och välj hur ofta. Vid varje datum förbereder Bidpad ett utkast och påminner dig; inget skickas förrän du skickar det. Du kan pausa eller radera ett schema under Mer › Återkommande fakturor."
+        ]
+      },
+      {
+        "q": "Kan jag gå tillbaka till en tidigare version av ett dokument?",
+        "a": [
+          "Bidpad sparar en version varje gång du skickar ett dokument, och du kan spara en själv med Fler åtgärder › Spara en version. Öppna Fler åtgärder › Historik för att titta på en tidigare version och återställa den. De senaste 10 versionerna sparas."
+        ]
+      },
+      {
+        "q": "Hur håller jag koll på utgifter?",
+        "a": [
+          "Öppna Mer › Utgifter och lägg till en utgift, eller tryck på Skanna kvitto för att fylla i den från ett foto. Kontrollera det som lästes av innan du sparar. Med Bidpad Pro visar rapporterna dina utgifter och din vinst för året."
+        ]
+      },
+      {
+        "q": "Hur skickar jag en länk i stället för en PDF?",
+        "a": [
+          "Välj Dela en länk när du skickar ett dokument. Du måste vara inloggad. Alla som har länken kan öppna dokumentet, och du kan stänga av länken på dokumentet när som helst. När länken har öppnats visar dokumentet Öppnad."
         ]
       },
       {

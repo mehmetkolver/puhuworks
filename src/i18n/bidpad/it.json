@@ -11,10 +11,10 @@
   },
   "privacy": {
     "title": "Informativa sulla privacy di Bidpad · Puhu Software",
-    "description": "L'informativa sulla privacy di Bidpad: che cosa l'app conserva sul Suo dispositivo, che cosa viene conservato sul nostro server quando accede e quali dati vengono inviati ad altri servizi.",
+    "description": "L'informativa sulla privacy di Bidpad: che cosa l'app conserva sul Suo dispositivo, che cosa viene conservato sul nostro server quando accede o condivide un link e quali dati vengono inviati ad altri servizi.",
     "kicker": "Privacy",
     "h1": "Informativa sulla privacy di Bidpad",
-    "intro": "Questa informativa spiega come l'app mobile Bidpad (iOS e Android), sviluppata da Puhu Software, tratta i dati personali, in conformità all'articolo 10 della legge turca sulla protezione dei dati personali (KVKK) e all'articolo 13 del Regolamento generale sulla protezione dei dati dell'UE (GDPR). In breve: Bidpad funziona sul Suo dispositivo e non richiede alcun account. I Suoi dati lasciano il dispositivo solo quando accede per sincronizzarli, quando chiede a Bidpad di preparare la bozza di un preventivo a partire dalla Sua voce o da una foto, oppure quando è Lei a condividere un documento. I Suoi clienti, preventivi, fatture e importi non vengono mai condivisi con inserzionisti.",
+    "intro": "Questa informativa spiega come l'app mobile Bidpad (iOS e Android), sviluppata da Puhu Software, tratta i dati personali, in conformità all'articolo 10 della legge turca sulla protezione dei dati personali (KVKK) e all'articolo 13 del Regolamento generale sulla protezione dei dati dell'UE (GDPR). In breve: Bidpad funziona sul Suo dispositivo e non richiede alcun account. I Suoi dati lasciano il dispositivo solo quando accede per sincronizzarli, quando chiede a Bidpad di preparare la bozza di un preventivo a partire dalla Sua voce o da una foto, quando scansiona uno scontrino, quando crea un link a un documento, oppure quando è Lei a condividere un documento. I Suoi clienti, preventivi, fatture, spese e importi non vengono mai condivisi con inserzionisti.",
     "sections": [
       {
         "h": "Sviluppatore",
@@ -23,32 +23,43 @@
       {
         "h": "Dati conservati sul Suo dispositivo",
         "list": [
-          "Il Suo profilo aziendale: nome dell'attività, il Suo nome, mestiere, numero di licenza, telefono, e-mail, indirizzo, logo, firma, tariffa oraria, aliquota fiscale, istruzioni di pagamento e condizioni predefinite.",
-          "I Suoi clienti: nome, azienda, telefono, e-mail, indirizzo e le Sue note, così come li inserisce.",
-          "Il Suo listino prezzi, i preventivi e le fatture: voci, prezzi, note, foto dei lavori, firme, pagamenti e date dei solleciti.",
+          "Il Suo profilo aziendale: nome dell'attività, il Suo nome, mestiere, numero di licenza, telefono, e-mail, indirizzo, logo, firma, tariffa oraria, aliquota fiscale, impostazioni di valuta e formato, istruzioni di pagamento, link di pagamento e condizioni predefinite.",
+          "I Suoi clienti: nome, azienda, telefono, e-mail, indirizzo e le Sue note, così come li inserisce. Se importa un cliente dai Suoi contatti, il selettore dei contatti del sistema passa a Bidpad solo il contatto che Lei sceglie; Bidpad non chiede l'accesso alla Sua rubrica.",
+          "Il Suo listino prezzi, i preventivi e le fatture: voci, prezzi, note, foto dei lavori, firme, pagamenti, piani di pagamento, pianificazioni delle fatture ricorrenti, versioni salvate e date dei solleciti.",
+          "Le Sue spese: data, venditore, categoria, importo, imposta, la Sua nota e la foto dello scontrino, così come li inserisce.",
           "Preferenze: lingua, tema e impostazioni dei promemoria."
         ],
         "p": [
-          "Queste informazioni sono conservate nel database locale dell'app sul Suo dispositivo. I promemoria sono programmati sul Suo dispositivo. Se non accede, nulla di tutto ciò ci viene inviato.",
-          "I documenti PDF vengono creati sul Suo dispositivo. I caratteri necessari fanno parte dell'app, quindi la creazione di un documento non contatta alcun server."
+          "Queste informazioni sono conservate nel database locale dell'app sul Suo dispositivo. I promemoria sono programmati sul Suo dispositivo, e le fatture ricorrenti vi vengono preparate come bozze; nulla viene inviato automaticamente ai Suoi clienti. Se non accede, nulla di tutto ciò viene conservato sul nostro server.",
+          "I documenti PDF vengono creati sul Suo dispositivo. I caratteri necessari fanno parte dell'app, quindi la creazione di un documento non contatta alcun server. Un link di pagamento che aggiunge al Suo profilo viene stampato sulle Sue fatture come link e come codice QR; porta al Suo fornitore di servizi di pagamento, e Bidpad non vede né gestisce il pagamento."
         ]
       },
       {
         "h": "Account facoltativo e sincronizzazione",
         "p": [
           "L'accesso è facoltativo. Può accedere con Apple oppure, dove questa opzione è offerta, con un codice monouso inviato al Suo indirizzo e-mail. Per il Suo account conserviamo il Suo indirizzo e-mail (o l'indirizzo di inoltro che Apple ci fornisce), l'identificativo del Suo accesso e una copia resa illeggibile della Sua chiave di sessione.",
-          "Finché ha effettuato l'accesso, il Suo profilo aziendale, i clienti, il listino prezzi, i preventivi, le fatture, i pagamenti, i solleciti e le immagini (logo, foto dei lavori, firme) sono conservati sul server di Bidpad, così che possa raggiungerli da un altro telefono. Il server è ospitato da Hetzner Online GmbH in Germania. Le connessioni sono cifrate e passano attraverso Cloudflare, Inc., che gestisce per noi il traffico di rete.",
+          "Finché ha effettuato l'accesso, il Suo profilo aziendale, i clienti, il listino prezzi, i preventivi, le fatture, i pagamenti, i solleciti, le pianificazioni delle fatture ricorrenti, le versioni salvate, le spese e le immagini (logo, foto dei lavori, firme, foto degli scontrini) sono conservati sul server di Bidpad, così che possa raggiungerli da un altro telefono. Il server è ospitato da Hetzner Online GmbH in Germania. Le connessioni sono cifrate e passano attraverso Cloudflare, Inc., che gestisce per noi il traffico di rete.",
           "Usiamo questi dati solo per mantenere sincronizzati i Suoi dispositivi. Non li usiamo per la pubblicità, non li vendiamo e non li condividiamo con nessun altro. Il registro del nostro server annota solo eventi e conteggi; non annota il contenuto dei Suoi dati, il Suo indirizzo e-mail o la Sua chiave di sessione.",
-          "Uscendo dall'account la sincronizzazione si interrompe e i dati restano sul Suo dispositivo. Per eliminare il Suo account, usi Impostazioni › Account › Elimina account: il Suo account e tutti i dati e le immagini conservati per esso vengono rimossi subito dal nostro server. I dati sul Suo dispositivo restano finché non li elimina da lì."
+          "Uscendo dall'account la sincronizzazione si interrompe e i dati restano sul Suo dispositivo. Per eliminare il Suo account, usi Impostazioni › Account › Elimina account: il Suo account e tutti i dati, le immagini e i link condivisi conservati per esso vengono rimossi subito dal nostro server. I dati sul Suo dispositivo restano finché non li elimina da lì."
         ]
       },
       {
-        "h": "Preventivi a voce e note rapide",
+        "h": "Preventivi a voce, note rapide e scansioni degli scontrini",
         "p": [
           "Quando descrive un lavoro a voce, il servizio vocale proprio del Suo telefono (Apple su iPhone, Google su Android) trasforma la Sua voce in testo. A seconda del dispositivo, tale servizio può elaborare l'audio sui propri server secondo le proprie condizioni. Bidpad non riceve né conserva la registrazione.",
           "Per preparare la bozza delle voci, il testo che ha pronunciato o digitato viene inviato al server di Bidpad insieme alla lingua del documento, al Suo mestiere, alla Sua tariffa oraria e ai nomi e ai prezzi del Suo listino prezzi. Per una nota rapida, la foto della nota scritta a mano che scatta o sceglie viene inviata allo stesso modo. Il nostro server trasmette tutto ciò a OpenAI (USA), che restituisce la bozza. Tutto ciò che dice o fotografa è incluso, quindi viene inviato anche il nome di un cliente che Lei menziona. Il Suo elenco clienti, i Suoi documenti salvati e le Sue foto dei lavori non vengono inviati.",
-          "Il nostro server non conserva il testo né la foto e non li scrive nel proprio registro; annota solo che è avvenuta una richiesta, quanto è durata e quanto era grande. Chiediamo a OpenAI di non conservare la richiesta. Secondo le condizioni di OpenAI per i suoi servizi alle aziende, OpenAI non usa questi dati per addestrare i propri modelli e può conservarli fino a 30 giorni per rilevare abusi.",
+          "Quando scansiona uno scontrino, la foto che scatta o sceglie viene inviata al server di Bidpad insieme alla lingua dell'app e trasmessa a OpenAI, che legge il venditore, la data, il totale, l'imposta e una categoria perché Lei possa controllarli. Nient'altro dei Suoi dati viene inviato insieme alla foto.",
+          "Il nostro server non conserva il testo, le foto né ciò che vi è stato letto, e non li scrive nel proprio registro; annota solo che è avvenuta una richiesta, quanto è durata e quanto era grande. Chiediamo a OpenAI di non conservare la richiesta. Secondo le condizioni di OpenAI per i suoi servizi alle aziende, OpenAI non usa questi dati per addestrare i propri modelli e può conservarli fino a 30 giorni per rilevare abusi.",
           "Ogni richiesta porta con sé un ID di installazione casuale e, ove disponibile, il Suo ID di abbonamento anonimo, così che possiamo applicare il limite giornaliero. Il Suo indirizzo IP viene usato brevemente in memoria per limitare gli abusi e non viene salvato. L'app La informa di questo sullo schermo prima che invii qualsiasi cosa."
+        ]
+      },
+      {
+        "h": "Link ai Suoi documenti",
+        "p": [
+          "Condividere un link è facoltativo e richiede un account. Quando sceglie Condividi un link per un documento, Bidpad carica il PDF di quel documento, il nome del file, il suo ID e la sua lingua sul server di Bidpad (Hetzner, Germania). Non viene caricato nulla a meno che Lei non chieda un link per quel documento.",
+          "Chiunque abbia il link può aprire e scaricare il documento; non c'è alcuna password. Il link è lungo e casuale, non può essere indovinato ed è chiuso ai motori di ricerca. Il nome del file è mostrato nella pagina e può comparire nell'anteprima del link di un'app di messaggistica.",
+          "Per ogni link annotiamo quando è stato aperto la prima e l'ultima volta e quante volte, così che l'app possa mostrarLe che il link è stato aperto. Non sappiamo chi lo ha aperto e non conserviamo l'indirizzo IP, il browser, la posizione o i cookie del visitatore. La pagina non contiene tracker, strumenti di analisi né contenuti di altri siti. Viene contata anche l'apertura del link da parte Sua.",
+          "Un link resta aperto per 90 giorni dopo l'ultimo aggiornamento da parte Sua. Può disattivarlo in qualsiasi momento dal documento. Disattivarlo o eliminare il Suo account rimuove il file dal nostro server; uscire dall'account non chiude i Suoi link. Se qualcuno prova indirizzi di link che non esistono, il suo indirizzo IP viene conservato in un contatore degli abusi per un massimo di tre giorni."
         ]
       },
       {
@@ -69,7 +80,7 @@
       {
         "h": "Condivisioni avviate da Lei",
         "p": [
-          "Quando invia un preventivo o una fattura, il PDF viene passato all'app che sceglie (posta, messaggi o un'altra app) ed è regolato dalle condizioni di tale app. Un file di backup viene creato solo quando lo esporta; è Lei a decidere dove va.",
+          "Quando invia un preventivo o una fattura, il PDF viene passato all'app che sceglie (posta, messaggi o un'altra app) ed è regolato dalle condizioni di tale app. Se invece condivide un link, si applica la sezione «Link ai Suoi documenti» qui sopra. Un file di backup viene creato solo quando lo esporta; è Lei a decidere dove va.",
           "Se il backup del dispositivo (iCloud o Google) è attivo, i dati dell'app possono essere inclusi in tale backup. Questi backup sono regolati dalle condizioni del Suo account Apple o Google."
         ]
       },
@@ -77,31 +88,32 @@
         "h": "Autorizzazioni",
         "list": [
           "Microfono e riconoscimento vocale: per trasformare in testo la Sua descrizione di un lavoro.",
-          "Fotocamera e foto: per il Suo logo, le foto dei lavori, le firme e le foto di note scritte a mano.",
-          "Notifiche: per i promemoria di sollecito, di pagamento e della prova. Sono programmati sul Suo dispositivo.",
+          "Fotocamera e foto: per il Suo logo, le foto dei lavori, le firme, gli scontrini e le foto di note scritte a mano.",
+          "Notifiche: per i promemoria di sollecito, di pagamento, delle fatture ricorrenti e della prova. Sono programmati sul Suo dispositivo.",
           "Tracciamento (iPhone): per la misurazione pubblicitaria, come descritto sopra."
         ],
         "p": [
-          "Ogni autorizzazione è facoltativa e può essere revocata in qualsiasi momento nelle impostazioni di sistema. L'app continua a funzionare anche senza; solo la funzione collegata non è disponibile."
+          "Ogni autorizzazione è facoltativa e può essere revocata in qualsiasi momento nelle impostazioni di sistema. L'app continua a funzionare anche senza; solo la funzione collegata non è disponibile.",
+          "Bidpad non chiede l'accesso ai Suoi contatti. L'importazione di un cliente usa il selettore dei contatti del sistema, che fornisce all'app solo il contatto che Lei sceglie."
         ]
       },
       {
         "h": "Informazioni dei Suoi clienti",
         "p": [
-          "È Lei a decidere quali dati dei clienti inserire in Bidpad. È Sua responsabilità avere il diritto di conservarli e usarli. Quando la sincronizzazione è attiva, li conserviamo per Suo conto e solo per fornirLe il servizio."
+          "È Lei a decidere quali dati dei clienti inserire in Bidpad. È Sua responsabilità avere il diritto di conservarli e usarli. Quando la sincronizzazione è attiva, li conserviamo per Suo conto e solo per fornirLe il servizio. Quando condivide un link a un documento, il documento, compresi i dati del cliente che vi sono stampati, viene conservato sul nostro server e può essere aperto da chiunque abbia il link."
         ]
       },
       {
         "h": "Base giuridica e trasferimenti internazionali",
         "p": [
-          "Trattiamo i dati di account, sincronizzazione, preparazione delle bozze e abbonamento per fornire il servizio che Lei richiede (KVKK Art. 5/2-c, GDPR Art. 6(1)(b)). La misurazione pubblicitaria che usa il Suo identificativo si basa sul Suo consenso (KVKK Art. 5/1, GDPR Art. 6(1)(a)). I limiti contro gli abusi si basano sul nostro legittimo interesse a mantenere sicuro il servizio (KVKK Art. 5/2-f, GDPR Art. 6(1)(f)).",
-          "I dati sincronizzati sono conservati in Germania. OpenAI, RevenueCat, Cloudflare e Meta possono trattare dati negli Stati Uniti; questi trasferimenti si basano su KVKK Art. 9 e sulle clausole contrattuali tipo del GDPR."
+          "Trattiamo i dati di account, sincronizzazione, preparazione delle bozze, scansione degli scontrini, condivisione dei link e abbonamento per fornire il servizio che Lei richiede (KVKK Art. 5/2-c, GDPR Art. 6(1)(b)). La misurazione pubblicitaria che usa il Suo identificativo si basa sul Suo consenso (KVKK Art. 5/1, GDPR Art. 6(1)(a)). I limiti contro gli abusi si basano sul nostro legittimo interesse a mantenere sicuro il servizio (KVKK Art. 5/2-f, GDPR Art. 6(1)(f)).",
+          "I dati sincronizzati e i documenti condivisi sono conservati in Germania. OpenAI, RevenueCat, Cloudflare e Meta possono trattare dati negli Stati Uniti; questi trasferimenti si basano su KVKK Art. 9 e sulle clausole contrattuali tipo del GDPR."
         ]
       },
       {
         "h": "Conservazione ed eliminazione",
         "p": [
-          "I dati sul Suo dispositivo vi restano finché non li elimina o non rimuove l'app. I dati sincronizzati restano sul nostro server finché non elimina il Suo account. Il testo e le foto inviati per la preparazione delle bozze non vengono conservati da noi.",
+          "I dati sul Suo dispositivo vi restano finché non li elimina o non rimuove l'app. I dati sincronizzati restano sul nostro server finché non elimina il Suo account. Un documento condiviso resta sul nostro server finché Lei non ne disattiva il link, e al massimo per 90 giorni dopo l'ultimo aggiornamento da parte Sua. Il testo e le foto inviati per la preparazione delle bozze o per la scansione degli scontrini non vengono conservati da noi.",
           "Se desidera che il record anonimo dell'abbonamento presso RevenueCat venga eliminato, ci scriva un'e-mail. I dati di fatturazione degli store sono soggetti ai periodi di conservazione previsti dalla legge per Apple o Google."
         ]
       },
@@ -137,18 +149,19 @@
       {
         "h": "Il servizio",
         "p": [
-          "Bidpad è un'app per artigiani e piccole imprese. Lei crea preventivi e fatture descrivendo il lavoro a voce, fotografando una nota scritta a mano o digitando, li invia ai Suoi clienti come file PDF, registra i pagamenti e riceve promemoria di sollecito. I Suoi dati sono conservati sul Suo dispositivo; se accede, vengono anche sincronizzati tramite il server di Bidpad."
+          "Bidpad è un'app per artigiani e piccole imprese. Lei crea preventivi e fatture descrivendo il lavoro a voce, fotografando una nota scritta a mano o digitando, li invia ai Suoi clienti come file PDF o come link, registra i pagamenti e le spese, e riceve promemoria di sollecito. I Suoi dati sono conservati sul Suo dispositivo; se accede, vengono anche sincronizzati tramite il server di Bidpad."
         ]
       },
       {
         "h": "I documenti sono sotto la Sua responsabilità",
         "list": [
           "È Lei a decidere che cosa contiene ogni preventivo e ogni fattura: i dati della Sua attività, i prezzi, le quantità, l'aliquota fiscale, le condizioni e le istruzioni di pagamento. Controlli ogni documento prima di inviarlo.",
-          "Le bozze create dalla Sua voce o da una foto sono scritte da un servizio di IA. Tale servizio può capire male, leggere male o tralasciare qualcosa. Le consideri un punto di partenza e riveda ogni riga.",
-          "Bidpad non fornisce consulenza legale, fiscale o contabile. L'aliquota fiscale di un documento è quella che Lei inserisce; Bidpad non stabilisce quali imposte si applicano a Lei. I report e le esportazioni sono riepiloghi dei Suoi dati, non dichiarazioni fiscali.",
+          "Le bozze create dalla Sua voce o da una foto, e i dati letti da uno scontrino, sono scritti da un servizio di IA. Tale servizio può capire male, leggere male o tralasciare qualcosa. Le consideri un punto di partenza e riveda ogni riga e ogni importo.",
+          "Bidpad non fornisce consulenza legale, fiscale o contabile. L'aliquota fiscale di un documento è quella che Lei inserisce; Bidpad non stabilisce quali imposte si applicano a Lei. I report, le esportazioni, i totali delle spese e le cifre dell'utile sono riepiloghi dei Suoi dati, non dichiarazioni fiscali né una contabilità.",
+          "Bidpad mostra gli importi nella valuta che Lei sceglie e non li converte. Cambiare la valuta non cambia le cifre sui Suoi documenti.",
           "In alcuni paesi una fattura deve contenere informazioni specifiche o essere emessa tramite un sistema pubblico di fatturazione elettronica. Bidpad non si collega a tali sistemi. Verifichi quali regole si applicano alla Sua attività.",
-          "Bidpad non è parte degli accordi tra Lei e i Suoi clienti. Non elabora pagamenti e non incassa denaro per Suo conto; i pagamenti sono registrati così come Lei li inserisce. Se un'approvazione o una firma raccolta nell'app sia giuridicamente sufficiente dipende dalla legge del luogo in cui lavora.",
-          "La puntualità dei promemoria dipende dalle impostazioni di notifiche, Full immersion e batteria del Suo dispositivo; non faccia affidamento solo sui promemoria."
+          "Bidpad non è parte degli accordi tra Lei e i Suoi clienti. Non elabora pagamenti e non incassa denaro per Suo conto; i pagamenti sono registrati così come Lei li inserisce. Un link di pagamento o un codice QR sulla Sua fattura porta al Suo fornitore di servizi di pagamento, secondo le condizioni di tale fornitore; Bidpad non è coinvolto in quel pagamento e non controlla il link. Se un'approvazione o una firma raccolta nell'app sia giuridicamente sufficiente dipende dalla legge del luogo in cui lavora.",
+          "La puntualità dei promemoria dipende dalle impostazioni di notifiche, Full immersion e batteria del Suo dispositivo; non faccia affidamento solo sui promemoria. Le fatture ricorrenti vengono preparate come bozze quando apre l'app; Bidpad non invia mai da solo un documento al Suo cliente."
         ]
       },
       {
@@ -171,15 +184,24 @@
         ]
       },
       {
-        "h": "Bozze da voce e da foto",
+        "h": "Bozze da voce e da foto, scansioni degli scontrini",
         "p": [
-          "Per scrivere una bozza, il testo che ha pronunciato o digitato, oppure la foto della Sua nota, viene inviato al server di Bidpad e a un servizio di IA, come descritto nell'informativa sulla privacy. Non includa informazioni che non è autorizzato a condividere. I limiti giornalieri proteggono il servizio e possono cambiare."
+          "Per scrivere una bozza o leggere uno scontrino, il testo che ha pronunciato o digitato, oppure la foto che ha scattato, viene inviato al server di Bidpad e a un servizio di IA, come descritto nell'informativa sulla privacy. Non includa informazioni che non è autorizzato a condividere. Le bozze e le scansioni degli scontrini condividono un unico limite giornaliero; i limiti proteggono il servizio e possono cambiare."
         ]
       },
       {
         "h": "Informazioni dei Suoi clienti",
         "p": [
           "È Sua responsabilità avere il diritto di conservare e usare i dati dei clienti che inserisce, ed è responsabile dei messaggi che invia ai Suoi clienti. Documenti e messaggi vengono inviati dalla Sua app di posta o di messaggistica, a Suo nome. Non usi Bidpad per inviare messaggi che i destinatari non hanno richiesto."
+        ]
+      },
+      {
+        "h": "Link condivisi",
+        "list": [
+          "Condividere un link richiede un account. Chiunque abbia il link può aprire e scaricare il documento, quindi lo invii solo alle persone a cui è destinato.",
+          "Un link si chiude 90 giorni dopo l'ultimo aggiornamento da parte Sua, quando lo disattiva o quando elimina il Suo account. Non usi un link come unica copia di un documento.",
+          "«Aperto» significa che la pagina del link è stata aperta in un browser. Non mostra chi l'ha aperta e non è una prova che il Suo cliente abbia letto o accettato il documento.",
+          "I file condivisi contano ai fini del Suo limite di spazio. Possiamo rimuovere un link usato per condividere contenuti illeciti o per abusare del servizio."
         ]
       },
       {
@@ -277,6 +299,48 @@
         "q": "Posso inviare documenti in un'altra lingua?",
         "a": [
           "Sì. Impostazioni › Lingua dei documenti imposta la lingua dei Suoi preventivi, delle Sue fatture e del messaggio al Suo cliente. Può anche scegliere una lingua diversa per un singolo cliente nella pagina di quel cliente."
+        ]
+      },
+      {
+        "q": "Come cambio la valuta o il formato della data?",
+        "a": [
+          "Apra Impostazioni › Valuta e regione. Può scegliere la valuta, come vengono scritti i numeri e le date e il mese in cui inizia il Suo anno fiscale. Cambiare la valuta non converte gli importi già presenti sui Suoi documenti."
+        ]
+      },
+      {
+        "q": "Il mio cliente può pagare online?",
+        "a": [
+          "Aggiunga il Suo link di pagamento (ad esempio PayPal.Me, un link di pagamento Stripe, Square o Venmo) al Suo profilo aziendale in Impostazioni. Le Sue fatture mostrano quindi il link e un codice QR, e il messaggio della fattura lo include. Il pagamento passa attraverso il Suo fornitore, non attraverso Bidpad; quando il denaro arriva, registri il pagamento sulla fattura."
+        ]
+      },
+      {
+        "q": "Come divido una fattura in più pagamenti?",
+        "a": [
+          "Apra i dettagli della fattura e tocchi Piano di pagamento. Divida il totale in parti uguali oppure imposti Lei ogni data e ogni importo. Il piano viene stampato sulla fattura, e i pagamenti che registra vengono imputati prima alla parte con la data meno recente."
+        ]
+      },
+      {
+        "q": "Come funzionano le fatture ricorrenti?",
+        "a": [
+          "Apra una fattura, tocchi Altre azioni › Rendi ricorrente e scelga la frequenza. A ogni data Bidpad prepara una bozza e Glielo ricorda; non viene inviato nulla finché non lo invia Lei. Può mettere in pausa o eliminare una pianificazione in Altro › Fatture ricorrenti."
+        ]
+      },
+      {
+        "q": "Posso tornare a una versione precedente di un documento?",
+        "a": [
+          "Bidpad salva una versione ogni volta che Lei invia un documento, e può salvarne una Lei con Altre azioni › Salva una versione. Apra Altre azioni › Cronologia per vedere una versione precedente e ripristinarla. Vengono conservate le ultime 10 versioni."
+        ]
+      },
+      {
+        "q": "Come tengo traccia delle spese?",
+        "a": [
+          "Apra Altro › Spese e aggiunga una spesa, oppure tocchi Scansiona scontrino per compilarla a partire da una foto. Controlli ciò che è stato letto prima di salvare. Con Bidpad Pro, i report mostrano le Sue spese e il Suo utile dell'anno."
+        ]
+      },
+      {
+        "q": "Come invio un link invece di un PDF?",
+        "a": [
+          "Quando invia un documento, scelga Condividi un link. Deve aver effettuato l'accesso. Chiunque abbia il link può aprire il documento, e Lei può disattivare il link dal documento in qualsiasi momento. Una volta che il link è stato aperto, il documento mostra Aperto."
         ]
       },
       {
