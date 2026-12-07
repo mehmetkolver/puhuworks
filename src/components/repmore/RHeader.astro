@@ -7,9 +7,8 @@ interface Props { lang: string; page: RPage }
 const { lang, page } = Astro.props;
 const t = getR(lang);
 const current = RAVAILABLE.find((l) => l.code === lang)?.native ?? lang;
-// Tanıtım sayfası yok: ürün adı ilk bağlantının önünde durur, hangi ürünün sayfası olduğu anlaşılsın.
 const links: { page: RPage; label: string }[] = [
-  { page: 'support', label: `Repmore · ${t.nav.support}` }, { page: 'privacy', label: t.nav.privacy }, { page: 'terms', label: t.nav.terms },
+  { page: '', label: t.nav.home }, { page: 'support', label: t.nav.support }, { page: 'privacy', label: t.nav.privacy }, { page: 'terms', label: t.nav.terms },
 ];
 ---
 <header class="pw-wrap pw-header k-header">

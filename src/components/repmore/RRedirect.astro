@@ -1,6 +1,6 @@
 ---
 /**
- * Dil kodsuz adres (/repmore/privacy/): tarayıcı diline uygun sayfaya yönlendirir; yoksa İngilizce.
+ * Dil kodsuz adres (/repmore/ ya da /repmore/privacy/): tarayıcı diline uygun sayfaya yönlendirir; yoksa İngilizce.
  * JavaScript kapalıysa dillerin listesi görünür. Dizinlenmez; asıl adresler /repmore/<dil>/… .
  */
 import '../../styles/tokens.css';
@@ -28,7 +28,7 @@ const site = Astro.site ?? new URL('https://puhusoftware.com');
         return s.slice(0, 2);
       });
       var pick = langs.find(function (l) { return codes.indexOf(l) >= 0; }) || 'en';
-      location.replace('/repmore/' + pick + '/' + page + '/' + location.hash);
+      location.replace('/repmore/' + pick + '/' + (page ? page + '/' : '') + location.hash);
     </script>
   </head>
   <body>

@@ -1,11 +1,11 @@
 /**
- * Repmore (iOS + Android, antrenman kaydı) sayfaları: gizlilik, kullanım koşulları, destek (2026-12-07).
+ * Repmore (iOS + Android, antrenman kaydı) sayfaları: tanıtım, gizlilik, kullanım koşulları, destek (2026-12-07).
  * Şimdilik yalnız İngilizce (en.json; kaynağı repmore deposunda docs/yasal/en.json). Uygulama 17 dilde, ama
  * çevirisi olmayan dilde İngilizce sayfayı açar (repmore apps/repmore/lib/core/app_config.dart, legalLanguages).
  * Yeni dil eklemek için <dil>.json koymak yeter; RAVAILABLE dosyası olan dilleri kendisi bulur.
- * Uygulamadaki ve mağaza kayıtlarındaki bağlantılar: /repmore/<dil>/privacy/, /terms/, /support/.
+ * Uygulamadaki ve mağaza kayıtlarındaki bağlantılar: /repmore/<dil>/privacy/, /terms/, /support/; mağaza
+ * kayıtlarındaki tanıtım adresi /repmore/en/ (sayfa yokken 404 veriyordu, App Store incelemesi bu adresi açar).
  * Bidpad sayfalarının (src/i18n/bidpad) düzenini izler. Yasal metindir: değişiklikte avukat görüşü alınır.
- * en.json'daki landing ve bazı nav anahtarları kullanılmaz (tanıtım sayfası yok); taslakla aynı kalsın diye durur.
  */
 import { COMPANY } from '../legal';
 
@@ -17,9 +17,16 @@ export { COMPANY };
  */
 export const SUPPORT_EMAIL = 'support@puhusoftware.com';
 
+/** Tanıtım sayfasındaki özellik simgeleri (src/components/Icon.astro adları). */
+export type IconName = 'pen' | 'spark' | 'bell' | 'chart' | 'mail' | 'lock' | 'check' | 'phone' | 'web' | 'users' | 'globe';
+
 export interface RSection { h: string; p?: string[]; list?: string[]; company?: boolean }
 export interface RDict {
-  nav: { privacy: string; terms: string; support: string; language: string; skip: string; updated: string; contact: string; copy: string };
+  nav: { home: string; privacy: string; terms: string; support: string; language: string; skip: string; updated: string; contact: string; copy: string };
+  landing: {
+    title: string; description: string; kicker: string; h1: string; lead: string; badge: string; shotCaption: string;
+    featuresHead: string; features: { icon: IconName; h: string; p: string }[]; note: string;
+  };
   privacy: { title: string; description: string; kicker: string; h1: string; intro: string; sections: RSection[] };
   terms: { title: string; description: string; kicker: string; h1: string; intro: string; eulaLink: string; sections: RSection[] };
   support: { title: string; description: string; kicker: string; h1: string; intro: string; contactHead: string; contactText: string; faqHead: string; faq: { q: string; a: string[] }[] };
@@ -52,8 +59,9 @@ export function getR(lang: string): RDict {
   return files[`./${lang}.json`] ?? files['./en.json'];
 }
 
-export type RPage = 'privacy' | 'terms' | 'support';
-export function rpath(lang: string, page: RPage = 'privacy'): string { return `/repmore/${lang}/${page}/`; }
+/** Boş ad tanıtım sayfasıdır (/repmore/<dil>/). */
+export type RPage = '' | 'privacy' | 'terms' | 'support';
+export function rpath(lang: string, page: RPage = ''): string { return `/repmore/${lang}/${page ? page + '/' : ''}`; }
 export function rdir(lang: string): 'rtl' | 'ltr' { return lang === 'ar' ? 'rtl' : 'ltr'; }
 
 /** Künye etiketleri (sözlük dışı, kısa ve sabit). */
