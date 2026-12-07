@@ -1,0 +1,127 @@
+{
+  "nav": {
+    "privacy": "Integritet",
+    "language": "Språk",
+    "skip": "Hoppa till innehåll",
+    "updated": "Senast uppdaterad: 7 december 2026",
+    "contact": "Kontakta oss",
+    "copy": "© 2026 Puhu Software. Alla rättigheter förbehållna."
+  },
+  "privacy": {
+    "title": "Bidpads integritetspolicy · Puhu Software",
+    "description": "Bidpads integritetspolicy: vad appen lagrar på din enhet, vad som sparas på vår server när du loggar in och vilka uppgifter som går till andra tjänster.",
+    "kicker": "Integritet",
+    "h1": "Bidpads integritetspolicy",
+    "intro": "Den här policyn förklarar hur mobilappen Bidpad (iOS och Android), utvecklad av Puhu Software, hanterar personuppgifter, i enlighet med artikel 10 i den turkiska lagen om skydd av personuppgifter (KVKK) och artikel 13 i EU:s allmänna dataskyddsförordning (GDPR). I korthet: Bidpad fungerar på din enhet och kräver inget konto. Dina uppgifter lämnar din enhet endast när du loggar in för att synkronisera dem, när du ber Bidpad att ta fram ett utkast till en offert utifrån din röst eller ett foto, eller när du själv delar ett dokument. Dina kunder, offerter, fakturor och belopp delas aldrig med annonsörer.",
+    "sections": [
+      {
+        "h": "Utvecklare",
+        "company": true
+      },
+      {
+        "h": "Uppgifter som lagras på din enhet",
+        "list": [
+          "Din företagsprofil: företagsnamn, ditt namn, yrke, behörighetsnummer, telefon, e-post, adress, logotyp, signatur, timpris, skattesats, betalningsinstruktioner och standardvillkor.",
+          "Dina kunder: namn, företag, telefon, e-post, adress och dina anteckningar, så som du anger dem.",
+          "Din prislista, dina offerter och fakturor: rader, priser, anteckningar, jobbfoton, signaturer, betalningar och uppföljningsdatum.",
+          "Inställningar: språk, tema och påminnelseinställningar."
+        ],
+        "p": [
+          "Den här informationen sparas i appens lokala databas på din enhet. Påminnelser schemaläggs på din enhet. Om du inte loggar in skickas inget av detta till oss.",
+          "PDF-dokument skapas på din enhet. Typsnitten som behövs ingår i appen, så när ett dokument skapas kontaktas ingen server."
+        ]
+      },
+      {
+        "h": "Valfritt konto och synkronisering",
+        "p": [
+          "Det är valfritt att logga in. Du kan logga in med Apple, eller med en engångskod som skickas till din e-postadress där det alternativet erbjuds. För ditt konto sparar vi din e-postadress (eller den vidarebefordringsadress som Apple ger oss), identifieraren för din inloggning och en förvrängd kopia av din sessionsnyckel.",
+          "Så länge du är inloggad lagras din företagsprofil, dina kunder, din prislista, dina offerter, fakturor, betalningar, uppföljningar och bilder (logotyp, jobbfoton, signaturer) på Bidpads server så att du kan nå dem från en annan telefon. Servern hostas av Hetzner Online GmbH i Tyskland. Anslutningarna är krypterade och går via Cloudflare, Inc., som hanterar nätverkstrafik åt oss.",
+          "Vi använder dessa uppgifter enbart för att hålla dina enheter synkroniserade. Vi använder dem inte för annonsering, vi säljer dem inte och vi delar dem inte med någon annan. Vår serverlogg registrerar endast händelser och antal; den registrerar inte innehållet i dina poster, din e-postadress eller din sessionsnyckel.",
+          "När du loggar ut stoppas synkroniseringen och uppgifterna ligger kvar på din enhet. För att radera ditt konto använder du Inställningar › Konto › Radera konto: ditt konto och alla poster och bilder som lagras för det tas bort från vår server omedelbart. Uppgifterna på din enhet finns kvar tills du raderar dem där."
+        ]
+      },
+      {
+        "h": "Röstofferter och snabbanteckningar",
+        "p": [
+          "När du beskriver ett jobb högt omvandlar telefonens egen taltjänst (Apple på iPhone, Google på Android) din röst till text. Beroende på din enhet kan den tjänsten behandla ljudet på sina egna servrar enligt sina egna villkor. Bidpad tar inte emot och lagrar inte inspelningen.",
+          "För att ta fram utkast till raderna skickas texten du har sagt eller skrivit till Bidpads server tillsammans med dokumentspråket, ditt yrke, ditt timpris och namnen och priserna i din prislista. För en snabbanteckning skickas fotot av den handskrivna anteckning som du tar eller väljer på samma sätt. Vår server skickar detta vidare till OpenAI (USA), som returnerar utkastet. Allt du säger eller fotograferar ingår, så ett kundnamn som du nämner skickas också. Din kundlista, dina sparade dokument och dina jobbfoton skickas inte.",
+          "Vår server lagrar inte texten eller fotot och skriver inte in dem i sin logg; den registrerar endast att en förfrågan har skett, hur lång tid den tog och hur stor den var. Vi ber OpenAI att inte lagra förfrågan. Enligt OpenAI:s villkor för dess företagstjänster använder OpenAI inte dessa uppgifter för att träna sina modeller och får behålla dem i upp till 30 dagar för att upptäcka missbruk.",
+          "Varje förfrågan innehåller ett slumpmässigt installations-ID och, om det finns, ditt anonyma prenumerations-ID, så att vi kan tillämpa den dagliga gränsen. Din IP-adress används kortvarigt i minnet för att begränsa missbruk och sparas inte. Appen informerar dig om detta på skärmen innan du skickar något."
+        ]
+      },
+      {
+        "h": "Prenumerationer",
+        "p": [
+          "Betalningar för Bidpad Pro hanteras av Apple (App Store) eller Google (Google Play); dina kortuppgifter når oss aldrig.",
+          "För att kontrollera om din prenumeration är aktiv använder vi RevenueCat, Inc. (USA). RevenueCat får ett slumpmässigt genererat anonymt användar-ID, köp- och förnyelseinformation (produkt, datum, butikskvitto), enhetsplattform och land. Ditt namn, dina kunder och dina dokument skickas inte."
+        ]
+      },
+      {
+        "h": "Annonsmätning",
+        "p": [
+          "Bidpad visar inga annonser. För att få veta om våra egna annonser på Facebook och Instagram leder till installationer och prenumerationer kan appen använda Meta SDK (Meta Platforms). Det som kan rapporteras är begränsat till: appen installerades eller öppnades, konfigurationen slutfördes, prenumerationsskärmen visades och en provperiod eller prenumeration startade. Händelser om provperiod och prenumeration skickas av RevenueCat. Ingen kund, inget dokument, inget belopp, ingen rad och inget skärminnehåll ingår någonsin.",
+          "På iPhone används din annonsidentifierare endast om du tillåter spårning i systemets fråga. Utan den tillåtelsen skickas ingenting inom Europeiska ekonomiska samarbetsområdet, Storbritannien och Schweiz; på andra platser sker mätningen utan identifieraren, i aggregerad form. På Android startar mätningen inom Europeiska ekonomiska samarbetsområdet, Storbritannien och Schweiz endast om du godkänner på samtyckesskärmen; på andra platser är den på som standard.",
+          "Du kan stänga av den när som helst i Inställningar › Integritet › Annonsmätning. När den är avstängd skickas ingenting till Meta."
+        ]
+      },
+      {
+        "h": "Delning som du själv startar",
+        "p": [
+          "När du skickar en offert eller faktura lämnas PDF-filen över till den app du väljer (e-post, meddelanden eller en annan app) och omfattas av den appens villkor. En säkerhetskopieringsfil skapas endast när du exporterar den; du bestämmer vart den hamnar.",
+          "Om enhetens säkerhetskopiering (iCloud eller Google) är på kan appens data ingå i den säkerhetskopian. Dessa säkerhetskopior omfattas av villkoren för ditt Apple- eller Google-konto."
+        ]
+      },
+      {
+        "h": "Behörigheter",
+        "list": [
+          "Mikrofon och taligenkänning: för att omvandla din beskrivning av ett jobb till text.",
+          "Kamera och bilder: för din logotyp, jobbfoton, signaturer och foton av handskrivna anteckningar.",
+          "Notiser: för påminnelser om uppföljning, betalning och provperiod. De schemaläggs på din enhet.",
+          "Spårning (iPhone): för annonsmätning, enligt beskrivningen ovan."
+        ],
+        "p": [
+          "Varje behörighet är valfri och kan återkallas när som helst i systeminställningarna. Appen fortsätter att fungera utan dem; det är bara den tillhörande funktionen som inte är tillgänglig."
+        ]
+      },
+      {
+        "h": "Dina kunders uppgifter",
+        "p": [
+          "Du bestämmer vilka kunduppgifter du anger i Bidpad. Du ansvarar för att du har rätt att spara och använda dem. När synkronisering är på lagrar vi dem för din räkning och endast för att tillhandahålla tjänsten till dig."
+        ]
+      },
+      {
+        "h": "Rättslig grund och internationella överföringar",
+        "p": [
+          "Vi behandlar uppgifter om konto, synkronisering, utkast och prenumeration för att tillhandahålla den tjänst du ber om (KVKK Art. 5/2-c, GDPR Art. 6(1)(b)). Annonsmätning som använder din identifierare grundar sig på ditt samtycke (KVKK Art. 5/1, GDPR Art. 6(1)(a)). Begränsningar mot missbruk grundar sig på vårt berättigade intresse av att hålla tjänsten säker (KVKK Art. 5/2-f, GDPR Art. 6(1)(f)).",
+          "Synkroniserade uppgifter lagras i Tyskland. OpenAI, RevenueCat, Cloudflare och Meta kan behandla uppgifter i USA; dessa överföringar grundar sig på KVKK Art. 9 och GDPR:s standardavtalsklausuler."
+        ]
+      },
+      {
+        "h": "Lagring och radering",
+        "p": [
+          "Uppgifter på din enhet finns kvar där tills du raderar dem eller tar bort appen. Synkroniserade uppgifter finns kvar på vår server tills du raderar ditt konto. Text och foton som skickas för att ta fram utkast lagras inte av oss.",
+          "Om du vill att den anonyma prenumerationsposten hos RevenueCat ska raderas, mejla oss. Butikernas faktureringsuppgifter omfattas av Apples eller Googles lagstadgade lagringstider."
+        ]
+      },
+      {
+        "h": "Barn",
+        "p": [
+          "Bidpad är ett verktyg för företag. Det är inte utformat för någon under 18 år och samlar inte medvetet in uppgifter från barn."
+        ]
+      },
+      {
+        "h": "Dina rättigheter",
+        "p": [
+          "Enligt KVKK Art. 11 och GDPR har du rätt att få veta om dina uppgifter behandlas, att begära information, en kopia, rättelse, radering eller begränsning, att invända, att återkalla samtycke och att begära ersättning för skador.",
+          "Skicka dina förfrågningar till support@puhuworks.com; vi svarar inom 30 dagar. Du kan också klaga hos den turkiska myndigheten för skydd av personuppgifter eller hos tillsynsmyndigheten i ditt EU-land."
+        ]
+      },
+      {
+        "h": "Ändringar",
+        "p": [
+          "Om vi ändrar den här policyn publicerar vi den nya versionen på den här sidan och uppdaterar dess datum."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "nav": {
+    "privacy": "Gizlilik",
+    "language": "Dil",
+    "skip": "İçeriğe geç",
+    "updated": "Son güncelleme: 7 Aralık 2026",
+    "contact": "Bize ulaşın",
+    "copy": "© 2026 Puhu Software. Tüm hakları saklıdır."
+  },
+  "privacy": {
+    "title": "Bidpad gizlilik politikası · Puhu Software",
+    "description": "Bidpad gizlilik politikası: uygulamanın cihazınızda neleri sakladığı, giriş yaptığınızda sunucumuzda nelerin tutulduğu ve hangi verilerin başka hizmetlere gittiği.",
+    "kicker": "Gizlilik",
+    "h1": "Bidpad gizlilik politikası",
+    "intro": "Bu politika, Puhu Software tarafından geliştirilen Bidpad mobil uygulamasının (iOS ve Android) kişisel verileri nasıl işlediğini, Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi ve AB Genel Veri Koruma Tüzüğü'nün (GDPR) 13. maddesi uyarınca açıklar. Kısaca: Bidpad cihazınızda çalışır ve hesap gerektirmez. Kayıtlarınız cihazınızdan yalnızca eşitlemek için giriş yaptığınızda, Bidpad'den sesinizden veya bir fotoğraftan teklif taslağı hazırlamasını istediğinizde ya da bir belgeyi kendiniz paylaştığınızda çıkar. Müşterileriniz, teklifleriniz, faturalarınız ve tutarlarınız hiçbir zaman reklamverenlerle paylaşılmaz.",
+    "sections": [
+      {
+        "h": "Geliştirici",
+        "company": true
+      },
+      {
+        "h": "Cihazınızda saklanan veriler",
+        "list": [
+          "İşletme profiliniz: işletme adı, adınız, mesleğiniz, ruhsat numarası, telefon, e-posta, adres, logo, imza, saatlik ücret, vergi oranı, ödeme talimatları ve varsayılan koşullar.",
+          "Müşterileriniz: ad, şirket, telefon, e-posta, adres ve notlarınız, sizin girdiğiniz şekliyle.",
+          "Fiyat listeniz, teklifleriniz ve faturalarınız: kalemler, fiyatlar, notlar, iş fotoğrafları, imzalar, ödemeler ve takip tarihleri.",
+          "Tercihler: dil, tema ve hatırlatıcı ayarları."
+        ],
+        "p": [
+          "Bu bilgiler, uygulamanın cihazınızdaki yerel veritabanında tutulur. Hatırlatıcılar cihazınızda zamanlanır. Giriş yapmazsanız bunların hiçbiri bize gönderilmez.",
+          "PDF belgeleri cihazınızda oluşturulur. Gereken yazı tipleri uygulamanın bir parçasıdır; bu nedenle belge oluşturmak hiçbir sunucuyla bağlantı kurmaz."
+        ]
+      },
+      {
+        "h": "İsteğe bağlı hesap ve eşitleme",
+        "p": [
+          "Giriş yapmak isteğe bağlıdır. Apple ile ya da, bu seçeneğin sunulduğu yerlerde, e-posta adresinize gönderilen tek kullanımlık kodla giriş yapabilirsiniz. Hesabınız için e-posta adresinizi (veya Apple'ın bize verdiği aktarma adresini), girişinizin tanımlayıcısını ve oturum anahtarınızın karıştırılmış bir kopyasını tutarız.",
+          "Giriş yapmış olduğunuz sürece işletme profiliniz, müşterileriniz, fiyat listeniz, teklifleriniz, faturalarınız, ödemeleriniz, takipleriniz ve görselleriniz (logo, iş fotoğrafları, imzalar), bunlara başka bir telefondan ulaşabilmeniz için Bidpad'in sunucusunda saklanır. Sunucu, Almanya'da Hetzner Online GmbH tarafından barındırılır. Bağlantılar şifrelidir ve bizim adımıza ağ trafiğini yöneten Cloudflare, Inc. üzerinden geçer.",
+          "Bu verileri yalnızca cihazlarınızı eşitlenmiş tutmak için kullanırız. Reklam için kullanmayız, satmayız ve başka kimseyle paylaşmayız. Sunucu günlüğümüz yalnızca olayları ve sayıları kaydeder; kayıtlarınızın içeriğini, e-posta adresinizi veya oturum anahtarınızı kaydetmez.",
+          "Çıkış yapmak eşitlemeyi durdurur ve verileri cihazınızda bırakır. Hesabınızı silmek için Ayarlar › Hesap › Hesabı sil yolunu kullanın: hesabınız ve onun için saklanan her kayıt ve görsel sunucumuzdan hemen kaldırılır. Cihazınızdaki veriler, siz orada silene kadar kalır."
+        ]
+      },
+      {
+        "h": "Sesli teklifler ve hızlı notlar",
+        "p": [
+          "Bir işi sesli olarak anlattığınızda, telefonunuzun kendi konuşma hizmeti (iPhone'da Apple, Android'de Google) sesinizi metne çevirir. Cihazınıza bağlı olarak bu hizmet, sesi kendi koşulları çerçevesinde kendi sunucularında işleyebilir. Bidpad ses kaydını almaz ve saklamaz.",
+          "Kalemlerin taslağını hazırlamak için söylediğiniz veya yazdığınız metin; belge dili, mesleğiniz, saatlik ücretiniz ve fiyat listenizdeki adlar ve fiyatlarla birlikte Bidpad'in sunucusuna gönderilir. Hızlı notta, çektiğiniz veya seçtiğiniz el yazısı notun fotoğrafı aynı şekilde gönderilir. Sunucumuz bunu OpenAI'a (ABD) iletir, o da taslağı döndürür. Söylediğiniz veya fotoğrafını çektiğiniz her şey buna dahildir; dolayısıyla andığınız bir müşteri adı da gönderilir. Müşteri listeniz, kayıtlı belgeleriniz ve iş fotoğraflarınız gönderilmez.",
+          "Sunucumuz metni veya fotoğrafı saklamaz ve bunları günlüğüne yazmaz; yalnızca bir isteğin gerçekleştiğini, ne kadar sürdüğünü ve ne kadar büyük olduğunu kaydeder. OpenAI'dan isteği saklamamasını isteriz. OpenAI'ın kurumsal hizmetlerine ilişkin koşullarına göre OpenAI bu verileri modellerini eğitmek için kullanmaz ve kötüye kullanımı tespit etmek için 30 güne kadar tutabilir.",
+          "Günlük sınırı uygulayabilmemiz için her istek rastgele bir kurulum ID'si ve varsa anonim abonelik ID'nizi taşır. IP adresiniz, kötüye kullanımı sınırlamak için kısa süreliğine bellekte kullanılır ve kaydedilmez. Uygulama, siz herhangi bir şey göndermeden önce bunu ekranda size bildirir."
+        ]
+      },
+      {
+        "h": "Abonelikler",
+        "p": [
+          "Bidpad Pro ödemeleri Apple (App Store) veya Google (Google Play) tarafından yürütülür; kart bilgileriniz bize hiçbir zaman ulaşmaz.",
+          "Aboneliğinizin etkin olup olmadığını denetlemek için RevenueCat, Inc. (ABD) hizmetini kullanırız. RevenueCat rastgele üretilmiş anonim bir kullanıcı ID'si, satın alma ve yenileme bilgileri (ürün, tarihler, mağaza makbuzu), cihaz platformu ve ülke bilgisini alır. Adınız, müşterileriniz ve belgeleriniz gönderilmez."
+        ]
+      },
+      {
+        "h": "Reklam ölçümü",
+        "p": [
+          "Bidpad reklam göstermez. Facebook ve Instagram'daki kendi reklamlarımızın yüklemelere ve aboneliklere yol açıp açmadığını öğrenmek için uygulama Meta SDK'yı (Meta Platforms) kullanabilir. Bildirilebilecekler şunlarla sınırlıdır: uygulamanın yüklenmesi veya açılması, kurulumun tamamlanması, abonelik ekranının görüntülenmesi ve bir deneme süresinin veya aboneliğin başlaması. Deneme ve abonelik olaylarını RevenueCat gönderir. Hiçbir müşteri, belge, tutar, kalem veya ekran içeriği hiçbir zaman dahil edilmez.",
+          "iPhone'da reklam tanımlayıcınız yalnızca sistem isteminde izlemeye izin verirseniz kullanılır. Bu izin olmadan Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de hiçbir şey gönderilmez; diğer yerlerde ölçüm tanımlayıcı olmadan, toplu biçimde yapılır. Android'de ölçüm, Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de yalnızca rıza ekranında kabul ederseniz başlar; diğer yerlerde varsayılan olarak açıktır.",
+          "Bunu istediğiniz zaman Ayarlar › Gizlilik › Reklam ölçümü bölümünden kapatabilirsiniz. Kapalıyken Meta'ya hiçbir şey gönderilmez."
+        ]
+      },
+      {
+        "h": "Sizin başlattığınız paylaşımlar",
+        "p": [
+          "Bir teklif veya fatura gönderdiğinizde PDF, seçtiğiniz uygulamaya (e-posta, mesajlar veya başka bir uygulama) aktarılır ve o uygulamanın koşullarına tabi olur. Yedek dosyası yalnızca siz dışa aktardığınızda oluşturulur; nereye gideceğine siz karar verirsiniz.",
+          "Cihaz yedeklemesi (iCloud veya Google) açıksa uygulamanın verileri bu yedeğe dahil edilebilir. Bu yedekler Apple veya Google hesabınızın koşullarına tabidir."
+        ]
+      },
+      {
+        "h": "İzinler",
+        "list": [
+          "Mikrofon ve konuşma tanıma: bir işi anlatmanızı metne çevirmek için.",
+          "Kamera ve fotoğraflar: logonuz, iş fotoğrafları, imzalar ve el yazısı notların fotoğrafları için.",
+          "Bildirimler: takip, ödeme ve deneme süresi hatırlatıcıları için. Bunlar cihazınızda zamanlanır.",
+          "İzleme (iPhone): yukarıda açıklandığı üzere reklam ölçümü için."
+        ],
+        "p": [
+          "Her izin isteğe bağlıdır ve sistem ayarlarınızdan istediğiniz zaman geri alınabilir. Uygulama bunlar olmadan da çalışmaya devam eder; yalnızca ilgili özellik kullanılamaz."
+        ]
+      },
+      {
+        "h": "Müşterilerinizin bilgileri",
+        "p": [
+          "Bidpad'e hangi müşteri bilgilerini gireceğinize siz karar verirsiniz. Bunları saklama ve kullanma hakkına sahip olmak sizin sorumluluğunuzdadır. Eşitleme açıkken bunları sizin adınıza ve yalnızca size hizmeti sunmak için saklarız."
+        ]
+      },
+      {
+        "h": "Hukuki dayanak ve yurt dışına aktarım",
+        "p": [
+          "Hesap, eşitleme, taslak hazırlama ve abonelik verilerini talep ettiğiniz hizmeti sunmak için işleriz (KVKK md. 5/2-c, GDPR md. 6(1)(b)). Tanımlayıcınızı kullanan reklam ölçümü açık rızanıza dayanır (KVKK md. 5/1, GDPR md. 6(1)(a)). Kötüye kullanıma karşı sınırlamalar, hizmeti güvende tutmaya yönelik meşru menfaatimize dayanır (KVKK md. 5/2-f, GDPR md. 6(1)(f)).",
+          "Eşitlenen veriler Almanya'da saklanır. OpenAI, RevenueCat, Cloudflare ve Meta verileri Amerika Birleşik Devletleri'nde işleyebilir; bu aktarımlar KVKK md. 9'a ve GDPR standart sözleşme maddelerine dayanır."
+        ]
+      },
+      {
+        "h": "Saklama ve silme",
+        "p": [
+          "Cihazınızdaki veriler, siz silene veya uygulamayı kaldırana kadar orada kalır. Eşitlenen veriler, hesabınızı silene kadar sunucumuzda kalır. Taslak hazırlama için gönderilen metin ve fotoğraflar tarafımızca saklanmaz.",
+          "RevenueCat'teki anonim abonelik kaydının silinmesini isterseniz bize e-posta gönderin. Mağaza faturalandırma kayıtları Apple'ın veya Google'ın yasal saklama sürelerine tabidir."
+        ]
+      },
+      {
+        "h": "Çocuklar",
+        "p": [
+          "Bidpad işletmelere yönelik bir araçtır. 18 yaşından küçükler için tasarlanmamıştır ve çocuklardan bilerek veri toplamaz."
+        ]
+      },
+      {
+        "h": "Haklarınız",
+        "p": [
+          "KVKK md. 11 ve GDPR uyarınca; verilerinizin işlenip işlenmediğini öğrenme, bilgi, kopya, düzeltme, silme veya kısıtlama talep etme, itiraz etme, açık rızanızı geri alma ve zararların giderilmesini talep etme hakkına sahipsiniz.",
+          "Taleplerinizi support@puhuworks.com adresine gönderin; 30 gün içinde yanıt veririz. Ayrıca Kişisel Verileri Koruma Kurumu'na veya bulunduğunuz AB ülkesinin denetim makamına şikâyette bulunabilirsiniz."
+        ]
+      },
+      {
+        "h": "Değişiklikler",
+        "p": [
+          "Bu politikayı değiştirirsek yeni sürümü bu sayfada yayımlar ve tarihini güncelleriz."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "nav": {
+    "privacy": "Privacy",
+    "language": "Taal",
+    "skip": "Ga naar de inhoud",
+    "updated": "Laatst bijgewerkt: 7 december 2026",
+    "contact": "Neem contact met ons op",
+    "copy": "© 2026 Puhu Software. Alle rechten voorbehouden."
+  },
+  "privacy": {
+    "title": "Privacybeleid van Bidpad · Puhu Software",
+    "description": "Het privacybeleid van Bidpad: wat de app op uw apparaat opslaat, wat op onze server wordt bewaard wanneer u inlogt, en welke gegevens naar andere diensten gaan.",
+    "kicker": "Privacy",
+    "h1": "Privacybeleid van Bidpad",
+    "intro": "Dit beleid legt uit hoe de mobiele app Bidpad (iOS en Android), ontwikkeld door Puhu Software, omgaat met persoonsgegevens, in overeenstemming met artikel 10 van de Turkse wet op de bescherming van persoonsgegevens (KVKK) en artikel 13 van de Algemene Verordening Gegevensbescherming van de EU (AVG). Kort gezegd: Bidpad werkt op uw apparaat en heeft geen account nodig. Uw gegevens verlaten uw apparaat alleen wanneer u inlogt om ze te synchroniseren, wanneer u Bidpad vraagt een offerte op te stellen op basis van uw stem of een foto, of wanneer u zelf een document deelt. Uw klanten, offertes, facturen en bedragen worden nooit gedeeld met adverteerders.",
+    "sections": [
+      {
+        "h": "Ontwikkelaar",
+        "company": true
+      },
+      {
+        "h": "Gegevens die op uw apparaat worden opgeslagen",
+        "list": [
+          "Uw bedrijfsprofiel: bedrijfsnaam, uw naam, vak, vergunningsnummer, telefoon, e-mail, adres, logo, handtekening, uurtarief, belastingtarief, betaalinstructies en standaardvoorwaarden.",
+          "Uw klanten: naam, bedrijf, telefoon, e-mail, adres en uw notities, zoals u ze invoert.",
+          "Uw prijslijst, offertes en facturen: regels, prijzen, notities, foto's van het werk, handtekeningen, betalingen en opvolgdata.",
+          "Voorkeuren: taal, thema en instellingen voor herinneringen."
+        ],
+        "p": [
+          "Deze informatie wordt bewaard in de lokale database van de app op uw apparaat. Herinneringen worden op uw apparaat ingepland. Als u niet inlogt, wordt niets daarvan naar ons verzonden.",
+          "PDF-documenten worden op uw apparaat gemaakt. De benodigde lettertypen maken deel uit van de app, dus bij het maken van een document wordt met geen enkele server contact gelegd."
+        ]
+      },
+      {
+        "h": "Optioneel account en synchronisatie",
+        "p": [
+          "Inloggen is optioneel. U kunt inloggen met Apple, of met een eenmalige code die naar uw e-mailadres wordt gestuurd, waar die mogelijkheid wordt aangeboden. Voor uw account bewaren wij uw e-mailadres (of het doorstuuradres dat Apple ons geeft), de identificatie van uw login en een onleesbaar gemaakte kopie van uw sessiesleutel.",
+          "Zolang u bent ingelogd, worden uw bedrijfsprofiel, klanten, prijslijst, offertes, facturen, betalingen, opvolgingen en afbeeldingen (logo, foto's van het werk, handtekeningen) op de server van Bidpad opgeslagen, zodat u er vanaf een andere telefoon bij kunt. De server wordt gehost door Hetzner Online GmbH in Duitsland. Verbindingen zijn versleuteld en lopen via Cloudflare, Inc., dat het netwerkverkeer voor ons afhandelt.",
+          "Wij gebruiken deze gegevens alleen om uw apparaten gesynchroniseerd te houden. Wij gebruiken ze niet voor advertenties, wij verkopen ze niet en wij delen ze met niemand anders. Ons serverlogboek registreert alleen gebeurtenissen en aantallen; het registreert niet de inhoud van uw gegevens, uw e-mailadres of uw sessiesleutel.",
+          "Uitloggen stopt de synchronisatie en laat de gegevens op uw apparaat staan. Om uw account te verwijderen gebruikt u Instellingen › Account › Account verwijderen: uw account en alle gegevens en afbeeldingen die daarvoor zijn opgeslagen, worden direct van onze server verwijderd. De gegevens op uw apparaat blijven staan totdat u ze daar verwijdert."
+        ]
+      },
+      {
+        "h": "Ingesproken offertes en snelle notities",
+        "p": [
+          "Wanneer u een klus hardop beschrijft, zet de eigen spraakdienst van uw telefoon (Apple op iPhone, Google op Android) uw stem om in tekst. Afhankelijk van uw apparaat kan die dienst de audio op zijn eigen servers verwerken onder zijn eigen voorwaarden. Bidpad ontvangt de opname niet en slaat deze niet op.",
+          "Om de regels op te stellen wordt de tekst die u hebt ingesproken of getypt naar de server van Bidpad gestuurd, samen met de documenttaal, uw vak, uw uurtarief en de namen en prijzen uit uw prijslijst. Bij een snelle notitie wordt de foto van de handgeschreven notitie die u maakt of kiest op dezelfde manier verzonden. Onze server geeft dit door aan OpenAI (VS), dat het concept terugstuurt. Alles wat u zegt of fotografeert wordt meegestuurd, dus een klantnaam die u noemt wordt ook verzonden. Uw klantenlijst, uw opgeslagen documenten en uw foto's van het werk worden niet verzonden.",
+          "Onze server slaat de tekst of de foto niet op en schrijft ze niet naar zijn logboek; hij registreert alleen dat er een verzoek is geweest, hoe lang het duurde en hoe groot het was. Wij vragen OpenAI het verzoek niet op te slaan. Volgens de voorwaarden van OpenAI voor zijn zakelijke diensten gebruikt OpenAI deze gegevens niet om zijn modellen te trainen en mag het ze maximaal 30 dagen bewaren om misbruik op te sporen.",
+          "Elk verzoek bevat een willekeurige installatie-ID en, indien beschikbaar, uw anonieme abonnements-ID, zodat wij de daglimiet kunnen toepassen. Uw IP-adres wordt kort in het geheugen gebruikt om misbruik te beperken en wordt niet opgeslagen. De app meldt u dit op het scherm voordat u iets verzendt."
+        ]
+      },
+      {
+        "h": "Abonnementen",
+        "p": [
+          "Betalingen voor Bidpad Pro worden afgehandeld door Apple (App Store) of Google (Google Play); uw kaartgegevens bereiken ons nooit.",
+          "Om te controleren of uw abonnement actief is, gebruiken wij RevenueCat, Inc. (VS). RevenueCat ontvangt een willekeurig gegenereerde anonieme gebruikers-ID, aankoop- en verlengingsgegevens (product, datums, aankoopbewijs van de winkel), het platform van het apparaat en het land. Uw naam, uw klanten en uw documenten worden niet verzonden."
+        ]
+      },
+      {
+        "h": "Advertentiemeting",
+        "p": [
+          "Bidpad toont geen advertenties. Om te weten te komen of onze eigen advertenties op Facebook en Instagram tot installaties en abonnementen leiden, kan de app de Meta SDK (Meta Platforms) gebruiken. Wat kan worden gemeld is beperkt tot: de app is geïnstalleerd of geopend, de configuratie is voltooid, het abonnementsscherm is bekeken, en een proefperiode of abonnement is gestart. Gebeurtenissen rond proefperiode en abonnement worden door RevenueCat verzonden. Er wordt nooit een klant, document, bedrag, regel of scherminhoud meegestuurd.",
+          "Op iPhone wordt uw advertentie-identificatie alleen gebruikt als u tracking toestaat in de systeemmelding. Zonder die toestemming wordt in de Europese Economische Ruimte, het Verenigd Koninkrijk en Zwitserland niets verzonden; elders verloopt de meting zonder de identificatie, in geaggregeerde vorm. Op Android begint de meting in de Europese Economische Ruimte, het Verenigd Koninkrijk en Zwitserland alleen als u akkoord gaat op het toestemmingsscherm; elders staat de meting standaard aan.",
+          "U kunt de meting op elk moment uitschakelen via Instellingen › Privacy › Advertentiemeting. Als de meting uit staat, wordt er niets naar Meta verzonden."
+        ]
+      },
+      {
+        "h": "Delen dat u zelf start",
+        "p": [
+          "Wanneer u een offerte of factuur verstuurt, wordt de PDF overgedragen aan de app die u kiest (mail, berichten of een andere app) en valt deze onder de voorwaarden van die app. Een back-upbestand wordt alleen gemaakt wanneer u het exporteert; u bepaalt waar het naartoe gaat.",
+          "Als de apparaatback-up (iCloud of Google) aan staat, kunnen de gegevens van de app in die back-up worden opgenomen. Deze back-ups vallen onder de voorwaarden van uw Apple- of Google-account."
+        ]
+      },
+      {
+        "h": "Machtigingen",
+        "list": [
+          "Microfoon en spraakherkenning: om uw beschrijving van een klus om te zetten in tekst.",
+          "Camera en foto's: voor uw logo, foto's van het werk, handtekeningen en foto's van handgeschreven notities.",
+          "Meldingen: voor herinneringen aan opvolging, betaling en proefperiode. Ze worden op uw apparaat ingepland.",
+          "Tracking (iPhone): voor advertentiemeting, zoals hierboven beschreven."
+        ],
+        "p": [
+          "Elke machtiging is optioneel en kan op elk moment worden ingetrokken in uw systeeminstellingen. De app blijft zonder deze machtigingen werken; alleen de bijbehorende functie is niet beschikbaar."
+        ]
+      },
+      {
+        "h": "Gegevens van uw klanten",
+        "p": [
+          "U bepaalt welke klantgegevens u in Bidpad invoert. U bent ervoor verantwoordelijk dat u het recht hebt om ze te bewaren en te gebruiken. Wanneer synchronisatie aan staat, slaan wij ze namens u op en alleen om de dienst aan u te leveren."
+        ]
+      },
+      {
+        "h": "Rechtsgrond en internationale doorgiften",
+        "p": [
+          "Wij verwerken account-, synchronisatie-, concept- en abonnementsgegevens om de dienst te leveren waar u om vraagt (KVKK Art. 5/2-c, AVG Art. 6(1)(b)). Advertentiemeting die uw identificatie gebruikt, berust op uw toestemming (KVKK Art. 5/1, AVG Art. 6(1)(a)). Beperkingen tegen misbruik berusten op ons gerechtvaardigd belang om de dienst veilig te houden (KVKK Art. 5/2-f, AVG Art. 6(1)(f)).",
+          "Gesynchroniseerde gegevens worden in Duitsland opgeslagen. OpenAI, RevenueCat, Cloudflare en Meta kunnen gegevens in de Verenigde Staten verwerken; deze doorgiften berusten op KVKK Art. 9 en de standaardcontractbepalingen van de AVG."
+        ]
+      },
+      {
+        "h": "Bewaring en verwijdering",
+        "p": [
+          "Gegevens op uw apparaat blijven daar totdat u ze verwijdert of de app verwijdert. Gesynchroniseerde gegevens blijven op onze server totdat u uw account verwijdert. Tekst en foto's die voor het opstellen worden verzonden, worden door ons niet opgeslagen.",
+          "Als u wilt dat het anonieme abonnementsrecord bij RevenueCat wordt verwijderd, stuur ons dan een e-mail. Factureringsgegevens van de winkels vallen onder de wettelijke bewaartermijnen van Apple of Google."
+        ]
+      },
+      {
+        "h": "Kinderen",
+        "p": [
+          "Bidpad is een hulpmiddel voor bedrijven. Het is niet ontworpen voor personen jonger dan 18 jaar en verzamelt niet bewust gegevens van kinderen."
+        ]
+      },
+      {
+        "h": "Uw rechten",
+        "p": [
+          "Op grond van KVKK Art. 11 en de AVG hebt u het recht om te weten of uw gegevens worden verwerkt, om informatie, een kopie, rectificatie, wissing of beperking te vragen, om bezwaar te maken, om toestemming in te trekken en om vergoeding van schade te vorderen.",
+          "Stuur uw verzoeken naar support@puhuworks.com; wij antwoorden binnen 30 dagen. U kunt ook een klacht indienen bij de Turkse autoriteit voor de bescherming van persoonsgegevens of bij de toezichthoudende autoriteit van uw EU-land."
+        ]
+      },
+      {
+        "h": "Wijzigingen",
+        "p": [
+          "Als wij dit beleid wijzigen, publiceren wij de nieuwe versie op deze pagina en werken wij de datum ervan bij."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+---
+/** Bidpad başlığı: Puhu Software logosu, ürün adı ve 17 dilli dil seçici (JavaScript'siz). */
+import Logo from '../Logo.astro';
+import { BAVAILABLE, bpath, getB, hreflang, type BPage } from '../../i18n/bidpad';
+
+interface Props { lang: string; page: BPage }
+const { lang, page } = Astro.props;
+const t = getB(lang);
+const current = BAVAILABLE.find((l) => l.code === lang)?.native ?? lang;
+---
+<header class="pw-wrap pw-header k-header">
+  <Logo href={lang === 'tr' ? '/' : '/en/'} />
+  <nav class="pw-header__nav k-header__nav" aria-label="Bidpad">
+    <a class="pw-navlink" href={bpath(lang, 'privacy')} aria-current={page === 'privacy' ? 'page' : undefined}>Bidpad · {t.nav.privacy}</a>
+  </nav>
+  <details class="k-lang">
+    <summary class="pw-btn pw-btn--ghost pw-btn--sm" aria-label={t.nav.language}>{current}</summary>
+    <ul class="k-lang__list">
+      {BAVAILABLE.map((l) => (
+        <li><a href={bpath(l.code, page)} hreflang={hreflang(l.code)} lang={hreflang(l.code)} aria-current={l.code === lang ? 'true' : undefined}>{l.native}</a></li>
+      ))}
+    </ul>
+  </details>
+</header>

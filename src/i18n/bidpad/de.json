@@ -1,0 +1,127 @@
+{
+  "nav": {
+    "privacy": "Datenschutz",
+    "language": "Sprache",
+    "skip": "Zum Inhalt springen",
+    "updated": "Zuletzt aktualisiert: 7. Dezember 2026",
+    "contact": "Kontaktieren Sie uns",
+    "copy": "© 2026 Puhu Software. Alle Rechte vorbehalten."
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung von Bidpad · Puhu Software",
+    "description": "Die Datenschutzerklärung von Bidpad: was die App auf Ihrem Gerät speichert, was auf unserem Server aufbewahrt wird, wenn Sie sich anmelden, und welche Daten an andere Dienste gehen.",
+    "kicker": "Datenschutz",
+    "h1": "Datenschutzerklärung von Bidpad",
+    "intro": "Diese Datenschutzerklärung erläutert, wie die von Puhu Software entwickelte mobile App Bidpad (iOS und Android) mit personenbezogenen Daten umgeht, im Einklang mit Artikel 10 des türkischen Gesetzes zum Schutz personenbezogener Daten (KVKK) und Artikel 13 der EU-Datenschutz-Grundverordnung (DSGVO). Kurz gesagt: Bidpad arbeitet auf Ihrem Gerät und benötigt kein Konto. Ihre Datensätze verlassen Ihr Gerät nur, wenn Sie sich anmelden, um sie abzugleichen, wenn Sie Bidpad bitten, aus Ihrer Sprache oder aus einem Foto ein Angebot zu entwerfen, oder wenn Sie selbst ein Dokument teilen. Ihre Kunden, Angebote, Rechnungen und Beträge werden niemals an Werbetreibende weitergegeben.",
+    "sections": [
+      {
+        "h": "Entwickler",
+        "company": true
+      },
+      {
+        "h": "Auf Ihrem Gerät gespeicherte Daten",
+        "list": [
+          "Ihr Unternehmensprofil: Firmenname, Ihr Name, Gewerk, Lizenznummer, Telefon, E-Mail, Adresse, Logo, Unterschrift, Stundensatz, Steuersatz, Zahlungshinweise und Standardbedingungen.",
+          "Ihre Kunden: Name, Firma, Telefon, E-Mail, Adresse und Ihre Notizen, so wie Sie sie eingeben.",
+          "Ihre Preisliste, Angebote und Rechnungen: Positionen, Preise, Notizen, Auftragsfotos, Unterschriften, Zahlungen und Nachfasstermine.",
+          "Einstellungen: Sprache, Design und Erinnerungseinstellungen."
+        ],
+        "p": [
+          "Diese Informationen werden in der lokalen Datenbank der App auf Ihrem Gerät gespeichert. Erinnerungen werden auf Ihrem Gerät geplant. Wenn Sie sich nicht anmelden, wird nichts davon an uns gesendet.",
+          "PDF-Dokumente werden auf Ihrem Gerät erstellt. Die dafür benötigten Schriftarten sind Teil der App, sodass beim Erstellen eines Dokuments kein Server kontaktiert wird."
+        ]
+      },
+      {
+        "h": "Optionales Konto und Abgleich",
+        "p": [
+          "Die Anmeldung ist optional. Sie können sich mit Apple anmelden oder, wo diese Möglichkeit angeboten wird, mit einem Einmalcode, der an Ihre E-Mail-Adresse gesendet wird. Für Ihr Konto speichern wir Ihre E-Mail-Adresse (oder die Relay-Adresse, die Apple uns gibt), die Kennung Ihrer Anmeldung und eine unkenntlich gemachte Kopie Ihres Sitzungsschlüssels.",
+          "Solange Sie angemeldet sind, werden Ihr Unternehmensprofil, Ihre Kunden, Ihre Preisliste, Angebote, Rechnungen, Zahlungen, Nachfassaktionen und Bilder (Logo, Auftragsfotos, Unterschriften) auf dem Server von Bidpad gespeichert, damit Sie von einem anderen Telefon aus darauf zugreifen können. Der Server wird von Hetzner Online GmbH in Deutschland gehostet. Verbindungen sind verschlüsselt und laufen über Cloudflare, Inc., das den Netzwerkverkehr für uns abwickelt.",
+          "Wir verwenden diese Daten ausschließlich, um Ihre Geräte abgeglichen zu halten. Wir verwenden sie nicht für Werbung, wir verkaufen sie nicht und wir geben sie an niemanden sonst weiter. Unser Serverprotokoll erfasst nur Ereignisse und Zählwerte; es erfasst weder den Inhalt Ihrer Datensätze noch Ihre E-Mail-Adresse oder Ihren Sitzungsschlüssel.",
+          "Wenn Sie sich abmelden, endet der Abgleich und die Daten bleiben auf Ihrem Gerät. Um Ihr Konto zu löschen, nutzen Sie Einstellungen › Konto › Konto löschen: Ihr Konto sowie alle dafür gespeicherten Datensätze und Bilder werden sofort von unserem Server entfernt. Die Daten auf Ihrem Gerät bleiben erhalten, bis Sie sie dort löschen."
+        ]
+      },
+      {
+        "h": "Sprachangebote und Schnellnotizen",
+        "p": [
+          "Wenn Sie einen Auftrag laut beschreiben, wandelt der eigene Sprachdienst Ihres Telefons (Apple auf dem iPhone, Google auf Android) Ihre Stimme in Text um. Je nach Gerät kann dieser Dienst die Audiodaten auf seinen eigenen Servern zu seinen eigenen Bedingungen verarbeiten. Bidpad empfängt und speichert die Aufnahme nicht.",
+          "Um die Positionen zu entwerfen, wird der von Ihnen gesprochene oder eingegebene Text zusammen mit der Dokumentsprache, Ihrem Gewerk, Ihrem Stundensatz sowie den Namen und Preisen aus Ihrer Preisliste an den Server von Bidpad gesendet. Bei einer Schnellnotiz wird das Foto der handschriftlichen Notiz, das Sie aufnehmen oder auswählen, auf dieselbe Weise gesendet. Unser Server gibt dies an OpenAI (USA) weiter, das den Entwurf zurückliefert. Alles, was Sie sagen oder fotografieren, ist enthalten, sodass auch ein von Ihnen erwähnter Kundenname gesendet wird. Ihre Kundenliste, Ihre gespeicherten Dokumente und Ihre Auftragsfotos werden nicht gesendet.",
+          "Unser Server speichert weder den Text noch das Foto und schreibt sie nicht in sein Protokoll; er erfasst nur, dass eine Anfrage stattgefunden hat, wie lange sie gedauert hat und wie groß sie war. Wir bitten OpenAI, die Anfrage nicht zu speichern. Nach den Bedingungen von OpenAI für seine Dienste für Geschäftskunden verwendet OpenAI diese Daten nicht zum Training seiner Modelle und darf sie bis zu 30 Tage aufbewahren, um Missbrauch zu erkennen.",
+          "Jede Anfrage enthält eine zufällige Installations-ID und, sofern vorhanden, Ihre anonyme Abonnement-ID, damit wir das Tageslimit anwenden können. Ihre IP-Adresse wird kurzzeitig im Arbeitsspeicher verwendet, um Missbrauch zu begrenzen, und wird nicht gespeichert. Die App weist Sie auf dem Bildschirm darauf hin, bevor Sie etwas senden."
+        ]
+      },
+      {
+        "h": "Abonnements",
+        "p": [
+          "Zahlungen für Bidpad Pro werden von Apple (App Store) oder Google (Google Play) abgewickelt; Ihre Kartendaten erreichen uns nie.",
+          "Um zu prüfen, ob Ihr Abonnement aktiv ist, nutzen wir RevenueCat, Inc. (USA). RevenueCat erhält eine zufällig erzeugte anonyme Nutzer-ID, Kauf- und Verlängerungsinformationen (Produkt, Datumsangaben, Store-Beleg), die Geräteplattform und das Land. Ihr Name, Ihre Kunden und Ihre Dokumente werden nicht gesendet."
+        ]
+      },
+      {
+        "h": "Werbemessung",
+        "p": [
+          "Bidpad zeigt keine Werbung an. Um zu erfahren, ob unsere eigenen Anzeigen auf Facebook und Instagram zu Installationen und Abonnements führen, kann die App das Meta SDK (Meta Platforms) verwenden. Was gemeldet werden kann, ist beschränkt auf: Die App wurde installiert oder geöffnet, die Einrichtung wurde abgeschlossen, der Abonnementbildschirm wurde angezeigt und ein Probezeitraum oder ein Abonnement hat begonnen. Ereignisse zu Probezeitraum und Abonnement werden von RevenueCat gesendet. Kunden, Dokumente, Beträge, Positionen oder Bildschirminhalte sind niemals enthalten.",
+          "Auf dem iPhone wird Ihre Werbekennung nur verwendet, wenn Sie das Tracking in der Systemabfrage erlauben. Ohne diese Erlaubnis wird im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz nichts gesendet; anderswo läuft die Messung ohne die Kennung, in aggregierter Form. Auf Android beginnt die Messung im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz nur, wenn Sie auf dem Einwilligungsbildschirm zustimmen; anderswo ist sie standardmäßig eingeschaltet.",
+          "Sie können sie jederzeit unter Einstellungen › Datenschutz › Werbemessung ausschalten. Wenn sie ausgeschaltet ist, wird nichts an Meta gesendet."
+        ]
+      },
+      {
+        "h": "Von Ihnen veranlasstes Teilen",
+        "p": [
+          "Wenn Sie ein Angebot oder eine Rechnung senden, wird das PDF an die von Ihnen gewählte App übergeben (Mail, Nachrichten oder eine andere App) und unterliegt den Bedingungen dieser App. Eine Sicherungsdatei wird nur erstellt, wenn Sie sie exportieren; Sie entscheiden, wohin sie geht.",
+          "Wenn die Gerätesicherung (iCloud oder Google) eingeschaltet ist, können die Daten der App in dieser Sicherung enthalten sein. Diese Sicherungen unterliegen den Bedingungen Ihres Apple- oder Google-Kontos."
+        ]
+      },
+      {
+        "h": "Berechtigungen",
+        "list": [
+          "Mikrofon und Spracherkennung: um Ihre Beschreibung eines Auftrags in Text umzuwandeln.",
+          "Kamera und Fotos: für Ihr Logo, Auftragsfotos, Unterschriften und Fotos handschriftlicher Notizen.",
+          "Mitteilungen: für Erinnerungen an Nachfassaktionen, Zahlungen und den Probezeitraum. Sie werden auf Ihrem Gerät geplant.",
+          "Tracking (iPhone): für die Werbemessung, wie oben beschrieben."
+        ],
+        "p": [
+          "Jede Berechtigung ist optional und kann jederzeit in Ihren Systemeinstellungen widerrufen werden. Die App funktioniert auch ohne sie weiter; nur die zugehörige Funktion steht dann nicht zur Verfügung."
+        ]
+      },
+      {
+        "h": "Informationen Ihrer Kunden",
+        "p": [
+          "Sie entscheiden, welche Kundendaten Sie in Bidpad eingeben. Sie sind dafür verantwortlich, dass Sie berechtigt sind, diese aufzubewahren und zu verwenden. Wenn der Abgleich eingeschaltet ist, speichern wir sie in Ihrem Auftrag und nur, um Ihnen den Dienst bereitzustellen."
+        ]
+      },
+      {
+        "h": "Rechtsgrundlage und internationale Übermittlungen",
+        "p": [
+          "Wir verarbeiten Konto-, Abgleichs-, Entwurfs- und Abonnementdaten, um den von Ihnen gewünschten Dienst bereitzustellen (KVKK Art. 5/2-c, DSGVO Art. 6(1)(b)). Werbemessung, die Ihre Kennung verwendet, beruht auf Ihrer Einwilligung (KVKK Art. 5/1, DSGVO Art. 6(1)(a)). Begrenzungen gegen Missbrauch beruhen auf unserem berechtigten Interesse, den Dienst sicher zu halten (KVKK Art. 5/2-f, DSGVO Art. 6(1)(f)).",
+          "Abgeglichene Daten werden in Deutschland gespeichert. OpenAI, RevenueCat, Cloudflare und Meta können Daten in den Vereinigten Staaten verarbeiten; diese Übermittlungen stützen sich auf KVKK Art. 9 und die Standardvertragsklauseln der DSGVO."
+        ]
+      },
+      {
+        "h": "Aufbewahrung und Löschung",
+        "p": [
+          "Daten auf Ihrem Gerät bleiben dort, bis Sie sie löschen oder die App entfernen. Abgeglichene Daten bleiben auf unserem Server, bis Sie Ihr Konto löschen. Texte und Fotos, die zum Entwerfen gesendet werden, werden von uns nicht gespeichert.",
+          "Wenn Sie möchten, dass der anonyme Abonnementdatensatz bei RevenueCat gelöscht wird, schreiben Sie uns eine E-Mail. Abrechnungsunterlagen der Stores unterliegen den gesetzlichen Aufbewahrungsfristen von Apple oder Google."
+        ]
+      },
+      {
+        "h": "Kinder",
+        "p": [
+          "Bidpad ist ein Werkzeug für Unternehmen. Es ist nicht für Personen unter 18 Jahren bestimmt und erhebt nicht wissentlich Daten von Kindern."
+        ]
+      },
+      {
+        "h": "Ihre Rechte",
+        "p": [
+          "Nach KVKK Art. 11 und der DSGVO haben Sie das Recht zu erfahren, ob Ihre Daten verarbeitet werden, Auskunft, eine Kopie, Berichtigung, Löschung oder Einschränkung zu verlangen, Widerspruch einzulegen, Ihre Einwilligung zu widerrufen und Ersatz für Schäden zu verlangen.",
+          "Senden Sie Ihre Anfragen an support@puhuworks.com; wir antworten innerhalb von 30 Tagen. Sie können sich auch bei der türkischen Behörde für den Schutz personenbezogener Daten oder bei der Aufsichtsbehörde Ihres EU-Landes beschweren."
+        ]
+      },
+      {
+        "h": "Änderungen",
+        "p": [
+          "Wenn wir diese Datenschutzerklärung ändern, veröffentlichen wir die neue Fassung auf dieser Seite und aktualisieren ihr Datum."
+        ]
+      }
+    ]
+  }
+}

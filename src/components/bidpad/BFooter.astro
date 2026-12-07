@@ -1,0 +1,17 @@
+---
+import Logo from '../Logo.astro';
+import { bpath, getB, COMPANY } from '../../i18n/bidpad';
+interface Props { lang: string }
+const { lang } = Astro.props;
+const t = getB(lang);
+---
+<footer class="pw-footer">
+  <div class="pw-wrap pw-footer__in">
+    <Logo size="sm" href={lang === 'tr' ? '/' : '/en/'} />
+    <nav aria-label="Bidpad">
+      <a class="pw-navlink" href={bpath(lang, 'privacy')}>{t.nav.privacy}</a>
+      <a class="pw-navlink" href={`mailto:${COMPANY.email}`}>{t.nav.contact}</a>
+    </nav>
+    <span>{t.nav.copy}</span>
+  </div>
+</footer>

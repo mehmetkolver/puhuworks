@@ -1,0 +1,127 @@
+{
+  "nav": {
+    "privacy": "Privatnost",
+    "language": "Jezik",
+    "skip": "Preskoči na sadržaj",
+    "updated": "Zadnje ažuriranje: 7. prosinca 2026.",
+    "contact": "Kontaktirajte nas",
+    "copy": "© 2026 Puhu Software. Sva prava pridržana."
+  },
+  "privacy": {
+    "title": "Pravila privatnosti za Bidpad · Puhu Software",
+    "description": "Pravila privatnosti za Bidpad: što aplikacija sprema na vaš uređaj, što se čuva na našem poslužitelju kada se prijavite i koji podaci odlaze drugim uslugama.",
+    "kicker": "Privatnost",
+    "h1": "Pravila privatnosti za Bidpad",
+    "intro": "Ova pravila objašnjavaju kako mobilna aplikacija Bidpad (iOS i Android), koju je razvio Puhu Software, postupa s osobnim podacima, u skladu s člankom 10. turskog Zakona o zaštiti osobnih podataka (KVKK) i člankom 13. Opće uredbe EU-a o zaštiti podataka (GDPR). Ukratko: Bidpad radi na vašem uređaju i ne treba korisnički račun. Vaši zapisi napuštaju vaš uređaj samo kada se prijavite radi njihove sinkronizacije, kada od aplikacije Bidpad zatražite da iz vašeg glasa ili iz fotografije izradi nacrt ponude ili kada sami podijelite dokument. Vaši klijenti, ponude, računi i iznosi nikada se ne dijele s oglašivačima.",
+    "sections": [
+      {
+        "h": "Razvojni programer",
+        "company": true
+      },
+      {
+        "h": "Podaci pohranjeni na vašem uređaju",
+        "list": [
+          "Vaš profil tvrtke: naziv tvrtke, vaše ime, obrt, broj licence, telefon, e-pošta, adresa, logotip, potpis, cijena sata, porezna stopa, upute za plaćanje i zadani uvjeti.",
+          "Vaši klijenti: ime, tvrtka, telefon, e-pošta, adresa i vaše bilješke, onako kako ih unesete.",
+          "Vaš cjenik, ponude i računi: stavke, cijene, bilješke, fotografije posla, potpisi, plaćanja i datumi naknadnih kontakata.",
+          "Preferencije: jezik, tema i postavke podsjetnika."
+        ],
+        "p": [
+          "Ti se podaci čuvaju u lokalnoj bazi podataka aplikacije na vašem uređaju. Podsjetnici se zakazuju na vašem uređaju. Ako se ne prijavite, ništa od toga ne šalje se nama.",
+          "PDF dokumenti izrađuju se na vašem uređaju. Fontovi koji su im potrebni dio su aplikacije, pa se pri izradi dokumenta ne kontaktira nijedan poslužitelj."
+        ]
+      },
+      {
+        "h": "Neobavezni korisnički račun i sinkronizacija",
+        "p": [
+          "Prijava je neobavezna. Možete se prijaviti putem usluge Apple ili jednokratnim kodom poslanim na vašu adresu e-pošte, ondje gdje je ta mogućnost ponuđena. Za vaš korisnički račun čuvamo vašu adresu e-pošte (ili relejnu adresu koju nam daje Apple), identifikator vaše prijave i kopiju vašeg ključa sesije pretvorenu u nečitljiv oblik.",
+          "Dok ste prijavljeni, vaš profil tvrtke, klijenti, cjenik, ponude, računi, plaćanja, naknadni kontakti i slike (logotip, fotografije posla, potpisi) pohranjuju se na poslužitelju aplikacije Bidpad kako biste im mogli pristupiti s drugog telefona. Poslužitelj je smješten kod tvrtke Hetzner Online GmbH u Njemačkoj. Veze su šifrirane i prolaze kroz Cloudflare, Inc., koji za nas upravlja mrežnim prometom.",
+          "Te podatke upotrebljavamo samo kako bi vaši uređaji ostali sinkronizirani. Ne upotrebljavamo ih za oglašavanje, ne prodajemo ih i ne dijelimo ih ni s kim drugim. Zapisnik našeg poslužitelja bilježi samo događaje i brojeve; ne bilježi sadržaj vaših zapisa, vašu adresu e-pošte ni vaš ključ sesije.",
+          "Odjavom se sinkronizacija zaustavlja, a podaci ostaju na vašem uređaju. Da biste izbrisali svoj korisnički račun, upotrijebite Postavke › Račun korisnika › Obriši korisnički račun: vaš korisnički račun te svaki zapis i slika pohranjeni za njega odmah se uklanjaju s našeg poslužitelja. Podaci na vašem uređaju ostaju dok ih ondje ne izbrišete."
+        ]
+      },
+      {
+        "h": "Glasovne ponude i brze bilješke",
+        "p": [
+          "Kada posao opišete naglas, vlastita govorna usluga vašeg telefona (Apple na uređaju iPhone, Google na sustavu Android) pretvara vaš glas u tekst. Ovisno o vašem uređaju, ta usluga može obrađivati zvuk na vlastitim poslužiteljima prema vlastitim uvjetima. Bidpad ne prima niti pohranjuje snimku.",
+          "Radi izrade nacrta stavki, tekst koji ste izgovorili ili upisali šalje se na poslužitelj aplikacije Bidpad zajedno s jezikom dokumenta, vašim obrtom, vašom cijenom sata te nazivima i cijenama iz vašeg cjenika. Za brzu bilješku na isti se način šalje fotografija rukom pisane bilješke koju snimite ili odaberete. Naš poslužitelj to prosljeđuje tvrtki OpenAI (SAD), koja vraća nacrt. Uključeno je sve što kažete ili fotografirate, pa se šalje i ime klijenta koje spomenete. Vaš popis klijenata, vaši spremljeni dokumenti i vaše fotografije posla ne šalju se.",
+          "Naš poslužitelj ne pohranjuje tekst ni fotografiju i ne zapisuje ih u svoj zapisnik; bilježi samo da se zahtjev dogodio, koliko je trajao i koliko je bio velik. Od tvrtke OpenAI tražimo da ne pohranjuje zahtjev. Prema uvjetima tvrtke OpenAI za njezine poslovne usluge, ona te podatke ne upotrebljava za treniranje svojih modela i može ih čuvati do 30 dana radi otkrivanja zlouporabe.",
+          "Svaki zahtjev nosi nasumični ID instalacije i, ako je dostupan, vaš anonimni ID pretplate, kako bismo mogli primijeniti dnevno ograničenje. Vaša IP adresa kratko se upotrebljava u memoriji radi ograničavanja zlouporabe i ne sprema se. Aplikacija vas o tome obavještava na zaslonu prije nego što išta pošaljete."
+        ]
+      },
+      {
+        "h": "Pretplate",
+        "p": [
+          "Plaćanja za Bidpad Pro obrađuje Apple (App Store) ili Google (Google Play); podaci o vašoj kartici nikada ne dolaze do nas.",
+          "Za provjeru je li vaša pretplata aktivna upotrebljavamo RevenueCat, Inc. (SAD). RevenueCat prima nasumično generirani anonimni ID korisnika, podatke o kupnji i obnovi (proizvod, datumi, potvrda trgovine), platformu uređaja i državu. Vaše ime, vaši klijenti i vaši dokumenti ne šalju se."
+        ]
+      },
+      {
+        "h": "Mjerenje oglasa",
+        "p": [
+          "Bidpad ne prikazuje oglase. Kako bismo saznali dovode li naši vlastiti oglasi na platformama Facebook i Instagram do instalacija i pretplata, aplikacija može upotrebljavati Meta SDK (Meta Platforms). Ono što se može prijaviti ograničeno je na sljedeće: aplikacija je instalirana ili otvorena, postavljanje je dovršeno, zaslon pretplate je prikazan te je započelo probno razdoblje ili pretplata. Događaje probnog razdoblja i pretplate šalje RevenueCat. Nikada se ne uključuje nijedan klijent, dokument, iznos, stavka ni sadržaj zaslona.",
+          "Na uređaju iPhone vaš se oglašivački identifikator upotrebljava samo ako dopustite praćenje u sustavskom upitu. Bez tog dopuštenja u Europskom gospodarskom prostoru, Ujedinjenoj Kraljevini i Švicarskoj ne šalje se ništa; drugdje se mjerenje provodi bez identifikatora, u zbirnom obliku. Na sustavu Android mjerenje u Europskom gospodarskom prostoru, Ujedinjenoj Kraljevini i Švicarskoj započinje samo ako pristanete na zaslonu za privolu; drugdje je uključeno prema zadanim postavkama.",
+          "Možete ga isključiti u bilo kojem trenutku u Postavke › Privatnost › Mjerenje oglasa. Kada je isključeno, ništa se ne šalje tvrtki Meta."
+        ]
+      },
+      {
+        "h": "Dijeljenje koje sami pokrenete",
+        "p": [
+          "Kada pošaljete ponudu ili račun, PDF se predaje aplikaciji koju odaberete (pošta, poruke ili druga aplikacija) i na njega se primjenjuju uvjeti te aplikacije. Datoteka sigurnosne kopije izrađuje se samo kada je izvezete; vi odlučujete kamo će otići.",
+          "Ako je uključena sigurnosna kopija uređaja (iCloud ili Google), podaci aplikacije mogu biti uključeni u tu sigurnosnu kopiju. Na te sigurnosne kopije primjenjuju se uvjeti vašeg korisničkog računa Apple ili Google."
+        ]
+      },
+      {
+        "h": "Dopuštenja",
+        "list": [
+          "Mikrofon i prepoznavanje govora: za pretvaranje vašeg opisa posla u tekst.",
+          "Kamera i fotografije: za vaš logotip, fotografije posla, potpise i fotografije rukom pisanih bilješki.",
+          "Obavijesti: za podsjetnike o naknadnim kontaktima, plaćanjima i probnom razdoblju. Zakazuju se na vašem uređaju.",
+          "Praćenje (iPhone): za mjerenje oglasa, kako je gore opisano."
+        ],
+        "p": [
+          "Svako je dopuštenje neobavezno i može se povući u bilo kojem trenutku u postavkama sustava. Aplikacija i bez njih nastavlja raditi; nedostupna je samo povezana značajka."
+        ]
+      },
+      {
+        "h": "Podaci o vašim klijentima",
+        "p": [
+          "Vi odlučujete koje podatke o klijentima unosite u Bidpad. Odgovorni ste za to da imate pravo čuvati ih i upotrebljavati. Kada je sinkronizacija uključena, pohranjujemo ih u vaše ime i samo radi pružanja usluge vama."
+        ]
+      },
+      {
+        "h": "Pravna osnova i međunarodni prijenosi",
+        "p": [
+          "Podatke o korisničkom računu, sinkronizaciji, izradi nacrta i pretplati obrađujemo kako bismo pružili uslugu koju tražite (KVKK čl. 5/2-c, GDPR čl. 6(1)(b)). Mjerenje oglasa koje upotrebljava vaš identifikator temelji se na vašoj privoli (KVKK čl. 5/1, GDPR čl. 6(1)(a)). Ograničenja protiv zlouporabe temelje se na našem legitimnom interesu da usluga ostane sigurna (KVKK čl. 5/2-f, GDPR čl. 6(1)(f)).",
+          "Sinkronizirani podaci pohranjuju se u Njemačkoj. OpenAI, RevenueCat, Cloudflare i Meta mogu obrađivati podatke u Sjedinjenim Američkim Državama; ti se prijenosi temelje na KVKK čl. 9 i standardnim ugovornim klauzulama prema uredbi GDPR."
+        ]
+      },
+      {
+        "h": "Čuvanje i brisanje",
+        "p": [
+          "Podaci na vašem uređaju ostaju ondje dok ih ne izbrišete ili ne uklonite aplikaciju. Sinkronizirani podaci ostaju na našem poslužitelju dok ne izbrišete svoj korisnički račun. Tekst i fotografije poslane radi izrade nacrta ne pohranjujemo.",
+          "Ako želite da se anonimni zapis o pretplati kod tvrtke RevenueCat izbriše, pošaljite nam e-poruku. Evidencije naplate trgovine podliježu zakonskim rokovima čuvanja koji vrijede za Apple ili Google."
+        ]
+      },
+      {
+        "h": "Djeca",
+        "p": [
+          "Bidpad je alat za tvrtke. Nije namijenjen osobama mlađima od 18 godina i svjesno ne prikuplja podatke od djece."
+        ]
+      },
+      {
+        "h": "Vaša prava",
+        "p": [
+          "Prema KVKK čl. 11 i uredbi GDPR imate pravo znati obrađuju li se vaši podaci, zatražiti informacije, kopiju, ispravak, brisanje ili ograničenje, uložiti prigovor, povući privolu i tražiti naknadu štete.",
+          "Svoje zahtjeve šaljite na support@puhuworks.com; odgovaramo u roku od 30 dana. Možete se žaliti i turskom Tijelu za zaštitu osobnih podataka ili nadzornom tijelu svoje države u EU-u."
+        ]
+      },
+      {
+        "h": "Izmjene",
+        "p": [
+          "Ako promijenimo ova pravila, objavit ćemo novu verziju na ovoj stranici i ažurirati njezin datum."
+        ]
+      }
+    ]
+  }
+}

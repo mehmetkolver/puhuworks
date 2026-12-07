@@ -1,0 +1,127 @@
+{
+  "nav": {
+    "privacy": "Soukromí",
+    "language": "Jazyk",
+    "skip": "Přejít na obsah",
+    "updated": "Poslední aktualizace: 7. prosince 2026",
+    "contact": "Kontaktujte nás",
+    "copy": "© 2026 Puhu Software. Všechna práva vyhrazena."
+  },
+  "privacy": {
+    "title": "Zásady ochrany osobních údajů Bidpad · Puhu Software",
+    "description": "Zásady ochrany osobních údajů aplikace Bidpad: co aplikace ukládá ve vašem zařízení, co se po přihlášení uchovává na našem serveru a která data putují do jiných služeb.",
+    "kicker": "Soukromí",
+    "h1": "Zásady ochrany osobních údajů Bidpad",
+    "intro": "Tyto zásady vysvětlují, jak mobilní aplikace Bidpad (iOS a Android), kterou vyvinula Puhu Software, nakládá s osobními údaji, v souladu s článkem 10 tureckého zákona o ochraně osobních údajů (KVKK) a článkem 13 obecného nařízení EU o ochraně osobních údajů (GDPR). Stručně: Bidpad funguje ve vašem zařízení a nepotřebuje žádný účet. Vaše záznamy opouštějí vaše zařízení pouze tehdy, když se přihlásíte, abyste je synchronizovali, když Bidpad požádáte, aby z vašeho hlasu nebo z fotografie připravil návrh nabídky, nebo když dokument sami sdílíte. Vaši zákazníci, nabídky, faktury a částky nejsou nikdy sdíleny s inzerenty.",
+    "sections": [
+      {
+        "h": "Vývojář",
+        "company": true
+      },
+      {
+        "h": "Data uložená ve vašem zařízení",
+        "list": [
+          "Váš profil firmy: název firmy, vaše jméno, obor, číslo oprávnění, telefon, e-mail, adresa, logo, podpis, hodinová sazba, sazba daně, platební údaje a výchozí podmínky.",
+          "Vaši zákazníci: jméno, firma, telefon, e-mail, adresa a vaše poznámky, tak jak je zadáte.",
+          "Váš ceník, nabídky a faktury: řádky, ceny, poznámky, fotky zakázek, podpisy, platby a termíny následných kontaktů.",
+          "Předvolby: jazyk, motiv a nastavení připomenutí."
+        ],
+        "p": [
+          "Tyto informace jsou uloženy v místní databázi aplikace ve vašem zařízení. Připomenutí se plánují ve vašem zařízení. Pokud se nepřihlásíte, nic z toho se nám neodesílá.",
+          "Dokumenty PDF se vytvářejí ve vašem zařízení. Písma, která potřebují, jsou součástí aplikace, takže se při vytváření dokumentu nekontaktuje žádný server."
+        ]
+      },
+      {
+        "h": "Volitelný účet a synchronizace",
+        "p": [
+          "Přihlášení je volitelné. Můžete se přihlásit přes Apple nebo pomocí jednorázového kódu zaslaného na vaši e-mailovou adresu, pokud je tato možnost nabízena. Pro váš účet uchováváme vaši e-mailovou adresu (nebo přeposílací adresu, kterou nám poskytne Apple), identifikátor vašeho přihlášení a kopii vašeho klíče relace převedenou do nečitelné podoby.",
+          "Dokud jste přihlášeni, jsou váš profil firmy, zákazníci, ceník, nabídky, faktury, platby, následné kontakty a obrázky (logo, fotky zakázek, podpisy) uloženy na serveru Bidpad, abyste se k nim dostali z jiného telefonu. Server hostuje Hetzner Online GmbH v Německu. Připojení jsou šifrována a procházejí přes Cloudflare, Inc., která pro nás zajišťuje síťový provoz.",
+          "Tato data používáme pouze k tomu, aby vaše zařízení zůstala synchronizovaná. Nepoužíváme je k reklamě, neprodáváme je a nesdílíme je s nikým dalším. Protokol našeho serveru zaznamenává pouze události a počty; nezaznamenává obsah vašich záznamů, vaši e-mailovou adresu ani váš klíč relace.",
+          "Odhlášením se synchronizace zastaví a data zůstanou ve vašem zařízení. Chcete-li smazat svůj účet, použijte Nastavení › Účet › Smazat účet: váš účet a všechny záznamy a obrázky pro něj uložené jsou z našeho serveru okamžitě odstraněny. Data ve vašem zařízení zůstávají, dokud je tam nesmažete."
+        ]
+      },
+      {
+        "h": "Hlasové nabídky a rychlé poznámky",
+        "p": [
+          "Když zakázku popíšete nahlas, vlastní hlasová služba vašeho telefonu (Apple v zařízeních iPhone, Google v systému Android) převede váš hlas na text. V závislosti na vašem zařízení může tato služba zpracovávat zvuk na vlastních serverech podle vlastních podmínek. Bidpad nahrávku nepřijímá ani neukládá.",
+          "Pro přípravu návrhu řádků se text, který jste vyslovili nebo napsali, odešle na server Bidpad spolu s jazykem dokumentu, vaším oborem, vaší hodinovou sazbou a názvy a cenami z vašeho ceníku. U rychlé poznámky se stejným způsobem odešle fotografie ručně psané poznámky, kterou pořídíte nebo vyberete. Náš server to předá OpenAI (USA), která vrátí návrh. Zahrnuto je vše, co řeknete nebo vyfotografujete, takže se odešle i jméno zákazníka, které zmíníte. Váš seznam zákazníků, vaše uložené dokumenty a vaše fotky zakázek se neodesílají.",
+          "Náš server text ani fotografii neukládá a nezapisuje je do svého protokolu; zaznamenává pouze to, že požadavek proběhl, jak dlouho trval a jak byl velký. OpenAI žádáme, aby požadavek neukládala. Podle podmínek OpenAI pro její služby pro firmy nepoužívá OpenAI tato data k trénování svých modelů a může je uchovávat až 30 dní za účelem odhalování zneužití.",
+          "Každý požadavek obsahuje náhodné ID instalace a, je-li k dispozici, vaše anonymní ID předplatného, abychom mohli uplatnit denní limit. Vaše IP adresa se krátce použije v paměti k omezení zneužívání a neukládá se. Aplikace vás o tom informuje na obrazovce předtím, než cokoli odešlete."
+        ]
+      },
+      {
+        "h": "Předplatné",
+        "p": [
+          "Platby za Bidpad Pro zpracovává Apple (App Store) nebo Google (Google Play); údaje o vaší kartě se k nám nikdy nedostanou.",
+          "Ke kontrole, zda je vaše předplatné aktivní, používáme RevenueCat, Inc. (USA). RevenueCat obdrží náhodně vygenerované anonymní ID uživatele, informace o nákupu a obnovení (produkt, data, účtenka z obchodu), platformu zařízení a zemi. Vaše jméno, vaši zákazníci a vaše dokumenty se neodesílají."
+        ]
+      },
+      {
+        "h": "Měření reklam",
+        "p": [
+          "Bidpad nezobrazuje žádné reklamy. Abychom zjistili, zda naše vlastní reklamy na sítích Facebook a Instagram vedou k instalacím a předplatným, může aplikace používat Meta SDK (Meta Platforms). To, co lze hlásit, je omezeno na: aplikace byla nainstalována nebo otevřena, nastavení bylo dokončeno, byla zobrazena obrazovka předplatného a začalo zkušební období nebo předplatné. Události zkušebního období a předplatného odesílá RevenueCat. Nikdy není zahrnut žádný zákazník, dokument, částka, řádek ani obsah obrazovky.",
+          "V zařízeních iPhone se váš reklamní identifikátor používá pouze tehdy, pokud v systémové výzvě povolíte sledování. Bez tohoto povolení se v Evropském hospodářském prostoru, Spojeném království a Švýcarsku neodesílá nic; jinde měření probíhá bez identifikátoru, v agregované podobě. V systému Android se měření v Evropském hospodářském prostoru, Spojeném království a Švýcarsku spustí pouze tehdy, pokud na obrazovce souhlasu vyjádříte souhlas; jinde je ve výchozím nastavení zapnuto.",
+          "Můžete je kdykoli vypnout v Nastavení › Soukromí › Měření reklam. Když je vypnuto, nic se neodesílá do Meta."
+        ]
+      },
+      {
+        "h": "Sdílení, které zahájíte vy",
+        "p": [
+          "Když odešlete nabídku nebo fakturu, soubor PDF se předá aplikaci, kterou si zvolíte (pošta, zprávy nebo jiná aplikace), a řídí se podmínkami této aplikace. Soubor zálohy se vytvoří pouze tehdy, když jej exportujete; o tom, kam půjde, rozhodujete vy.",
+          "Pokud je zapnuto zálohování zařízení (iCloud nebo Google), mohou být data aplikace zahrnuta do této zálohy. Tyto zálohy se řídí podmínkami vašeho účtu Apple nebo Google."
+        ]
+      },
+      {
+        "h": "Oprávnění",
+        "list": [
+          "Mikrofon a rozpoznávání řeči: k převodu vašeho popisu zakázky na text.",
+          "Fotoaparát a fotografie: pro vaše logo, fotky zakázek, podpisy a fotografie ručně psaných poznámek.",
+          "Oznámení: pro připomenutí následných kontaktů, plateb a zkušebního období. Plánují se ve vašem zařízení.",
+          "Sledování (iPhone): pro měření reklam, jak je popsáno výše."
+        ],
+        "p": [
+          "Každé oprávnění je volitelné a lze je kdykoli odebrat v nastavení systému. Aplikace bez nich funguje dál; nedostupná je pouze související funkce."
+        ]
+      },
+      {
+        "h": "Informace o vašich zákaznících",
+        "p": [
+          "O tom, jaké údaje o zákaznících do aplikace Bidpad zadáte, rozhodujete vy. Odpovídáte za to, že máte právo je uchovávat a používat. Když je synchronizace zapnutá, ukládáme je vaším jménem a pouze za účelem poskytování služby vám."
+        ]
+      },
+      {
+        "h": "Právní základ a mezinárodní předávání",
+        "p": [
+          "Data účtu, synchronizace, přípravy návrhů a předplatného zpracováváme, abychom poskytli službu, o kterou žádáte (KVKK čl. 5/2-c, GDPR čl. 6(1)(b)). Měření reklam, které používá váš identifikátor, se opírá o váš souhlas (KVKK čl. 5/1, GDPR čl. 6(1)(a)). Omezení proti zneužívání se opírají o náš oprávněný zájem na zachování bezpečnosti služby (KVKK čl. 5/2-f, GDPR čl. 6(1)(f)).",
+          "Synchronizovaná data jsou uložena v Německu. OpenAI, RevenueCat, Cloudflare a Meta mohou zpracovávat data ve Spojených státech; tato předávání se opírají o KVKK čl. 9 a standardní smluvní doložky podle GDPR."
+        ]
+      },
+      {
+        "h": "Uchovávání a mazání",
+        "p": [
+          "Data ve vašem zařízení tam zůstávají, dokud je nesmažete nebo aplikaci neodeberete. Synchronizovaná data zůstávají na našem serveru, dokud nesmažete svůj účet. Text a fotografie odeslané k přípravě návrhu neukládáme.",
+          "Pokud chcete, aby byl anonymní záznam o předplatném u RevenueCat smazán, napište nám e-mail. Fakturační záznamy obchodu podléhají zákonným dobám uchovávání platným pro Apple nebo Google."
+        ]
+      },
+      {
+        "h": "Děti",
+        "p": [
+          "Bidpad je nástroj pro firmy. Není určen pro nikoho mladšího 18 let a vědomě neshromažďuje data od dětí."
+        ]
+      },
+      {
+        "h": "Vaše práva",
+        "p": [
+          "Podle KVKK čl. 11 a GDPR máte právo vědět, zda jsou vaše data zpracovávána, požadovat informace, kopii, opravu, výmaz nebo omezení, vznést námitku, odvolat souhlas a požadovat náhradu škody.",
+          "Své žádosti zasílejte na adresu support@puhuworks.com; odpovídáme do 30 dnů. Stížnost můžete podat také u tureckého Úřadu pro ochranu osobních údajů nebo u dozorového úřadu ve vaší zemi EU."
+        ]
+      },
+      {
+        "h": "Změny",
+        "p": [
+          "Pokud tyto zásady změníme, zveřejníme novou verzi na této stránce a aktualizujeme její datum."
+        ]
+      }
+    ]
+  }
+}

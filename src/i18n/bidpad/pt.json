@@ -1,0 +1,127 @@
+{
+  "nav": {
+    "privacy": "Privacidade",
+    "language": "Idioma",
+    "skip": "Ir para o conteúdo",
+    "updated": "Última atualização: 7 de dezembro de 2026",
+    "contact": "Fale conosco",
+    "copy": "© 2026 Puhu Software. Todos os direitos reservados."
+  },
+  "privacy": {
+    "title": "Política de privacidade do Bidpad · Puhu Software",
+    "description": "A política de privacidade do Bidpad: o que o aplicativo armazena no seu dispositivo, o que fica guardado no nosso servidor quando você entra na conta e quais dados vão para outros serviços.",
+    "kicker": "Privacidade",
+    "h1": "Política de privacidade do Bidpad",
+    "intro": "Esta política explica como o aplicativo móvel Bidpad (iOS e Android), desenvolvido pela Puhu Software, trata dados pessoais, em conformidade com o artigo 10 da Lei turca de Proteção de Dados Pessoais (KVKK) e o artigo 13 do Regulamento Geral sobre a Proteção de Dados da UE (RGPD). Em resumo: o Bidpad funciona no seu dispositivo e não precisa de conta. Seus registros só saem do seu dispositivo quando você entra na conta para sincronizá-los, quando pede ao Bidpad que elabore um orçamento a partir da sua voz ou de uma foto, ou quando você mesmo compartilha um documento. Seus clientes, orçamentos, faturas e valores nunca são compartilhados com anunciantes.",
+    "sections": [
+      {
+        "h": "Desenvolvedor",
+        "company": true
+      },
+      {
+        "h": "Dados armazenados no seu dispositivo",
+        "list": [
+          "Seu perfil comercial: nome da empresa, seu nome, área de atuação, número da licença, telefone, e-mail, endereço, logotipo, assinatura, valor da hora, alíquota de imposto, instruções de pagamento e condições padrão.",
+          "Seus clientes: nome, empresa, telefone, e-mail, endereço e suas anotações, conforme você os insere.",
+          "Sua lista de preços, orçamentos e faturas: itens, preços, observações, fotos do serviço, assinaturas, pagamentos e datas de acompanhamento.",
+          "Preferências: idioma, tema e configurações de lembretes."
+        ],
+        "p": [
+          "Essas informações ficam guardadas no banco de dados local do aplicativo, no seu dispositivo. Os lembretes são agendados no seu dispositivo. Se você não entrar na conta, nada disso é enviado para nós.",
+          "Os documentos PDF são criados no seu dispositivo. As fontes necessárias fazem parte do aplicativo, portanto criar um documento não contata nenhum servidor."
+        ]
+      },
+      {
+        "h": "Conta opcional e sincronização",
+        "p": [
+          "Entrar na conta é opcional. Você pode entrar com a Apple ou, onde essa opção for oferecida, com um código de uso único enviado ao seu endereço de e-mail. Para a sua conta, guardamos o seu endereço de e-mail (ou o endereço de retransmissão que a Apple nos fornece), o identificador do seu login e uma cópia embaralhada da sua chave de sessão.",
+          "Enquanto você estiver conectado, seu perfil comercial, clientes, lista de preços, orçamentos, faturas, pagamentos, acompanhamentos e imagens (logotipo, fotos do serviço, assinaturas) ficam armazenados no servidor do Bidpad para que você possa acessá-los de outro telefone. O servidor é hospedado pela Hetzner Online GmbH na Alemanha. As conexões são criptografadas e passam pela Cloudflare, Inc., que cuida do tráfego de rede para nós.",
+          "Usamos esses dados apenas para manter seus dispositivos sincronizados. Não os usamos para publicidade, não os vendemos e não os compartilhamos com mais ninguém. O log do nosso servidor registra apenas eventos e contagens; ele não registra o conteúdo dos seus registros, o seu endereço de e-mail nem a sua chave de sessão.",
+          "Sair da conta interrompe a sincronização e deixa os dados no seu dispositivo. Para excluir a sua conta, use Ajustes › Conta › Excluir conta: a sua conta e todos os registros e imagens armazenados para ela são removidos do nosso servidor imediatamente. Os dados no seu dispositivo permanecem até que você os exclua ali."
+        ]
+      },
+      {
+        "h": "Orçamentos por voz e notas rápidas",
+        "p": [
+          "Quando você descreve um serviço em voz alta, o serviço de fala do próprio telefone (Apple no iPhone, Google no Android) transforma a sua voz em texto. Dependendo do seu dispositivo, esse serviço pode processar o áudio nos próprios servidores, de acordo com os próprios termos. O Bidpad não recebe nem armazena a gravação.",
+          "Para elaborar os itens, o texto que você falou ou digitou é enviado ao servidor do Bidpad junto com o idioma do documento, a sua área de atuação, o seu valor da hora e os nomes e preços da sua lista de preços. No caso de uma nota rápida, a foto da anotação manuscrita que você tira ou escolhe é enviada da mesma forma. Nosso servidor repassa isso à OpenAI (EUA), que devolve o rascunho. Tudo o que você disser ou fotografar é incluído, portanto o nome de um cliente que você mencionar também é enviado. Sua lista de clientes, seus documentos salvos e suas fotos de serviço não são enviados.",
+          "Nosso servidor não armazena o texto nem a foto e não os grava no log; ele registra apenas que uma solicitação ocorreu, quanto tempo levou e qual era o tamanho dela. Pedimos à OpenAI que não armazene a solicitação. De acordo com os termos da OpenAI para seus serviços empresariais, a OpenAI não usa esses dados para treinar seus modelos e pode mantê-los por até 30 dias para detectar abusos.",
+          "Cada solicitação leva um ID de instalação aleatório e, quando disponível, o seu ID de assinatura anônimo, para que possamos aplicar o limite diário. Seu endereço IP é usado brevemente na memória para limitar abusos e não é salvo. O aplicativo informa você sobre isso na tela antes que você envie qualquer coisa."
+        ]
+      },
+      {
+        "h": "Assinaturas",
+        "p": [
+          "Os pagamentos do Bidpad Pro são processados pela Apple (App Store) ou pelo Google (Google Play); os dados do seu cartão nunca chegam até nós.",
+          "Para verificar se a sua assinatura está ativa, usamos a RevenueCat, Inc. (EUA). A RevenueCat recebe um ID de usuário anônimo gerado aleatoriamente, informações de compra e renovação (produto, datas, recibo da loja), a plataforma do dispositivo e o país. Seu nome, seus clientes e seus documentos não são enviados."
+        ]
+      },
+      {
+        "h": "Medição de anúncios",
+        "p": [
+          "O Bidpad não exibe anúncios. Para saber se os nossos próprios anúncios no Facebook e no Instagram levam a instalações e assinaturas, o aplicativo pode usar o Meta SDK (Meta Platforms). O que pode ser informado se limita a: o aplicativo foi instalado ou aberto, a configuração foi concluída, a tela de assinatura foi visualizada e um período de teste ou uma assinatura foi iniciado. Os eventos de teste e de assinatura são enviados pela RevenueCat. Nenhum cliente, documento, valor, item ou conteúdo de tela é incluído, em nenhum momento.",
+          "No iPhone, o seu identificador de publicidade só é usado se você permitir o rastreamento no aviso do sistema. Sem essa permissão, nada é enviado no Espaço Econômico Europeu, no Reino Unido e na Suíça; nos demais lugares, a medição funciona sem o identificador, de forma agregada. No Android, a medição só começa no Espaço Econômico Europeu, no Reino Unido e na Suíça se você concordar na tela de consentimento; nos demais lugares, ela vem ativada por padrão.",
+          "Você pode desativá-la a qualquer momento em Ajustes › Privacidade › Medição de anúncios. Quando está desativada, nada é enviado à Meta."
+        ]
+      },
+      {
+        "h": "Compartilhamentos que você inicia",
+        "p": [
+          "Quando você envia um orçamento ou uma fatura, o PDF é entregue ao aplicativo que você escolher (e-mail, mensagens ou outro aplicativo) e é regido pelos termos desse aplicativo. Um arquivo de backup só é criado quando você o exporta; você decide para onde ele vai.",
+          "Se o backup do dispositivo (iCloud ou Google) estiver ativado, os dados do aplicativo podem ser incluídos nesse backup. Esses backups são regidos pelos termos da sua conta Apple ou Google."
+        ]
+      },
+      {
+        "h": "Permissões",
+        "list": [
+          "Microfone e reconhecimento de fala: para transformar em texto a sua descrição de um serviço.",
+          "Câmera e fotos: para o seu logotipo, fotos do serviço, assinaturas e fotos de anotações manuscritas.",
+          "Notificações: para lembretes de acompanhamento, de pagamento e do período de teste. Eles são agendados no seu dispositivo.",
+          "Rastreamento (iPhone): para a medição de anúncios, conforme descrito acima."
+        ],
+        "p": [
+          "Todas as permissões são opcionais e podem ser retiradas a qualquer momento nos ajustes do sistema. O aplicativo continua funcionando sem elas; apenas o recurso relacionado fica indisponível."
+        ]
+      },
+      {
+        "h": "Informações dos seus clientes",
+        "p": [
+          "Você decide quais dados de clientes insere no Bidpad. Você é responsável por ter o direito de mantê-los e usá-los. Quando a sincronização está ativada, nós os armazenamos em seu nome e apenas para prestar o serviço a você."
+        ]
+      },
+      {
+        "h": "Base legal e transferências internacionais",
+        "p": [
+          "Tratamos dados de conta, sincronização, elaboração de rascunhos e assinatura para prestar o serviço que você solicita (KVKK Art. 5/2-c, RGPD Art. 6(1)(b)). A medição de anúncios que usa o seu identificador se baseia no seu consentimento (KVKK Art. 5/1, RGPD Art. 6(1)(a)). Os limites contra abusos se baseiam no nosso interesse legítimo em manter o serviço seguro (KVKK Art. 5/2-f, RGPD Art. 6(1)(f)).",
+          "Os dados sincronizados são armazenados na Alemanha. OpenAI, RevenueCat, Cloudflare e Meta podem tratar dados nos Estados Unidos; essas transferências se baseiam em KVKK Art. 9 e nas cláusulas contratuais padrão do RGPD."
+        ]
+      },
+      {
+        "h": "Retenção e exclusão",
+        "p": [
+          "Os dados no seu dispositivo permanecem nele até que você os exclua ou remova o aplicativo. Os dados sincronizados permanecem no nosso servidor até que você exclua a sua conta. Textos e fotos enviados para a elaboração de rascunhos não são armazenados por nós.",
+          "Se você quiser que o registro anônimo de assinatura na RevenueCat seja excluído, envie um e-mail para nós. Os registros de cobrança das lojas estão sujeitos aos prazos legais de retenção da Apple ou do Google."
+        ]
+      },
+      {
+        "h": "Crianças",
+        "p": [
+          "O Bidpad é uma ferramenta para empresas. Ele não foi projetado para menores de 18 anos e não coleta conscientemente dados de crianças."
+        ]
+      },
+      {
+        "h": "Seus direitos",
+        "p": [
+          "Nos termos de KVKK Art. 11 e do RGPD, você tem o direito de saber se os seus dados são tratados, de solicitar informações, uma cópia, retificação, eliminação ou restrição, de se opor, de retirar o consentimento e de buscar indenização por danos.",
+          "Envie suas solicitações para support@puhuworks.com; respondemos em até 30 dias. Você também pode apresentar reclamação à Autoridade turca de Proteção de Dados Pessoais ou à autoridade de controle do seu país da UE."
+        ]
+      },
+      {
+        "h": "Alterações",
+        "p": [
+          "Se alterarmos esta política, publicaremos a nova versão nesta página e atualizaremos a data dela."
+        ]
+      }
+    ]
+  }
+}
