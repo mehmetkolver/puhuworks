@@ -7,7 +7,7 @@
     "language": "Taal",
     "by": "Een product van Puhu Software",
     "skip": "Naar de inhoud",
-    "updated": "Laatst bijgewerkt: 5 december 2026",
+    "updated": "Laatst bijgewerkt: 7 december 2026",
     "back": "Terug naar de homepage van Shotday",
     "contact": "Neem contact op",
     "copy": "© 2026 Puhu Software. Alle rechten voorbehouden."
@@ -86,7 +86,7 @@
         ]
       },
       {
-        "h": "De enige gegevens die je apparaat verlaten: abonnementen",
+        "h": "Abonnementen: gegevens die je apparaat verlaten",
         "p": [
           "Betalingen voor Shotday Plus worden afgehandeld door Apple (App Store) of Google (Google Play); je kaartgegevens bereiken ons nooit.",
           "Om te controleren of je abonnement actief is, gebruiken we RevenueCat, Inc. (USA). RevenueCat ontvangt een willekeurig gegenereerde anonieme gebruikers-ID, aankoop- en verlengingsgegevens (product, datums, aankoopbewijs van de store), het platform van het apparaat en het land. Je naam, e-mailadres en gezondheidsgegevens worden niet doorgegeven.",
@@ -96,7 +96,16 @@
       {
         "h": "Analyse, advertenties en tracking",
         "p": [
-          "Shotday bevat geen analyse-, advertentie- of trackingtools; de app houdt niet bij hoe je hem gebruikt en volgt je niet in andere apps of op andere websites. Er staan geen advertenties in de app."
+          "Shotday bevat geen analysetools en toont geen advertenties in de app; het houdt niet bij wat je vastlegt. Advertentiemeting met Meta staat standaard uit en begint alleen als je in de app uitdrukkelijk toestemming geeft; de details staan in het volgende onderdeel."
+        ]
+      },
+      {
+        "h": "Advertentiemeting (alleen met je uitdrukkelijke toestemming)",
+        "p": [
+          "Shotday is alleen een hulp-app voor herinneringen en persoonlijke notities. We adverteren ervoor op Facebook en Instagram. Als je toestemming geeft, gebruikt de app de Meta SDK (Meta Platforms Ireland Limited) en stuurt onze abonnementsdienst RevenueCat proef- en abonnementsgebeurtenissen door naar Meta. Er wordt niets naar Meta gestuurd voordat je toestemming geeft, en de app werkt precies hetzelfde als je weigert.",
+          "Wat wordt gedeeld: algemene app-gebeurtenissen (de app installeren en openen, de configuratie afronden, het abonnementsscherm bekijken, een gratis proefperiode starten, een abonnement starten of verlengen, met prijs en valuta), apparaat- en verbindingsgegevens (besturingssysteem, apparaatmodel, app-versie, taal, tijdzone, IP-adres) en ID’s (de installatie-ID van de Meta SDK en, als je apparaatinstellingen dat toestaan, de advertentie-ID van je apparaat). Wat nooit wordt gedeeld: alles wat je in de app schrijft of vastlegt, je precieze locatie, bijzondere categorieën van persoonsgegevens en gegevens over kinderen.",
+          "Waarom: om te meten of onze advertenties tot installaties en abonnementen leiden, en om onze advertenties wel of niet aan jou en vergelijkbare personen te tonen. Meta gebruikt deze informatie ook om advertenties te leveren en te verbeteren en om de eigen producten te verbeteren en te beveiligen (facebook.com/privacy/policy). Rechtsgrond: je uitdrukkelijke toestemming (KVKK art. 5/1; AVG art. 6 lid 1 onder a). Meta verwerkt de gegevens in Ierland en de Verenigde Staten; dit is een doorgifte naar het buitenland op grond van KVKK art. 9 en hoofdstuk V van de AVG, waarvoor Meta zich baseert op het EU-VS Data Privacy Framework en standaardcontractbepalingen. Voor het verzamelen van deze gegevens en het verzenden ervan naar Meta zijn wij en Meta gezamenlijke verwerkingsverantwoordelijken.",
+          "Toestemming intrekken: je kunt je keuze altijd wijzigen met de schakelaar ‘Advertentiemeting’ in het privacygedeelte van de app. Vanaf dat moment wordt er niets meer naar Meta gestuurd en wordt de ID waarmee abonnementsgebeurtenissen worden doorgestuurd verwijderd; de intrekking heeft geen gevolgen voor wat eerder is gedaan. De registratie van je keuze (beslissing, datum, tekstversie) wordt bewaard op je apparaat en bij RevenueCat. We vragen deze toestemming niet aan iemand van wie we weten dat die jonger is dan 18. Vragen en verzoeken: support@puhuworks.com."
         ]
       },
       {

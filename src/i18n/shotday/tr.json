@@ -7,7 +7,7 @@
     "language": "Dil",
     "by": "Puhu Software ürünü",
     "skip": "İçeriğe geç",
-    "updated": "Son güncelleme: 5 Aralık 2026",
+    "updated": "Son güncelleme: 7 Aralık 2026",
     "back": "Shotday ana sayfasına dön",
     "contact": "Bize yazın",
     "copy": "© 2026 Puhu Software. Tüm hakları saklıdır."
@@ -86,7 +86,7 @@
         ]
       },
       {
-        "h": "Cihazınızdan çıkan tek veri: abonelik",
+        "h": "Abonelik: cihazınızdan çıkan veri",
         "p": [
           "Shotday Plus aboneliğinin ödemesini Apple (App Store) ya da Google (Google Play) alır; kart bilgileriniz bize ulaşmaz.",
           "Aboneliğinizin geçerli olup olmadığını doğrulamak için RevenueCat, Inc. (ABD) hizmetini kullanırız. RevenueCat'e rastgele üretilmiş anonim bir kullanıcı kimliği, satın alma ve yenileme bilgileri (ürün, tarih, mağaza makbuzu), cihaz platformu ve ülke bilgisi iletilir. Adınız, e-postanız ya da sağlık kayıtlarınız iletilmez.",
@@ -96,7 +96,16 @@
       {
         "h": "Analiz, reklam ve izleme",
         "p": [
-          "Shotday analiz, reklam ya da izleme aracı içermez; kullanımınızı izlemez ve sizi başka uygulama ya da sitelerde takip etmez. Uygulama içinde reklam yoktur."
+          "Shotday analiz aracı içermez ve uygulamada reklam göstermez; ne kaydettiğinizi izlemez. Meta ile reklam ölçümü varsayılan olarak kapalıdır ve yalnızca uygulamada açık rıza verirseniz başlar; ayrıntılar bir sonraki bölümdedir."
+        ]
+      },
+      {
+        "h": "Reklam ölçümü (yalnızca açık rızanızla)",
+        "p": [
+          "Shotday yalnızca hatırlatma ve kişisel not için yardımcı bir uygulamadır. Uygulamanın reklamını Facebook ve Instagram’da yapıyoruz. Rıza verirseniz uygulama Meta SDK’sını (Meta Platforms Ireland Limited) kullanır; abonelik sağlayıcımız RevenueCat de deneme ve abonelik olaylarını Meta’ya iletir. Siz rıza vermeden Meta’ya hiçbir şey gönderilmez; rıza vermeseniz de uygulama aynı şekilde çalışır.",
+          "Paylaşılanlar: genel uygulama olayları (uygulamayı kurma ve açma, kurulumu bitirme, abonelik ekranını görme, ücretsiz denemeyi başlatma, abonelik başlatma ya da yenileme; tutarı ve para birimiyle), cihaz ve bağlantı bilgisi (işletim sistemi, cihaz modeli, uygulama sürümü, dil, saat dilimi, IP adresi) ve tanımlayıcılar (Meta SDK’sının kurulum kimliği ve cihaz ayarlarınız izin veriyorsa cihazınızın reklam kimliği). Hiçbir zaman paylaşılmayanlar: uygulamaya yazdığınız ya da kaydettiğiniz her şey, kesin konumunuz, özel nitelikli kişisel veriler ve çocuklara ait veriler.",
+          "Amaç: reklamlarımızın kuruluma ve aboneliğe yol açıp açmadığını ölçmek ve reklamlarımızı size ve benzer kişilere göstermek (ya da göstermemek). Meta bu bilgiyi ayrıca kendi reklam yayınını yürütmek ve iyileştirmek, ürünlerini geliştirmek ve güvenli tutmak için kullanır (facebook.com/privacy/policy). Hukuki sebep: açık rızanız (KVKK md. 5/1; GDPR md. 6(1)(a)). Meta verileri İrlanda’da ve Amerika Birleşik Devletleri’nde işler; bu, KVKK md. 9 ve GDPR V. Bölüm kapsamında bir yurt dışına aktarımdır ve Meta bunun için AB–ABD Veri Gizliliği Çerçevesi’ne ve standart sözleşme maddelerine dayanır. Bu verilerin toplanması ve Meta’ya iletilmesi bakımından Meta ile ortak veri sorumlusuyuz.",
+          "Rızayı geri alma: seçiminizi uygulamada gizlilik bölümündeki “Reklam ölçümü” anahtarıyla dilediğiniz zaman değiştirebilirsiniz. O andan itibaren Meta’ya hiçbir şey gönderilmez ve abonelik olaylarını iletmek için kullanılan kimlik silinir; geri alma, daha önce yapılan işlemleri etkilemez. Seçiminizin kaydı (karar, tarih, metin sürümü) cihazınızda ve RevenueCat’te tutulur. 18 yaşından küçük olduğunu bildiğimiz kimseden bu rızayı istemeyiz. Soru ve talepleriniz için: support@puhuworks.com."
         ]
       },
       {

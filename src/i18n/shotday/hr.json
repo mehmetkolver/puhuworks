@@ -7,7 +7,7 @@
     "language": "Jezik",
     "by": "Proizvod tvrtke Puhu Software",
     "skip": "Preskoči na sadržaj",
-    "updated": "Zadnje ažuriranje: 5. prosinca 2026.",
+    "updated": "Zadnje ažuriranje: 7. prosinca 2026.",
     "back": "Natrag na početnu stranicu Shotdaya",
     "contact": "Pišite nam",
     "copy": "© 2026 Puhu Software. Sva prava pridržana."
@@ -86,7 +86,7 @@
         ]
       },
       {
-        "h": "Jedini podaci koji napuštaju vaš uređaj: pretplate",
+        "h": "Pretplate: podaci koji napuštaju vaš uređaj",
         "p": [
           "Plaćanja za Shotday Plus obrađuje Apple (App Store) ili Google (Google Play); podaci vaše kartice nikada ne stižu do nas.",
           "Kako bismo provjerili je li vaša pretplata aktivna, koristimo RevenueCat, Inc. (USA). RevenueCat prima nasumično generiran anonimni korisnički ID, podatke o kupnji i obnovi (proizvod, datumi, potvrda trgovine), platformu uređaja i zemlju. Vaše ime, e-adresa i zdravstveni zapisi ne šalju se.",
@@ -96,7 +96,16 @@
       {
         "h": "Analitika, oglašavanje i praćenje",
         "p": [
-          "Shotday ne sadrži alate za analitiku, oglašavanje ni praćenje; ne prati kako ga koristite i ne prati vas u drugim aplikacijama ili na web-stranicama. U aplikaciji nema oglasa."
+          "Shotday ne sadrži analitičke alate i ne prikazuje oglase u aplikaciji; ne prati što bilježite. Mjerenje oglasa s Metom zadano je isključeno i počinje samo ako u aplikaciji date izričitu privolu; pojedinosti su u sljedećem odjeljku."
+        ]
+      },
+      {
+        "h": "Mjerenje oglasa (samo uz vašu izričitu privolu)",
+        "p": [
+          "Shotday je samo pomoćna aplikacija za podsjetnike i osobne bilješke. Oglašavamo je na Facebooku i Instagramu. Ako date privolu, aplikacija koristi Meta SDK (Meta Platforms Ireland Limited), a naš pružatelj pretplata RevenueCat prosljeđuje Meti događaje o probnom razdoblju i pretplati. Prije vaše privole Meti se ništa ne šalje, a aplikacija radi potpuno jednako i ako odbijete.",
+          "Što se dijeli: opći događaji u aplikaciji (instalacija i otvaranje aplikacije, dovršetak postavljanja, prikaz zaslona pretplate, početak besplatnog probnog razdoblja, početak ili obnova pretplate, s cijenom i valutom), podaci o uređaju i vezi (operativni sustav, model uređaja, verzija aplikacije, jezik, vremenska zona, IP adresa) i identifikatori (instalacijski identifikator Meta SDK-a i, ako postavke uređaja to dopuštaju, oglašivački identifikator uređaja). Što se nikada ne dijeli: sve što u aplikaciji upisujete ili bilježite, vaša točna lokacija, posebne kategorije osobnih podataka i podaci o djeci.",
+          "Zašto: kako bismo izmjerili dovode li naši oglasi do instalacija i pretplata te kako bismo naše oglase prikazivali (ili ne prikazivali) vama i sličnim osobama. Meta te informacije koristi i za isporuku i poboljšanje svojeg oglašavanja te za poboljšanje i zaštitu vlastitih proizvoda (facebook.com/privacy/policy). Pravna osnova: vaša izričita privola (KVKK čl. 5/1; GDPR čl. 6. st. 1. t. a). Meta podatke obrađuje u Irskoj i Sjedinjenim Američkim Državama; riječ je o prijenosu u inozemstvo prema čl. 9. KVKK-a i poglavlju V. GDPR-a, pri čemu se Meta oslanja na Okvir za privatnost podataka EU-a i SAD-a i standardne ugovorne klauzule. Za prikupljanje tih podataka i njihovo slanje Meti mi i Meta zajednički smo voditelji obrade.",
+          "Povlačenje privole: svoj izbor možete promijeniti u bilo kojem trenutku prekidačem „Mjerenje oglasa” u dijelu o privatnosti u aplikaciji. Od tog trenutka Meti se više ništa ne šalje, a identifikator koji se koristi za prosljeđivanje događaja o pretplati briše se; povlačenje ne utječe na ono što je učinjeno prije. Zapis o vašem izboru (odluka, datum, verzija teksta) čuva se na vašem uređaju i kod RevenueCata. Ovu privolu ne tražimo ni od koga za koga znamo da je mlađi od 18 godina. Pitanja i zahtjevi: support@puhuworks.com."
         ]
       },
       {

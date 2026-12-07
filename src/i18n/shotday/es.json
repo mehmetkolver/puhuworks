@@ -7,7 +7,7 @@
     "language": "Idioma",
     "by": "Un producto de Puhu Software",
     "skip": "Ir al contenido",
-    "updated": "Última actualización: 5 de diciembre de 2026",
+    "updated": "Última actualización: 7 de diciembre de 2026",
     "back": "Volver a la página de inicio de Shotday",
     "contact": "Escríbenos",
     "copy": "© 2026 Puhu Software. Todos los derechos reservados."
@@ -86,7 +86,7 @@
         ]
       },
       {
-        "h": "Los únicos datos que salen de tu dispositivo: las suscripciones",
+        "h": "Suscripciones: los datos que salen de tu dispositivo",
         "p": [
           "Los pagos de Shotday Plus los gestiona Apple (App Store) o Google (Google Play); los datos de tu tarjeta nunca nos llegan.",
           "Para comprobar si tu suscripción está activa utilizamos RevenueCat, Inc. (USA). RevenueCat recibe un ID de usuario anónimo generado aleatoriamente, información de compra y renovación (producto, fechas, recibo de la tienda), la plataforma del dispositivo y el país. No se envían tu nombre, tu correo electrónico ni tus registros de salud.",
@@ -96,7 +96,16 @@
       {
         "h": "Analítica, publicidad y seguimiento",
         "p": [
-          "Shotday no contiene herramientas de analítica, publicidad ni seguimiento; no supervisa cómo la usas ni te rastrea en otras apps o sitios web. En la app no hay anuncios."
+          "Shotday no contiene herramientas de analítica y no muestra anuncios en la app; no supervisa lo que registras. La medición de anuncios con Meta está desactivada por defecto y solo empieza si das tu consentimiento explícito en la app; los detalles están en la sección siguiente."
+        ]
+      },
+      {
+        "h": "Medición de anuncios (solo con tu consentimiento explícito)",
+        "p": [
+          "Shotday es solo una app de ayuda para recordatorios y notas personales. La anunciamos en Facebook e Instagram. Si das tu consentimiento, la app usa el SDK de Meta (Meta Platforms Ireland Limited), y nuestro proveedor de suscripciones RevenueCat reenvía a Meta los eventos de prueba y de suscripción. No se envía nada a Meta antes de que des tu consentimiento, y la app funciona exactamente igual si no lo das.",
+          "Qué se comparte: eventos generales de la app (instalar y abrir la app, terminar la configuración, ver la pantalla de suscripción, iniciar una prueba gratuita, iniciar o renovar una suscripción, con su precio y moneda), información del dispositivo y de la conexión (sistema operativo, modelo del dispositivo, versión de la app, idioma, zona horaria, dirección IP) e identificadores (el identificador de instalación del SDK de Meta y, si los ajustes de tu dispositivo lo permiten, su identificador de publicidad). Qué no se comparte nunca: nada de lo que escribes o registras en la app, tu ubicación precisa, categorías especiales de datos personales ni datos sobre menores.",
+          "Para qué: para medir si nuestros anuncios generan instalaciones y suscripciones, y para mostrarte (o no mostrarte) nuestros anuncios a ti y a personas similares. Meta también usa esta información para ofrecer y mejorar su publicidad y para mejorar y proteger sus propios productos (facebook.com/privacy/policy). Base jurídica: tu consentimiento explícito (KVKK art. 5/1; RGPD art. 6(1)(a)). Meta trata los datos en Irlanda y Estados Unidos; se trata de una transferencia al extranjero conforme al art. 9 de la KVKK y al capítulo V del RGPD, para la que Meta se basa en el Marco de Privacidad de Datos UE-EE. UU. y en cláusulas contractuales tipo. Para la recogida de estos datos y su envío a Meta, nosotros y Meta somos corresponsables del tratamiento.",
+          "Retirar el consentimiento: puedes cambiar tu elección en cualquier momento con el interruptor «Medición de anuncios» de la sección de privacidad de la app. Desde ese momento no se envía nada más a Meta y se elimina el identificador usado para reenviar los eventos de suscripción; la retirada no afecta a lo realizado antes. El registro de tu elección (decisión, fecha, versión del texto) se guarda en tu dispositivo y en RevenueCat. No pedimos este consentimiento a nadie de quien sepamos que es menor de 18 años. Preguntas y solicitudes: support@puhuworks.com."
         ]
       },
       {

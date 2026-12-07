@@ -7,7 +7,7 @@
     "language": "Lingua",
     "by": "Un prodotto Puhu Software",
     "skip": "Vai al contenuto",
-    "updated": "Ultimo aggiornamento: 5 dicembre 2026",
+    "updated": "Ultimo aggiornamento: 7 dicembre 2026",
     "back": "Torna alla home page di Shotday",
     "contact": "Scrivici",
     "copy": "© 2026 Puhu Software. Tutti i diritti riservati."
@@ -86,7 +86,7 @@
         ]
       },
       {
-        "h": "Gli unici dati che lasciano il tuo dispositivo: gli abbonamenti",
+        "h": "Abbonamenti: i dati che lasciano il dispositivo",
         "p": [
           "I pagamenti di Shotday Plus sono gestiti da Apple (App Store) o Google (Google Play); i dati della tua carta non ci raggiungono mai.",
           "Per verificare se il tuo abbonamento è attivo usiamo RevenueCat, Inc. (USA). RevenueCat riceve un ID utente anonimo generato casualmente, informazioni su acquisto e rinnovo (prodotto, date, ricevuta dello store), la piattaforma del dispositivo e il Paese. Nome, e-mail e dati sanitari non vengono inviati.",
@@ -96,7 +96,16 @@
       {
         "h": "Analisi, pubblicità e tracciamento",
         "p": [
-          "Shotday non contiene strumenti di analisi, pubblicità o tracciamento; non monitora il modo in cui la usi e non ti traccia su altre app o siti web. Nell’app non ci sono annunci pubblicitari."
+          "Shotday non contiene strumenti di analisi e non mostra pubblicità nell’app; non controlla ciò che registri. La misurazione degli annunci con Meta è disattivata per impostazione predefinita e inizia solo se dai il consenso esplicito nell’app; i dettagli sono nella sezione successiva."
+        ]
+      },
+      {
+        "h": "Misurazione degli annunci (solo con il tuo consenso esplicito)",
+        "p": [
+          "Shotday è soltanto un’app di supporto per promemoria e note personali. La pubblicizziamo su Facebook e Instagram. Se acconsenti, l’app usa l’SDK di Meta (Meta Platforms Ireland Limited) e il nostro fornitore di abbonamenti RevenueCat inoltra a Meta gli eventi di prova e di abbonamento. Nulla viene inviato a Meta prima del tuo consenso, e l’app funziona esattamente allo stesso modo se rifiuti.",
+          "Che cosa viene condiviso: eventi generali dell’app (installazione e apertura dell’app, completamento della configurazione, visualizzazione della schermata di abbonamento, avvio di una prova gratuita, avvio o rinnovo di un abbonamento, con prezzo e valuta), informazioni sul dispositivo e sulla connessione (sistema operativo, modello del dispositivo, versione dell’app, lingua, fuso orario, indirizzo IP) e identificatori (l’identificatore di installazione dell’SDK di Meta e, se le impostazioni del dispositivo lo consentono, il suo identificatore pubblicitario). Che cosa non viene mai condiviso: tutto ciò che scrivi o registri nell’app, la tua posizione precisa, le categorie particolari di dati personali e i dati relativi a minori.",
+          "Perché: per misurare se i nostri annunci portano a installazioni e abbonamenti e per mostrare (o non mostrare) i nostri annunci a te e a persone simili. Meta usa queste informazioni anche per erogare e migliorare la propria pubblicità e per migliorare e proteggere i propri prodotti (facebook.com/privacy/policy). Base giuridica: il tuo consenso esplicito (KVKK art. 5/1; GDPR art. 6(1)(a)). Meta tratta i dati in Irlanda e negli Stati Uniti; si tratta di un trasferimento all’estero ai sensi dell’art. 9 della KVKK e del capo V del GDPR, per il quale Meta si basa sul Data Privacy Framework UE-USA e su clausole contrattuali tipo. Per la raccolta di questi dati e il loro invio a Meta, noi e Meta siamo contitolari del trattamento.",
+          "Revoca del consenso: puoi cambiare la tua scelta in qualsiasi momento con l’interruttore «Misurazione degli annunci» nella sezione privacy dell’app. Da quel momento non viene inviato più nulla a Meta e l’identificatore usato per inoltrare gli eventi di abbonamento viene eliminato; la revoca non incide su quanto fatto in precedenza. La registrazione della tua scelta (decisione, data, versione del testo) è conservata sul tuo dispositivo e presso RevenueCat. Non chiediamo questo consenso a chi sappiamo avere meno di 18 anni. Domande e richieste: support@puhuworks.com."
         ]
       },
       {

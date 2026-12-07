@@ -7,7 +7,7 @@
     "language": "Język",
     "by": "Produkt Puhu Software",
     "skip": "Przejdź do treści",
-    "updated": "Ostatnia aktualizacja: 5 grudnia 2026 r.",
+    "updated": "Ostatnia aktualizacja: 7 grudnia 2026 r.",
     "back": "Wróć na stronę główną Shotday",
     "contact": "Napisz do nas",
     "copy": "© 2026 Puhu Software. Wszelkie prawa zastrzeżone."
@@ -86,7 +86,7 @@
         ]
       },
       {
-        "h": "Jedyne dane, które opuszczają Twoje urządzenie: subskrypcje",
+        "h": "Subskrypcje: dane, które opuszczają urządzenie",
         "p": [
           "Płatności za Shotday Plus obsługuje Apple (App Store) lub Google (Google Play); dane Twojej karty nigdy do nas nie trafiają.",
           "Aby sprawdzić, czy Twoja subskrypcja jest aktywna, korzystamy z usług RevenueCat, Inc. (USA). RevenueCat otrzymuje losowo wygenerowany anonimowy identyfikator użytkownika, informacje o zakupie i odnowieniu (produkt, daty, potwierdzenie zakupu ze sklepu), platformę urządzenia i kraj. Twoje imię i nazwisko, adres e-mail ani zapisy dotyczące zdrowia nie są przekazywane.",
@@ -96,7 +96,16 @@
       {
         "h": "Analityka, reklamy i śledzenie",
         "p": [
-          "Shotday nie zawiera narzędzi analitycznych, reklamowych ani śledzących; nie monitoruje, jak korzystasz z aplikacji, i nie śledzi Cię w innych aplikacjach ani witrynach. W aplikacji nie ma reklam."
+          "Shotday nie zawiera narzędzi analitycznych i nie wyświetla reklam w aplikacji; nie śledzi tego, co zapisujesz. Pomiar reklam z Metą jest domyślnie wyłączony i zaczyna się tylko wtedy, gdy wyrazisz w aplikacji wyraźną zgodę; szczegóły znajdziesz w następnej sekcji."
+        ]
+      },
+      {
+        "h": "Pomiar reklam (tylko za Twoją wyraźną zgodą)",
+        "p": [
+          "Shotday to tylko aplikacja pomocnicza do przypomnień i osobistych notatek. Reklamujemy ją na Facebooku i Instagramie. Jeśli wyrazisz zgodę, aplikacja korzysta z Meta SDK (Meta Platforms Ireland Limited), a nasz dostawca subskrypcji RevenueCat przekazuje Mecie zdarzenia okresu próbnego i subskrypcji. Przed wyrażeniem zgody nic nie jest wysyłane do Mety, a aplikacja działa dokładnie tak samo, jeśli odmówisz.",
+          "Co jest przekazywane: ogólne zdarzenia w aplikacji (instalacja i otwarcie aplikacji, zakończenie konfiguracji, wyświetlenie ekranu subskrypcji, rozpoczęcie bezpłatnego okresu próbnego, rozpoczęcie lub odnowienie subskrypcji wraz z ceną i walutą), informacje o urządzeniu i połączeniu (system operacyjny, model urządzenia, wersja aplikacji, język, strefa czasowa, adres IP) oraz identyfikatory (identyfikator instalacji Meta SDK i, jeśli pozwalają na to ustawienia urządzenia, jego identyfikator reklamowy). Co nigdy nie jest przekazywane: wszystko, co zapisujesz lub rejestrujesz w aplikacji, Twoja dokładna lokalizacja, szczególne kategorie danych osobowych oraz dane dotyczące dzieci.",
+          "Cel: zmierzenie, czy nasze reklamy prowadzą do instalacji i subskrypcji, oraz wyświetlanie (lub niewyświetlanie) naszych reklam Tobie i podobnym osobom. Meta wykorzystuje te informacje także do emisji i ulepszania reklam oraz do ulepszania i zabezpieczania własnych produktów (facebook.com/privacy/policy). Podstawa prawna: Twoja wyraźna zgoda (KVKK art. 5/1; RODO art. 6 ust. 1 lit. a). Meta przetwarza dane w Irlandii i Stanach Zjednoczonych; jest to przekazanie za granicę w rozumieniu art. 9 KVKK i rozdziału V RODO, przy którym Meta opiera się na Ramach ochrony danych UE–USA i standardowych klauzulach umownych. W zakresie zbierania tych danych i przesyłania ich Mecie my i Meta jesteśmy współadministratorami.",
+          "Wycofanie zgody: możesz w każdej chwili zmienić wybór przełącznikiem „Pomiar reklam” w sekcji prywatności w aplikacji. Od tej chwili nic więcej nie jest wysyłane do Mety, a identyfikator używany do przekazywania zdarzeń subskrypcji zostaje usunięty; wycofanie nie wpływa na to, co zrobiono wcześniej. Zapis Twojego wyboru (decyzja, data, wersja tekstu) jest przechowywany na Twoim urządzeniu i w RevenueCat. Nie prosimy o tę zgodę nikogo, o kim wiemy, że ma mniej niż 18 lat. Pytania i wnioski: support@puhuworks.com."
         ]
       },
       {

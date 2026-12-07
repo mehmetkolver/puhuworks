@@ -7,7 +7,7 @@
     "language": "Sprache",
     "by": "Ein Produkt von Puhu Software",
     "skip": "Zum Inhalt springen",
-    "updated": "Zuletzt aktualisiert: 5. Dezember 2026",
+    "updated": "Zuletzt aktualisiert: 7. Dezember 2026",
     "back": "Zurück zur Shotday-Startseite",
     "contact": "Schreib uns",
     "copy": "© 2026 Puhu Software. Alle Rechte vorbehalten."
@@ -86,7 +86,7 @@
         ]
       },
       {
-        "h": "Die einzigen Daten, die dein Gerät verlassen: Abos",
+        "h": "Abos: Daten, die dein Gerät verlassen",
         "p": [
           "Zahlungen für Shotday Plus wickelt Apple (App Store) oder Google (Google Play) ab; deine Kartendaten erreichen uns nie.",
           "Um zu prüfen, ob dein Abo aktiv ist, nutzen wir RevenueCat, Inc. (USA). RevenueCat erhält eine zufällig erzeugte anonyme Nutzer-ID, Kauf- und Verlängerungsinformationen (Produkt, Daten, Store-Beleg), die Geräteplattform und das Land. Dein Name, deine E-Mail-Adresse und deine Gesundheitseinträge werden nicht übermittelt.",
@@ -96,7 +96,16 @@
       {
         "h": "Analyse, Werbung und Tracking",
         "p": [
-          "Shotday enthält keine Analyse-, Werbe- oder Tracking-Tools; die App beobachtet nicht, wie du sie nutzt, und verfolgt dich nicht über andere Apps oder Websites hinweg. In der App gibt es keine Werbung."
+          "Shotday enthält keine Analysewerkzeuge und zeigt in der App keine Werbung; die App beobachtet nicht, was du aufzeichnest. Die Werbemessung mit Meta ist standardmäßig aus und beginnt nur, wenn du in der App ausdrücklich einwilligst; Einzelheiten stehen im nächsten Abschnitt."
+        ]
+      },
+      {
+        "h": "Werbemessung (nur mit deiner ausdrücklichen Einwilligung)",
+        "p": [
+          "Shotday ist lediglich eine Hilfs-App für Erinnerungen und persönliche Notizen. Wir bewerben sie auf Facebook und Instagram. Wenn du einwilligst, nutzt die App das Meta SDK (Meta Platforms Ireland Limited), und unser Abo-Dienstleister RevenueCat leitet Test- und Abo-Ereignisse an Meta weiter. Vor deiner Einwilligung wird nichts an Meta gesendet, und die App funktioniert genauso, wenn du ablehnst.",
+          "Was übermittelt wird: allgemeine App-Ereignisse (Installation und Öffnen der App, Abschluss der Einrichtung, Aufruf des Abo-Bildschirms, Start einer kostenlosen Testphase, Abschluss oder Verlängerung eines Abos mit Preis und Währung), Geräte- und Verbindungsdaten (Betriebssystem, Gerätemodell, App-Version, Sprache, Zeitzone, IP-Adresse) und Kennungen (die Installationskennung des Meta SDK und, sofern deine Geräteeinstellungen es erlauben, die Werbe-ID deines Geräts). Was nie übermittelt wird: alles, was du in der App einträgst oder aufzeichnest, dein genauer Standort, besondere Kategorien personenbezogener Daten und Daten über Kinder.",
+          "Zweck: zu messen, ob unsere Werbung zu Installationen und Abos führt, und unsere Werbung dir und ähnlichen Personen anzuzeigen (oder nicht anzuzeigen). Meta nutzt diese Informationen außerdem, um Werbung auszuliefern und zu verbessern sowie die eigenen Produkte zu verbessern und zu sichern (facebook.com/privacy/policy). Rechtsgrundlage: deine ausdrückliche Einwilligung (KVKK Art. 5/1; Art. 6 Abs. 1 lit. a DSGVO). Meta verarbeitet die Daten in Irland und den USA; dies ist eine Übermittlung ins Ausland nach KVKK Art. 9 und Kapitel V DSGVO, für die sich Meta auf das EU-US Data Privacy Framework und Standardvertragsklauseln stützt. Für die Erhebung dieser Daten und ihre Übermittlung an Meta sind wir und Meta gemeinsam Verantwortliche.",
+          "Widerruf: Du kannst deine Wahl jederzeit mit dem Schalter „Werbemessung“ im Datenschutzbereich der App ändern. Ab diesem Moment wird nichts mehr an Meta gesendet, und die Kennung, mit der Abo-Ereignisse weitergeleitet werden, wird gelöscht; der Widerruf berührt nicht, was zuvor geschehen ist. Der Nachweis deiner Wahl (Entscheidung, Datum, Textversion) wird auf deinem Gerät und bei RevenueCat gespeichert. Wir holen diese Einwilligung nicht von Personen ein, von denen wir wissen, dass sie unter 18 sind. Fragen und Anträge: support@puhuworks.com."
         ]
       },
       {

@@ -7,7 +7,7 @@
     "language": "Språk",
     "by": "En produkt från Puhu Software",
     "skip": "Hoppa till innehållet",
-    "updated": "Senast uppdaterad: 5 december 2026",
+    "updated": "Senast uppdaterad: 7 december 2026",
     "back": "Tillbaka till Shotdays startsida",
     "contact": "Kontakta oss",
     "copy": "© 2026 Puhu Software. Alla rättigheter förbehållna."
@@ -86,7 +86,7 @@
         ]
       },
       {
-        "h": "De enda data som lämnar din enhet: prenumerationer",
+        "h": "Prenumerationer: uppgifter som lämnar din enhet",
         "p": [
           "Betalningar för Shotday Plus hanteras av Apple (App Store) eller Google (Google Play); dina kortuppgifter når aldrig oss.",
           "För att kontrollera om din prenumeration är aktiv använder vi RevenueCat, Inc. (USA). RevenueCat får ett slumpmässigt genererat anonymt användar-ID, köp- och förnyelseinformation (produkt, datum, kvitto från butiken), enhetens plattform och land. Ditt namn, din e-postadress och dina hälsouppgifter skickas inte.",
@@ -96,7 +96,16 @@
       {
         "h": "Analys, reklam och spårning",
         "p": [
-          "Shotday innehåller inga verktyg för analys, reklam eller spårning; appen övervakar inte hur du använder den och spårar dig inte i andra appar eller på andra webbplatser. Det finns inga annonser i appen."
+          "Shotday innehåller inga analysverktyg och visar inga annonser i appen; den övervakar inte vad du registrerar. Annonsmätning med Meta är avstängd som standard och startar bara om du ger uttryckligt samtycke i appen; detaljerna finns i nästa avsnitt."
+        ]
+      },
+      {
+        "h": "Annonsmätning (endast med ditt uttryckliga samtycke)",
+        "p": [
+          "Shotday är bara en hjälpapp för påminnelser och personliga anteckningar. Vi annonserar för den på Facebook och Instagram. Om du samtycker använder appen Meta SDK (Meta Platforms Ireland Limited), och vår prenumerationsleverantör RevenueCat vidarebefordrar händelser om provperiod och prenumeration till Meta. Ingenting skickas till Meta innan du samtycker, och appen fungerar precis likadant om du säger nej.",
+          "Vad som delas: allmänna apphändelser (att appen installeras och öppnas, att konfigurationen slutförs, att prenumerationsskärmen visas, att en gratis provperiod startas, att en prenumeration startas eller förnyas, med pris och valuta), enhets- och anslutningsuppgifter (operativsystem, enhetsmodell, appversion, språk, tidszon, IP-adress) och identifierare (Meta SDK:s installations-ID och, om dina enhetsinställningar tillåter det, enhetens annons-ID). Vad som aldrig delas: allt du skriver eller registrerar i appen, din exakta position, särskilda kategorier av personuppgifter och uppgifter om barn.",
+          "Varför: för att mäta om våra annonser leder till installationer och prenumerationer, och för att visa (eller inte visa) våra annonser för dig och liknande personer. Meta använder också uppgifterna för att leverera och förbättra sin annonsering och för att förbättra och skydda sina egna produkter (facebook.com/privacy/policy). Rättslig grund: ditt uttryckliga samtycke (KVKK art. 5/1; GDPR art. 6.1 a). Meta behandlar uppgifterna i Irland och USA; det är en överföring till utlandet enligt KVKK art. 9 och kapitel V i GDPR, där Meta stöder sig på EU–USA Data Privacy Framework och standardavtalsklausuler. För insamlingen av uppgifterna och överföringen till Meta är vi och Meta gemensamt personuppgiftsansvariga.",
+          "Återkalla samtycke: du kan när som helst ändra ditt val med reglaget ”Annonsmätning” under integritet i appen. Från det ögonblicket skickas inget mer till Meta och identifieraren som används för att vidarebefordra prenumerationshändelser raderas; återkallelsen påverkar inte det som gjorts tidigare. Uppgiften om ditt val (beslut, datum, textversion) sparas på din enhet och hos RevenueCat. Vi ber inte om detta samtycke från någon som vi vet är under 18 år. Frågor och begäranden: support@puhuworks.com."
         ]
       },
       {

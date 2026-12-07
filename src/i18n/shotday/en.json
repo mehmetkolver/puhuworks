@@ -7,7 +7,7 @@
     "language": "Language",
     "by": "A Puhu Software product",
     "skip": "Skip to content",
-    "updated": "Last updated: December 5, 2026",
+    "updated": "Last updated: December 7, 2026",
     "back": "Back to the Shotday home page",
     "contact": "Contact us",
     "copy": "© 2026 Puhu Software. All rights reserved."
@@ -86,7 +86,7 @@
         ]
       },
       {
-        "h": "The only data that leaves your device: subscriptions",
+        "h": "Subscriptions: data that leaves your device",
         "p": [
           "Payments for Shotday Plus are handled by Apple (App Store) or Google (Google Play); your card details never reach us.",
           "To check whether your subscription is active we use RevenueCat, Inc. (USA). RevenueCat receives a randomly generated anonymous user ID, purchase and renewal information (product, dates, store receipt), device platform and country. Your name, email and health records are not sent.",
@@ -96,7 +96,16 @@
       {
         "h": "Analytics, advertising and tracking",
         "p": [
-          "Shotday contains no analytics, advertising or tracking tools; it does not monitor how you use it and does not track you across other apps or websites. There are no ads in the app."
+          "Shotday contains no analytics tools and shows no ads in the app; it does not monitor what you record. Ad measurement with Meta is off by default and starts only if you give explicit consent in the app; the details are in the next section."
+        ]
+      },
+      {
+        "h": "Ad measurement (only with your explicit consent)",
+        "p": [
+          "Shotday is only a helper app for reminders and personal notes. We advertise it on Facebook and Instagram. If you consent, the app uses the Meta SDK (Meta Platforms Ireland Limited), and our subscription provider RevenueCat forwards trial and subscription events to Meta. Nothing is sent to Meta before you consent, and the app works exactly the same if you decline.",
+          "What is shared: general app events (installing and opening the app, finishing setup, viewing the subscription screen, starting a free trial, starting or renewing a subscription, with its price and currency), device and connection information (operating system, device model, app version, language, time zone, IP address) and identifiers (the Meta SDK’s installation identifier and, where your device settings allow it, your device’s advertising identifier). What is never shared: anything you write or record in the app, your precise location, special categories of personal data, and data about children.",
+          "Why: to measure whether our ads lead to installs and subscriptions, and to show (or not show) our ads to you and to similar people. Meta also uses this information to deliver and improve its advertising and to improve and secure its own products (facebook.com/privacy/policy). Legal basis: your explicit consent (KVKK Art. 5/1; GDPR Art. 6(1)(a)). Meta processes the data in Ireland and the United States; this is a transfer abroad under KVKK Art. 9 and GDPR Chapter V, for which Meta relies on the EU–U.S. Data Privacy Framework and standard contractual clauses. For collecting this data and sending it to Meta, we and Meta are joint controllers.",
+          "Withdrawing consent: you can change your choice at any time with the “Ad measurement” switch in the app’s privacy section. From that moment nothing more is sent to Meta and the identifier used to forward subscription events is deleted; withdrawal does not affect what was done before. The record of your choice (decision, date, text version) is kept on your device and with RevenueCat. We do not ask for this consent from anyone we know to be under 18. Questions and requests: support@puhuworks.com."
         ]
       },
       {

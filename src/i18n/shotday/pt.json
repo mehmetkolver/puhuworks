@@ -7,7 +7,7 @@
     "language": "Idioma",
     "by": "Um produto Puhu Software",
     "skip": "Pular para o conteúdo",
-    "updated": "Última atualização: 5 de dezembro de 2026",
+    "updated": "Última atualização: 7 de dezembro de 2026",
     "back": "Voltar à página inicial do Shotday",
     "contact": "Fale conosco",
     "copy": "© 2026 Puhu Software. Todos os direitos reservados."
@@ -86,7 +86,7 @@
         ]
       },
       {
-        "h": "Os únicos dados que saem do seu dispositivo: assinaturas",
+        "h": "Assinaturas: os dados que saem do seu dispositivo",
         "p": [
           "Os pagamentos do Shotday Plus são processados pela Apple (App Store) ou pelo Google (Google Play); os dados do seu cartão nunca chegam até nós.",
           "Para verificar se sua assinatura está ativa, usamos a RevenueCat, Inc. (USA). A RevenueCat recebe um ID de usuário anônimo gerado aleatoriamente, informações de compra e renovação (produto, datas, recibo da loja), a plataforma do dispositivo e o país. Seu nome, seu e-mail e seus registros de saúde não são enviados.",
@@ -96,7 +96,16 @@
       {
         "h": "Análise, publicidade e rastreamento",
         "p": [
-          "O Shotday não contém ferramentas de análise, publicidade ou rastreamento; não monitora como você o usa e não rastreia você em outros apps ou sites. Não há anúncios no app."
+          "O Shotday não contém ferramentas de análise e não exibe anúncios no app; ele não monitora o que você registra. A medição de anúncios com a Meta fica desativada por padrão e só começa se você der consentimento explícito no app; os detalhes estão na próxima seção."
+        ]
+      },
+      {
+        "h": "Medição de anúncios (somente com seu consentimento explícito)",
+        "p": [
+          "Shotday é apenas um app de apoio para lembretes e anotações pessoais. Nós o anunciamos no Facebook e no Instagram. Se você consentir, o app usa o SDK da Meta (Meta Platforms Ireland Limited), e nosso provedor de assinaturas RevenueCat encaminha à Meta os eventos de teste e de assinatura. Nada é enviado à Meta antes do seu consentimento, e o app funciona exatamente do mesmo jeito se você recusar.",
+          "O que é compartilhado: eventos gerais do app (instalar e abrir o app, concluir a configuração, ver a tela de assinatura, iniciar um teste gratuito, iniciar ou renovar uma assinatura, com preço e moeda), informações do dispositivo e da conexão (sistema operacional, modelo do dispositivo, versão do app, idioma, fuso horário, endereço IP) e identificadores (o identificador de instalação do SDK da Meta e, se os ajustes do seu dispositivo permitirem, o identificador de publicidade dele). O que nunca é compartilhado: nada do que você escreve ou registra no app, sua localização precisa, categorias especiais de dados pessoais e dados sobre crianças.",
+          "Por quê: para medir se nossos anúncios geram instalações e assinaturas e para exibir (ou não exibir) nossos anúncios para você e para pessoas semelhantes. A Meta também usa essas informações para veicular e melhorar sua publicidade e para melhorar e proteger seus próprios produtos (facebook.com/privacy/policy). Base legal: seu consentimento explícito (KVKK art. 5/1; GDPR art. 6(1)(a)). A Meta trata os dados na Irlanda e nos Estados Unidos; trata-se de uma transferência para o exterior nos termos do art. 9 da KVKK e do capítulo V do GDPR, para a qual a Meta se apoia no Data Privacy Framework UE–EUA e em cláusulas contratuais padrão. Para a coleta desses dados e o envio deles à Meta, nós e a Meta somos controladores conjuntos.",
+          "Retirar o consentimento: você pode mudar sua escolha a qualquer momento com a chave “Medição de anúncios” na seção de privacidade do app. A partir desse momento nada mais é enviado à Meta e o identificador usado para encaminhar os eventos de assinatura é apagado; a retirada não afeta o que foi feito antes. O registro da sua escolha (decisão, data, versão do texto) fica guardado no seu dispositivo e na RevenueCat. Não pedimos esse consentimento a ninguém que saibamos ter menos de 18 anos. Dúvidas e solicitações: support@puhuworks.com."
         ]
       },
       {

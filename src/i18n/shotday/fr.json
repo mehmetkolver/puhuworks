@@ -7,7 +7,7 @@
     "language": "Langue",
     "by": "Un produit Puhu Software",
     "skip": "Aller au contenu",
-    "updated": "Dernière mise à jour : 5 décembre 2026",
+    "updated": "Dernière mise à jour : 7 décembre 2026",
     "back": "Retour à l’accueil de Shotday",
     "contact": "Nous écrire",
     "copy": "© 2026 Puhu Software. Tous droits réservés."
@@ -86,7 +86,7 @@
         ]
       },
       {
-        "h": "Les seules données qui quittent votre appareil : les abonnements",
+        "h": "Abonnements : les données qui quittent votre appareil",
         "p": [
           "Les paiements de Shotday Plus sont traités par Apple (App Store) ou Google (Google Play) ; vos données de carte ne nous parviennent jamais.",
           "Pour vérifier si votre abonnement est actif, nous utilisons RevenueCat, Inc. (USA). RevenueCat reçoit un identifiant utilisateur anonyme généré aléatoirement, les informations d’achat et de renouvellement (produit, dates, reçu du store), la plateforme de l’appareil et le pays. Vos nom, e-mail et données de santé ne sont pas transmis.",
@@ -96,7 +96,16 @@
       {
         "h": "Analyse, publicité et pistage",
         "p": [
-          "Shotday ne contient aucun outil d’analyse, de publicité ou de pistage ; l’app ne surveille pas la façon dont vous l’utilisez et ne vous suit pas dans d’autres apps ou sites web. Il n’y a aucune publicité dans l’app."
+          "Shotday ne contient aucun outil d’analyse et n’affiche aucune publicité dans l’app ; il ne surveille pas ce que vous enregistrez. La mesure des publicités avec Meta est désactivée par défaut et ne commence que si vous donnez votre consentement explicite dans l’app ; les détails figurent dans la section suivante."
+        ]
+      },
+      {
+        "h": "Mesure des publicités (uniquement avec votre consentement explicite)",
+        "p": [
+          "Shotday est seulement une app d’aide pour les rappels et les notes personnelles. Nous en faisons la publicité sur Facebook et Instagram. Si vous y consentez, l’app utilise le SDK Meta (Meta Platforms Ireland Limited), et notre prestataire d’abonnement RevenueCat transmet à Meta les événements d’essai et d’abonnement. Rien n’est envoyé à Meta avant votre consentement, et l’app fonctionne exactement de la même façon si vous refusez.",
+          "Ce qui est partagé : des événements généraux de l’app (installation et ouverture de l’app, fin de la configuration, affichage de l’écran d’abonnement, début d’un essai gratuit, début ou renouvellement d’un abonnement, avec son prix et sa devise), des informations sur l’appareil et la connexion (système d’exploitation, modèle de l’appareil, version de l’app, langue, fuseau horaire, adresse IP) et des identifiants (l’identifiant d’installation du SDK Meta et, si les réglages de votre appareil le permettent, son identifiant publicitaire). Ce qui n’est jamais partagé : tout ce que vous écrivez ou enregistrez dans l’app, votre position précise, les catégories particulières de données personnelles et les données concernant des enfants.",
+          "Finalités : mesurer si nos publicités conduisent à des installations et à des abonnements, et vous présenter (ou non) nos publicités, à vous et à des personnes similaires. Meta utilise aussi ces informations pour diffuser et améliorer ses publicités ainsi que pour améliorer et sécuriser ses propres produits (facebook.com/privacy/policy). Base légale : votre consentement explicite (KVKK art. 5/1 ; RGPD art. 6(1)(a)). Meta traite les données en Irlande et aux États-Unis ; il s’agit d’un transfert à l’étranger au sens de l’art. 9 de la KVKK et du chapitre V du RGPD, pour lequel Meta s’appuie sur le cadre de protection des données UE–États-Unis et sur des clauses contractuelles types. Pour la collecte de ces données et leur transmission à Meta, nous sommes responsables conjoints du traitement avec Meta.",
+          "Retrait du consentement : vous pouvez modifier votre choix à tout moment avec l’interrupteur « Mesure des publicités » dans la section confidentialité de l’app. Dès cet instant, plus rien n’est envoyé à Meta et l’identifiant servant à transmettre les événements d’abonnement est supprimé ; le retrait ne remet pas en cause ce qui a été fait auparavant. La trace de votre choix (décision, date, version du texte) est conservée sur votre appareil et chez RevenueCat. Nous ne demandons pas ce consentement aux personnes dont nous savons qu’elles ont moins de 18 ans. Questions et demandes : support@puhuworks.com."
         ]
       },
       {
