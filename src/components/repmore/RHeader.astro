@@ -1,0 +1,28 @@
+---
+/** Repmore başlığı: Puhu Software logosu, Repmore bağlantıları ve 17 dilli dil seçici (JavaScript'siz). */
+import Logo from '../Logo.astro';
+import { RAVAILABLE, rpath, getR, hreflang, type RPage } from '../../i18n/repmore';
+
+interface Props { lang: string; page: RPage }
+const { lang, page } = Astro.props;
+const t = getR(lang);
+const current = RAVAILABLE.find((l) => l.code === lang)?.native ?? lang;
+// Tanıtım sayfası yok: ürün adı ilk bağlantının önünde durur, hangi ürünün sayfası olduğu anlaşılsın.
+const links: { page: RPage; label: string }[] = [
+  { page: 'support', label: `Repmore · ${t.nav.support}` }, { page: 'privacy', label: t.nav.privacy }, { page: 'terms', label: t.nav.terms },
+];
+---
+<header class="pw-wrap pw-header k-header">
+  <Logo href={lang === 'tr' ? '/' : '/en/'} />
+  <nav class="pw-header__nav k-header__nav" aria-label="Repmore">
+    {links.map((l) => <a class="pw-navlink" href={rpath(lang, l.page)} aria-current={l.page === page ? 'page' : undefined}>{l.label}</a>)}
+  </nav>
+  <details class="k-lang">
+    <summary class="pw-btn pw-btn--ghost pw-btn--sm" aria-label={t.nav.language}>{current}</summary>
+    <ul class="k-lang__list">
+      {RAVAILABLE.map((l) => (
+        <li><a href={rpath(l.code, page)} hreflang={hreflang(l.code)} lang={hreflang(l.code)} aria-current={l.code === lang ? 'true' : undefined}>{l.native}</a></li>
+      ))}
+    </ul>
+  </details>
+</header>

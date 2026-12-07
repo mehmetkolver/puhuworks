@@ -1,0 +1,19 @@
+---
+import Logo from '../Logo.astro';
+import { rpath, getR, SUPPORT_EMAIL } from '../../i18n/repmore';
+interface Props { lang: string }
+const { lang } = Astro.props;
+const t = getR(lang);
+---
+<footer class="pw-footer">
+  <div class="pw-wrap pw-footer__in">
+    <Logo size="sm" href={lang === 'tr' ? '/' : '/en/'} />
+    <nav aria-label="Repmore">
+      <a class="pw-navlink" href={rpath(lang, 'support')}>{t.nav.support}</a>
+      <a class="pw-navlink" href={rpath(lang, 'privacy')}>{t.nav.privacy}</a>
+      <a class="pw-navlink" href={rpath(lang, 'terms')}>{t.nav.terms}</a>
+      <a class="pw-navlink" href={`mailto:${SUPPORT_EMAIL}`}>{t.nav.contact}</a>
+    </nav>
+    <span>{t.nav.copy}</span>
+  </div>
+</footer>

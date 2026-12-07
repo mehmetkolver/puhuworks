@@ -1,0 +1,16 @@
+---
+import RepmoreBase from '../../../layouts/RepmoreBase.astro';
+import RHeader from '../../../components/repmore/RHeader.astro';
+import RFooter from '../../../components/repmore/RFooter.astro';
+import RSupport from '../../../components/repmore/RSupport.astro';
+import { RAVAILABLE, getR } from '../../../i18n/repmore';
+
+export function getStaticPaths() { return RAVAILABLE.map((l) => ({ params: { lang: l.code } })); }
+const { lang } = Astro.params as { lang: string };
+const t = getR(lang).support;
+---
+<RepmoreBase lang={lang} page={'support'} title={t.title} description={t.description}>
+  <RHeader lang={lang} page={'support'} />
+  <RSupport lang={lang} />
+  <RFooter lang={lang} />
+</RepmoreBase>

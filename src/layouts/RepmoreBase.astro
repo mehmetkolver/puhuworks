@@ -1,0 +1,50 @@
+---
+/**
+ * Repmore sayfalarının düzeni (ShotdayBase'in eşi): sitenin token ve bileşen stilleri, 17 dil için hreflang,
+ * Arapçada sağdan sola. Sitenin Base.astro'su tr/en'e bağlı olduğu için ayrı; açılış animasyonu yok.
+ */
+import '../styles/tokens.css';
+import '../styles/puhuworks.css';
+import '../styles/site.css';
+import { RAVAILABLE, rpath, rdir, getR, hreflang, type RPage } from '../i18n/repmore';
+
+interface Props { lang: string; page: RPage; title: string; description: string }
+const { lang, page, title, description } = Astro.props;
+const t = getR(lang);
+const site = Astro.site ?? new URL('https://puhusoftware.com');
+const canonical = new URL(rpath(lang, page), site).href;
+const og = RAVAILABLE.find((l) => l.code === lang)?.og ?? 'en_US';
+---
+<!doctype html>
+<html lang={hreflang(lang)} dir={rdir(lang)} data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {RAVAILABLE.map((l) => <link rel="alternate" hreflang={hreflang(l.code)} href={new URL(rpath(l.code, page), site).href} />)}
+    <link rel="alternate" hreflang="x-default" href={new URL(rpath('en', page), site).href} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={og} />
+    <meta property="og:site_name" content="Puhu Software" />
+    <meta name="theme-color" content="#0E0F12" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" />
+    <script is:inline>
+      try { var s = localStorage.getItem('pw-theme'); if (s === 'light' || s === 'dark') document.documentElement.setAttribute('data-theme', s); } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#icerik">{t.nav.skip}</a>
+    <div class="pw-root">
+      <slot />
+    </div>
+  </body>
+</html>

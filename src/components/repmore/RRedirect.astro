@@ -1,0 +1,40 @@
+---
+/**
+ * Dil kodsuz adres (/repmore/privacy/): tarayıcı diline uygun sayfaya yönlendirir; yoksa İngilizce.
+ * JavaScript kapalıysa dillerin listesi görünür. Dizinlenmez; asıl adresler /repmore/<dil>/… .
+ */
+import '../../styles/tokens.css';
+import '../../styles/puhuworks.css';
+import '../../styles/site.css';
+import { RAVAILABLE, rpath, hreflang, type RPage } from '../../i18n/repmore';
+interface Props { page: RPage }
+const { page } = Astro.props;
+const codes = RAVAILABLE.map((l) => l.code);
+const site = Astro.site ?? new URL('https://puhusoftware.com');
+---
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Repmore · Puhu Software</title>
+    <link rel="canonical" href={new URL(rpath('en', page), site).href} />
+    <script is:inline define:vars={{ codes, page }}>
+      // Çince: Tayvan/Hong Kong/Makao ya da Hant yazısı Geleneksel, diğerleri Basitleştirilmiş.
+      var langs = (navigator.languages || [navigator.language || 'en']).map(function (l) {
+        var s = String(l).toLowerCase();
+        if (s.slice(0, 2) === 'zh') return /hant|-tw|-hk|-mo/.test(s) ? 'zh-hant' : 'zh-hans';
+        return s.slice(0, 2);
+      });
+      var pick = langs.find(function (l) { return codes.indexOf(l) >= 0; }) || 'en';
+      location.replace('/repmore/' + pick + '/' + page + '/' + location.hash);
+    </script>
+  </head>
+  <body>
+    <div class="pw-root"><main class="pw-wrap legal">
+      <h1 class="pw-h2">Repmore</h1>
+      <ul>{RAVAILABLE.map((l) => <li><a href={rpath(l.code, page)} hreflang={hreflang(l.code)} lang={hreflang(l.code)}>{l.native}</a></li>)}</ul>
+    </main></div>
+  </body>
+</html>
