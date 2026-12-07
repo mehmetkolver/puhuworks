@@ -66,15 +66,16 @@
         "h": "Subscriptions",
         "p": [
           "Payments for Bidpad Pro are handled by Apple (App Store) or Google (Google Play); your card details never reach us.",
-          "To check whether your subscription is active we use RevenueCat, Inc. (USA). RevenueCat receives a randomly generated anonymous user ID, purchase and renewal information (product, dates, store receipt), device platform and country. Your name, your clients and your documents are not sent."
+          "To check whether your subscription is active we use RevenueCat, Inc. (USA). RevenueCat receives a randomly generated anonymous user ID, purchase and renewal information (product, dates, store receipt), device platform and country. Your name, your clients and your documents are not sent. If you consent to ad measurement, RevenueCat also receives the Meta SDK's installation identifier so that it can forward trial and subscription events to Meta; the record of your ad-measurement choice is stored with your anonymous user ID whether you consent or decline."
         ]
       },
       {
-        "h": "Ad measurement",
+        "h": "Ad measurement (only with your explicit consent)",
         "p": [
-          "Bidpad shows no ads. To learn whether our own ads on Facebook and Instagram lead to installs and subscriptions, the app may use the Meta SDK (Meta Platforms). What can be reported is limited to: the app was installed or opened, setup was completed, the subscription screen was viewed, and a trial or subscription started. Trial and subscription events are sent by RevenueCat. No client, document, amount, line item or screen content is ever included.",
-          "On iPhone, your advertising identifier is used only if you allow tracking in the system prompt. Without that permission nothing is sent in the European Economic Area, the United Kingdom and Switzerland; elsewhere measurement runs without the identifier, in aggregated form. On Android, measurement starts in the European Economic Area, the United Kingdom and Switzerland only if you agree on the consent screen; elsewhere it is on by default.",
-          "You can turn it off at any time in Settings › Privacy › Ad measurement. When it is off, nothing is sent to Meta."
+          "Bidpad shows no ads in the app. We advertise Bidpad on Facebook and Instagram. If you consent, the app uses the Meta SDK (Meta Platforms Ireland Limited), and our subscription provider RevenueCat forwards trial and subscription events to Meta. The app asks for your choice on its own screen, in every country, before the Meta SDK is started. Nothing is sent to Meta before you consent, and the app works exactly the same if you decline.",
+          "What is shared: general app events (installing and opening the app, finishing setup, viewing the subscription screen, starting a free trial, starting or renewing a subscription, with its price and currency), device and connection information (operating system, device model, app version, language, time zone, IP address) and identifiers (the Meta SDK's installation identifier and, where your device settings allow it, your device's advertising identifier; on iPhone the advertising identifier is used only if you also allow tracking in the system prompt). What is never shared: your clients, estimates, invoices, expenses, photos or anything else you enter, say or record in the app, your precise location, special categories of personal data, and data about children.",
+          "Why: to measure whether our ads lead to installs and subscriptions, and to show (or not show) our ads to you and to similar people. Meta also uses this information to deliver and improve its advertising and to improve and secure its own products (facebook.com/privacy/policy). Legal basis: your explicit consent (KVKK Art. 5/1; GDPR Art. 6(1)(a)). Meta processes the data in Ireland and the United States; this is a transfer abroad under KVKK Art. 9 and GDPR Chapter V, for which Meta relies on the EU-U.S. Data Privacy Framework and standard contractual clauses. For collecting this data and sending it to Meta, we and Meta are joint controllers.",
+          "Withdrawing consent: you can change your choice at any time in Settings › Privacy › Ad measurement. From that moment nothing more is sent to Meta and the identifier used to forward subscription events is deleted; withdrawal does not affect what was done before. The record of your choice (decision, date, text version, app version, language and tracking permission status) is kept on your device and with RevenueCat. We ask again after one year or when this text changes. Questions and requests: support@puhuworks.com."
         ]
       },
       {
@@ -106,7 +107,7 @@
       {
         "h": "Legal basis and international transfers",
         "p": [
-          "We process account, sync, drafting, receipt scanning, link sharing and subscription data to provide the service you ask for (KVKK Art. 5/2-c, GDPR Art. 6(1)(b)). Ad measurement that uses your identifier relies on your consent (KVKK Art. 5/1, GDPR Art. 6(1)(a)). Limits against abuse rely on our legitimate interest in keeping the service secure (KVKK Art. 5/2-f, GDPR Art. 6(1)(f)).",
+          "We process account, sync, drafting, receipt scanning, link sharing and subscription data to provide the service you ask for (KVKK Art. 5/2-c, GDPR Art. 6(1)(b)). Ad measurement relies on your explicit consent (KVKK Art. 5/1, GDPR Art. 6(1)(a)). Limits against abuse rely on our legitimate interest in keeping the service secure (KVKK Art. 5/2-f, GDPR Art. 6(1)(f)).",
           "Synced data and shared documents are stored in Germany. OpenAI, RevenueCat, Cloudflare and Meta may process data in the United States; these transfers rely on KVKK Art. 9 and the GDPR standard contractual clauses."
         ]
       },

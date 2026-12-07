@@ -66,15 +66,16 @@
         "h": "Abonelikler",
         "p": [
           "Bidpad Pro ödemeleri Apple (App Store) veya Google (Google Play) tarafından yürütülür; kart bilgileriniz bize hiçbir zaman ulaşmaz.",
-          "Aboneliğinizin etkin olup olmadığını denetlemek için RevenueCat, Inc. (ABD) hizmetini kullanırız. RevenueCat rastgele üretilmiş anonim bir kullanıcı ID'si, satın alma ve yenileme bilgileri (ürün, tarihler, mağaza makbuzu), cihaz platformu ve ülke bilgisini alır. Adınız, müşterileriniz ve belgeleriniz gönderilmez."
+          "Aboneliğinizin etkin olup olmadığını denetlemek için RevenueCat, Inc. (ABD) hizmetini kullanırız. RevenueCat rastgele üretilmiş anonim bir kullanıcı ID'si, satın alma ve yenileme bilgileri (ürün, tarihler, mağaza makbuzu), cihaz platformu ve ülke bilgisini alır. Adınız, müşterileriniz ve belgeleriniz gönderilmez. Reklam ölçümüne rıza verirseniz RevenueCat, deneme ve abonelik olaylarını Meta'ya iletebilmesi için Meta SDK'nın kurulum tanımlayıcısını da alır; reklam ölçümü seçiminizin kaydı, rıza verseniz de vermeseniz de anonim kullanıcı ID'nizle birlikte saklanır."
         ]
       },
       {
-        "h": "Reklam ölçümü",
+        "h": "Reklam ölçümü (yalnızca açık rızanızla)",
         "p": [
-          "Bidpad reklam göstermez. Facebook ve Instagram'daki kendi reklamlarımızın yüklemelere ve aboneliklere yol açıp açmadığını öğrenmek için uygulama Meta SDK'yı (Meta Platforms) kullanabilir. Bildirilebilecekler şunlarla sınırlıdır: uygulamanın yüklenmesi veya açılması, kurulumun tamamlanması, abonelik ekranının görüntülenmesi ve bir deneme süresinin veya aboneliğin başlaması. Deneme ve abonelik olaylarını RevenueCat gönderir. Hiçbir müşteri, belge, tutar, kalem veya ekran içeriği hiçbir zaman dahil edilmez.",
-          "iPhone'da reklam tanımlayıcınız yalnızca sistem isteminde izlemeye izin verirseniz kullanılır. Bu izin olmadan Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de hiçbir şey gönderilmez; diğer yerlerde ölçüm tanımlayıcı olmadan, toplu biçimde yapılır. Android'de ölçüm, Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de yalnızca rıza ekranında kabul ederseniz başlar; diğer yerlerde varsayılan olarak açıktır.",
-          "Bunu istediğiniz zaman Ayarlar › Gizlilik › Reklam ölçümü bölümünden kapatabilirsiniz. Kapalıyken Meta'ya hiçbir şey gönderilmez."
+          "Bidpad uygulama içinde reklam göstermez. Bidpad'in reklamını Facebook ve Instagram'da yapıyoruz. Rıza verirseniz uygulama Meta SDK'yı (Meta Platforms Ireland Limited) kullanır; abonelik sağlayıcımız RevenueCat de deneme ve abonelik olaylarını Meta'ya iletir. Uygulama, her ülkede, Meta SDK başlatılmadan önce seçiminizi kendi ekranında sorar. Siz rıza vermeden Meta'ya hiçbir şey gönderilmez; rıza vermeseniz de uygulama aynı şekilde çalışır.",
+          "Paylaşılanlar: genel uygulama olayları (uygulamayı yükleme ve açma, kurulumu tamamlama, abonelik ekranını görüntüleme, ücretsiz denemeyi başlatma, abonelik başlatma ya da yenileme; fiyatı ve para birimiyle), cihaz ve bağlantı bilgisi (işletim sistemi, cihaz modeli, uygulama sürümü, dil, saat dilimi, IP adresi) ve tanımlayıcılar (Meta SDK'nın kurulum tanımlayıcısı ve cihaz ayarlarınız izin veriyorsa cihazınızın reklam tanımlayıcısı; iPhone'da reklam tanımlayıcısı yalnızca sistem isteminde izlemeye de izin verirseniz kullanılır). Hiçbir zaman paylaşılmayanlar: müşterileriniz, teklifleriniz, faturalarınız, masraflarınız, fotoğraflarınız ya da uygulamaya girdiğiniz, söylediğiniz veya kaydettiğiniz başka herhangi bir şey, kesin konumunuz, özel nitelikli kişisel veriler ve çocuklara ait veriler.",
+          "Amaç: reklamlarımızın yüklemelere ve aboneliklere yol açıp açmadığını ölçmek ve reklamlarımızı size ve benzer kişilere göstermek (ya da göstermemek). Meta bu bilgiyi ayrıca kendi reklam yayınını yürütmek ve iyileştirmek, ürünlerini geliştirmek ve güvenli tutmak için kullanır (facebook.com/privacy/policy). Hukuki dayanak: açık rızanız (KVKK md. 5/1; GDPR md. 6(1)(a)). Meta verileri İrlanda'da ve Amerika Birleşik Devletleri'nde işler; bu, KVKK md. 9 ve GDPR V. Bölüm kapsamında bir yurt dışına aktarımdır ve Meta bunun için AB-ABD Veri Gizliliği Çerçevesi'ne ve standart sözleşme maddelerine dayanır. Bu verilerin toplanması ve Meta'ya iletilmesi bakımından Meta ile ortak veri sorumlusuyuz.",
+          "Rızayı geri alma: seçiminizi dilediğiniz zaman Ayarlar › Gizlilik › Reklam ölçümü bölümünden değiştirebilirsiniz. O andan itibaren Meta'ya hiçbir şey gönderilmez ve abonelik olaylarını iletmek için kullanılan tanımlayıcı silinir; geri alma, daha önce yapılan işlemleri etkilemez. Seçiminizin kaydı (karar, tarih, metin sürümü, uygulama sürümü, dil ve izleme izni durumu) cihazınızda ve RevenueCat'te tutulur. Bir yıl sonra veya bu metin değiştiğinde yeniden sorarız. Soru ve talepleriniz için: support@puhuworks.com."
         ]
       },
       {
@@ -106,7 +107,7 @@
       {
         "h": "Hukuki dayanak ve yurt dışına aktarım",
         "p": [
-          "Hesap, eşitleme, taslak hazırlama, fiş tarama, bağlantı paylaşma ve abonelik verilerini talep ettiğiniz hizmeti sunmak için işleriz (KVKK md. 5/2-c, GDPR md. 6(1)(b)). Tanımlayıcınızı kullanan reklam ölçümü açık rızanıza dayanır (KVKK md. 5/1, GDPR md. 6(1)(a)). Kötüye kullanıma karşı sınırlamalar, hizmeti güvende tutmaya yönelik meşru menfaatimize dayanır (KVKK md. 5/2-f, GDPR md. 6(1)(f)).",
+          "Hesap, eşitleme, taslak hazırlama, fiş tarama, bağlantı paylaşma ve abonelik verilerini talep ettiğiniz hizmeti sunmak için işleriz (KVKK md. 5/2-c, GDPR md. 6(1)(b)). Reklam ölçümü açık rızanıza dayanır (KVKK md. 5/1, GDPR md. 6(1)(a)). Kötüye kullanıma karşı sınırlamalar, hizmeti güvende tutmaya yönelik meşru menfaatimize dayanır (KVKK md. 5/2-f, GDPR md. 6(1)(f)).",
           "Eşitlenen veriler ve paylaşılan belgeler Almanya'da saklanır. OpenAI, RevenueCat, Cloudflare ve Meta verileri Amerika Birleşik Devletleri'nde işleyebilir; bu aktarımlar KVKK md. 9'a ve GDPR standart sözleşme maddelerine dayanır."
         ]
       },
