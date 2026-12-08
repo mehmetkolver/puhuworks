@@ -5,7 +5,7 @@
     "support": "Podpora",
     "language": "Jazyk",
     "skip": "Přejít na obsah",
-    "updated": "Poslední aktualizace: 7. prosince 2026",
+    "updated": "Poslední aktualizace: 8. prosince 2026",
     "contact": "Kontaktujte nás",
     "copy": "© 2026 Puhu Software. Všechna práva vyhrazena."
   },
@@ -101,7 +101,8 @@
       {
         "h": "Informace o vašich zákaznících",
         "p": [
-          "O tom, jaké údaje o zákaznících do aplikace Bidpad zadáte, rozhodujete vy. Odpovídáte za to, že máte právo je uchovávat a používat. Když je synchronizace zapnutá, ukládáme je vaším jménem a pouze za účelem poskytování služby vám. Když sdílíte odkaz na dokument, je dokument včetně údajů o zákazníkovi, které jsou na něm vytištěny, uložen na našem serveru a může jej otevřít kdokoli, kdo má odkaz."
+          "O tom, jaké údaje o zákaznících do aplikace Bidpad zadáte, rozhodujete vy. Odpovídáte za to, že máte právo je uchovávat a používat. Když je synchronizace zapnutá, ukládáme je vaším jménem a pouze za účelem poskytování služby vám. Když sdílíte odkaz na dokument, je dokument včetně údajů o zákazníkovi, které jsou na něm vytištěny, uložen na našem serveru a může jej otevřít kdokoli, kdo má odkaz.",
+          "U těchto údajů jste správcem údajů vy a my jednáme jako váš zpracovatel, a to podle ustanovení o zpracování osobních údajů v našich podmínkách použití. Pokud se na nás některý z vašich zákazníků obrátí ohledně svých údajů, odkážeme jej na vás a pomůžeme vám odpovědět."
         ]
       },
       {
@@ -119,6 +120,20 @@
         ]
       },
       {
+        "h": "Zabezpečení",
+        "p": [
+          "Připojení mezi aplikací a naším serverem jsou šifrována. Váš klíč relace je uložen pouze v podobě převedené do nečitelného tvaru a protokol našeho serveru neobsahuje žádný obsah dokumentů. Přístup k serveru mají pouze lidé, kteří službu provozují. Sdílený odkaz nemá heslo, proto odkaz vypněte, když už není potřeba.",
+          "Žádný systém není zcela bezpečný. Pokud se porušení zabezpečení dotkne vašich osobních údajů, budeme vás a příslušné úřady informovat tak, jak vyžaduje zákon."
+        ]
+      },
+      {
+        "h": "Kdy můžeme data zpřístupnit",
+        "p": [
+          "Osobní údaje zpřístupňujeme úřadům pouze tehdy, když nám to ukládá zákon, například na základě platného soudního příkazu, a pouze v požadovaném rozsahu.",
+          "Pokud bude podnikání Bidpad převedeno na jinou firmu, data, která uchováváme, přejdou s ním a nadále se na ně vztahují tyto zásady. Převod předem oznámíme na této stránce a, pokud to bude možné, v aplikaci nebo e-mailem."
+        ]
+      },
+      {
         "h": "Děti",
         "p": [
           "Bidpad je nástroj pro firmy. Není určen pro nikoho mladšího 18 let a vědomě neshromažďuje data od dětí."
@@ -128,13 +143,22 @@
         "h": "Vaše práva",
         "p": [
           "Podle KVKK čl. 11 a GDPR máte právo vědět, zda jsou vaše data zpracovávána, požadovat informace, kopii, opravu, výmaz nebo omezení, vznést námitku, odvolat souhlas a požadovat náhradu škody.",
-          "Své žádosti zasílejte na adresu support@puhuworks.com; odpovídáme do 30 dnů. Stížnost můžete podat také u tureckého Úřadu pro ochranu osobních údajů nebo u dozorového úřadu ve vaší zemi EU."
+          "Své žádosti zasílejte na adresu support@puhuworks.com; odpovídáme do 30 dnů. Stížnost můžete podat také u tureckého Úřadu pro ochranu osobních údajů nebo u dozorového úřadu ve vaší zemi EU.",
+          "Nečiníme o vás rozhodnutí založená výhradně na automatizovaném zpracování, která mají právní nebo obdobně významné účinky. Návrhy napsané umělou inteligencí jsou doporučení, která před použitím zkontrolujete a upravíte."
+        ]
+      },
+      {
+        "h": "Obyvatelé Spojených států",
+        "p": [
+          "Osobní údaje neprodáváme. Měření reklam probíhá pouze tehdy, pokud je zapnete. Kdykoli je můžete vypnout v Nastavení › Soukromí › Měření reklam; tímto způsobem také odmítnete sdílení pro účely reklamy.",
+          "Ať žijete v kterémkoli státě, můžete se nás zeptat, jaké osobní údaje o vás uchováváme, požádat o kopii a požádat nás o jejich opravu nebo výmaz. Za podání žádosti s vámi nebudeme zacházet jinak. Napište na adresu support@puhuworks.com; abychom vaše data ochránili, můžeme vás požádat o potvrzení, že žádost pochází od vás, například tím, že napíšete z e-mailové adresy svého účtu. Svůj účet a jeho data můžete také smazat sami v Nastavení › Účet › Smazat účet. Pokud žádost odmítneme, můžete nás požádat o přezkoumání rozhodnutí tím, že odpovíte na naši odpověď."
         ]
       },
       {
         "h": "Změny",
         "p": [
-          "Pokud tyto zásady změníme, zveřejníme novou verzi na této stránce a aktualizujeme její datum."
+          "Pokud tyto zásady změníme, zveřejníme novou verzi na této stránce a aktualizujeme její datum.",
+          "Pokud je změna podstatná, oznámíme ji nejméně 15 dní předtím, než nabude účinnosti, na této stránce a, pokud to bude možné, v aplikaci nebo e-mailem."
         ]
       }
     ]
@@ -154,6 +178,12 @@
         ]
       },
       {
+        "h": "Kdo může Bidpad používat",
+        "p": [
+          "Bidpad je určen pro použití při podnikání. Musí vám být alespoň 18 let a musíte být způsobilí uzavřít závaznou smlouvu. Pokud Bidpad používáte za firmu nebo za jinou osobu, potvrzujete, že jste oprávněni tyto podmínky jejich jménem přijmout."
+        ]
+      },
+      {
         "h": "Za své dokumenty odpovídáte vy",
         "list": [
           "O tom, co bude v každé nabídce a faktuře, rozhodujete vy: údaje o vaší firmě, ceny, množství, sazba daně, podmínky a platební údaje. Každý dokument před odesláním zkontrolujte.",
@@ -170,6 +200,7 @@
         "list": [
           "Vytváření nabídek a faktur je zdarma a první 3 dokumenty (nabídky a faktury dohromady) můžete odeslat zdarma. Poté je k odeslání dokumentu potřeba Bidpad Pro. Pro zahrnuje také soubory PDF bez řádku „Vytvořeno v Bidpad“, automatická připomenutí faktur, úplné přehledy a exporty. Návrhy z hlasu a z fotografie mají denní limit, který je s Pro vyšší.",
           "K dispozici je měsíční a roční tarif; aktuální ceny se zobrazují v aplikaci a v obchodě ve vaší místní měně. Roční tarif může pro nové předplatitele začínat 7denním bezplatným zkušebním obdobím; pokud předplatné nezrušíte před koncem zkušebního období, bude tarif naúčtován.",
+          "Ceny předplatného můžeme změnit. Nová cena platí nejdříve od vašeho příštího obnovení. Obchod vás na to předem upozorní a tam, kde to jeho pravidla vyžadují, vás požádá o souhlas.",
           "Platba je při potvrzení nákupu stržena z vašeho Apple ID nebo účtu Google. Předplatné se automaticky obnovuje, pokud není zrušeno nejméně 24 hodin před koncem aktuálního období.",
           "Předplatné můžete spravovat a zrušit v nastavení předplatného v App Store nebo Google Play. Vrácení peněz se řídí pravidly obchodu a žádá se o ně prostřednictvím obchodu.",
           "Když předplatné skončí, vaše záznamy zůstanou ve vašem zařízení a můžete je dál otevírat, upravovat a exportovat jako zálohu; funkce Pro přestanou být dostupné."
@@ -193,7 +224,9 @@
       {
         "h": "Informace o vašich zákaznících",
         "p": [
-          "Odpovídáte za to, že máte právo uchovávat a používat údaje o zákaznících, které zadáte, a za zprávy, které svým zákazníkům posíláte. Dokumenty a zprávy se odesílají z vaší vlastní poštovní aplikace nebo aplikace pro zprávy, vaším jménem. Nepoužívejte Bidpad k odesílání zpráv, o které lidé nepožádali."
+          "Odpovídáte za to, že máte právo uchovávat a používat údaje o zákaznících, které zadáte, a za zprávy, které svým zákazníkům posíláte. Dokumenty a zprávy se odesílají z vaší vlastní poštovní aplikace nebo aplikace pro zprávy, vaším jménem. Nepoužívejte Bidpad k odesílání zpráv, o které lidé nepožádali.",
+          "U údajů o zákaznících a dokumentů, které v aplikaci Bidpad uchováváte, jste správcem údajů vy: rozhodujete o tom, proč a jak se používají. Pokud se dostanou na náš server (synchronizace, příprava návrhů, skenování účtenek, sdílené odkazy), jednáme jako váš zpracovatel. Zpracováváme je pouze proto, abychom poskytli službu, o kterou prostřednictvím aplikace žádáte, zachováváme o nich mlčenlivost, chráníme je vhodnými bezpečnostními opatřeními, využíváme pouze poskytovatele služeb uvedené v zásadách ochrany osobních údajů, pomáháme vám vyřizovat žádosti vašich zákazníků a smažeme je, když smažete svůj účet nebo odkaz vypnete. Pokud zákon vyžaduje, aby mezi vámi a námi byla uzavřena smlouva o zpracování osobních údajů, je touto smlouvou tento odstavec a zásady ochrany osobních údajů.",
+          "Potvrzujete, že jste svým zákazníkům poskytli informace, které vyžaduje zákon, a že máte zákonný důvod jejich údaje zadávat a používat. Pokud se na nás některý z vašich zákazníků obrátí ohledně svých údajů, odkážeme jej na vás."
         ]
       },
       {
@@ -216,7 +249,17 @@
         "list": [
           "Používejte aplikaci v souladu se zákonem a pro svou vlastní firmu.",
           "Nevytvářejte nepravdivé ani zavádějící dokumenty a nevydávejte se za jinou firmu.",
-          "Aplikaci nekopírujte, neprovádějte její zpětnou analýzu a nepokoušejte se obejít její ochranná opatření; službě pro přípravu návrhů neposílejte automatizované požadavky."
+          "Aplikaci nekopírujte, neprovádějte její zpětnou analýzu a nepokoušejte se obejít její ochranná opatření; službě pro přípravu návrhů neposílejte automatizované požadavky.",
+          "Nezadávejte informace, které nabídka, faktura nebo záznam o výdaji nepotřebuje, například informace o zdravotním stavu, čísla platebních karet, hesla nebo informace o dětech.",
+          "Zaznamenávejte pouze svůj vlastní hlas a nahrávejte pouze fotografie a dokumenty, které máte právo použít. Nepořizujte zvukové záznamy ani fotografie jiných lidí bez svolení, které vyžaduje zákon."
+        ]
+      },
+      {
+        "h": "Licence a vlastnictví",
+        "p": [
+          "Aplikace, její software, design a texty a také název a logo Bidpad patří Puhu Software a jsou chráněny zákonem. Poskytujeme vám osobní, omezenou, nevýhradní, nepřenosnou a odvolatelnou licenci k instalaci a používání aplikace v zařízeních, která vlastníte nebo máte pod kontrolou, a to za těchto podmínek. Žádné jiné právo na vás nepřechází.",
+          "Údaje o vaší firmě, zákazníci, dokumenty a fotografie zůstávají vaše. Dovolujete nám je ukládat, kopírovat, přenášet a zobrazovat pouze v rozsahu nezbytném k provozování služby pro vás (synchronizace, příprava návrhů, skenování účtenek a sdílené odkazy). Nepoužíváme je k reklamě ani k trénování modelů umělé inteligence.",
+          "Pokud nám pošlete nápady nebo zpětnou vazbu, můžeme je volně použít, aniž bychom vám za to cokoli dlužili."
         ]
       },
       {
@@ -228,13 +271,51 @@
       {
         "h": "Omezení odpovědnosti",
         "p": [
-          "Bidpad je poskytován „tak, jak je“. V rozsahu povoleném zákonem neodpovídáme za chyby v dokumentech, částkách nebo daních, za chyby v návrzích umělé inteligence, za spory s vašimi zákazníky, za ušlý příjem, za připomenutí, která nedorazí, ani za ztrátu dat ve vašem zařízení. Vaše zákonná práva spotřebitele tím nejsou dotčena."
+          "Bidpad je poskytován „tak, jak je“. V rozsahu povoleném zákonem neodpovídáme za chyby v dokumentech, částkách nebo daních, za chyby v návrzích umělé inteligence, za spory s vašimi zákazníky, za ušlý příjem, za připomenutí, která nedorazí, ani za ztrátu dat ve vašem zařízení. Vaše zákonná práva spotřebitele tím nejsou dotčena.",
+          "V rozsahu povoleném zákonem neposkytujeme žádnou záruku, že Bidpad bude fungovat bez přerušení, že bude bez chyb nebo že bude vhodný pro určitý účel, a neodpovídáme za nepřímé ani následné škody, včetně ušlého zisku, ušlých tržeb, ztráty obchodních příležitostí, ztráty dat a poškození dobré pověsti.",
+          "V rozsahu povoleném zákonem je naše celková odpovědnost vůči vám za všechny nároky související s aplikací Bidpad omezena na částku, kterou jste za Bidpad Pro zaplatili během 12 měsíců před událostí, která nárok způsobila, nebo na 50 amerických dolarů, podle toho, která částka je vyšší.",
+          "Nic v těchto podmínkách nevylučuje ani neomezuje odpovědnost, kterou zákon nedovoluje vyloučit nebo omezit, například odpovědnost za úmysl nebo hrubou nedbalost nebo za smrt či újmu na zdraví."
+        ]
+      },
+      {
+        "h": "Nároky způsobené vaším používáním",
+        "p": [
+          "Pokud proti nám někdo uplatní nárok kvůli dokumentům nebo zprávám, které jste vytvořili nebo odeslali, kvůli údajům o zákaznících, které jste zadali, kvůli vašemu jednání s vašimi zákazníky nebo proto, že jste porušili tyto podmínky nebo zákon, uhradíte nám v rozsahu povoleném zákonem škody, náklady a přiměřené náklady na právní zastoupení, které nám vzniknou."
+        ]
+      },
+      {
+        "h": "Pozastavení a ukončení",
+        "p": [
+          "Bidpad můžete kdykoli přestat používat tak, že aplikaci odeberete a, pokud jste se přihlásili, smažete svůj účet. Odebráním aplikace ani smazáním účtu se předplatné nezruší; zrušte je v obchodě.",
+          "Váš účet nebo váš přístup k online funkcím (synchronizace, příprava návrhů, skenování účtenek a sdílené odkazy) můžeme pozastavit nebo zrušit, pokud porušíte tyto podmínky, pokud vaše používání poškozuje službu nebo jiné lidi, nebo pokud to vyžaduje zákon. Pokud je to proveditelné, dáme vám vědět předem. Můžeme také změnit nebo ukončit některou funkci nebo službu; pokud službu ukončíme, oznámíme to předem, pokud to bude možné, abyste si mohli exportovat své záznamy.",
+          "Když je účet zrušen, data pro něj uložená na našem serveru se smažou a záznamy ve vašem zařízení tam zůstanou. Vrácení peněz se řídí pravidly obchodu. Oddíly o vlastnictví, odpovědnosti, nárocích způsobených vaším používáním, rozhodném právu a obecná ustanovení platí i po skončení těchto podmínek."
         ]
       },
       {
         "h": "Změny a kontakt",
         "p": [
-          "Pokud tyto podmínky změníme, zveřejníme aktuální verzi na této stránce a aktualizujeme její datum. S jakýmikoli dotazy se na nás obraťte."
+          "Pokud tyto podmínky změníme, zveřejníme aktuální verzi na této stránce a aktualizujeme její datum. S jakýmikoli dotazy se na nás obraťte.",
+          "Pokud je změna podstatná, oznámíme ji nejméně 15 dní předtím, než nabude účinnosti, na této stránce a, pokud to bude možné, v aplikaci nebo e-mailem. Pokud nesouhlasíte, přestaňte Bidpad používat a zrušte své předplatné před tímto datem. Používání aplikace Bidpad po tomto datu znamená, že nové podmínky přijímáte."
+        ]
+      },
+      {
+        "h": "Rozhodné právo a spory",
+        "p": [
+          "Tyto podmínky se řídí právem Turecké republiky. K řešení sporů souvisejících s aplikací Bidpad jsou příslušné soudy a exekuční úřady v Burse v Turecku.",
+          "Pokud jste spotřebitel, zůstává vám zachována ochrana, kterou vám poskytují ustanovení práva země, ve které žijete, od nichž se nelze smluvně odchýlit, a nárok můžete uplatnit také u tamních soudů nebo orgánů na ochranu spotřebitele. Nejprve nám prosím napište; většinu problémů lze vyřešit e-mailem."
+        ]
+      },
+      {
+        "h": "Obecná ustanovení",
+        "list": [
+          "Pokud bude některá část těchto podmínek shledána neplatnou, zbytek zůstává v platnosti.",
+          "Pokud některé právo neuplatníme ihned, nevzdáváme se ho tím.",
+          "Svá práva ani povinnosti z těchto podmínek nesmíte převést bez našeho písemného souhlasu. My můžeme ta svá převést na firmu, která převezme podnikání Bidpad, a pokud to uděláme, dáme vám vědět.",
+          "Neodpovídáme za zpoždění ani selhání způsobená událostmi mimo naši přiměřenou kontrolu, jako jsou výpadky u poskytovatelů hostingu, sítě, obchodu nebo umělé inteligence, výpadky elektřiny nebo internetu, přírodní katastrofy, válka nebo zásahy státních orgánů.",
+          "Nepoužívejte Bidpad tam, kde to zakazují sankce nebo předpisy o kontrole vývozu, které se vztahují na vás nebo na nás.",
+          "Oznámení o službě a o těchto podmínkách vám můžeme zasílat e-mailem, v aplikaci nebo na této stránce a považují se za písemná oznámení. Svá oznámení nám zasílejte na adresu support@puhuworks.com.",
+          "Tyto podmínky, zásady ochrany osobních údajů a, u stažení z App Store, standardní licenční smlouva s koncovým uživatelem společnosti Apple (Standard EULA) tvoří úplnou dohodu mezi vámi a námi o aplikaci Bidpad.",
+          "Tyto podmínky jsou zveřejněny v několika jazycích. Pokud se verze liší, platí anglická verze, ledaže právo vaší země stanoví jinak."
         ]
       },
       {

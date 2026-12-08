@@ -5,7 +5,7 @@
     "support": "Suporte",
     "language": "Idioma",
     "skip": "Ir para o conteúdo",
-    "updated": "Última atualização: 7 de dezembro de 2026",
+    "updated": "Última atualização: 8 de dezembro de 2026",
     "contact": "Fale conosco",
     "copy": "© 2026 Puhu Software. Todos os direitos reservados."
   },
@@ -101,7 +101,8 @@
       {
         "h": "Informações dos seus clientes",
         "p": [
-          "Você decide quais dados de clientes insere no Bidpad. Você é responsável por ter o direito de mantê-los e usá-los. Quando a sincronização está ativada, nós os armazenamos em seu nome e apenas para prestar o serviço a você. Quando você compartilha um link para um documento, o documento, incluindo os dados do cliente impressos nele, é armazenado no nosso servidor e pode ser aberto por qualquer pessoa que tenha o link."
+          "Você decide quais dados de clientes insere no Bidpad. Você é responsável por ter o direito de mantê-los e usá-los. Quando a sincronização está ativada, nós os armazenamos em seu nome e apenas para prestar o serviço a você. Quando você compartilha um link para um documento, o documento, incluindo os dados do cliente impressos nele, é armazenado no nosso servidor e pode ser aberto por qualquer pessoa que tenha o link.",
+          "Em relação a esses dados, você é o controlador e nós atuamos como seu operador, de acordo com as condições de tratamento de dados previstas nos nossos termos de uso. Se um dos seus clientes entrar em contato conosco a respeito dos dados dele, nós o encaminhamos a você e ajudamos você a responder."
         ]
       },
       {
@@ -119,6 +120,20 @@
         ]
       },
       {
+        "h": "Segurança",
+        "p": [
+          "As conexões entre o aplicativo e o nosso servidor são criptografadas. A sua chave de sessão é armazenada apenas em forma embaralhada, e o log do nosso servidor não contém nenhum conteúdo de documentos. O acesso ao servidor é limitado às pessoas que operam o serviço. Um link compartilhado não tem senha, portanto desative o link quando ele não for mais necessário.",
+          "Nenhum sistema é completamente seguro. Se um incidente de segurança afetar os seus dados pessoais, informaremos você e as autoridades competentes conforme a lei exige."
+        ]
+      },
+      {
+        "h": "Quando podemos divulgar dados",
+        "p": [
+          "Divulgamos dados pessoais a autoridades apenas quando a lei nos obriga, por exemplo por força de uma ordem judicial válida, e apenas na medida exigida.",
+          "Se o negócio do Bidpad for transferido a outra empresa, os dados que mantemos passam com ele e continuam sujeitos a esta política. Anunciaremos a transferência com antecedência nesta página e, quando pudermos, no aplicativo ou por e-mail."
+        ]
+      },
+      {
         "h": "Crianças",
         "p": [
           "O Bidpad é uma ferramenta para empresas. Ele não foi projetado para menores de 18 anos e não coleta conscientemente dados de crianças."
@@ -128,13 +143,22 @@
         "h": "Seus direitos",
         "p": [
           "Nos termos de KVKK Art. 11 e do RGPD, você tem o direito de saber se os seus dados são tratados, de solicitar informações, uma cópia, retificação, eliminação ou restrição, de se opor, de retirar o consentimento e de buscar indenização por danos.",
-          "Envie suas solicitações para support@puhuworks.com; respondemos em até 30 dias. Você também pode apresentar reclamação à Autoridade turca de Proteção de Dados Pessoais ou à autoridade de controle do seu país da UE."
+          "Envie suas solicitações para support@puhuworks.com; respondemos em até 30 dias. Você também pode apresentar reclamação à Autoridade turca de Proteção de Dados Pessoais ou à autoridade de controle do seu país da UE.",
+          "Não tomamos decisões sobre você exclusivamente por meios automatizados que produzam efeitos jurídicos ou efeitos significativos semelhantes. Os rascunhos escritos por IA são sugestões que você confere e altera antes de usar."
+        ]
+      },
+      {
+        "h": "Residentes nos Estados Unidos",
+        "p": [
+          "Não vendemos informações pessoais. A medição de anúncios só acontece se você a ativar. Você pode desativá-la a qualquer momento em Ajustes › Privacidade › Medição de anúncios; é também assim que você recusa o compartilhamento para fins de publicidade.",
+          "Seja qual for o estado em que você mora, pode nos perguntar quais informações pessoais mantemos sobre você, pedir uma cópia e pedir que as corrijamos ou excluamos. Não trataremos você de forma diferente por fazer uma solicitação. Escreva para support@puhuworks.com; para proteger os seus dados, podemos pedir que você confirme que a solicitação vem de você, por exemplo escrevendo a partir do endereço de e-mail da sua conta. Você também pode excluir por conta própria a sua conta e os dados dela em Ajustes › Conta › Excluir conta. Se recusarmos uma solicitação, você pode pedir que revisemos a decisão respondendo à nossa resposta."
         ]
       },
       {
         "h": "Alterações",
         "p": [
-          "Se alterarmos esta política, publicaremos a nova versão nesta página e atualizaremos a data dela."
+          "Se alterarmos esta política, publicaremos a nova versão nesta página e atualizaremos a data dela.",
+          "Se uma alteração for substancial, nós a anunciaremos pelo menos 15 dias antes de ela entrar em vigor, nesta página e, quando pudermos, no aplicativo ou por e-mail."
         ]
       }
     ]
@@ -154,6 +178,12 @@
         ]
       },
       {
+        "h": "Quem pode usar o Bidpad",
+        "p": [
+          "O Bidpad é feito para uso profissional. Você precisa ter pelo menos 18 anos e capacidade para celebrar um contrato vinculante. Se você usa o Bidpad para uma empresa ou para outra pessoa, confirma que está autorizado a aceitar estes termos em nome dela."
+        ]
+      },
+      {
         "h": "Seus documentos são de sua responsabilidade",
         "list": [
           "Você decide o que entra em cada orçamento e fatura: os dados da sua empresa, preços, quantidades, alíquota de imposto, condições e instruções de pagamento. Confira cada documento antes de enviá-lo.",
@@ -170,6 +200,7 @@
         "list": [
           "Criar orçamentos e faturas é gratuito, e você pode enviar seus 3 primeiros documentos (orçamentos e faturas somados) gratuitamente. Depois disso, enviar um documento exige o Bidpad Pro. O Pro também inclui PDFs sem a linha “Feito com Bidpad”, lembretes automáticos de faturas, relatórios completos e exportações. Os rascunhos por voz e por foto têm um limite diário, que é maior com o Pro.",
           "São oferecidos planos mensal e anual; os preços atuais são exibidos no aplicativo e na loja, na sua moeda local. O plano anual pode começar com um teste grátis de 7 dias para novos assinantes; se você não cancelar antes do fim do período de teste, o plano será cobrado.",
+          "Podemos alterar os preços da assinatura. Um novo preço não se aplica antes da sua próxima renovação. A loja avisa você com antecedência e, quando as regras dela exigem, pede o seu consentimento.",
           "O pagamento é cobrado no seu Apple ID ou na sua conta do Google na confirmação da compra. As assinaturas são renovadas automaticamente, a menos que sejam canceladas pelo menos 24 horas antes do fim do período atual.",
           "Você pode gerenciar e cancelar sua assinatura nos ajustes de assinaturas da App Store ou do Google Play. Os reembolsos seguem as regras da loja e são solicitados por meio dela.",
           "Quando uma assinatura termina, seus registros permanecem no seu dispositivo e você ainda pode abri-los, editá-los e exportá-los como backup; os recursos do Pro deixam de funcionar."
@@ -193,7 +224,9 @@
       {
         "h": "Informações dos seus clientes",
         "p": [
-          "Você é responsável por ter o direito de manter e usar os dados de clientes que insere, e pelas mensagens que envia aos seus clientes. Os documentos e as mensagens são enviados do seu próprio aplicativo de e-mail ou de mensagens, em seu nome. Não use o Bidpad para enviar mensagens que as pessoas não solicitaram."
+          "Você é responsável por ter o direito de manter e usar os dados de clientes que insere, e pelas mensagens que envia aos seus clientes. Os documentos e as mensagens são enviados do seu próprio aplicativo de e-mail ou de mensagens, em seu nome. Não use o Bidpad para enviar mensagens que as pessoas não solicitaram.",
+          "Quanto aos dados de clientes e aos documentos que você mantém no Bidpad, você é o controlador: você decide por que e como eles são usados. Quando eles chegam ao nosso servidor (sincronização, elaboração de rascunhos, escaneamento de recibos, links compartilhados), atuamos como seu operador. Nós os tratamos apenas para prestar o serviço que você solicita pelo aplicativo, nós os mantemos em sigilo e os protegemos com medidas de segurança adequadas, usamos apenas os prestadores de serviços indicados na política de privacidade, ajudamos você a responder às solicitações dos seus clientes e os excluímos quando você exclui a sua conta ou desativa o link. Quando a lei exigir um contrato de tratamento de dados entre você e nós, este parágrafo e a política de privacidade são esse contrato.",
+          "Você confirma que forneceu aos seus clientes as informações exigidas pela lei e que tem uma base legal para inserir e usar os dados deles. Se um dos seus clientes entrar em contato conosco a respeito dos dados dele, nós o encaminharemos a você."
         ]
       },
       {
@@ -216,7 +249,17 @@
         "list": [
           "Use o aplicativo de forma lícita e para a sua própria empresa.",
           "Não crie documentos falsos ou enganosos e não se faça passar por outra empresa.",
-          "Não copie o aplicativo, não faça engenharia reversa dele nem tente burlar suas medidas de proteção, e não envie solicitações automatizadas ao serviço de elaboração de rascunhos."
+          "Não copie o aplicativo, não faça engenharia reversa dele nem tente burlar suas medidas de proteção, e não envie solicitações automatizadas ao serviço de elaboração de rascunhos.",
+          "Não insira informações de que um orçamento, uma fatura ou um registro de despesa não precisa, como informações de saúde, números de cartões de pagamento, senhas ou informações sobre crianças.",
+          "Grave apenas a sua própria voz e faça o upload apenas de fotos e documentos que você tem o direito de usar. Não grave nem fotografe outras pessoas sem a permissão exigida pela lei."
+        ]
+      },
+      {
+        "h": "Licença e titularidade",
+        "p": [
+          "O aplicativo, seu software, seu design e seus textos, bem como o nome e o logotipo do Bidpad, pertencem à Puhu Software e são protegidos por lei. Concedemos a você uma licença pessoal, limitada, não exclusiva, intransferível e revogável para instalar e usar o aplicativo em dispositivos que você possui ou controla, de acordo com estes termos. Nenhum outro direito é transferido a você.",
+          "Os dados da sua empresa, seus clientes, seus documentos e suas fotos continuam sendo seus. Você nos autoriza a armazená-los, copiá-los, transmiti-los e exibi-los apenas na medida necessária para operar o serviço para você (sincronização, elaboração de rascunhos, escaneamento de recibos e links compartilhados). Não os usamos para publicidade nem para treinar modelos de IA.",
+          "Se você nos enviar ideias ou comentários, podemos usá-los livremente e sem dever nada a você."
         ]
       },
       {
@@ -228,13 +271,51 @@
       {
         "h": "Limitação de responsabilidade",
         "p": [
-          "O Bidpad é fornecido “no estado em que se encontra”. Na medida permitida pela lei, não nos responsabilizamos por erros em documentos, valores ou impostos, por falhas nos rascunhos de IA, por disputas com seus clientes, por perda de receita, por lembretes que não chegam ou por perda de dados no seu dispositivo. Seus direitos legais como consumidor não são afetados."
+          "O Bidpad é fornecido “no estado em que se encontra”. Na medida permitida pela lei, não nos responsabilizamos por erros em documentos, valores ou impostos, por falhas nos rascunhos de IA, por disputas com seus clientes, por perda de receita, por lembretes que não chegam ou por perda de dados no seu dispositivo. Seus direitos legais como consumidor não são afetados.",
+          "Na medida permitida pela lei, não damos nenhuma garantia de que o Bidpad funcionará sem interrupções, estará livre de erros ou será adequado a uma finalidade específica, e não nos responsabilizamos por danos indiretos ou consequenciais, incluindo lucros cessantes, perda de receita, perda de negócios, perda de dados e perda de reputação.",
+          "Na medida permitida pela lei, a nossa responsabilidade total perante você por todas as reivindicações relacionadas ao Bidpad se limita ao valor que você pagou pelo Bidpad Pro nos 12 meses anteriores ao evento que deu origem à reivindicação, ou a 50 dólares americanos, o que for maior.",
+          "Nada nestes termos exclui ou limita a responsabilidade que a lei não permite excluir ou limitar, como a responsabilidade por dolo ou culpa grave, ou por morte ou lesão corporal."
+        ]
+      },
+      {
+        "h": "Reivindicações causadas pelo seu uso",
+        "p": [
+          "Se alguém apresentar uma reivindicação contra nós por causa dos documentos ou mensagens que você criou ou enviou, dos dados de clientes que você inseriu, das suas relações com os seus clientes, ou porque você descumpriu estes termos ou a lei, você arcará com as indenizações, os custos e os honorários advocatícios razoáveis em que incorrermos, na medida permitida pela lei."
+        ]
+      },
+      {
+        "h": "Suspensão e encerramento",
+        "p": [
+          "Você pode parar de usar o Bidpad a qualquer momento removendo o aplicativo e, se tiver entrado na conta, excluindo a sua conta. Remover o aplicativo ou excluir a sua conta não cancela uma assinatura; cancele-a na loja.",
+          "Podemos suspender ou encerrar a sua conta, ou o seu acesso aos recursos on-line (sincronização, elaboração de rascunhos, escaneamento de recibos e links compartilhados), se você descumprir estes termos, se o seu uso prejudicar o serviço ou outras pessoas, ou se a lei exigir. Quando for viável, avisamos você antes. Também podemos alterar ou descontinuar um recurso ou o serviço; se descontinuarmos o serviço, anunciaremos isso com antecedência quando pudermos, para que você possa exportar os seus registros.",
+          "Quando uma conta é encerrada, os dados armazenados para ela no nosso servidor são excluídos e os registros no seu dispositivo permanecem nele. Os reembolsos seguem as regras da loja. As seções sobre titularidade, responsabilidade, reivindicações causadas pelo seu uso, lei aplicável e as disposições gerais continuam valendo depois que estes termos terminam."
         ]
       },
       {
         "h": "Alterações e contato",
         "p": [
-          "Se alterarmos estes termos, publicaremos a versão atual nesta página e atualizaremos a data dela. Fale conosco se tiver qualquer dúvida."
+          "Se alterarmos estes termos, publicaremos a versão atual nesta página e atualizaremos a data dela. Fale conosco se tiver qualquer dúvida.",
+          "Se uma alteração for substancial, nós a anunciaremos pelo menos 15 dias antes de ela entrar em vigor, nesta página e, quando pudermos, no aplicativo ou por e-mail. Se você não concordar, pare de usar o Bidpad e cancele a sua assinatura antes dessa data. Usar o Bidpad depois dessa data significa que você aceita os novos termos."
+        ]
+      },
+      {
+        "h": "Lei aplicável e disputas",
+        "p": [
+          "Estes termos são regidos pelas leis da República da Turquia. Os tribunais e os escritórios de execução de Bursa, Turquia, são competentes para as disputas relacionadas ao Bidpad.",
+          "Se você for consumidor, mantém as proteções imperativas da lei do país onde mora, e também pode apresentar uma reclamação perante os tribunais ou os órgãos de defesa do consumidor desse país. Por favor, escreva para nós primeiro; a maioria dos problemas pode ser resolvida por e-mail."
+        ]
+      },
+      {
+        "h": "Disposições gerais",
+        "list": [
+          "Se uma parte destes termos for considerada inválida, o restante continua em vigor.",
+          "Se não exercermos um direito de imediato, não abrimos mão dele.",
+          "Você não pode transferir os seus direitos ou deveres previstos nestes termos sem o nosso consentimento por escrito. Nós podemos transferir os nossos a uma empresa que assuma o negócio do Bidpad, e avisaremos você se isso acontecer.",
+          "Não somos responsáveis por atrasos ou falhas causados por eventos fora do nosso controle razoável, como interrupções em provedores de hospedagem, de rede, de loja ou de IA, falhas de energia ou de internet, desastres naturais, guerra ou atos de governo.",
+          "Não use o Bidpad onde isso for proibido por leis de sanções ou de controle de exportações que se apliquem a você ou a nós.",
+          "Podemos enviar a você avisos sobre o serviço e sobre estes termos por e-mail, no aplicativo ou nesta página, e eles valem como notificação por escrito. Envie os seus avisos para nós em support@puhuworks.com.",
+          "Estes termos, a política de privacidade e, para downloads feitos na App Store, o Contrato de Licença de Usuário Final Padrão da Apple (EULA padrão) são o acordo integral entre você e nós sobre o Bidpad.",
+          "Estes termos são publicados em vários idiomas. Se as versões divergirem, vale a versão em inglês, a menos que a lei do seu país disponha de outra forma."
         ]
       },
       {

@@ -5,7 +5,7 @@
     "support": "Destek",
     "language": "Dil",
     "skip": "İçeriğe geç",
-    "updated": "Son güncelleme: 7 Aralık 2026",
+    "updated": "Son güncelleme: 8 Aralık 2026",
     "contact": "Bize ulaşın",
     "copy": "© 2026 Puhu Software. Tüm hakları saklıdır."
   },
@@ -101,7 +101,8 @@
       {
         "h": "Müşterilerinizin bilgileri",
         "p": [
-          "Bidpad'e hangi müşteri bilgilerini gireceğinize siz karar verirsiniz. Bunları saklama ve kullanma hakkına sahip olmak sizin sorumluluğunuzdadır. Eşitleme açıkken bunları sizin adınıza ve yalnızca size hizmeti sunmak için saklarız. Bir belgenin bağlantısını paylaştığınızda belge, üzerinde yazılı müşteri bilgileriyle birlikte sunucumuzda saklanır ve bağlantıya sahip olan herkes tarafından açılabilir."
+          "Bidpad'e hangi müşteri bilgilerini gireceğinize siz karar verirsiniz. Bunları saklama ve kullanma hakkına sahip olmak sizin sorumluluğunuzdadır. Eşitleme açıkken bunları sizin adınıza ve yalnızca size hizmeti sunmak için saklarız. Bir belgenin bağlantısını paylaştığınızda belge, üzerinde yazılı müşteri bilgileriyle birlikte sunucumuzda saklanır ve bağlantıya sahip olan herkes tarafından açılabilir.",
+          "Bu bilgiler bakımından veri sorumlusu sizsiniz; biz, kullanım koşullarımızdaki veri işleme hükümleri çerçevesinde sizin veri işleyeniniz olarak hareket ederiz. Bir müşteriniz verileri hakkında bize ulaşırsa onu size yönlendirir ve yanıt vermenize yardımcı oluruz."
         ]
       },
       {
@@ -119,6 +120,20 @@
         ]
       },
       {
+        "h": "Güvenlik",
+        "p": [
+          "Uygulama ile sunucumuz arasındaki bağlantılar şifrelidir. Oturum anahtarınız yalnızca karıştırılmış biçimde saklanır ve sunucu günlüğümüzde belge içeriği bulunmaz. Sunucuya erişim, hizmeti işleten kişilerle sınırlıdır. Paylaşılan bir bağlantının parolası yoktur; bu yüzden artık gerekmeyen bağlantıyı kapatın.",
+          "Hiçbir sistem tümüyle güvenli değildir. Kişisel verilerinizi etkileyen bir ihlal olursa sizi ve yetkili makamları yasanın gerektirdiği şekilde bilgilendiririz."
+        ]
+      },
+      {
+        "h": "Verileri hangi durumlarda açıklayabiliriz",
+        "p": [
+          "Kişisel verileri makamlara yalnızca yasa bizi zorunlu kıldığında, örneğin geçerli bir mahkeme kararıyla, ve yalnızca gerektiği kadar açıklarız.",
+          "Bidpad işi başka bir şirkete devredilirse elimizdeki veriler de onunla birlikte geçer ve bu politikaya tabi kalır. Devri önceden bu sayfada ve mümkün olduğunda uygulamada ya da e-postayla duyururuz."
+        ]
+      },
+      {
         "h": "Çocuklar",
         "p": [
           "Bidpad işletmelere yönelik bir araçtır. 18 yaşından küçükler için tasarlanmamıştır ve çocuklardan bilerek veri toplamaz."
@@ -128,13 +143,22 @@
         "h": "Haklarınız",
         "p": [
           "KVKK md. 11 ve GDPR uyarınca; verilerinizin işlenip işlenmediğini öğrenme, bilgi, kopya, düzeltme, silme veya kısıtlama talep etme, itiraz etme, açık rızanızı geri alma ve zararların giderilmesini talep etme hakkına sahipsiniz.",
-          "Taleplerinizi support@puhuworks.com adresine gönderin; 30 gün içinde yanıt veririz. Ayrıca Kişisel Verileri Koruma Kurumu'na veya bulunduğunuz AB ülkesinin denetim makamına şikâyette bulunabilirsiniz."
+          "Taleplerinizi support@puhuworks.com adresine gönderin; 30 gün içinde yanıt veririz. Ayrıca Kişisel Verileri Koruma Kurumu'na veya bulunduğunuz AB ülkesinin denetim makamına şikâyette bulunabilirsiniz.",
+          "Hakkınızda, hukuki ya da benzer ölçüde önemli sonuçlar doğuran ve yalnızca otomatik yollarla alınan kararlar vermeyiz. Yapay zekânın yazdığı taslaklar, kullanmadan önce sizin denetleyip değiştirdiğiniz önerilerdir."
+        ]
+      },
+      {
+        "h": "Amerika Birleşik Devletleri'nde yaşayanlar",
+        "p": [
+          "Kişisel bilgileri satmayız. Reklam ölçümü yalnızca siz açarsanız yapılır. İstediğiniz zaman Ayarlar › Gizlilik › Reklam ölçümü bölümünden kapatabilirsiniz; reklam amaçlı paylaşımın dışında kalmanın yolu da budur.",
+          "Hangi eyalette yaşarsanız yaşayın, hakkınızda hangi kişisel bilgileri tuttuğumuzu sorabilir, bir kopyasını isteyebilir, düzeltilmesini ya da silinmesini talep edebilirsiniz. Talepte bulunduğunuz için size farklı davranmayız. support@puhuworks.com adresine yazın; verilerinizi korumak için talebin sizden geldiğini doğrulamanızı isteyebiliriz, örneğin hesabınızın e-posta adresinden yazmanızı. Hesabınızı ve verilerini Ayarlar › Hesap › Hesabı sil ile kendiniz de silebilirsiniz. Bir talebi reddedersek, yanıtımıza cevap yazarak kararı yeniden incelememizi isteyebilirsiniz."
         ]
       },
       {
         "h": "Değişiklikler",
         "p": [
-          "Bu politikayı değiştirirsek yeni sürümü bu sayfada yayımlar ve tarihini güncelleriz."
+          "Bu politikayı değiştirirsek yeni sürümü bu sayfada yayımlar ve tarihini güncelleriz.",
+          "Değişiklik esaslıysa, yürürlüğe girmesinden en az 15 gün önce bu sayfada ve mümkün olduğunda uygulamada ya da e-postayla duyururuz."
         ]
       }
     ]
@@ -154,6 +178,12 @@
         ]
       },
       {
+        "h": "Bidpad'i kimler kullanabilir",
+        "p": [
+          "Bidpad ticari kullanım için yapılmıştır. En az 18 yaşında ve bağlayıcı bir sözleşme yapma ehliyetine sahip olmanız gerekir. Bidpad'i bir şirket ya da başka bir kişi adına kullanıyorsanız, bu koşulları onun adına kabul etmeye yetkili olduğunuzu onaylarsınız."
+        ]
+      },
+      {
         "h": "Belgeleriniz sizin sorumluluğunuzdadır",
         "list": [
           "Her teklife ve faturaya ne yazılacağına siz karar verirsiniz: işletme bilgileriniz, fiyatlar, miktarlar, vergi oranı, koşullar ve ödeme talimatları. Her belgeyi göndermeden önce kontrol edin.",
@@ -170,6 +200,7 @@
         "list": [
           "Teklif ve fatura oluşturmak ücretsizdir; ilk 3 belgenizi (teklifler ve faturalar birlikte sayılır) ücretsiz gönderebilirsiniz. Bundan sonra belge göndermek için Bidpad Pro gerekir. Pro ayrıca “Bidpad ile hazırlandı” satırı olmayan PDF'leri, otomatik fatura hatırlatıcılarını, tam raporları ve dışa aktarımları içerir. Sesli ve fotoğraflı taslakların günlük bir sınırı vardır; bu sınır Pro'da daha yüksektir.",
           "Aylık ve yıllık planlar sunulur; güncel fiyatlar uygulamada ve mağazada yerel para biriminizle gösterilir. Yıllık plan, yeni aboneler için 7 günlük ücretsiz deneme süresiyle başlayabilir; deneme süresi bitmeden iptal etmezseniz planın ücreti tahsil edilir.",
+          "Abonelik fiyatlarını değiştirebiliriz. Yeni fiyat en erken bir sonraki yenilemenizden itibaren geçerli olur. Mağaza size önceden haber verir ve kurallarının gerektirdiği durumlarda onayınızı ister.",
           "Ödeme, satın alma onaylandığında Apple ID'nizden veya Google hesabınızdan tahsil edilir. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmediği sürece otomatik olarak yenilenir.",
           "Aboneliğinizi App Store veya Google Play abonelik ayarlarınızdan yönetebilir ve iptal edebilirsiniz. İadeler mağazanın kurallarına tabidir ve mağaza üzerinden talep edilir.",
           "Abonelik sona erdiğinde kayıtlarınız cihazınızda kalır; bunları açmaya, düzenlemeye ve yedek olarak dışa aktarmaya devam edebilirsiniz. Pro özellikleri durur."
@@ -193,7 +224,9 @@
       {
         "h": "Müşterilerinizin bilgileri",
         "p": [
-          "Girdiğiniz müşteri bilgilerini saklama ve kullanma hakkına sahip olmak sizin sorumluluğunuzdadır; müşterilerinize gönderdiğiniz mesajlardan da siz sorumlusunuz. Belgeler ve mesajlar, sizin adınıza, kendi e-posta veya mesajlaşma uygulamanızdan gönderilir. Bidpad'i, kişilerin talep etmediği mesajları göndermek için kullanmayın."
+          "Girdiğiniz müşteri bilgilerini saklama ve kullanma hakkına sahip olmak sizin sorumluluğunuzdadır; müşterilerinize gönderdiğiniz mesajlardan da siz sorumlusunuz. Belgeler ve mesajlar, sizin adınıza, kendi e-posta veya mesajlaşma uygulamanızdan gönderilir. Bidpad'i, kişilerin talep etmediği mesajları göndermek için kullanmayın.",
+          "Bidpad'de tuttuğunuz müşteri bilgileri ve belgeler bakımından veri sorumlusu sizsiniz: bunların hangi amaçla ve nasıl kullanılacağına siz karar verirsiniz. Bunlar sunucumuza ulaştığında (eşitleme, taslak hazırlama, fiş tarama, paylaşılan bağlantılar) biz sizin veri işleyeniniz olarak hareket ederiz. Bunları yalnızca uygulama üzerinden istediğiniz hizmeti sunmak için işler, gizli tutar, uygun güvenlik önlemleriyle korur, yalnızca gizlilik politikasında adı geçen hizmet sağlayıcıları kullanır, müşterilerinizden gelen talepleri yanıtlamanıza yardımcı olur ve hesabınızı sildiğinizde ya da bağlantıyı kapattığınızda sileriz. Yasanın sizinle aramızda bir veri işleme sözleşmesi aradığı durumlarda bu paragraf ve gizlilik politikası o sözleşmedir.",
+          "Müşterilerinize yasanın gerektirdiği bilgilendirmeyi yaptığınızı ve bilgilerini girmek ve kullanmak için hukuki bir sebebinizin bulunduğunu onaylarsınız. Bir müşteriniz verileri hakkında bize ulaşırsa onu size yönlendiririz."
         ]
       },
       {
@@ -216,7 +249,17 @@
         "list": [
           "Uygulamayı yasalara uygun biçimde ve kendi işletmeniz için kullanın.",
           "Sahte veya yanıltıcı belgeler oluşturmayın ve kendinizi başka bir işletme gibi göstermeyin.",
-          "Uygulamayı kopyalamayın, üzerinde tersine mühendislik yapmayın, koruma önlemlerini aşmaya çalışmayın ve taslak hazırlama hizmetine otomatik istekler göndermeyin."
+          "Uygulamayı kopyalamayın, üzerinde tersine mühendislik yapmayın, koruma önlemlerini aşmaya çalışmayın ve taslak hazırlama hizmetine otomatik istekler göndermeyin.",
+          "Bir teklifin, faturanın ya da masraf kaydının gerektirmediği bilgileri girmeyin; örneğin sağlık bilgileri, ödeme kartı numaraları, parolalar ya da çocuklara ait bilgiler.",
+          "Yalnızca kendi sesinizi kaydedin ve yalnızca kullanma hakkına sahip olduğunuz fotoğraf ve belgeleri yükleyin. Yasanın gerektirdiği izin olmadan başkalarının sesini kaydetmeyin, fotoğrafını çekmeyin."
+        ]
+      },
+      {
+        "h": "Lisans ve mülkiyet",
+        "p": [
+          "Uygulama, yazılımı, tasarımı ve metinleri ile Bidpad adı ve logosu Puhu Software'e aittir ve yasalarla korunur. Size, uygulamayı sahibi olduğunuz ya da denetiminizdeki cihazlara bu koşullar çerçevesinde kurmanız ve kullanmanız için kişisel, sınırlı, münhasır olmayan, devredilemez ve geri alınabilir bir lisans veririz. Size başka hiçbir hak geçmez.",
+          "İşletme bilgileriniz, müşterileriniz, belgeleriniz ve fotoğraflarınız sizin kalır. Bunları yalnızca hizmeti size sunmak için gerektiği ölçüde (eşitleme, taslak hazırlama, fiş tarama ve paylaşılan bağlantılar) saklamamıza, kopyalamamıza, iletmemize ve görüntülememize izin verirsiniz. Bunları reklam için ya da yapay zekâ modellerini eğitmek için kullanmayız.",
+          "Bize fikir ya da geri bildirim gönderirseniz bunları serbestçe ve size herhangi bir borç doğmadan kullanabiliriz."
         ]
       },
       {
@@ -228,13 +271,51 @@
       {
         "h": "Sorumluluğun sınırlandırılması",
         "p": [
-          "Bidpad “olduğu gibi” sunulur. Yasaların izin verdiği ölçüde; belgelerdeki, tutarlardaki veya vergilerdeki hatalardan, yapay zekâ taslaklarındaki yanlışlardan, müşterilerinizle aranızdaki anlaşmazlıklardan, gelir kaybından, ulaşmayan hatırlatıcılardan ve cihazınızdaki veri kaybından sorumlu değiliz. Tüketici olarak yasal haklarınız saklıdır."
+          "Bidpad “olduğu gibi” sunulur. Yasaların izin verdiği ölçüde; belgelerdeki, tutarlardaki veya vergilerdeki hatalardan, yapay zekâ taslaklarındaki yanlışlardan, müşterilerinizle aranızdaki anlaşmazlıklardan, gelir kaybından, ulaşmayan hatırlatıcılardan ve cihazınızdaki veri kaybından sorumlu değiliz. Tüketici olarak yasal haklarınız saklıdır.",
+          "Yasaların izin verdiği ölçüde; Bidpad'in kesintisiz, hatasız ya da belirli bir amaca uygun olacağına dair hiçbir garanti vermeyiz ve kâr kaybı, gelir kaybı, iş kaybı, veri kaybı ve itibar kaybı dahil dolaylı ya da sonuç olarak doğan zararlardan sorumlu değiliz.",
+          "Yasaların izin verdiği ölçüde; Bidpad ile bağlantılı bütün talepler için size karşı toplam sorumluluğumuz, talebe yol açan olaydan önceki 12 ayda Bidpad Pro için ödediğiniz tutarla ya da 50 ABD dolarıyla sınırlıdır; hangisi yüksekse o geçerlidir.",
+          "Bu koşullardaki hiçbir hüküm, yasanın kaldırılmasına ya da sınırlandırılmasına izin vermediği sorumluluğu kaldırmaz ya da sınırlandırmaz; örneğin kast ya da ağır ihmalden doğan sorumluluk ile ölüm ya da bedensel zarardan doğan sorumluluk."
+        ]
+      },
+      {
+        "h": "Kullanımınızdan doğan talepler",
+        "p": [
+          "Oluşturduğunuz ya da gönderdiğiniz belgeler ve mesajlar, girdiğiniz müşteri bilgileri, müşterilerinizle ilişkileriniz ya da bu koşulları veya yasayı ihlal etmeniz nedeniyle biri bize karşı bir talepte bulunursa; uğradığımız zararı, masrafları ve makul avukatlık ücretlerini yasaların izin verdiği ölçüde siz karşılarsınız."
+        ]
+      },
+      {
+        "h": "Askıya alma ve sona erme",
+        "p": [
+          "Uygulamayı kaldırarak ve giriş yaptıysanız hesabınızı silerek Bidpad'i kullanmayı istediğiniz zaman bırakabilirsiniz. Uygulamayı kaldırmak ya da hesabınızı silmek aboneliği iptal etmez; aboneliği mağazadan iptal edin.",
+          "Bu koşulları ihlal ederseniz, kullanımınız hizmete ya da başkalarına zarar verirse ya da yasa gerektirirse hesabınızı ya da çevrimiçi özelliklere (eşitleme, taslak hazırlama, fiş tarama ve paylaşılan bağlantılar) erişiminizi askıya alabilir ya da kapatabiliriz. Mümkün olduğunda önce size haber veririz. Ayrıca bir özelliği ya da hizmeti değiştirebilir ya da durdurabiliriz; hizmeti durdurursak, kayıtlarınızı dışa aktarabilmeniz için bunu mümkün olduğunda önceden duyururuz.",
+          "Bir hesap kapatıldığında onun için sunucumuzda saklanan veriler silinir, cihazınızdaki kayıtlar yerinde kalır. İadeler mağazanın kurallarına tabidir. Mülkiyet, sorumluluk, kullanımınızdan doğan talepler, geçerli hukuk ve genel hükümlere ilişkin bölümler bu koşullar sona erdikten sonra da geçerli kalır."
         ]
       },
       {
         "h": "Değişiklikler ve iletişim",
         "p": [
-          "Bu koşulları değiştirirsek güncel sürümü bu sayfada yayımlar ve tarihini güncelleriz. Sorularınız için bize ulaşın."
+          "Bu koşulları değiştirirsek güncel sürümü bu sayfada yayımlar ve tarihini güncelleriz. Sorularınız için bize ulaşın.",
+          "Değişiklik esaslıysa, yürürlüğe girmesinden en az 15 gün önce bu sayfada ve mümkün olduğunda uygulamada ya da e-postayla duyururuz. Kabul etmiyorsanız o tarihten önce Bidpad'i kullanmayı bırakın ve aboneliğinizi iptal edin. O tarihten sonra Bidpad'i kullanmanız yeni koşulları kabul ettiğiniz anlamına gelir."
+        ]
+      },
+      {
+        "h": "Geçerli hukuk ve uyuşmazlıklar",
+        "p": [
+          "Bu koşullar Türkiye Cumhuriyeti hukukuna tabidir. Bidpad ile bağlantılı uyuşmazlıklarda Bursa (Türkiye) mahkemeleri ve icra daireleri yetkilidir.",
+          "Tüketiciyseniz, yaşadığınız ülkenin hukukunun emredici korumalarından yararlanmaya devam edersiniz ve oradaki mahkemelere ya da tüketici kurumlarına da başvurabilirsiniz. Lütfen önce bize yazın; sorunların çoğu e-postayla çözülür."
+        ]
+      },
+      {
+        "h": "Genel hükümler",
+        "list": [
+          "Bu koşulların bir bölümü geçersiz bulunursa geri kalanı yürürlükte kalır.",
+          "Bir hakkımızı hemen kullanmamamız o haktan vazgeçtiğimiz anlamına gelmez.",
+          "Bu koşullardan doğan haklarınızı ve yükümlülüklerinizi yazılı onayımız olmadan devredemezsiniz. Biz kendi hak ve yükümlülüklerimizi Bidpad işini devralan bir şirkete devredebiliriz; devredersek size haber veririz.",
+          "Makul denetimimiz dışındaki olaylardan kaynaklanan gecikme ve aksamalardan sorumlu değiliz; örneğin barındırma, ağ, mağaza ya da yapay zekâ sağlayıcılarındaki kesintiler, elektrik ya da internet arızaları, doğal afetler, savaş ya da devlet işlemleri.",
+          "Sizin ya da bizim tabi olduğumuz yaptırım ya da ihracat denetimi yasalarının yasakladığı yerlerde Bidpad'i kullanmayın.",
+          "Hizmete ve bu koşullara ilişkin bildirimleri size e-postayla, uygulamada ya da bu sayfada yapabiliriz; bunlar yazılı bildirim sayılır. Siz bildirimlerinizi support@puhuworks.com adresine gönderin.",
+          "Bu koşullar, gizlilik politikası ve App Store'dan indirmeler için Apple'ın Standart EULA'sı, Bidpad hakkında sizinle aramızdaki sözleşmenin tamamıdır.",
+          "Bu koşullar birkaç dilde yayımlanır. Sürümler arasında fark olursa, ülkenizin hukuku aksini öngörmedikçe İngilizce sürüm geçerlidir."
         ]
       },
       {

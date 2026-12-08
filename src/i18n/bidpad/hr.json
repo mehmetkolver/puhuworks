@@ -5,7 +5,7 @@
     "support": "Podrška",
     "language": "Jezik",
     "skip": "Preskoči na sadržaj",
-    "updated": "Zadnje ažuriranje: 7. prosinca 2026.",
+    "updated": "Zadnje ažuriranje: 8. prosinca 2026.",
     "contact": "Kontaktirajte nas",
     "copy": "© 2026 Puhu Software. Sva prava pridržana."
   },
@@ -101,7 +101,8 @@
       {
         "h": "Podaci o vašim klijentima",
         "p": [
-          "Vi odlučujete koje podatke o klijentima unosite u Bidpad. Odgovorni ste za to da imate pravo čuvati ih i upotrebljavati. Kada je sinkronizacija uključena, pohranjujemo ih u vaše ime i samo radi pružanja usluge vama. Kada podijelite poveznicu na dokument, dokument se, zajedno s podacima o klijentu ispisanima na njemu, pohranjuje na našem poslužitelju i može ga otvoriti svatko tko ima poveznicu."
+          "Vi odlučujete koje podatke o klijentima unosite u Bidpad. Odgovorni ste za to da imate pravo čuvati ih i upotrebljavati. Kada je sinkronizacija uključena, pohranjujemo ih u vaše ime i samo radi pružanja usluge vama. Kada podijelite poveznicu na dokument, dokument se, zajedno s podacima o klijentu ispisanima na njemu, pohranjuje na našem poslužitelju i može ga otvoriti svatko tko ima poveznicu.",
+          "Za te ste podatke vi voditelj obrade, a mi djelujemo kao vaš izvršitelj obrade, prema odredbama o obradi podataka u našim uvjetima korištenja. Ako nam se neki od vaših klijenata obrati u vezi sa svojim podacima, upućujemo ga na vas i pomažemo vam odgovoriti."
         ]
       },
       {
@@ -119,6 +120,20 @@
         ]
       },
       {
+        "h": "Sigurnost",
+        "p": [
+          "Veze između aplikacije i našeg poslužitelja šifrirane su. Vaš ključ sesije pohranjuje se samo pretvoren u nečitljiv oblik, a zapisnik našeg poslužitelja ne sadržava sadržaj dokumenata. Pristup poslužitelju ograničen je na osobe koje upravljaju uslugom. Podijeljena poveznica nema lozinku, stoga isključite poveznicu kada više nije potrebna.",
+          "Nijedan sustav nije potpuno siguran. Ako povreda zahvati vaše osobne podatke, obavijestit ćemo vas i nadležna tijela kako zakon zahtijeva."
+        ]
+      },
+      {
+        "h": "Kada smijemo otkriti podatke",
+        "p": [
+          "Osobne podatke otkrivamo tijelima vlasti samo kada nas na to obvezuje zakon, primjerice na temelju valjanog sudskog naloga, i samo u potrebnom opsegu.",
+          "Ako se poslovanje Bidpada prenese na drugu tvrtku, podaci koje čuvamo prelaze s njim i na njih se i dalje primjenjuju ova pravila. Prijenos ćemo unaprijed najaviti na ovoj stranici i, kada to možemo, u aplikaciji ili e-poštom."
+        ]
+      },
+      {
         "h": "Djeca",
         "p": [
           "Bidpad je alat za tvrtke. Nije namijenjen osobama mlađima od 18 godina i svjesno ne prikuplja podatke od djece."
@@ -128,13 +143,22 @@
         "h": "Vaša prava",
         "p": [
           "Prema KVKK čl. 11 i uredbi GDPR imate pravo znati obrađuju li se vaši podaci, zatražiti informacije, kopiju, ispravak, brisanje ili ograničenje, uložiti prigovor, povući privolu i tražiti naknadu štete.",
-          "Svoje zahtjeve šaljite na support@puhuworks.com; odgovaramo u roku od 30 dana. Možete se žaliti i turskom Tijelu za zaštitu osobnih podataka ili nadzornom tijelu svoje države u EU-u."
+          "Svoje zahtjeve šaljite na support@puhuworks.com; odgovaramo u roku od 30 dana. Možete se žaliti i turskom Tijelu za zaštitu osobnih podataka ili nadzornom tijelu svoje države u EU-u.",
+          "Ne donosimo odluke o vama isključivo automatiziranim sredstvima koje imaju pravne ili slično značajne učinke. Nacrti koje napiše umjetna inteligencija prijedlozi su koje provjeravate i mijenjate prije nego što ih upotrijebite."
+        ]
+      },
+      {
+        "h": "Stanovnici Sjedinjenih Američkih Država",
+        "p": [
+          "Ne prodajemo osobne podatke. Mjerenje oglasa odvija se samo ako ga uključite. Možete ga isključiti u bilo kojem trenutku u Postavke › Privatnost › Mjerenje oglasa; time se ujedno isključujete iz dijeljenja u svrhu oglašavanja.",
+          "U kojoj god saveznoj državi živite, možete nas pitati koje osobne podatke o vama čuvamo, zatražiti kopiju te zatražiti da ih ispravimo ili izbrišemo. Nećemo prema vama postupati drukčije zato što ste podnijeli zahtjev. Pišite na support@puhuworks.com; radi zaštite vaših podataka možemo vas zamoliti da potvrdite da zahtjev dolazi od vas, primjerice tako da pišete s adrese e-pošte svojeg korisničkog računa. Svoj korisnički račun i njegove podatke možete i sami izbrisati u Postavke › Račun korisnika › Obriši korisnički račun. Ako odbijemo zahtjev, možete zatražiti da preispitamo odluku tako da odgovorite na naš odgovor."
         ]
       },
       {
         "h": "Izmjene",
         "p": [
-          "Ako promijenimo ova pravila, objavit ćemo novu verziju na ovoj stranici i ažurirati njezin datum."
+          "Ako promijenimo ova pravila, objavit ćemo novu verziju na ovoj stranici i ažurirati njezin datum.",
+          "Ako je izmjena bitna, najavit ćemo je najmanje 15 dana prije nego što stupi na snagu, na ovoj stranici i, kada to možemo, u aplikaciji ili e-poštom."
         ]
       }
     ]
@@ -154,6 +178,12 @@
         ]
       },
       {
+        "h": "Tko smije upotrebljavati Bidpad",
+        "p": [
+          "Bidpad je namijenjen poslovnoj upotrebi. Morate imati najmanje 18 godina i biti sposobni sklopiti obvezujući ugovor. Ako Bidpad upotrebljavate za tvrtku ili za drugu osobu, potvrđujete da ste ovlašteni prihvatiti ove uvjete u njihovo ime."
+        ]
+      },
+      {
         "h": "Za svoje dokumente odgovarate vi",
         "list": [
           "Vi odlučujete što ulazi u svaku ponudu i svaki račun: podaci o vašoj tvrtki, cijene, količine, porezna stopa, uvjeti i upute za plaćanje. Provjerite svaki dokument prije nego što ga pošaljete.",
@@ -170,6 +200,7 @@
         "list": [
           "Izrada ponuda i računa besplatna je, a prva 3 dokumenta (ponude i računi zajedno) možete poslati besplatno. Nakon toga za slanje dokumenta potreban je Bidpad Pro. Pro uključuje i PDF-ove bez retka „Izrađeno u Bidpadu”, automatske podsjetnike za račune, potpune izvještaje i izvoze. Nacrti iz glasa i iz fotografije imaju dnevno ograničenje, koje je uz Pro veće.",
           "Nude se mjesečni i godišnji plan; trenutačne cijene prikazane su u aplikaciji i u trgovini u vašoj lokalnoj valuti. Godišnji plan može za nove pretplatnike započeti besplatnim probnim razdobljem od 7 dana; ako ne otkažete prije isteka probnog razdoblja, plan se naplaćuje.",
+          "Možemo promijeniti cijene pretplate. Nova cijena primjenjuje se najranije od vaše sljedeće obnove. Trgovina vas o tome unaprijed obavještava i, ako to njezina pravila zahtijevaju, traži vašu suglasnost.",
           "Plaćanje se pri potvrdi kupnje naplaćuje putem vašeg Apple ID-a ili korisničkog računa Google. Pretplate se automatski obnavljaju ako se ne otkažu najmanje 24 sata prije kraja tekućeg razdoblja.",
           "Pretplatom možete upravljati i otkazati je u postavkama pretplata u trgovini App Store ili Google Play. Povrati novca slijede pravila trgovine i traže se putem trgovine.",
           "Kada pretplata završi, vaši zapisi ostaju na vašem uređaju i dalje ih možete otvarati, uređivati i izvoziti kao sigurnosnu kopiju; značajke Pro prestaju biti dostupne."
@@ -193,7 +224,9 @@
       {
         "h": "Podaci o vašim klijentima",
         "p": [
-          "Odgovorni ste za to da imate pravo čuvati i upotrebljavati podatke o klijentima koje unosite te za poruke koje šaljete svojim klijentima. Dokumenti i poruke šalju se iz vaše vlastite aplikacije za e-poštu ili poruke, u vaše ime. Nemojte upotrebljavati Bidpad za slanje poruka koje ljudi nisu tražili."
+          "Odgovorni ste za to da imate pravo čuvati i upotrebljavati podatke o klijentima koje unosite te za poruke koje šaljete svojim klijentima. Dokumenti i poruke šalju se iz vaše vlastite aplikacije za e-poštu ili poruke, u vaše ime. Nemojte upotrebljavati Bidpad za slanje poruka koje ljudi nisu tražili.",
+          "Za podatke o klijentima i dokumente koje čuvate u aplikaciji Bidpad vi ste voditelj obrade: vi odlučujete zašto i kako se upotrebljavaju. Kada dođu na naš poslužitelj (sinkronizacija, izrada nacrta, skeniranje računa za troškove, podijeljene poveznice), mi djelujemo kao vaš izvršitelj obrade. Obrađujemo ih samo kako bismo pružili uslugu koju tražite putem aplikacije, čuvamo ih povjerljivima, štitimo ih odgovarajućim sigurnosnim mjerama, koristimo se samo pružateljima usluga navedenima u pravilima privatnosti, pomažemo vam odgovoriti na zahtjeve vaših klijenata i brišemo ih kada izbrišete svoj korisnički račun ili isključite poveznicu. Ako zakon zahtijeva ugovor o obradi podataka između vas i nas, taj ugovor čine ovaj stavak i pravila privatnosti.",
+          "Potvrđujete da ste svojim klijentima dali informacije koje zakon zahtijeva i da imate zakonitu osnovu za unos i upotrebu njihovih podataka. Ako nam se neki od vaših klijenata obrati u vezi sa svojim podacima, uputit ćemo ga na vas."
         ]
       },
       {
@@ -216,7 +249,17 @@
         "list": [
           "Upotrebljavajte aplikaciju zakonito i za vlastitu tvrtku.",
           "Nemojte izrađivati lažne ili obmanjujuće dokumente i nemojte se predstavljati kao druga tvrtka.",
-          "Nemojte kopirati aplikaciju, provoditi obrnuti inženjering nad njom niti pokušavati zaobići njezine mjere zaštite te nemojte slati automatizirane zahtjeve usluzi za izradu nacrta."
+          "Nemojte kopirati aplikaciju, provoditi obrnuti inženjering nad njom niti pokušavati zaobići njezine mjere zaštite te nemojte slati automatizirane zahtjeve usluzi za izradu nacrta.",
+          "Nemojte unositi podatke koji ponudi, računu ili zapisu o trošku nisu potrebni, kao što su podaci o zdravlju, brojevi platnih kartica, lozinke ili podaci o djeci.",
+          "Snimajte samo vlastiti glas i prenosite samo fotografije i dokumente koje imate pravo upotrebljavati. Nemojte snimati ni fotografirati druge osobe bez dopuštenja koje zakon zahtijeva."
+        ]
+      },
+      {
+        "h": "Licenca i vlasništvo",
+        "p": [
+          "Aplikacija, njezin softver, dizajn i tekstovi te naziv i logotip Bidpad pripadaju tvrtki Puhu Software i zaštićeni su zakonom. Dajemo vam osobnu, ograničenu, neisključivu, neprenosivu i opozivu licencu za instalaciju i upotrebu aplikacije na uređajima koji su u vašem vlasništvu ili pod vašim nadzorom, u skladu s ovim uvjetima. Nijedno drugo pravo ne prelazi na vas.",
+          "Podaci o vašoj tvrtki, klijenti, dokumenti i fotografije ostaju vaši. Dopuštate nam da ih pohranjujemo, kopiramo, prenosimo i prikazujemo samo u mjeri potrebnoj za pružanje usluge vama (sinkronizacija, izrada nacrta, skeniranje računa za troškove i podijeljene poveznice). Ne upotrebljavamo ih za oglašavanje ni za treniranje modela umjetne inteligencije.",
+          "Ako nam pošaljete ideje ili povratne informacije, možemo ih slobodno upotrebljavati, a da vam pritom ništa ne dugujemo."
         ]
       },
       {
@@ -228,13 +271,51 @@
       {
         "h": "Ograničenje odgovornosti",
         "p": [
-          "Bidpad se pruža „kakav jest”. U mjeri u kojoj je to dopušteno zakonom, ne odgovaramo za pogreške u dokumentima, iznosima ili porezima, za pogreške u nacrtima umjetne inteligencije, za sporove s vašim klijentima, za izgubljeni prihod, za podsjetnike koji ne stignu ni za gubitak podataka na vašem uređaju. To ne utječe na vaša zakonska prava kao potrošača."
+          "Bidpad se pruža „kakav jest”. U mjeri u kojoj je to dopušteno zakonom, ne odgovaramo za pogreške u dokumentima, iznosima ili porezima, za pogreške u nacrtima umjetne inteligencije, za sporove s vašim klijentima, za izgubljeni prihod, za podsjetnike koji ne stignu ni za gubitak podataka na vašem uređaju. To ne utječe na vaša zakonska prava kao potrošača.",
+          "U mjeri u kojoj je to dopušteno zakonom, ne jamčimo da će Bidpad raditi bez prekida, da će biti bez pogrešaka ili da će biti prikladan za određenu svrhu te ne odgovaramo za neizravne ili posljedične gubitke, uključujući izgubljenu dobit, izgubljeni prihod, izgubljene poslove, izgubljene podatke i gubitak ugleda.",
+          "U mjeri u kojoj je to dopušteno zakonom, naša ukupna odgovornost prema vama za sve zahtjeve povezane s aplikacijom Bidpad ograničena je na iznos koji ste platili za Bidpad Pro u 12 mjeseci prije događaja koji je prouzročio zahtjev ili na 50 američkih dolara, ovisno o tome koji je iznos veći.",
+          "Ništa u ovim uvjetima ne isključuje niti ograničava odgovornost koju zakon ne dopušta isključiti ili ograničiti, kao što je odgovornost za namjeru ili krajnju nepažnju ili za smrt ili tjelesnu ozljedu."
+        ]
+      },
+      {
+        "h": "Zahtjevi prouzročeni vašom upotrebom",
+        "p": [
+          "Ako netko protiv nas podnese zahtjev zbog dokumenata ili poruka koje ste izradili ili poslali, podataka o klijentima koje ste unijeli, vaših odnosa s vašim klijentima ili zato što ste prekršili ove uvjete ili zakon, nadoknadit ćete nam štetu, troškove i razumne troškove pravnog zastupanja koji nam nastanu, u mjeri u kojoj je to dopušteno zakonom."
+        ]
+      },
+      {
+        "h": "Obustava i prestanak",
+        "p": [
+          "Bidpad možete prestati upotrebljavati u bilo kojem trenutku tako da uklonite aplikaciju i, ako ste se prijavili, izbrišete svoj korisnički račun. Uklanjanjem aplikacije ili brisanjem korisničkog računa pretplata se ne otkazuje; otkažite je u trgovini.",
+          "Možemo obustaviti ili zatvoriti vaš korisnički račun ili vaš pristup mrežnim značajkama (sinkronizacija, izrada nacrta, skeniranje računa za troškove i podijeljene poveznice) ako prekršite ove uvjete, ako vaša upotreba šteti usluzi ili drugim osobama ili ako to zahtijeva zakon. Kada je to izvedivo, prethodno vas o tome obavještavamo. Možemo i promijeniti ili ukinuti neku značajku ili uslugu; ako ukinemo uslugu, to ćemo najaviti unaprijed kada to možemo, kako biste mogli izvesti svoje zapise.",
+          "Kada se korisnički račun zatvori, podaci pohranjeni za njega na našem poslužitelju brišu se, a zapisi na vašem uređaju ostaju ondje. Povrati novca slijede pravila trgovine. Odjeljci o vlasništvu, odgovornosti, zahtjevima prouzročenima vašom upotrebom, mjerodavnom pravu i općim odredbama primjenjuju se i nakon prestanka ovih uvjeta."
         ]
       },
       {
         "h": "Izmjene i kontakt",
         "p": [
-          "Ako promijenimo ove uvjete, objavit ćemo važeću verziju na ovoj stranici i ažurirati njezin datum. Obratite nam se sa svim pitanjima."
+          "Ako promijenimo ove uvjete, objavit ćemo važeću verziju na ovoj stranici i ažurirati njezin datum. Obratite nam se sa svim pitanjima.",
+          "Ako je izmjena bitna, najavit ćemo je najmanje 15 dana prije nego što stupi na snagu, na ovoj stranici i, kada to možemo, u aplikaciji ili e-poštom. Ako se ne slažete, prestanite upotrebljavati Bidpad i otkažite pretplatu prije tog datuma. Upotreba aplikacije Bidpad nakon tog datuma znači da prihvaćate nove uvjete."
+        ]
+      },
+      {
+        "h": "Mjerodavno pravo i sporovi",
+        "p": [
+          "Na ove uvjete primjenjuje se pravo Republike Turske. Za sporove povezane s aplikacijom Bidpad nadležni su sudovi i ovršni uredi u Bursi u Turskoj.",
+          "Ako ste potrošač, zadržavate zaštitu koju vam pružaju prisilne odredbe prava države u kojoj živite, a zahtjev možete podnijeti i tamošnjim sudovima ili tijelima za zaštitu potrošača. Najprije nam pišite; većina se problema može riješiti e-poštom."
+        ]
+      },
+      {
+        "h": "Opće odredbe",
+        "list": [
+          "Ako se utvrdi da je neki dio ovih uvjeta nevaljan, ostatak ostaje na snazi.",
+          "Ako neko pravo ne ostvarimo odmah, time ga se ne odričemo.",
+          "Svoja prava ili obveze iz ovih uvjeta ne smijete prenijeti bez naše pisane suglasnosti. Mi svoja možemo prenijeti na tvrtku koja preuzme poslovanje Bidpada, a ako to učinimo, obavijestit ćemo vas.",
+          "Ne odgovaramo za kašnjenja ili smetnje prouzročene događajima izvan naše razumne kontrole, kao što su prekidi u radu pružatelja usluga smještaja poslužitelja, mreže, trgovine ili umjetne inteligencije, nestanci struje ili interneta, prirodne katastrofe, rat ili postupci državnih tijela.",
+          "Nemojte upotrebljavati Bidpad ondje gdje to zabranjuju sankcije ili propisi o kontroli izvoza koji se primjenjuju na vas ili na nas.",
+          "Obavijesti o usluzi i ovim uvjetima možemo vam slati e-poštom, u aplikaciji ili na ovoj stranici i one se smatraju pisanom obaviješću. Svoje obavijesti šaljite nam na support@puhuworks.com.",
+          "Ovi uvjeti, pravila privatnosti i, za preuzimanja iz trgovine App Store, Appleov standardni licencni ugovor s krajnjim korisnikom (Standard EULA) čine cjelokupan ugovor između vas i nas o aplikaciji Bidpad.",
+          "Ovi su uvjeti objavljeni na više jezika. Ako se verzije razlikuju, primjenjuje se engleska verzija, osim ako pravo vaše države određuje drukčije."
         ]
       },
       {

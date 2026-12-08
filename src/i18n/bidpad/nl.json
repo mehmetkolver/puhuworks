@@ -5,7 +5,7 @@
     "support": "Ondersteuning",
     "language": "Taal",
     "skip": "Ga naar de inhoud",
-    "updated": "Laatst bijgewerkt: 7 december 2026",
+    "updated": "Laatst bijgewerkt: 8 december 2026",
     "contact": "Neem contact met ons op",
     "copy": "© 2026 Puhu Software. Alle rechten voorbehouden."
   },
@@ -101,7 +101,8 @@
       {
         "h": "Gegevens van uw klanten",
         "p": [
-          "U bepaalt welke klantgegevens u in Bidpad invoert. U bent ervoor verantwoordelijk dat u het recht hebt om ze te bewaren en te gebruiken. Wanneer synchronisatie aan staat, slaan wij ze namens u op en alleen om de dienst aan u te leveren. Wanneer u een link naar een document deelt, wordt het document, inclusief de klantgegevens die erop staan, op onze server opgeslagen en kan iedereen die de link heeft het openen."
+          "U bepaalt welke klantgegevens u in Bidpad invoert. U bent ervoor verantwoordelijk dat u het recht hebt om ze te bewaren en te gebruiken. Wanneer synchronisatie aan staat, slaan wij ze namens u op en alleen om de dienst aan u te leveren. Wanneer u een link naar een document deelt, wordt het document, inclusief de klantgegevens die erop staan, op onze server opgeslagen en kan iedereen die de link heeft het openen.",
+          "Voor deze gegevens bent u de verwerkingsverantwoordelijke en treden wij op als uw verwerker, volgens de verwerkersbepalingen in onze gebruiksvoorwaarden. Als een van uw klanten contact met ons opneemt over zijn gegevens, verwijzen wij hem naar u door en helpen wij u te antwoorden."
         ]
       },
       {
@@ -119,6 +120,20 @@
         ]
       },
       {
+        "h": "Beveiliging",
+        "p": [
+          "Verbindingen tussen de app en onze server zijn versleuteld. Uw sessiesleutel wordt alleen in onleesbaar gemaakte vorm opgeslagen, en ons serverlogboek bevat geen inhoud van documenten. De toegang tot de server is beperkt tot de mensen die de dienst beheren. Een gedeelde link heeft geen wachtwoord; schakel een link dus uit wanneer deze niet meer nodig is.",
+          "Geen enkel systeem is volledig veilig. Als een beveiligingsinbreuk uw persoonsgegevens raakt, informeren wij u en de bevoegde autoriteiten zoals de wet vereist."
+        ]
+      },
+      {
+        "h": "Wanneer wij gegevens mogen verstrekken",
+        "p": [
+          "Wij verstrekken persoonsgegevens alleen aan autoriteiten wanneer de wet ons daartoe verplicht, bijvoorbeeld op grond van een geldig rechterlijk bevel, en alleen voor zover dat vereist is.",
+          "Als de activiteiten van Bidpad aan een ander bedrijf worden overgedragen, gaan de gegevens die wij bewaren mee en blijven zij onder dit beleid vallen. Wij kondigen de overdracht vooraf aan op deze pagina en, waar wij kunnen, in de app of per e-mail."
+        ]
+      },
+      {
         "h": "Kinderen",
         "p": [
           "Bidpad is een hulpmiddel voor bedrijven. Het is niet ontworpen voor personen jonger dan 18 jaar en verzamelt niet bewust gegevens van kinderen."
@@ -128,13 +143,22 @@
         "h": "Uw rechten",
         "p": [
           "Op grond van KVKK Art. 11 en de AVG hebt u het recht om te weten of uw gegevens worden verwerkt, om informatie, een kopie, rectificatie, wissing of beperking te vragen, om bezwaar te maken, om toestemming in te trekken en om vergoeding van schade te vorderen.",
-          "Stuur uw verzoeken naar support@puhuworks.com; wij antwoorden binnen 30 dagen. U kunt ook een klacht indienen bij de Turkse autoriteit voor de bescherming van persoonsgegevens of bij de toezichthoudende autoriteit van uw EU-land."
+          "Stuur uw verzoeken naar support@puhuworks.com; wij antwoorden binnen 30 dagen. U kunt ook een klacht indienen bij de Turkse autoriteit voor de bescherming van persoonsgegevens of bij de toezichthoudende autoriteit van uw EU-land.",
+          "Wij nemen geen besluiten over u die uitsluitend op geautomatiseerde wijze tot stand komen en die rechtsgevolgen of vergelijkbare aanzienlijke gevolgen hebben. Concepten die door AI zijn geschreven, zijn voorstellen die u controleert en aanpast voordat u ze gebruikt."
+        ]
+      },
+      {
+        "h": "Inwoners van de Verenigde Staten",
+        "p": [
+          "Wij verkopen geen persoonlijke informatie. Advertentiemeting vindt alleen plaats als u die inschakelt. U kunt die op elk moment uitschakelen via Instellingen › Privacy › Advertentiemeting; zo meldt u zich ook af voor het delen voor advertentiedoeleinden.",
+          "In welke staat u ook woont, u kunt ons vragen welke persoonlijke informatie wij over u bewaren, om een kopie vragen, en ons vragen die te corrigeren of te verwijderen. Wij behandelen u niet anders omdat u een verzoek doet. Schrijf naar support@puhuworks.com; om uw gegevens te beschermen kunnen wij u vragen te bevestigen dat het verzoek van u komt, bijvoorbeeld door te schrijven vanaf het e-mailadres van uw account. U kunt uw account en de bijbehorende gegevens ook zelf verwijderen via Instellingen › Account › Account verwijderen. Als wij een verzoek afwijzen, kunt u ons vragen de beslissing te herzien door op ons antwoord te reageren."
         ]
       },
       {
         "h": "Wijzigingen",
         "p": [
-          "Als wij dit beleid wijzigen, publiceren wij de nieuwe versie op deze pagina en werken wij de datum ervan bij."
+          "Als wij dit beleid wijzigen, publiceren wij de nieuwe versie op deze pagina en werken wij de datum ervan bij.",
+          "Als een wijziging wezenlijk is, kondigen wij die ten minste 15 dagen voordat zij ingaat aan, op deze pagina en, waar wij kunnen, in de app of per e-mail."
         ]
       }
     ]
@@ -154,6 +178,12 @@
         ]
       },
       {
+        "h": "Wie Bidpad mag gebruiken",
+        "p": [
+          "Bidpad is gemaakt voor zakelijk gebruik. U moet ten minste 18 jaar oud zijn en een bindende overeenkomst kunnen aangaan. Als u Bidpad gebruikt voor een bedrijf of voor een andere persoon, bevestigt u dat u deze voorwaarden namens hen mag aanvaarden."
+        ]
+      },
+      {
         "h": "Uw documenten zijn uw verantwoordelijkheid",
         "list": [
           "U bepaalt wat er in elke offerte en factuur staat: uw bedrijfsgegevens, prijzen, aantallen, belastingtarief, voorwaarden en betaalinstructies. Controleer elk document voordat u het verstuurt.",
@@ -170,6 +200,7 @@
         "list": [
           "Offertes en facturen maken is gratis, en uw eerste 3 documenten (offertes en facturen samen) kunt u gratis versturen. Daarna hebt u Bidpad Pro nodig om een document te versturen. Pro omvat ook PDF's zonder de regel “Gemaakt met Bidpad”, automatische factuurherinneringen, volledige rapporten en exports. Voor concepten op basis van spraak en foto's geldt een daglimiet, die met Pro hoger is.",
           "Er worden maand- en jaarabonnementen aangeboden; de actuele prijzen worden in de app en in de winkel in uw lokale valuta getoond. Het jaarabonnement kan voor nieuwe abonnees beginnen met een gratis proefperiode van 7 dagen; als u niet opzegt voordat de proefperiode afloopt, wordt het abonnement in rekening gebracht.",
+          "Wij kunnen de abonnementsprijzen wijzigen. Een nieuwe prijs geldt op zijn vroegst vanaf uw volgende verlenging. De winkel laat u dat vooraf weten en vraagt, waar zijn regels dat vereisen, om uw toestemming.",
           "De betaling wordt bij bevestiging van de aankoop in rekening gebracht via uw Apple ID of Google-account. Abonnementen worden automatisch verlengd, tenzij ze ten minste 24 uur voor het einde van de lopende periode worden opgezegd.",
           "U kunt uw abonnement beheren en opzeggen in de abonnementsinstellingen van de App Store of Google Play. Voor terugbetalingen gelden de regels van de winkel; ze worden via de winkel aangevraagd.",
           "Wanneer een abonnement afloopt, blijven uw gegevens op uw apparaat staan en kunt u ze nog steeds openen, bewerken en als back-up exporteren; de Pro-functies stoppen."
@@ -193,7 +224,9 @@
       {
         "h": "Gegevens van uw klanten",
         "p": [
-          "U bent ervoor verantwoordelijk dat u het recht hebt om de klantgegevens die u invoert te bewaren en te gebruiken, en u bent verantwoordelijk voor de berichten die u naar uw klanten stuurt. Documenten en berichten worden verzonden vanuit uw eigen mail- of berichtenapp, op uw naam. Gebruik Bidpad niet om berichten te sturen waar mensen niet om hebben gevraagd."
+          "U bent ervoor verantwoordelijk dat u het recht hebt om de klantgegevens die u invoert te bewaren en te gebruiken, en u bent verantwoordelijk voor de berichten die u naar uw klanten stuurt. Documenten en berichten worden verzonden vanuit uw eigen mail- of berichtenapp, op uw naam. Gebruik Bidpad niet om berichten te sturen waar mensen niet om hebben gevraagd.",
+          "Voor de klantgegevens en documenten die u in Bidpad bewaart, bent u de verwerkingsverantwoordelijke: u bepaalt waarom en hoe ze worden gebruikt. Waar ze onze server bereiken (synchronisatie, concepten, bonscans, gedeelde links), treden wij op als uw verwerker. Wij verwerken ze alleen om de dienst te leveren waar u via de app om vraagt, houden ze vertrouwelijk, beschermen ze met passende beveiligingsmaatregelen, gebruiken alleen de dienstverleners die in het privacybeleid worden genoemd, helpen u verzoeken van uw klanten te beantwoorden, en verwijderen ze wanneer u uw account verwijdert of de link uitschakelt. Waar de wet een verwerkersovereenkomst tussen u en ons vereist, vormen deze alinea en het privacybeleid die overeenkomst.",
+          "U bevestigt dat u uw klanten de informatie hebt gegeven die de wet vereist en dat u een rechtsgrond hebt om hun gegevens in te voeren en te gebruiken. Als een van uw klanten contact met ons opneemt over zijn gegevens, verwijzen wij hem naar u door."
         ]
       },
       {
@@ -216,7 +249,17 @@
         "list": [
           "Gebruik de app op rechtmatige wijze en voor uw eigen bedrijf.",
           "Maak geen valse of misleidende documenten en doe u niet voor als een ander bedrijf.",
-          "Kopieer de app niet, pas er geen reverse engineering op toe en probeer de beveiligingsmaatregelen van de app niet te omzeilen, en stuur geen geautomatiseerde verzoeken naar de dienst die concepten opstelt."
+          "Kopieer de app niet, pas er geen reverse engineering op toe en probeer de beveiligingsmaatregelen van de app niet te omzeilen, en stuur geen geautomatiseerde verzoeken naar de dienst die concepten opstelt.",
+          "Voer geen informatie in die een offerte, factuur of uitgavenregistratie niet nodig heeft, zoals gezondheidsinformatie, betaalkaartnummers, wachtwoorden of informatie over kinderen.",
+          "Neem alleen uw eigen stem op, en upload alleen foto's en documenten die u mag gebruiken. Neem geen andere mensen op en fotografeer hen niet zonder de toestemming die de wet vereist."
+        ]
+      },
+      {
+        "h": "Licentie en eigendom",
+        "p": [
+          "De app, de software, het ontwerp en de teksten ervan, en de naam en het logo Bidpad zijn van Puhu Software en zijn wettelijk beschermd. Wij geven u een persoonlijke, beperkte, niet-exclusieve, niet-overdraagbare en herroepbare licentie om de app, onder deze voorwaarden, te installeren en te gebruiken op apparaten die van u zijn of waarover u de zeggenschap hebt. Er gaat geen ander recht op u over.",
+          "Uw bedrijfsgegevens, klanten, documenten en foto's blijven van u. U staat ons toe ze op te slaan, te kopiëren, te verzenden en weer te geven, alleen voor zover dat nodig is om de dienst voor u te laten werken (synchronisatie, concepten, bonscans en gedeelde links). Wij gebruiken ze niet voor advertenties en niet om AI-modellen te trainen.",
+          "Als u ons ideeën of feedback stuurt, mogen wij die vrij gebruiken zonder u daarvoor iets verschuldigd te zijn."
         ]
       },
       {
@@ -228,13 +271,51 @@
       {
         "h": "Beperking van aansprakelijkheid",
         "p": [
-          "Bidpad wordt geleverd “in de huidige staat”. Voor zover de wet dat toestaat, zijn wij niet aansprakelijk voor fouten in documenten, bedragen of belastingen, voor vergissingen in AI-concepten, voor geschillen met uw klanten, voor gederfde inkomsten, voor herinneringen die niet aankomen of voor gegevensverlies op uw apparaat. Uw wettelijke rechten als consument blijven onverminderd van kracht."
+          "Bidpad wordt geleverd “in de huidige staat”. Voor zover de wet dat toestaat, zijn wij niet aansprakelijk voor fouten in documenten, bedragen of belastingen, voor vergissingen in AI-concepten, voor geschillen met uw klanten, voor gederfde inkomsten, voor herinneringen die niet aankomen of voor gegevensverlies op uw apparaat. Uw wettelijke rechten als consument blijven onverminderd van kracht.",
+          "Voor zover de wet dat toestaat, geven wij geen garantie dat Bidpad ononderbroken, foutloos of geschikt voor een bepaald doel is, en zijn wij niet aansprakelijk voor indirecte schade of gevolgschade, waaronder gederfde winst, gederfde omzet, gemiste opdrachten, gegevensverlies en reputatieschade.",
+          "Voor zover de wet dat toestaat, is onze totale aansprakelijkheid jegens u voor alle vorderingen die met Bidpad verband houden beperkt tot het bedrag dat u voor Bidpad Pro hebt betaald in de 12 maanden vóór de gebeurtenis die tot de vordering heeft geleid, of tot 50 Amerikaanse dollar als dat bedrag hoger is.",
+          "Niets in deze voorwaarden sluit aansprakelijkheid uit of beperkt aansprakelijkheid die volgens de wet niet mag worden uitgesloten of beperkt, zoals aansprakelijkheid voor opzet of grove schuld, of voor overlijden of lichamelijk letsel."
+        ]
+      },
+      {
+        "h": "Vorderingen door uw gebruik",
+        "p": [
+          "Als iemand een vordering tegen ons instelt vanwege de documenten of berichten die u hebt gemaakt of verstuurd, de klantgegevens die u hebt ingevoerd, uw omgang met uw klanten, of omdat u deze voorwaarden of de wet hebt overtreden, vergoedt u de schade, de kosten en de redelijke juridische kosten die wij maken, voor zover de wet dat toestaat."
+        ]
+      },
+      {
+        "h": "Opschorting en beëindiging",
+        "p": [
+          "U kunt op elk moment stoppen met Bidpad door de app te verwijderen en, als u was ingelogd, uw account te verwijderen. Door de app of uw account te verwijderen zegt u een abonnement niet op; zeg het op in de winkel.",
+          "Wij kunnen uw account, of uw toegang tot de onlinefuncties (synchronisatie, concepten, bonscans en gedeelde links), opschorten of sluiten als u deze voorwaarden overtreedt, als uw gebruik de dienst of andere mensen schaadt, of als de wet dat vereist. Waar dat praktisch mogelijk is, laten wij u dat eerst weten. Wij kunnen ook een functie of de dienst wijzigen of stopzetten; als wij de dienst stopzetten, kondigen wij dat vooraf aan waar wij kunnen, zodat u uw gegevens kunt exporteren.",
+          "Wanneer een account wordt gesloten, worden de gegevens die daarvoor op onze server zijn opgeslagen verwijderd en blijven de gegevens op uw apparaat daar staan. Voor terugbetalingen gelden de regels van de winkel. De onderdelen over eigendom, aansprakelijkheid, vorderingen door uw gebruik, toepasselijk recht en de algemene bepalingen blijven gelden nadat deze voorwaarden zijn geëindigd."
         ]
       },
       {
         "h": "Wijzigingen en contact",
         "p": [
-          "Als wij deze voorwaarden wijzigen, publiceren wij de actuele versie op deze pagina en werken wij de datum ervan bij. Neem contact met ons op als u vragen hebt."
+          "Als wij deze voorwaarden wijzigen, publiceren wij de actuele versie op deze pagina en werken wij de datum ervan bij. Neem contact met ons op als u vragen hebt.",
+          "Als een wijziging wezenlijk is, kondigen wij die ten minste 15 dagen voordat zij ingaat aan, op deze pagina en, waar wij kunnen, in de app of per e-mail. Als u het er niet mee eens bent, stop dan met het gebruik van Bidpad en zeg uw abonnement vóór die datum op. Als u Bidpad na die datum gebruikt, aanvaardt u de nieuwe voorwaarden."
+        ]
+      },
+      {
+        "h": "Toepasselijk recht en geschillen",
+        "p": [
+          "Op deze voorwaarden is het recht van de Republiek Turkije van toepassing. De rechtbanken en executiekantoren van Bursa, Turkije, zijn bevoegd voor geschillen die met Bidpad verband houden.",
+          "Als u consument bent, behoudt u de dwingende bescherming van het recht van het land waar u woont, en kunt u ook daar een vordering instellen bij de rechter of bij consumenteninstanties. Schrijf ons alstublieft eerst; de meeste problemen kunnen per e-mail worden opgelost."
+        ]
+      },
+      {
+        "h": "Algemene bepalingen",
+        "list": [
+          "Als een deel van deze voorwaarden ongeldig blijkt te zijn, blijft de rest van kracht.",
+          "Als wij een recht niet meteen afdwingen, doen wij er geen afstand van.",
+          "U mag uw rechten of plichten uit deze voorwaarden niet overdragen zonder onze schriftelijke toestemming. Wij mogen de onze overdragen aan een bedrijf dat de activiteiten van Bidpad overneemt, en wij laten het u weten als wij dat doen.",
+          "Wij zijn niet verantwoordelijk voor vertragingen of storingen die worden veroorzaakt door gebeurtenissen buiten onze redelijke macht, zoals storingen bij hosting-, netwerk-, winkel- of AI-aanbieders, stroom- of internetstoringen, natuurrampen, oorlog of overheidsmaatregelen.",
+          "Gebruik Bidpad niet waar sanctiewetten of exportcontrolewetten die voor u of voor ons gelden dat verbieden.",
+          "Wij kunnen u kennisgevingen over de dienst en over deze voorwaarden sturen per e-mail, in de app of op deze pagina, en die gelden als schriftelijke kennisgeving. Stuur uw kennisgevingen aan ons naar support@puhuworks.com.",
+          "Deze voorwaarden, het privacybeleid en, voor downloads uit de App Store, de standaard licentieovereenkomst voor eindgebruikers van Apple (standaard-EULA) vormen de volledige overeenkomst tussen u en ons over Bidpad.",
+          "Deze voorwaarden worden in meerdere talen gepubliceerd. Als de versies van elkaar verschillen, geldt de Engelse versie, tenzij het recht van uw land anders bepaalt."
         ]
       },
       {

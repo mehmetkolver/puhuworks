@@ -5,7 +5,7 @@
     "support": "Support",
     "language": "Språk",
     "skip": "Hoppa till innehåll",
-    "updated": "Senast uppdaterad: 7 december 2026",
+    "updated": "Senast uppdaterad: 8 december 2026",
     "contact": "Kontakta oss",
     "copy": "© 2026 Puhu Software. Alla rättigheter förbehållna."
   },
@@ -101,7 +101,8 @@
       {
         "h": "Dina kunders uppgifter",
         "p": [
-          "Du bestämmer vilka kunduppgifter du anger i Bidpad. Du ansvarar för att du har rätt att spara och använda dem. När synkronisering är på lagrar vi dem för din räkning och endast för att tillhandahålla tjänsten till dig. När du delar en länk till ett dokument lagras dokumentet, inklusive de kunduppgifter som står på det, på vår server och kan öppnas av alla som har länken."
+          "Du bestämmer vilka kunduppgifter du anger i Bidpad. Du ansvarar för att du har rätt att spara och använda dem. När synkronisering är på lagrar vi dem för din räkning och endast för att tillhandahålla tjänsten till dig. När du delar en länk till ett dokument lagras dokumentet, inklusive de kunduppgifter som står på det, på vår server och kan öppnas av alla som har länken.",
+          "För dessa uppgifter är du personuppgiftsansvarig och vi agerar som ditt personuppgiftsbiträde, enligt villkoren om personuppgiftsbiträde i våra användarvillkor. Om en av dina kunder kontaktar oss om sina uppgifter hänvisar vi kunden till dig och hjälper dig att svara."
         ]
       },
       {
@@ -119,6 +120,20 @@
         ]
       },
       {
+        "h": "Säkerhet",
+        "p": [
+          "Anslutningarna mellan appen och vår server är krypterade. Din sessionsnyckel lagras endast i förvrängd form, och vår serverlogg innehåller inget dokumentinnehåll. Åtkomsten till servern är begränsad till de personer som driver tjänsten. En delad länk har inget lösenord, så stäng av en länk när den inte längre behövs.",
+          "Inget system är helt säkert. Om en säkerhetsincident påverkar dina personuppgifter informerar vi dig och de behöriga myndigheterna så som lagen kräver."
+        ]
+      },
+      {
+        "h": "När vi får lämna ut uppgifter",
+        "p": [
+          "Vi lämnar ut personuppgifter till myndigheter endast när lagen ålägger oss det, till exempel enligt ett giltigt domstolsbeslut, och endast i den omfattning som krävs.",
+          "Om Bidpad-verksamheten överlåts till ett annat företag följer de uppgifter vi har med och omfattas fortsatt av den här policyn. Vi meddelar överlåtelsen i förväg på den här sidan och, när vi kan, i appen eller via e-post."
+        ]
+      },
+      {
         "h": "Barn",
         "p": [
           "Bidpad är ett verktyg för företag. Det är inte utformat för någon under 18 år och samlar inte medvetet in uppgifter från barn."
@@ -128,13 +143,22 @@
         "h": "Dina rättigheter",
         "p": [
           "Enligt KVKK Art. 11 och GDPR har du rätt att få veta om dina uppgifter behandlas, att begära information, en kopia, rättelse, radering eller begränsning, att invända, att återkalla samtycke och att begära ersättning för skador.",
-          "Skicka dina förfrågningar till support@puhuworks.com; vi svarar inom 30 dagar. Du kan också klaga hos den turkiska myndigheten för skydd av personuppgifter eller hos tillsynsmyndigheten i ditt EU-land."
+          "Skicka dina förfrågningar till support@puhuworks.com; vi svarar inom 30 dagar. Du kan också klaga hos den turkiska myndigheten för skydd av personuppgifter eller hos tillsynsmyndigheten i ditt EU-land.",
+          "Vi fattar inga beslut om dig enbart med automatiserade medel som har rättsliga följder eller på liknande sätt betydande följder. Utkast som skrivs av AI är förslag som du kontrollerar och ändrar innan du använder dem."
+        ]
+      },
+      {
+        "h": "Bosatta i USA",
+        "p": [
+          "Vi säljer inte personlig information. Annonsmätning sker endast om du slår på den. Du kan när som helst stänga av den i Inställningar › Integritet › Annonsmätning; det är också så du väljer bort delning för annonsering.",
+          "Oavsett vilken delstat du bor i kan du fråga oss vilken personlig information vi har om dig, be om en kopia och be oss att rätta eller radera den. Vi behandlar dig inte annorlunda för att du gör en begäran. Skriv till support@puhuworks.com; för att skydda dina uppgifter kan vi be dig bekräfta att begäran kommer från dig, till exempel genom att skriva från ditt kontos e-postadress. Du kan också själv radera ditt konto och dess uppgifter i Inställningar › Konto › Radera konto. Om vi avslår en begäran kan du be oss att ompröva beslutet genom att svara på vårt svar."
         ]
       },
       {
         "h": "Ändringar",
         "p": [
-          "Om vi ändrar den här policyn publicerar vi den nya versionen på den här sidan och uppdaterar dess datum."
+          "Om vi ändrar den här policyn publicerar vi den nya versionen på den här sidan och uppdaterar dess datum.",
+          "Om en ändring är väsentlig meddelar vi den minst 15 dagar innan den börjar gälla, på den här sidan och, när vi kan, i appen eller via e-post."
         ]
       }
     ]
@@ -154,6 +178,12 @@
         ]
       },
       {
+        "h": "Vem som får använda Bidpad",
+        "p": [
+          "Bidpad är gjort för yrkesmässig användning. Du måste vara minst 18 år och kunna ingå ett bindande avtal. Om du använder Bidpad för ett företag eller för en annan person bekräftar du att du har rätt att godkänna de här villkoren för deras räkning."
+        ]
+      },
+      {
         "h": "Dina dokument är ditt ansvar",
         "list": [
           "Du bestämmer vad som står i varje offert och faktura: dina företagsuppgifter, priser, antal, skattesats, villkor och betalningsinstruktioner. Kontrollera varje dokument innan du skickar det.",
@@ -170,6 +200,7 @@
         "list": [
           "Det är gratis att skapa offerter och fakturor, och du kan skicka dina första 3 dokument (offerter och fakturor sammanlagt) gratis. Därefter krävs Bidpad Pro för att skicka ett dokument. Pro omfattar också PDF-filer utan raden ”Gjord med Bidpad”, automatiska fakturapåminnelser, fullständiga rapporter och exporter. Röst- och fotoutkast har en daglig gräns som är högre med Pro.",
           "Månads- och årsprenumerationer erbjuds; aktuella priser visas i appen och i butiken i din lokala valuta. Årsprenumerationen kan börja med en gratis provperiod på 7 dagar för nya prenumeranter; om du inte säger upp den innan provperioden är slut debiteras prenumerationen.",
+          "Vi kan ändra prenumerationspriserna. Ett nytt pris gäller tidigast från din nästa förnyelse. Butiken meddelar dig i förväg och ber om ditt samtycke där dess regler kräver det.",
           "Betalningen debiteras ditt Apple ID eller Google-konto när köpet bekräftas. Prenumerationer förnyas automatiskt om de inte sägs upp minst 24 timmar före den aktuella periodens slut.",
           "Du kan hantera och säga upp din prenumeration i prenumerationsinställningarna i App Store eller Google Play. Återbetalningar följer butikens regler och begärs via butiken.",
           "När en prenumeration upphör finns dina uppgifter kvar på din enhet och du kan fortfarande öppna, redigera och exportera dem som en säkerhetskopia; Pro-funktionerna slutar fungera."
@@ -193,7 +224,9 @@
       {
         "h": "Dina kunders uppgifter",
         "p": [
-          "Du ansvarar för att du har rätt att spara och använda de kunduppgifter du anger, och för de meddelanden du skickar till dina kunder. Dokument och meddelanden skickas från din egen e-post- eller meddelandeapp, i ditt namn. Använd inte Bidpad för att skicka meddelanden som mottagarna inte har bett om."
+          "Du ansvarar för att du har rätt att spara och använda de kunduppgifter du anger, och för de meddelanden du skickar till dina kunder. Dokument och meddelanden skickas från din egen e-post- eller meddelandeapp, i ditt namn. Använd inte Bidpad för att skicka meddelanden som mottagarna inte har bett om.",
+          "För de kunduppgifter och dokument som du har i Bidpad är du personuppgiftsansvarig: du bestämmer varför och hur de används. När de når vår server (synkronisering, utkast, kvittoskanning, delade länkar) agerar vi som ditt personuppgiftsbiträde. Vi behandlar dem endast för att tillhandahålla den tjänst du ber om via appen, håller dem konfidentiella, skyddar dem med lämpliga säkerhetsåtgärder, använder endast de tjänsteleverantörer som anges i integritetspolicyn, hjälper dig att besvara förfrågningar från dina kunder och raderar dem när du raderar ditt konto eller stänger av länken. Där lagen kräver ett personuppgiftsbiträdesavtal mellan dig och oss utgör det här stycket och integritetspolicyn det avtalet.",
+          "Du bekräftar att du har gett dina kunder den information som lagen kräver och att du har en rättslig grund för att ange och använda deras uppgifter. Om en av dina kunder kontaktar oss om sina uppgifter hänvisar vi kunden till dig."
         ]
       },
       {
@@ -216,7 +249,17 @@
         "list": [
           "Använd appen lagligt och för din egen verksamhet.",
           "Skapa inte falska eller vilseledande dokument och utge dig inte för att vara ett annat företag.",
-          "Kopiera inte appen, bakåtkompilera den inte och försök inte kringgå dess skyddsåtgärder, och skicka inte automatiserade förfrågningar till tjänsten som tar fram utkast."
+          "Kopiera inte appen, bakåtkompilera den inte och försök inte kringgå dess skyddsåtgärder, och skicka inte automatiserade förfrågningar till tjänsten som tar fram utkast.",
+          "Ange inte information som en offert, en faktura eller en utgiftspost inte behöver, till exempel hälsoinformation, betalkortsnummer, lösenord eller information om barn.",
+          "Spela bara in din egen röst, och ladda bara upp foton och dokument som du har rätt att använda. Spela inte in och fotografera inte andra personer utan det tillstånd som lagen kräver."
+        ]
+      },
+      {
+        "h": "Licens och äganderätt",
+        "p": [
+          "Appen, dess programvara, design och texter samt namnet och logotypen Bidpad tillhör Puhu Software och är skyddade enligt lag. Vi ger dig en personlig, begränsad, icke-exklusiv, icke överlåtbar och återkallelig licens att installera och använda appen på enheter som du äger eller kontrollerar, enligt de här villkoren. Ingen annan rättighet övergår till dig.",
+          "Dina företagsuppgifter, kunder, dokument och foton förblir dina. Du tillåter oss att lagra, kopiera, överföra och visa dem endast i den utsträckning som behövs för att driva tjänsten åt dig (synkronisering, utkast, kvittoskanning och delade länkar). Vi använder dem inte för annonsering eller för att träna AI-modeller.",
+          "Om du skickar idéer eller återkoppling till oss får vi använda dem fritt och utan att vara skyldiga dig något."
         ]
       },
       {
@@ -228,13 +271,51 @@
       {
         "h": "Ansvarsbegränsning",
         "p": [
-          "Bidpad tillhandahålls ”i befintligt skick”. I den utsträckning lagen tillåter ansvarar vi inte för fel i dokument, belopp eller skatter, för misstag i AI-utkast, för tvister med dina kunder, för utebliven inkomst, för påminnelser som inte kommer fram eller för dataförlust på din enhet. Dina lagstadgade rättigheter som konsument påverkas inte."
+          "Bidpad tillhandahålls ”i befintligt skick”. I den utsträckning lagen tillåter ansvarar vi inte för fel i dokument, belopp eller skatter, för misstag i AI-utkast, för tvister med dina kunder, för utebliven inkomst, för påminnelser som inte kommer fram eller för dataförlust på din enhet. Dina lagstadgade rättigheter som konsument påverkas inte.",
+          "I den utsträckning lagen tillåter lämnar vi ingen garanti för att Bidpad är fritt från avbrott, fritt från fel eller lämpligt för ett visst ändamål, och vi ansvarar inte för indirekta skador eller följdskador, däribland utebliven vinst, uteblivna intäkter, förlorade affärer, förlorade data och skadat anseende.",
+          "I den utsträckning lagen tillåter är vårt totala ansvar gentemot dig för alla anspråk som har samband med Bidpad begränsat till det belopp du har betalat för Bidpad Pro under de 12 månaderna före den händelse som orsakade anspråket, eller 50 amerikanska dollar, beroende på vilket belopp som är högst.",
+          "Ingenting i de här villkoren utesluter eller begränsar ansvar som enligt lag inte får uteslutas eller begränsas, till exempel ansvar för uppsåt eller grov vårdslöshet, eller för dödsfall eller personskada."
+        ]
+      },
+      {
+        "h": "Anspråk som orsakas av din användning",
+        "p": [
+          "Om någon riktar ett anspråk mot oss på grund av de dokument eller meddelanden du har skapat eller skickat, de kunduppgifter du har angett, dina mellanhavanden med dina kunder, eller för att du har brutit mot de här villkoren eller mot lagen, ska du ersätta det skadestånd, de kostnader och de skäliga juridiska kostnader som vi drabbas av, i den utsträckning lagen tillåter."
+        ]
+      },
+      {
+        "h": "Avstängning och upphörande",
+        "p": [
+          "Du kan när som helst sluta använda Bidpad genom att ta bort appen och, om du har loggat in, radera ditt konto. Att ta bort appen eller radera ditt konto säger inte upp en prenumeration; säg upp den i butiken.",
+          "Vi kan tillfälligt stänga av eller stänga ditt konto, eller din åtkomst till onlinefunktionerna (synkronisering, utkast, kvittoskanning och delade länkar), om du bryter mot de här villkoren, om din användning skadar tjänsten eller andra personer, eller om lagen kräver det. När det är praktiskt möjligt meddelar vi dig först. Vi kan också ändra eller lägga ned en funktion eller tjänsten; om vi lägger ned tjänsten meddelar vi det i förväg när vi kan, så att du kan exportera dina uppgifter.",
+          "När ett konto stängs raderas de uppgifter som lagras för det på vår server, och uppgifterna på din enhet finns kvar där. Återbetalningar följer butikens regler. Avsnitten om äganderätt, ansvar, anspråk som orsakas av din användning, tillämplig lag och de allmänna bestämmelserna fortsätter att gälla efter att de här villkoren har upphört."
         ]
       },
       {
         "h": "Ändringar och kontakt",
         "p": [
-          "Om vi ändrar de här villkoren publicerar vi den aktuella versionen på den här sidan och uppdaterar dess datum. Kontakta oss om du har frågor."
+          "Om vi ändrar de här villkoren publicerar vi den aktuella versionen på den här sidan och uppdaterar dess datum. Kontakta oss om du har frågor.",
+          "Om en ändring är väsentlig meddelar vi den minst 15 dagar innan den börjar gälla, på den här sidan och, när vi kan, i appen eller via e-post. Om du inte godkänner ändringen ska du sluta använda Bidpad och säga upp din prenumeration före det datumet. Om du använder Bidpad efter det datumet innebär det att du godkänner de nya villkoren."
+        ]
+      },
+      {
+        "h": "Tillämplig lag och tvister",
+        "p": [
+          "De här villkoren regleras av lagarna i Republiken Turkiet. Domstolarna och verkställighetskontoren i Bursa, Turkiet, är behöriga i tvister som har samband med Bidpad.",
+          "Om du är konsument behåller du det tvingande skydd som följer av lagen i det land där du bor, och du kan också framställa ett anspråk vid domstolarna eller konsumentorganen där. Skriv gärna till oss först; de flesta problem går att lösa via e-post."
+        ]
+      },
+      {
+        "h": "Allmänna bestämmelser",
+        "list": [
+          "Om en del av de här villkoren befinns vara ogiltig fortsätter resten att gälla.",
+          "Om vi inte gör en rättighet gällande direkt avstår vi inte från den.",
+          "Du får inte överlåta dina rättigheter eller skyldigheter enligt de här villkoren utan vårt skriftliga samtycke. Vi får överlåta våra till ett företag som tar över Bidpad-verksamheten, och vi meddelar dig om vi gör det.",
+          "Vi ansvarar inte för förseningar eller fel som orsakas av händelser utanför vår rimliga kontroll, till exempel driftstörningar hos leverantörer av hosting, nätverk, butik eller AI, ström- eller internetavbrott, naturkatastrofer, krig eller myndighetsåtgärder.",
+          "Använd inte Bidpad där sanktionslagar eller exportkontrollagar som gäller för dig eller för oss förbjuder det.",
+          "Vi kan skicka meddelanden till dig om tjänsten och om de här villkoren via e-post, i appen eller på den här sidan, och de räknas som skriftligt meddelande. Skicka dina meddelanden till oss på support@puhuworks.com.",
+          "De här villkoren, integritetspolicyn och, för nedladdningar från App Store, Apples standardlicensavtal för slutanvändare (standard-EULA) utgör hela avtalet mellan dig och oss om Bidpad.",
+          "De här villkoren publiceras på flera språk. Om versionerna skiljer sig åt gäller den engelska versionen, om inte lagen i ditt land säger något annat."
         ]
       },
       {

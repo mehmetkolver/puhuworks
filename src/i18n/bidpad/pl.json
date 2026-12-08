@@ -5,7 +5,7 @@
     "support": "Pomoc",
     "language": "Język",
     "skip": "Przejdź do treści",
-    "updated": "Ostatnia aktualizacja: 7 grudnia 2026 r.",
+    "updated": "Ostatnia aktualizacja: 8 grudnia 2026 r.",
     "contact": "Skontaktuj się z nami",
     "copy": "© 2026 Puhu Software. Wszelkie prawa zastrzeżone."
   },
@@ -101,7 +101,8 @@
       {
         "h": "Informacje o Państwa klientach",
         "p": [
-          "To Państwo decydują, jakie dane klientów wprowadzają Państwo do Bidpad. Odpowiadają Państwo za posiadanie prawa do ich przechowywania i wykorzystywania. Gdy synchronizacja jest włączona, przechowujemy je w Państwa imieniu i wyłącznie w celu świadczenia Państwu usługi. Gdy udostępniają Państwo link do dokumentu, dokument wraz z wydrukowanymi na nim danymi klienta jest przechowywany na naszym serwerze i może go otworzyć każdy, kto ma link."
+          "To Państwo decydują, jakie dane klientów wprowadzają Państwo do Bidpad. Odpowiadają Państwo za posiadanie prawa do ich przechowywania i wykorzystywania. Gdy synchronizacja jest włączona, przechowujemy je w Państwa imieniu i wyłącznie w celu świadczenia Państwu usługi. Gdy udostępniają Państwo link do dokumentu, dokument wraz z wydrukowanymi na nim danymi klienta jest przechowywany na naszym serwerze i może go otworzyć każdy, kto ma link.",
+          "W odniesieniu do tych danych są Państwo administratorem danych, a my działamy jako Państwa podmiot przetwarzający, zgodnie z postanowieniami o powierzeniu przetwarzania danych zawartymi w naszych warunkach korzystania. Jeśli jeden z Państwa klientów skontaktuje się z nami w sprawie swoich danych, kierujemy go do Państwa i pomagamy Państwu odpowiedzieć."
         ]
       },
       {
@@ -119,6 +120,20 @@
         ]
       },
       {
+        "h": "Bezpieczeństwo",
+        "p": [
+          "Połączenia między aplikacją a naszym serwerem są szyfrowane. Państwa klucz sesji jest przechowywany wyłącznie po przekształceniu do nieczytelnej postaci, a dziennik naszego serwera nie zawiera treści dokumentów. Dostęp do serwera mają wyłącznie osoby obsługujące usługę. Udostępniony link nie ma hasła, dlatego prosimy wyłączyć link, gdy nie jest już potrzebny.",
+          "Żaden system nie jest całkowicie bezpieczny. Jeśli naruszenie dotknie Państwa danych osobowych, poinformujemy Państwa i właściwe organy zgodnie z wymogami prawa."
+        ]
+      },
+      {
+        "h": "Kiedy możemy ujawnić dane",
+        "p": [
+          "Dane osobowe ujawniamy organom wyłącznie wtedy, gdy zobowiązuje nas do tego prawo, na przykład na podstawie ważnego nakazu sądowego, i wyłącznie w wymaganym zakresie.",
+          "Jeśli działalność Bidpad zostanie przeniesiona na inną firmę, przechowywane przez nas dane przechodzą wraz z nią i nadal podlegają niniejszej polityce. Ogłosimy przeniesienie z wyprzedzeniem na tej stronie oraz, w miarę możliwości, w aplikacji lub pocztą e-mail."
+        ]
+      },
+      {
         "h": "Dzieci",
         "p": [
           "Bidpad jest narzędziem dla firm. Nie jest przeznaczony dla osób poniżej 18 roku życia i nie gromadzi świadomie danych od dzieci."
@@ -128,13 +143,22 @@
         "h": "Państwa prawa",
         "p": [
           "Na podstawie KVKK art. 11 oraz RODO mają Państwo prawo dowiedzieć się, czy Państwa dane są przetwarzane, żądać informacji, kopii, sprostowania, usunięcia lub ograniczenia, wnieść sprzeciw, wycofać zgodę oraz dochodzić odszkodowania za szkody.",
-          "Wnioski prosimy przesyłać na adres support@puhuworks.com; odpowiadamy w ciągu 30 dni. Mogą Państwo również wnieść skargę do tureckiego Urzędu Ochrony Danych Osobowych lub do organu nadzorczego w Państwa kraju UE."
+          "Wnioski prosimy przesyłać na adres support@puhuworks.com; odpowiadamy w ciągu 30 dni. Mogą Państwo również wnieść skargę do tureckiego Urzędu Ochrony Danych Osobowych lub do organu nadzorczego w Państwa kraju UE.",
+          "Nie podejmujemy wobec Państwa decyzji opartych wyłącznie na zautomatyzowanym przetwarzaniu, które wywołują skutki prawne lub w podobny sposób istotnie na Państwa wpływają. Projekty napisane przez AI są propozycjami, które Państwo sprawdzają i zmieniają, zanim ich Państwo użyją."
+        ]
+      },
+      {
+        "h": "Mieszkańcy Stanów Zjednoczonych",
+        "p": [
+          "Nie sprzedajemy danych osobowych. Pomiar reklam odbywa się tylko wtedy, gdy go Państwo włączą. Mogą go Państwo wyłączyć w dowolnym momencie w Ustawienia › Prywatność › Pomiar reklam; w ten sam sposób rezygnują Państwo z udostępniania danych do celów reklamowych.",
+          "Niezależnie od stanu, w którym Państwo mieszkają, mogą Państwo zapytać nas, jakie dane osobowe na Państwa temat przechowujemy, poprosić o ich kopię oraz poprosić nas o ich poprawienie lub usunięcie. Nie będziemy traktować Państwa inaczej z powodu złożenia wniosku. Prosimy pisać na adres support@puhuworks.com; aby chronić Państwa dane, możemy poprosić o potwierdzenie, że wniosek pochodzi od Państwa, na przykład przez napisanie z adresu e-mail Państwa konta. Mogą Państwo także samodzielnie usunąć swoje konto i jego dane w Ustawienia › Konto › Usuń konto. Jeśli odmówimy spełnienia wniosku, mogą Państwo poprosić nas o ponowne rozpatrzenie decyzji, odpowiadając na naszą odpowiedź."
         ]
       },
       {
         "h": "Zmiany",
         "p": [
-          "Jeśli zmienimy niniejszą politykę, opublikujemy nową wersję na tej stronie i zaktualizujemy jej datę."
+          "Jeśli zmienimy niniejszą politykę, opublikujemy nową wersję na tej stronie i zaktualizujemy jej datę.",
+          "Jeśli zmiana jest istotna, ogłosimy ją co najmniej 15 dni przed jej wejściem w życie, na tej stronie oraz, w miarę możliwości, w aplikacji lub pocztą e-mail."
         ]
       }
     ]
@@ -154,6 +178,12 @@
         ]
       },
       {
+        "h": "Kto może korzystać z Bidpad",
+        "p": [
+          "Bidpad jest przeznaczony do użytku w działalności gospodarczej. Muszą Państwo mieć ukończone 18 lat i być zdolni do zawarcia wiążącej umowy. Jeśli korzystają Państwo z Bidpad w imieniu firmy lub innej osoby, potwierdzają Państwo, że są uprawnieni do zaakceptowania niniejszych warunków w ich imieniu."
+        ]
+      },
+      {
         "h": "Za swoje dokumenty odpowiadają Państwo sami",
         "list": [
           "To Państwo decydują, co znajdzie się w każdej wycenie i fakturze: dane Państwa firmy, ceny, ilości, stawka podatku, warunki i dane do płatności. Każdy dokument należy sprawdzić przed wysłaniem.",
@@ -170,6 +200,7 @@
         "list": [
           "Tworzenie wycen i faktur jest bezpłatne, a pierwsze 3 dokumenty (wyceny i faktury łącznie) mogą Państwo wysłać bezpłatnie. Później wysłanie dokumentu wymaga Bidpad Pro. Pro obejmuje także pliki PDF bez linijki „Wykonano w Bidpad”, automatyczne przypomnienia o fakturach, pełne raporty i eksporty. Projekty głosowe i projekty ze zdjęć mają dzienny limit, który w Pro jest wyższy.",
           "Dostępne są plany miesięczny i roczny; aktualne ceny są wyświetlane w aplikacji i w sklepie w Państwa lokalnej walucie. Plan roczny może dla nowych subskrybentów rozpoczynać się od 7-dniowego bezpłatnego okresu próbnego; jeśli nie anulują Państwo subskrypcji przed końcem okresu próbnego, opłata za plan zostanie pobrana.",
+          "Możemy zmieniać ceny subskrypcji. Nowa cena obowiązuje najwcześniej od Państwa następnego odnowienia. Sklep informuje o tym Państwa z wyprzedzeniem i, jeśli wymagają tego jego zasady, prosi o Państwa zgodę.",
           "Płatność obciąża Państwa Apple ID lub konto Google w momencie potwierdzenia zakupu. Subskrypcje odnawiają się automatycznie, chyba że zostaną anulowane co najmniej 24 godziny przed końcem bieżącego okresu.",
           "Subskrypcją mogą Państwo zarządzać i mogą ją Państwo anulować w ustawieniach subskrypcji App Store lub Google Play. Zwroty podlegają zasadom sklepu i należy o nie wnioskować za pośrednictwem sklepu.",
           "Gdy subskrypcja się kończy, Państwa zapisy pozostają na Państwa urządzeniu i nadal mogą je Państwo otwierać, edytować i eksportować jako kopię zapasową; funkcje Pro przestają działać."
@@ -193,7 +224,9 @@
       {
         "h": "Informacje o Państwa klientach",
         "p": [
-          "Odpowiadają Państwo za posiadanie prawa do przechowywania i wykorzystywania wprowadzanych danych klientów oraz za wiadomości wysyłane do Państwa klientów. Dokumenty i wiadomości są wysyłane z Państwa własnej aplikacji pocztowej lub komunikatora, w Państwa imieniu. Prosimy nie używać Bidpad do wysyłania wiadomości, o które odbiorcy nie prosili."
+          "Odpowiadają Państwo za posiadanie prawa do przechowywania i wykorzystywania wprowadzanych danych klientów oraz za wiadomości wysyłane do Państwa klientów. Dokumenty i wiadomości są wysyłane z Państwa własnej aplikacji pocztowej lub komunikatora, w Państwa imieniu. Prosimy nie używać Bidpad do wysyłania wiadomości, o które odbiorcy nie prosili.",
+          "W odniesieniu do danych klientów i dokumentów, które przechowują Państwo w Bidpad, są Państwo administratorem danych: to Państwo decydują, w jakim celu i w jaki sposób są one wykorzystywane. Gdy trafiają one na nasz serwer (synchronizacja, przygotowywanie projektów, skanowanie paragonów, udostępnione linki), działamy jako Państwa podmiot przetwarzający. Przetwarzamy je wyłącznie w celu świadczenia usługi, o którą proszą Państwo za pośrednictwem aplikacji, zachowujemy je w poufności, chronimy je odpowiednimi środkami bezpieczeństwa, korzystamy wyłącznie z usługodawców wymienionych w polityce prywatności, pomagamy Państwu odpowiadać na żądania Państwa klientów i usuwamy je, gdy usuną Państwo swoje konto lub wyłączą link. Jeśli prawo wymaga zawarcia między Państwem a nami umowy powierzenia przetwarzania danych, umowę tę stanowią niniejszy ustęp i polityka prywatności.",
+          "Potwierdzają Państwo, że przekazali Państwo swoim klientom informacje wymagane przez prawo oraz że mają Państwo podstawę prawną do wprowadzania i wykorzystywania ich danych. Jeśli jeden z Państwa klientów skontaktuje się z nami w sprawie swoich danych, skierujemy go do Państwa."
         ]
       },
       {
@@ -216,7 +249,17 @@
         "list": [
           "Z aplikacji należy korzystać zgodnie z prawem i na potrzeby własnej firmy.",
           "Nie wolno tworzyć fałszywych ani wprowadzających w błąd dokumentów ani podszywać się pod inną firmę.",
-          "Nie wolno kopiować aplikacji, poddawać jej inżynierii wstecznej ani próbować obchodzić jej zabezpieczeń; nie wolno też wysyłać zautomatyzowanych żądań do usługi przygotowywania projektów."
+          "Nie wolno kopiować aplikacji, poddawać jej inżynierii wstecznej ani próbować obchodzić jej zabezpieczeń; nie wolno też wysyłać zautomatyzowanych żądań do usługi przygotowywania projektów.",
+          "Prosimy nie wprowadzać informacji, które nie są potrzebne w wycenie, fakturze ani zapisie wydatku, takich jak informacje o zdrowiu, numery kart płatniczych, hasła lub informacje o dzieciach.",
+          "Prosimy nagrywać wyłącznie własny głos i przesyłać wyłącznie zdjęcia i dokumenty, z których mają Państwo prawo korzystać. Nie wolno nagrywać ani fotografować innych osób bez zgody wymaganej przez prawo."
+        ]
+      },
+      {
+        "h": "Licencja i własność",
+        "p": [
+          "Aplikacja, jej oprogramowanie, szata graficzna i teksty oraz nazwa i logo Bidpad należą do Puhu Software i są chronione prawem. Udzielamy Państwu osobistej, ograniczonej, niewyłącznej, nieprzenoszalnej i odwołalnej licencji na instalowanie aplikacji i korzystanie z niej na urządzeniach, które są Państwa własnością lub pozostają pod Państwa kontrolą, na niniejszych warunkach. Żadne inne prawo na Państwa nie przechodzi.",
+          "Dane Państwa firmy, klienci, dokumenty i zdjęcia nadal należą do Państwa. Zezwalają nam Państwo na ich przechowywanie, kopiowanie, przesyłanie i wyświetlanie wyłącznie w zakresie niezbędnym do świadczenia Państwu usługi (synchronizacja, przygotowywanie projektów, skanowanie paragonów i udostępnione linki). Nie używamy ich do celów reklamowych ani do trenowania modeli AI.",
+          "Jeśli prześlą nam Państwo pomysły lub opinie, możemy z nich swobodnie korzystać i nie jesteśmy Państwu z tego tytułu nic winni."
         ]
       },
       {
@@ -228,13 +271,51 @@
       {
         "h": "Ograniczenie odpowiedzialności",
         "p": [
-          "Bidpad jest udostępniany „w stanie, w jakim jest”. W zakresie dozwolonym przez prawo nie ponosimy odpowiedzialności za błędy w dokumentach, kwotach lub podatkach, za pomyłki w projektach AI, za spory z Państwa klientami, za utracone dochody, za przypomnienia, które nie dotrą, ani za utratę danych na Państwa urządzeniu. Nie narusza to praw przysługujących Państwu jako konsumentom na mocy przepisów prawa."
+          "Bidpad jest udostępniany „w stanie, w jakim jest”. W zakresie dozwolonym przez prawo nie ponosimy odpowiedzialności za błędy w dokumentach, kwotach lub podatkach, za pomyłki w projektach AI, za spory z Państwa klientami, za utracone dochody, za przypomnienia, które nie dotrą, ani za utratę danych na Państwa urządzeniu. Nie narusza to praw przysługujących Państwu jako konsumentom na mocy przepisów prawa.",
+          "W zakresie dozwolonym przez prawo nie udzielamy gwarancji, że Bidpad będzie działać bez przerw, będzie wolny od błędów ani że będzie przydatny do określonego celu, i nie ponosimy odpowiedzialności za szkody pośrednie lub następcze, w tym za utracony zysk, utracone przychody, utracone możliwości biznesowe, utratę danych i utratę reputacji.",
+          "W zakresie dozwolonym przez prawo nasza łączna odpowiedzialność wobec Państwa z tytułu wszystkich roszczeń związanych z Bidpad jest ograniczona do kwoty, którą zapłacili Państwo za Bidpad Pro w ciągu 12 miesięcy poprzedzających zdarzenie, które spowodowało roszczenie, albo do 50 dolarów amerykańskich, w zależności od tego, która z tych kwot jest wyższa.",
+          "Żadne postanowienie niniejszych warunków nie wyłącza ani nie ogranicza odpowiedzialności, której prawo nie pozwala wyłączyć ani ograniczyć, takiej jak odpowiedzialność za winę umyślną lub rażące niedbalstwo albo za śmierć lub uszkodzenie ciała."
+        ]
+      },
+      {
+        "h": "Roszczenia wynikające z Państwa korzystania z aplikacji",
+        "p": [
+          "Jeśli ktoś wystąpi przeciwko nam z roszczeniem z powodu dokumentów lub wiadomości, które Państwo utworzyli lub wysłali, wprowadzonych przez Państwa danych klientów, Państwa relacji z klientami albo z powodu naruszenia przez Państwa niniejszych warunków lub prawa, pokryją Państwo poniesione przez nas szkody, koszty i uzasadnione koszty obsługi prawnej, w zakresie dozwolonym przez prawo."
+        ]
+      },
+      {
+        "h": "Zawieszenie i zakończenie",
+        "p": [
+          "Mogą Państwo w dowolnym momencie przestać korzystać z Bidpad, usuwając aplikację oraz, jeśli się Państwo zalogowali, usuwając swoje konto. Usunięcie aplikacji lub usunięcie konta nie anuluje subskrypcji; należy ją anulować w sklepie.",
+          "Możemy zawiesić lub zamknąć Państwa konto albo Państwa dostęp do funkcji online (synchronizacja, przygotowywanie projektów, skanowanie paragonów i udostępnione linki), jeśli naruszą Państwo niniejsze warunki, jeśli Państwa sposób korzystania szkodzi usłudze lub innym osobom albo jeśli wymaga tego prawo. W miarę możliwości informujemy Państwa o tym wcześniej. Możemy również zmienić lub wycofać funkcję albo usługę; jeśli zakończymy świadczenie usługi, w miarę możliwości ogłosimy to z wyprzedzeniem, aby mogli Państwo wyeksportować swoje zapisy.",
+          "Gdy konto zostaje zamknięte, dane przechowywane dla niego na naszym serwerze są usuwane, a zapisy na Państwa urządzeniu na nim pozostają. Zwroty podlegają zasadom sklepu. Sekcje dotyczące własności, odpowiedzialności, roszczeń wynikających z Państwa korzystania z aplikacji, prawa właściwego oraz postanowień ogólnych obowiązują nadal po wygaśnięciu niniejszych warunków."
         ]
       },
       {
         "h": "Zmiany i kontakt",
         "p": [
-          "Jeśli zmienimy niniejsze warunki, opublikujemy aktualną wersję na tej stronie i zaktualizujemy jej datę. W razie jakichkolwiek pytań prosimy o kontakt."
+          "Jeśli zmienimy niniejsze warunki, opublikujemy aktualną wersję na tej stronie i zaktualizujemy jej datę. W razie jakichkolwiek pytań prosimy o kontakt.",
+          "Jeśli zmiana jest istotna, ogłosimy ją co najmniej 15 dni przed jej wejściem w życie, na tej stronie oraz, w miarę możliwości, w aplikacji lub pocztą e-mail. Jeśli się Państwo nie zgadzają, prosimy przestać korzystać z Bidpad i anulować subskrypcję przed tą datą. Korzystanie z Bidpad po tej dacie oznacza, że akceptują Państwo nowe warunki."
+        ]
+      },
+      {
+        "h": "Prawo właściwe i spory",
+        "p": [
+          "Niniejsze warunki podlegają prawu Republiki Turcji. W sporach związanych z Bidpad właściwe są sądy i urzędy egzekucyjne w Bursie w Turcji.",
+          "Jeśli są Państwo konsumentem, zachowują Państwo ochronę wynikającą z bezwzględnie obowiązujących przepisów prawa kraju, w którym Państwo mieszkają, i mogą Państwo również wystąpić z roszczeniem do tamtejszych sądów lub organów ochrony konsumentów. Prosimy najpierw do nas napisać; większość problemów można rozwiązać pocztą e-mail."
+        ]
+      },
+      {
+        "h": "Postanowienia ogólne",
+        "list": [
+          "Jeśli część niniejszych warunków zostanie uznana za nieważną, pozostała część pozostaje w mocy.",
+          "Jeśli nie egzekwujemy jakiegoś prawa od razu, nie oznacza to, że się go zrzekamy.",
+          "Nie mogą Państwo przenosić swoich praw ani obowiązków wynikających z niniejszych warunków bez naszej pisemnej zgody. My możemy przenieść nasze prawa i obowiązki na firmę, która przejmie działalność Bidpad, i poinformujemy Państwa, jeśli to zrobimy.",
+          "Nie odpowiadamy za opóźnienia ani zakłócenia spowodowane zdarzeniami pozostającymi poza naszą rozsądną kontrolą, takimi jak przerwy w działaniu u dostawców hostingu, sieci, sklepu lub AI, awarie zasilania lub internetu, klęski żywiołowe, wojna lub działania władz.",
+          "Nie wolno korzystać z Bidpad tam, gdzie zabraniają tego sankcje lub przepisy o kontroli eksportu mające zastosowanie do Państwa lub do nas.",
+          "Powiadomienia dotyczące usługi i niniejszych warunków możemy przesyłać Państwu pocztą e-mail, w aplikacji lub na tej stronie i są one uznawane za powiadomienia pisemne. Swoje powiadomienia prosimy przesyłać do nas na adres support@puhuworks.com.",
+          "Niniejsze warunki, polityka prywatności oraz, w przypadku pobrań z App Store, standardowa umowa EULA Apple stanowią całość umowy między Państwem a nami dotyczącej Bidpad.",
+          "Niniejsze warunki są publikowane w kilku językach. W razie rozbieżności między wersjami zastosowanie ma wersja angielska, chyba że prawo Państwa kraju stanowi inaczej."
         ]
       },
       {
