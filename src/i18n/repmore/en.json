@@ -7,14 +7,14 @@
     "language": "Language",
     "by": "A Puhu Software product",
     "skip": "Skip to content",
-    "updated": "Last updated: 7 December 2026",
+    "updated": "Last updated: 9 December 2026",
     "back": "Back to the Repmore home page",
     "contact": "Contact us",
     "copy": "© 2026 Puhu Software. All rights reserved."
   },
   "landing": {
     "title": "Repmore · Gym log and progressive overload tracker",
-    "description": "A fast gym log that shows what you lifted last time and what to lift today. No account, your training log stays on your phone.",
+    "description": "A fast gym log that shows what you lifted last time and what to lift today. No account needed, your training log stays on your phone.",
     "kicker": "For iPhone and Android",
     "h1": "Beat your last workout",
     "lead": "Repmore is a fast gym log built around progressive overload. For every exercise it shows what you did last time and gives you a clear target for today: one more rep, or more weight when you have earned it.",
@@ -50,7 +50,7 @@
       {
         "icon": "lock",
         "h": "Your data stays yours",
-        "p": "No account and no server of ours. Your training log, measurements and photos stay on your phone."
+        "p": "No account needed. Your training log stays on your phone, and you can sign in if you want a cloud backup. Photos never leave your phone."
       }
     ],
     "note": "Repmore is a training log. It does not give medical or injury advice. Talk to a qualified professional before starting a new training program."
@@ -60,7 +60,7 @@
     "description": "The Repmore privacy policy: what the app stores, where it stores it, and which data leaves your device.",
     "kicker": "Privacy",
     "h1": "Repmore privacy policy",
-    "intro": "This policy explains how the Repmore mobile app (iOS, watchOS and Android), developed by Puhu Software, handles personal data, in line with Article 10 of the Turkish Personal Data Protection Law (KVKK) and Article 13 of the EU General Data Protection Regulation (GDPR). In short: there is no account and no server of ours. Everything you log stays on your device and never reaches us. The only data that leaves your device relates to purchases and, if you allow it, to measuring whether our ads work.",
+    "intro": "This policy explains how the Repmore mobile app (iOS, watchOS and Android), developed by Puhu Software, handles personal data, in line with Article 10 of the Turkish Personal Data Protection Law (KVKK) and Article 13 of the EU General Data Protection Regulation (GDPR). In short: Repmore works without an account, and then everything you log stays on your device and never reaches us. If you choose to sign in, your training records are also kept on our server so that you can get them back on another phone. Apart from that, the only data that leaves your device relates to purchases and, if you allow it, to measuring whether our ads work.",
     "sections": [
       {
         "h": "Developer",
@@ -71,11 +71,22 @@
         "list": [
           "Training records: workouts, exercises, sets, weights, reps, notes, routines, exercises you add, personal records, weekly goal and streak.",
           "Body records you choose to enter: body weight, body fat percentage and measurements.",
-          "Optional progress photos: kept only in the app's own folder on your device. They are not added to your photo library and are not part of the backup file the app creates.",
+          "Optional progress photos: kept only in the app's own folder on your device. They are not added to your photo library, are not part of the backup file the app creates, and are never uploaded to our server.",
           "Preferences: units, theme, rest time, plates, reminder days and time, and your health sync and ad measurement choices."
         ],
         "p": [
-          "This information is stored in the app's local database on your device. It is not sent to us or to any other server. Reminders and rest timer alerts are scheduled on your device. Home Screen widgets, the Lock Screen rest timer and the Apple Watch app show information that is passed to them on your own devices only."
+          "This information is stored in the app's local database on your device. Unless you sign in to a Repmore account (next section), it is not sent to us or to any other server. Reminders and rest timer alerts are scheduled on your device. Home Screen widgets, the Lock Screen rest timer and the Apple Watch app show information that is passed to them on your own devices only."
+        ]
+      },
+      {
+        "h": "Optional account and cloud backup",
+        "p": [
+          "An account is optional. You create one by signing in with Apple or with Google; we never see or store a password. From Apple or Google we receive an identifier for your account with them and, if they share it, your email address. With Apple you can hide your email, in which case we receive a relay address instead. We do not receive your name or your contacts.",
+          "While you are signed in, your training records (workouts, sets, notes, routines, exercises you add and personal records), the body weight, body fat percentage and measurements you enter, and your preferences are stored on Repmore's server so that you can restore them on another phone. Progress photos are never uploaded, and nothing is read from Apple Health or Health Connect.",
+          "The server is hosted by Hetzner Online GmbH in Germany. Connections are encrypted and pass through Cloudflare, Inc., which handles network traffic for us and may process connection data such as your IP address in the United States. We do not use the records on the server for advertising, do not sell them and do not share them with anyone else.",
+          "If you sign in with Apple, we also keep a token issued by Apple. Its only use is to tell Apple to end the connection between your Apple Account and Repmore when you delete your Repmore account.",
+          "Legal basis: performance of a contract, that is, providing the backup you asked for (KVKK Art. 5/2-c, GDPR Art. 6(1)(b)).",
+          "Signing out leaves the records on your phone and the copy in your account. To delete the account and the copy on our server, use Profile › Account › Delete account. It takes effect at once and cannot be undone. The records on your phone stay. Deleting the account does not cancel a subscription; cancel it in your App Store or Google Play subscriptions."
         ]
       },
       {
@@ -91,7 +102,7 @@
         "h": "Purchases",
         "p": [
           "Payments for Repmore Pro are handled by Apple (App Store) or Google (Google Play). Your card details never reach us.",
-          "To check whether your purchase is active we use RevenueCat, Inc. (USA). RevenueCat receives a randomly generated anonymous user ID, purchase and renewal information (product, dates, store receipt), device platform and country. Your name, email and training records are not sent.",
+          "To check whether your purchase is active we use RevenueCat, Inc. (USA). RevenueCat receives a randomly generated anonymous user ID (or, if you are signed in, the identifier of your Repmore account, so that your subscription follows the account), purchase and renewal information (product, dates, store receipt), device platform and country. Your name, email and training records are not sent.",
           "Legal basis: performance of a contract (KVKK Art. 5/2-c, GDPR Art. 6(1)(b)). International transfers rely on KVKK Art. 9 and the GDPR standard contractual clauses."
         ]
       },
@@ -116,8 +127,9 @@
       {
         "h": "Retention and deletion",
         "p": [
-          "Your data stays on your device until you delete it. You can delete individual workouts, routines, measurements and photos in the app, remove all records at once with Profile › Help › Delete all data, or delete the app, which removes everything it stored. Because we keep no copies, there is no server record we could delete on your behalf.",
-          "If you want the anonymous purchase record at RevenueCat deleted, email us. Store billing records are subject to Apple's or Google's legal retention periods."
+          "Your data stays on your device until you delete it. You can delete individual workouts, routines, measurements and photos in the app, remove all records at once with Profile › Help › Delete all data, or delete the app, which removes everything it stored. If you never signed in, we keep no copies, so there is no server record we could delete on your behalf.",
+          "If you have an account, the copy on our server is kept until you delete the account in Profile › Account › Delete account. If you cannot open the app, email us from the address you signed in with and we will delete the account and its records within 30 days.",
+          "If you want the purchase record at RevenueCat deleted, email us. Store billing records are subject to Apple's or Google's legal retention periods."
         ]
       },
       {
@@ -169,7 +181,7 @@
         "h": "Repmore Pro",
         "list": [
           "Logging workouts, the exercise library, the rest timer, the plate calculator, personal records and up to three routines are free. Targets for every set, unlimited routines, advanced charts, the body map and backup and export require Repmore Pro.",
-          "Repmore Pro is offered as a monthly subscription and an annual subscription. Current prices are shown in the app and the store in your local currency. The annual plan may start with a 7-day free trial for new subscribers; if you do not cancel before the trial ends, the plan is charged.",
+          "Repmore Pro is offered as a monthly subscription and an annual subscription. Current prices are shown in the app and the store in your local currency. The annual plan may start with a 3-day free trial for new subscribers; if you do not cancel before the trial ends, the plan is charged.",
           "Payment is charged to your Apple Account or Google account at confirmation of purchase. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period.",
           "You can manage and cancel your subscription in your App Store or Google Play subscription settings. Refunds follow the store's rules and are requested through the store."
         ]
@@ -177,7 +189,8 @@
       {
         "h": "Your data and backups",
         "p": [
-          "Because your records are kept on your device, losing the device or deleting the app can lose your data. We recommend saving a backup file from time to time or keeping device backup on. Progress photos are not part of the backup file."
+          "Without an account your records are kept only on your device, so losing the device or deleting the app can lose your data. We recommend signing in so that your records are backed up to your account, saving a backup file from time to time, or keeping device backup on. Progress photos are not part of the account backup or the backup file.",
+          "An account is optional and is created by signing in with Apple or Google. You are responsible for keeping access to that Apple or Google account. You can delete your Repmore account at any time in Profile › Account; deleting it does not cancel a subscription."
         ]
       },
       {
@@ -224,13 +237,14 @@
       {
         "q": "Is Repmore free?",
         "a": [
-          "Logging workouts, the exercise library, the rest timer, the plate calculator, personal records and up to three routines are free. Repmore Pro adds a target for every set, unlimited routines, advanced charts, the body map and backup and export. The annual plan can start with a 7-day free trial."
+          "Logging workouts, the exercise library, the rest timer, the plate calculator, personal records and up to three routines are free. Repmore Pro adds a target for every set, unlimited routines, advanced charts, the body map and backup and export. The annual plan can start with a 3-day free trial."
         ]
       },
       {
         "q": "Where is my data? Do I need an account?",
         "a": [
-          "There is no account. All your records stay on your phone and are never sent to us. When you switch phones, use iCloud or Google device transfer, or save a backup file in Profile › Backup and export and restore it on the new phone. Restoring is free."
+          "You do not need an account. Without one, all your records stay on your phone and are never sent to us. When you switch phones, use iCloud or Google device transfer, or save a backup file in Profile › Backup and export and restore it on the new phone. Restoring is free.",
+          "If you sign in with Apple or Google in Profile › Account, your workouts, routines, records and measurements are also backed up to your account and come back when you sign in on another phone. Progress photos always stay on the phone."
         ]
       },
       {
@@ -272,13 +286,21 @@
       {
         "q": "I changed phones. Where is my Pro?",
         "a": [
-          "Open Repmore with the same Apple Account or Google account and tap Restore purchases on the Repmore Pro screen."
+          "If you created a Repmore account, sign in to it in Profile › Account: Pro follows the account.",
+          "Otherwise open Repmore with the same Apple Account or Google account and tap Restore purchases on the Repmore Pro screen."
         ]
       },
       {
         "q": "How do I delete my data?",
         "a": [
-          "Profile › Help › Delete all data removes your workouts, routines, records and body log from your phone; this cannot be undone. You can also delete items one by one. Deleting the app removes everything it stored. We hold no copy of your data."
+          "Profile › Help › Delete all data removes your workouts, routines, records and body log from your phone; this cannot be undone. You can also delete items one by one. Deleting the app removes everything it stored. If you are not signed in, we hold no copy of your data. If you are signed in, the records are removed from your account as well, on every phone signed in to it."
+        ]
+      },
+      {
+        "q": "How do I delete my account?",
+        "a": [
+          "Open Profile › Account › Delete account and confirm twice. The account and the copy of your records on our server are deleted at once. The records on your phone stay; to remove those too, use Profile › Help › Delete all data.",
+          "If you cannot open the app, email us from the address you signed in with and we will delete the account within 30 days. Deleting the account does not cancel Repmore Pro; cancel it in your App Store or Google Play subscriptions."
         ]
       }
     ]
