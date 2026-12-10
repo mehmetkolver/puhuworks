@@ -1,0 +1,308 @@
+{
+  "nav": {
+    "home": "Repmore",
+    "privacy": "Privatnost",
+    "terms": "Uvjeti korištenja",
+    "support": "Podrška",
+    "language": "Jezik",
+    "by": "Proizvod tvrtke Puhu Software",
+    "skip": "Preskoči na sadržaj",
+    "updated": "Zadnje ažuriranje: 9. prosinca 2026.",
+    "back": "Natrag na početnu stranicu Repmorea",
+    "contact": "Kontaktiraj nas",
+    "copy": "© 2026 Puhu Software. Sva prava pridržana."
+  },
+  "landing": {
+    "title": "Repmore · Dnevnik treninga u teretani s progresivnim opterećenjem",
+    "description": "Brzi dnevnik treninga koji ti pokazuje što si podigao prošli put i što trebaš podići danas. Račun nije potreban, tvoj dnevnik treninga ostaje na tvom telefonu.",
+    "kicker": "Za iPhone i Android",
+    "h1": "Nadmaši svoj zadnji trening",
+    "lead": "Repmore je brzi dnevnik treninga izgrađen oko progresivnog opterećenja. Za svaku vježbu pokazuje ti što si napravio prošli put i daje ti jasan cilj za danas: jedno ponavljanje više ili veću težinu kad si je zaslužio.",
+    "badge": "Već na App Storeu, uskoro na Google Playu",
+    "shotCaption": "Zaslon aktivnog treninga u Repmoreu (s primjerom podataka)",
+    "featuresHead": "Što radi?",
+    "features": [
+      {
+        "icon": "pen",
+        "h": "Zabilježi seriju s dva dodira",
+        "p": "Velike tipke za težinu i ponavljanja, tipka Isto kao prošli put i tvoji prethodni brojevi pokraj današnje serije."
+      },
+      {
+        "icon": "spark",
+        "h": "Cilj za svaku seriju",
+        "p": "Dvostruka progresija iz tvog vlastitog dnevnika: dodaj ponavljanja do vrha svog raspona, zatim dodaj težinu i kreni ispočetka."
+      },
+      {
+        "icon": "bell",
+        "h": "Mjerač odmora posvuda",
+        "p": "Pokreće se sam nakon svake serije. Na zaključanom zaslonu, u Dynamic Islandu, na tvom Apple Watchu i u obavijesti na Androidu."
+      },
+      {
+        "icon": "chart",
+        "h": "Rekordi i napredak",
+        "p": "Osobni rekordi, kretanje procijenjenog 1RM-a, tjedni volumen, karta tijela s mišićima koje si trenirao i kalendar niza."
+      },
+      {
+        "icon": "mail",
+        "h": "880 vježbi i gotovi programi",
+        "p": "Pretražuj po mišiću ili opremi, čitaj upute korak po korak, počni s gotovim programom ili složi vlastitu rutinu."
+      },
+      {
+        "icon": "lock",
+        "h": "Tvoji podaci ostaju tvoji",
+        "p": "Račun nije potreban. Tvoj dnevnik treninga ostaje na tvom telefonu, a možeš se prijaviti ako želiš sigurnosnu kopiju u oblaku. Fotografije nikada ne napuštaju tvoj telefon."
+      }
+    ],
+    "note": "Repmore je dnevnik treninga. Ne daje medicinske savjete ni savjete o ozljedama. Prije početka novog programa treninga posavjetuj se s kvalificiranim stručnjakom."
+  },
+  "privacy": {
+    "title": "Pravila privatnosti za Repmore · Puhu Software",
+    "description": "Pravila privatnosti za Repmore: što aplikacija pohranjuje, gdje to pohranjuje i koji podaci napuštaju tvoj uređaj.",
+    "kicker": "Privatnost",
+    "h1": "Pravila privatnosti za Repmore",
+    "intro": "Ova pravila objašnjavaju kako mobilna aplikacija Repmore (iOS, watchOS i Android), koju je razvio Puhu Software, postupa s osobnim podacima, u skladu s člankom 10. turskog Zakona o zaštiti osobnih podataka (KVKK) i člankom 13. Opće uredbe EU-a o zaštiti podataka (GDPR). Ukratko: Repmore radi bez korisničkog računa i tada sve što zabilježiš ostaje na tvom uređaju i nikada ne dolazi do nas. Ako se odlučiš prijaviti, tvoji zapisi treninga čuvaju se i na našem poslužitelju kako bi ih mogao vratiti na drugom telefonu. Osim toga, jedini podaci koji napuštaju tvoj uređaj odnose se na kupnje i, ako to dopustiš, na mjerenje djeluju li naši oglasi.",
+    "sections": [
+      {
+        "h": "Razvojni programer",
+        "company": true
+      },
+      {
+        "h": "Podaci pohranjeni na tvom uređaju",
+        "list": [
+          "Zapisi treninga: treninzi, vježbe, serije, težine, ponavljanja, bilješke, rutine, vježbe koje dodaš, osobni rekordi, tjedni cilj i niz.",
+          "Tjelesni podaci koje odlučiš unijeti: tjelesna težina, postotak tjelesne masti i mjere.",
+          "Neobavezne fotografije napretka: čuvaju se samo u vlastitoj mapi aplikacije na tvom uređaju. Ne dodaju se u tvoju fototeku, nisu dio datoteke sigurnosne kopije koju aplikacija izrađuje i nikada se ne prenose na naš poslužitelj.",
+          "Postavke: jedinice, tema, vrijeme odmora, ploče, dani i vrijeme podsjetnika te tvoji izbori za sinkronizaciju zdravlja i mjerenje oglasa."
+        ],
+        "p": [
+          "Ti se podaci pohranjuju u lokalnoj bazi podataka aplikacije na tvom uređaju. Ako se ne prijaviš u Repmore račun (sljedeći odjeljak), ne šalju se nama ni na bilo koji drugi poslužitelj. Podsjetnici i upozorenja mjerača odmora zakazuju se na tvom uređaju. Widgeti na početnom zaslonu, mjerač odmora na zaključanom zaslonu i aplikacija za Apple Watch prikazuju podatke koji im se prosljeđuju samo na tvojim vlastitim uređajima."
+        ]
+      },
+      {
+        "h": "Neobavezni račun i sigurnosna kopija u oblaku",
+        "p": [
+          "Račun nije obavezan. Izrađuješ ga prijavom putem Applea ili Googlea; nikada ne vidimo niti pohranjujemo lozinku. Od Applea ili Googlea primamo identifikator tvog računa kod njih i, ako ga dijele, tvoju adresu e-pošte. Kod Applea možeš sakriti svoju e-poštu i u tom slučaju umjesto nje primamo adresu za prosljeđivanje. Ne primamo tvoje ime ni tvoje kontakte.",
+          "Dok si prijavljen, tvoji zapisi treninga (treninzi, serije, bilješke, rutine, vježbe koje dodaš i osobni rekordi), tjelesna težina, postotak tjelesne masti i mjere koje uneseš te tvoje postavke pohranjuju se na poslužitelju aplikacije Repmore kako bi ih mogao vratiti na drugom telefonu. Fotografije napretka nikada se ne prenose i ništa se ne čita iz aplikacija Apple Health ili Health Connect.",
+          "Poslužitelj je smješten kod tvrtke Hetzner Online GmbH u Njemačkoj. Veze su šifrirane i prolaze kroz Cloudflare, Inc., koji za nas upravlja mrežnim prometom i može obrađivati podatke o vezi, kao što je tvoja IP adresa, u Sjedinjenim Američkim Državama. Zapise na poslužitelju ne upotrebljavamo za oglašavanje, ne prodajemo ih i ne dijelimo ih ni s kim drugim.",
+          "Ako se prijaviš putem Applea, čuvamo i token koji je izdao Apple. Jedina mu je svrha da od Applea zatražimo prekid veze između tvog Apple računa i Repmorea kada izbrišeš svoj Repmore račun.",
+          "Pravna osnova: izvršenje ugovora, odnosno pružanje sigurnosne kopije koju si zatražio (KVKK čl. 5/2-c, GDPR čl. 6(1)(b)).",
+          "Odjavom zapisi ostaju na tvom telefonu, a kopija u tvom računu. Za brisanje računa i kopije na našem poslužitelju upotrijebi Profil › Račun › Izbriši račun. Brisanje stupa na snagu odmah i ne može se poništiti. Zapisi na tvom telefonu ostaju. Brisanje računa ne otkazuje pretplatu; otkaži je u svojim pretplatama u trgovini App Store ili Google Play."
+        ]
+      },
+      {
+        "h": "Apple Health i Health Connect",
+        "p": [
+          "Sinkronizacija zdravlja isključena je dok je ne uključiš u Profilu. Ako je uključiš i daš dopuštenje, Repmore svaki dovršeni trening upisuje u Apple Health (iPhone) ili Health Connect (Android) kao trening snage: njegovu vrstu, vrijeme početka, vrijeme završetka i naziv. Vježbe, težine i ponavljanja ne upisuju se.",
+          "Repmore ne čita nikakve podatke iz aplikacija Apple Health ili Health Connect. Traži samo dopuštenje za pisanje.",
+          "Zdravstveni podaci ne šalju se nama ni bilo kome drugome. Nikada se ne upotrebljavaju za oglašavanje, marketing ili mjerenje oglasa, nikada se ne prodaju i nikada se ne dijele s trećim stranama. Repmoreova upotreba informacija primljenih iz Health Connecta u skladu je s pravilima Health Connect Permissions policy, uključujući zahtjeve ograničene upotrebe (Limited Use).",
+          "Dopuštenje možeš povući u bilo kojem trenutku u aplikaciji Zdravlje (iPhone) ili u postavkama Health Connecta (Android), a ondje možeš i izbrisati treninge koje je Repmore upisao."
+        ]
+      },
+      {
+        "h": "Kupnje",
+        "p": [
+          "Plaćanja za Repmore Pro obrađuje Apple (App Store) ili Google (Google Play). Podaci o tvojoj kartici nikada ne dolaze do nas.",
+          "Za provjeru je li tvoja kupnja aktivna upotrebljavamo RevenueCat, Inc. (SAD). RevenueCat prima nasumično generirani anonimni ID korisnika (ili, ako si prijavljen, identifikator tvog Repmore računa, kako bi pretplata pratila račun), podatke o kupnji i obnovi (proizvod, datumi, potvrda trgovine), platformu uređaja i državu. Tvoje ime, e-pošta i zapisi treninga ne šalju se.",
+          "Pravna osnova: izvršenje ugovora (KVKK čl. 5/2-c, GDPR čl. 6(1)(b)). Međunarodni prijenosi temelje se na KVKK čl. 9 i standardnim ugovornim klauzulama iz GDPR-a."
+        ]
+      },
+      {
+        "h": "Mjerenje oglasa (samo uz tvoju izričitu privolu)",
+        "p": [
+          "Repmore oglašavamo na platformama Facebook i Instagram. Ako daš privolu, aplikacija upotrebljava Meta SDK (Meta Platforms Ireland Limited), a naš pružatelj usluge kupnji RevenueCat prosljeđuje tvrtki Meta događaje probnog razdoblja i pretplate. Prije tvoje privole tvrtki Meta ne šalje se ništa, a aplikacija radi potpuno jednako i ako odbiješ. U Repmoreu nema oglasa.",
+          "Aplikacija pita jednom, nakon postavljanja, na zaslonu s dva ravnopravna izbora. Isti zaslon prikazuje se u svakoj državi, na iPhoneu i na Androidu. Na iPhoneu se sustavski upit za praćenje prikazuje tek nakon što daš privolu; ako ondje odbiješ, oglašivački identifikator tvog uređaja ne upotrebljava se i događaji kupnje ne prosljeđuju se.",
+          "Što se dijeli: opći događaji u aplikaciji (instalacija i otvaranje aplikacije, dovršetak postavljanja, prikaz zaslona pretplate, početak besplatnog probnog razdoblja, početak ili obnova pretplate, s cijenom i valutom), podaci o uređaju i vezi (operativni sustav, model uređaja, verzija aplikacije, jezik, vremenska zona, IP adresa) i identifikatori (instalacijski identifikator Meta SDK-a i, ako postavke tvog uređaja to dopuštaju, oglašivački identifikator tvog uređaja).",
+          "Što se nikada ne dijeli: tvoje vježbe, težine, ponavljanja, tjelesne mjere, fotografije i zdravstveni podaci, tvoja točna lokacija, posebne kategorije osobnih podataka i podaci o djeci.",
+          "Zašto: kako bismo izmjerili dovode li naši oglasi do instalacija i kupnji te kako bismo naše oglase prikazivali (ili ne prikazivali) tebi i sličnim osobama. Meta te informacije upotrebljava i za isporuku i poboljšanje svojeg oglašavanja te za poboljšanje i zaštitu vlastitih proizvoda (facebook.com/privacy/policy). Pravna osnova: tvoja izričita privola (KVKK čl. 5/1; GDPR čl. 6(1)(a)). Meta podatke obrađuje u Irskoj i Sjedinjenim Američkim Državama; riječ je o prijenosu u inozemstvo prema KVKK čl. 9 i poglavlju V. uredbe GDPR, pri čemu se Meta oslanja na Okvir za privatnost podataka EU-a i SAD-a i standardne ugovorne klauzule. Za prikupljanje tih podataka i njihovo slanje tvrtki Meta mi i Meta zajednički smo voditelji obrade.",
+          "Povlačenje privole: svoj izbor možeš promijeniti u bilo kojem trenutku prekidačem Mjerenje oglasa u Profilu, a na iPhoneu i u Postavke › Privatnost i sigurnost › Praćenje. Od tog trenutka tvrtki Meta više se ništa ne šalje, a identifikator koji se upotrebljava za prosljeđivanje događaja kupnje briše se; povlačenje ne utječe na ono što je učinjeno prije. Zapis o tvom izboru (odluka, datum, verzija teksta) čuva se na tvom uređaju i kod tvrtke RevenueCat. Ponovno pitamo nakon 12 mjeseci ili kada se ovaj tekst promijeni."
+        ]
+      },
+      {
+        "h": "Dijeljenje koje sam pokreneš",
+        "p": [
+          "Kartica sažetka, tekst za dijeljenje osobnog rekorda, datoteka sigurnosne kopije i izvoz u CSV izrađuju se samo kada ih odlučiš podijeliti ili spremiti. Ti odlučuješ kamo datoteka ide.",
+          "Ako je uključena sigurnosna kopija uređaja (iCloud ili Google), podaci aplikacije na tvom uređaju, uključujući fotografije napretka, mogu biti dio te sigurnosne kopije. Te sigurnosne kopije podliježu uvjetima tvog Apple ili Google računa."
+        ]
+      },
+      {
+        "h": "Čuvanje i brisanje",
+        "p": [
+          "Tvoji podaci ostaju na tvom uređaju dok ih ne izbrišeš. U aplikaciji možeš brisati pojedinačne treninge, rutine, mjere i fotografije, ukloniti sve zapise odjednom putem Profil › Pomoć › Izbriši sve podatke ili izbrisati aplikaciju, čime se uklanja sve što je pohranila. Ako se nikada nisi prijavio, ne čuvamo nikakve kopije, pa ne postoji zapis na poslužitelju koji bismo mogli izbrisati u tvoje ime.",
+          "Ako imaš račun, kopija na našem poslužitelju čuva se dok ne izbrišeš račun u Profil › Račun › Izbriši račun. Ako ne možeš otvoriti aplikaciju, pošalji nam e-poruku s adrese kojom si se prijavio i izbrisat ćemo račun i njegove zapise u roku od 30 dana.",
+          "Ako želiš da se zapis o kupnji kod tvrtke RevenueCat izbriše, pošalji nam e-poruku. Evidencije naplate trgovine podliježu zakonskim rokovima čuvanja koji vrijede za Apple ili Google."
+        ]
+      },
+      {
+        "h": "Djeca",
+        "p": [
+          "Repmore je namijenjen odraslima. Nije usmjeren na djecu i svjesno ne prikupljamo podatke od djece."
+        ]
+      },
+      {
+        "h": "Tvoja prava",
+        "p": [
+          "Prema KVKK čl. 11 i uredbi GDPR imaš pravo znati obrađuju li se tvoji podaci, zatražiti informacije, ispravak, brisanje ili ograničenje, uložiti prigovor, povući privolu i tražiti naknadu štete.",
+          "Svoje zahtjeve šalji na gore navedenu adresu e-pošte. Odgovaramo u roku od 30 dana. Možeš se žaliti i turskom Tijelu za zaštitu osobnih podataka ili nadzornom tijelu svoje države u EU-u."
+        ]
+      },
+      {
+        "h": "Izmjene",
+        "p": [
+          "Ako promijenimo ova pravila, objavit ćemo novu verziju na ovoj stranici i ažurirati njezin datum."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Uvjeti korištenja za Repmore · Puhu Software",
+    "description": "Uvjeti korištenja aplikacije Repmore i usluge Repmore Pro.",
+    "kicker": "Uvjeti korištenja",
+    "h1": "Uvjeti korištenja za Repmore",
+    "intro": "Upotrebom aplikacije Repmore prihvaćaš uvjete u nastavku. Ako si aplikaciju preuzeo iz trgovine App Store, primjenjuje se i Appleov standardni licencni ugovor s krajnjim korisnikom (Standard EULA); u slučaju proturječja prednost ima Appleov ugovor.",
+    "eulaLink": "Appleov standardni EULA",
+    "sections": [
+      {
+        "h": "Usluga",
+        "p": [
+          "Repmore je dnevnik treninga za trening snage. Bilježi treninge koje uneseš, pokazuje što si napravio prošli put i predlaže ciljeve na temelju tvojih vlastitih zapisa. Zapisi se čuvaju na tvom uređaju."
+        ]
+      },
+      {
+        "h": "Nije medicinski savjet ni savjet za trening",
+        "list": [
+          "Repmore nije medicinski proizvod i ne daje medicinske savjete ni savjete o ozljedama ili rehabilitaciji.",
+          "Ciljevi se izračunavaju iz brojeva koje si zabilježio, pomoću jednostavnog pravila. Ne uzimaju u obzir tvoje zdravlje, tehniku ni oporavak. Sam odluči je li neka težina sigurna za tebe.",
+          "Upute za vježbe opći su opisi. Prije početka novog programa treninga posavjetuj se s kvalificiranim stručnjakom i prestani ako te nešto boli.",
+          "Vrijednosti procijenjenog 1RM-a procjene su na temelju formule, a ne mjerenja.",
+          "Pravodobna upozorenja ovise o postavkama obavijesti, načina Fokus i baterije tvog uređaja."
+        ]
+      },
+      {
+        "h": "Repmore Pro",
+        "list": [
+          "Bilježenje treninga, biblioteka vježbi, mjerač odmora, kalkulator ploča, osobni rekordi i do tri rutine besplatni su. Ciljevi za svaku seriju, neograničen broj rutina, napredni grafikoni, karta tijela te sigurnosna kopija i izvoz zahtijevaju Repmore Pro.",
+          "Repmore Pro nudi se kao mjesečna pretplata i godišnja pretplata. Trenutačne cijene prikazane su u aplikaciji i u trgovini u tvojoj lokalnoj valuti. Godišnji plan može za nove pretplatnike započeti besplatnim probnim razdobljem od 3 dana; ako ne otkažeš prije isteka probnog razdoblja, plan se naplaćuje.",
+          "Plaćanje se pri potvrdi kupnje naplaćuje putem tvog Apple računa ili Google računa. Pretplate se automatski obnavljaju ako se ne otkažu najmanje 24 sata prije kraja tekućeg razdoblja.",
+          "Pretplatom možeš upravljati i otkazati je u postavkama pretplata u trgovini App Store ili Google Play. Povrati novca slijede pravila trgovine i traže se putem trgovine."
+        ]
+      },
+      {
+        "h": "Tvoji podaci i sigurnosne kopije",
+        "p": [
+          "Bez računa tvoji se zapisi čuvaju samo na tvom uređaju, pa gubitkom uređaja ili brisanjem aplikacije možeš izgubiti svoje podatke. Preporučujemo da se prijaviš kako bi se tvoji zapisi sigurnosno kopirali u tvoj račun, da povremeno spremiš datoteku sigurnosne kopije ili da sigurnosnu kopiju uređaja držiš uključenom. Fotografije napretka nisu dio sigurnosne kopije računa ni datoteke sigurnosne kopije.",
+          "Račun nije obavezan i izrađuje se prijavom putem Applea ili Googlea. Odgovoran si za očuvanje pristupa tom Apple ili Google računu. Svoj Repmore račun možeš izbrisati u bilo kojem trenutku u Profil › Račun; njegovo brisanje ne otkazuje pretplatu."
+        ]
+      },
+      {
+        "h": "Biblioteka vježbi",
+        "p": [
+          "Biblioteka vježbi temelji se na free-exercise-db, koja je objavljena kao javno dobro (Unlicense)."
+        ]
+      },
+      {
+        "h": "Prihvatljiva upotreba",
+        "list": [
+          "Upotrebljavaj aplikaciju zakonito i za osobne zapise treninga.",
+          "Nemoj kopirati aplikaciju, provoditi obrnuti inženjering nad njom niti pokušavati zaobići njezine mjere zaštite."
+        ]
+      },
+      {
+        "h": "Ograničenje odgovornosti",
+        "p": [
+          "Repmore se pruža „kakav jest”. U mjeri u kojoj je to dopušteno zakonom, ne odgovaramo za ozljede ili štetu nastalu zbog odluka o treningu donesenih na temelju aplikacije, zbog upozorenja koja ne stignu ili zbog gubitka podataka na tvom uređaju. To ne utječe na tvoja zakonska prava kao potrošača. Apple, Google, Meta i RevenueCat nisu odgovorni za ovu uslugu."
+        ]
+      },
+      {
+        "h": "Izmjene i kontakt",
+        "p": [
+          "Ako promijenimo ove uvjete, objavit ćemo važeću verziju na ovoj stranici. Obrati nam se sa svim pitanjima."
+        ]
+      },
+      {
+        "h": "Pružatelj usluge",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Podrška za Repmore · Puhu Software",
+    "description": "Ciljevi u Repmoreu, mjerač odmora, Apple Watch, Apple Health i Health Connect, kupnje, tvoji podaci i česta pitanja.",
+    "kicker": "Podrška",
+    "h1": "Podrška za Repmore",
+    "intro": "Ako zapneš, pogledaj odgovore u nastavku. Ako ne pronađeš svoj, pošalji nam e-poruku; ako navedeš model telefona, verziju aplikacije (Profil › Pomoć) i ono što vidiš, moći ćemo ti brže pomoći.",
+    "contactHead": "Kontakt",
+    "contactText": "E-pošta:",
+    "faqHead": "Česta pitanja",
+    "faq": [
+      {
+        "q": "Je li Repmore besplatan?",
+        "a": [
+          "Bilježenje treninga, biblioteka vježbi, mjerač odmora, kalkulator ploča, osobni rekordi i do tri rutine besplatni su. Repmore Pro dodaje cilj za svaku seriju, neograničen broj rutina, napredne grafikone, kartu tijela te sigurnosnu kopiju i izvoz. Godišnji plan može započeti besplatnim probnim razdobljem od 3 dana."
+        ]
+      },
+      {
+        "q": "Gdje su moji podaci? Trebam li račun?",
+        "a": [
+          "Račun ti nije potreban. Bez njega svi tvoji zapisi ostaju na tvom telefonu i nikada nam se ne šalju. Kad mijenjaš telefon, upotrijebi prijenos uređaja putem iClouda ili Googlea ili spremi datoteku sigurnosne kopije u Profil › Sigurnosna kopija i izvoz i vrati je na novom telefonu. Vraćanje je besplatno.",
+          "Ako se prijaviš putem Applea ili Googlea u Profil › Račun, tvoji treninzi, rutine, zapisi i mjere sigurnosno se kopiraju i u tvoj račun i vraćaju se kada se prijaviš na drugom telefonu. Fotografije napretka uvijek ostaju na telefonu."
+        ]
+      },
+      {
+        "q": "Kako se izračunavaju moji ciljevi?",
+        "a": [
+          "Repmore upotrebljava dvostruku progresiju. Ako je prošli put svaka radna serija dosegnula vrh tvog raspona ponavljanja, cilj dodaje jedan korak težine i vraća se na dno raspona. U suprotnom težina ostaje, a svaka serija traži jedno ponavljanje više. Raspon ponavljanja možeš promijeniti u rutini, a korak težine u Profil › Koraci težine."
+        ]
+      },
+      {
+        "q": "Mjerač odmora ne prikazuje se na zaključanom zaslonu",
+        "a": [
+          "Na iPhoneu mjerač na zaključanom zaslonu zahtijeva iOS 17 ili noviji i dopuštene Aktivnosti uživo za Repmore u Postavkama. Na Androidu dopusti obavijesti za Repmore. U oba slučaja Profil › Obavijesti pokazuje jesu li upozorenja mjerača odmora uključena."
+        ]
+      },
+      {
+        "q": "Ne primam podsjetnike",
+        "a": [
+          "Provjeri jesu li obavijesti za Repmore dopuštene u Postavkama telefona i da ih ne blokira način Fokus ili Ne uznemiravaj. Podsjetnici za trening postavljaju se u Profil › Obavijesti. Na dan kada si već trenirao nema podsjetnika."
+        ]
+      },
+      {
+        "q": "Kako se koristi aplikacija za Apple Watch?",
+        "a": [
+          "Instaliraj Repmore na sat iz aplikacije Watch na svom iPhoneu, zatim pokreni trening na telefonu. Sat prikazuje trenutačnu seriju i tvoj mjerač odmora, a serije možeš bilježiti sa zapešća."
+        ]
+      },
+      {
+        "q": "Kako povezati Apple Health ili Health Connect?",
+        "a": [
+          "Uključi prekidač za sinkronizaciju zdravlja u Profilu i dopusti treninge u prozoru za dopuštenja. Repmore sprema samo dovršene treninge; ne čita tvoje zdravstvene podatke. Dopuštenje možeš kasnije promijeniti u aplikaciji Zdravlje na iPhoneu ili u postavkama Health Connecta na Androidu."
+        ]
+      },
+      {
+        "q": "Kako otkazati pretplatu?",
+        "a": [
+          "Na iPhoneu: Postavke › tvoje ime › Pretplate › Repmore. Na Androidu: Google Play › profil › Plaćanja i pretplate › Pretplate › Repmore. Otkazivanje stupa na snagu na kraju tekućeg razdoblja."
+        ]
+      },
+      {
+        "q": "Promijenio sam telefon. Gdje je moj Pro?",
+        "a": [
+          "Ako si izradio Repmore račun, prijavi se u njega u Profil › Račun: Pro prati račun.",
+          "U suprotnom otvori Repmore s istim Apple računom ili Google računom i dodirni Vrati kupnje na zaslonu Repmore Pro."
+        ]
+      },
+      {
+        "q": "Kako izbrisati svoje podatke?",
+        "a": [
+          "Profil › Pomoć › Izbriši sve podatke uklanja tvoje treninge, rutine, zapise i tjelesni dnevnik s tvog telefona; to se ne može poništiti. Stavke možeš brisati i jednu po jednu. Brisanjem aplikacije uklanja se sve što je pohranila. Ako nisi prijavljen, nemamo nikakvu kopiju tvojih podataka. Ako si prijavljen, zapisi se uklanjaju i iz tvog računa, na svakom telefonu koji je u njega prijavljen."
+        ]
+      },
+      {
+        "q": "Kako izbrisati svoj račun?",
+        "a": [
+          "Otvori Profil › Račun › Izbriši račun i potvrdi dvaput. Račun i kopija tvojih zapisa na našem poslužitelju odmah se brišu. Zapisi na tvom telefonu ostaju; da bi uklonio i njih, upotrijebi Profil › Pomoć › Izbriši sve podatke.",
+          "Ako ne možeš otvoriti aplikaciju, pošalji nam e-poruku s adrese kojom si se prijavio i izbrisat ćemo račun u roku od 30 dana. Brisanje računa ne otkazuje Repmore Pro; otkaži ga u svojim pretplatama u trgovini App Store ili Google Play."
+        ]
+      }
+    ]
+  }
+}

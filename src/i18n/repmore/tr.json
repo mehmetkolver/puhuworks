@@ -1,0 +1,308 @@
+{
+  "nav": {
+    "home": "Repmore",
+    "privacy": "Gizlilik",
+    "terms": "Kullanım koşulları",
+    "support": "Destek",
+    "language": "Dil",
+    "by": "Bir Puhu Software ürünü",
+    "skip": "İçeriğe geç",
+    "updated": "Son güncelleme: 9 Aralık 2026",
+    "back": "Repmore ana sayfasına dön",
+    "contact": "Bize ulaş",
+    "copy": "© 2026 Puhu Software. Tüm hakları saklıdır."
+  },
+  "landing": {
+    "title": "Repmore · Antrenman günlüğü ve progresif yüklenme takibi",
+    "description": "Geçen sefer ne kaldırdığını ve bugün ne kaldırman gerektiğini gösteren hızlı bir antrenman günlüğü. Hesap gerekmez, antrenman kayıtların telefonunda kalır.",
+    "kicker": "iPhone ve Android için",
+    "h1": "Son antrenmanını geç",
+    "lead": "Repmore, progresif yüklenme üzerine kurulmuş hızlı bir antrenman günlüğüdür. Her egzersizde geçen sefer ne yaptığını gösterir ve sana bugün için net bir hedef verir: bir tekrar daha ya da hak ettiğinde daha fazla ağırlık.",
+    "badge": "Şimdi App Store'da, yakında Google Play'de",
+    "shotCaption": "Repmore etkin antrenman ekranı (örnek verilerle)",
+    "featuresHead": "Ne işe yarar?",
+    "features": [
+      {
+        "icon": "pen",
+        "h": "İki dokunuşla set kaydet",
+        "p": "Ağırlık ve tekrar için büyük artırma düğmeleri, bir Geçen seferle aynı düğmesi ve bugünkü setin yanında önceki rakamların."
+      },
+      {
+        "icon": "spark",
+        "h": "Her set için bir hedef",
+        "p": "Kendi kayıtlarından çift progresyon: aralığının üst sınırına ulaşana kadar tekrar ekle, sonra ağırlık ekle ve yeniden başla."
+      },
+      {
+        "icon": "bell",
+        "h": "Her yerde dinlenme sayacı",
+        "p": "Her setten sonra kendiliğinden başlar. Kilitli Ekranda, Dynamic Island'da, Apple Watch'unda ve bir Android bildiriminde."
+      },
+      {
+        "icon": "chart",
+        "h": "Rekorlar ve ilerleme",
+        "p": "Kişisel rekorlar, tahmini tek tekrar maksimum eğilimleri, haftalık hacim, çalıştırdığın kasların vücut haritası ve bir seri takvimi."
+      },
+      {
+        "icon": "mail",
+        "h": "880 egzersiz ve hazır programlar",
+        "p": "Kasa veya ekipmana göre ara, adım adım talimatları oku, hazır bir programla başla ya da kendi rutinini oluştur."
+      },
+      {
+        "icon": "lock",
+        "h": "Verilerin sende kalır",
+        "p": "Hesap gerekmez. Antrenman kayıtların telefonunda kalır; bulut yedeği istersen giriş yapabilirsin. Fotoğraflar telefonundan hiç çıkmaz."
+      }
+    ],
+    "note": "Repmore bir antrenman günlüğüdür. Tıbbi veya sakatlıkla ilgili tavsiye vermez. Yeni bir antrenman programına başlamadan önce yetkin bir uzmanla görüş."
+  },
+  "privacy": {
+    "title": "Repmore gizlilik politikası · Puhu Software",
+    "description": "Repmore gizlilik politikası: uygulamanın neleri sakladığı, nerede sakladığı ve hangi verilerin cihazından çıktığı.",
+    "kicker": "Gizlilik",
+    "h1": "Repmore gizlilik politikası",
+    "intro": "Bu politika, Puhu Software tarafından geliştirilen Repmore mobil uygulamasının (iOS, watchOS ve Android) kişisel verileri nasıl işlediğini, Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi ve AB Genel Veri Koruma Tüzüğü'nün (GDPR) 13. maddesi uyarınca açıklar. Kısaca: Repmore hesap olmadan çalışır; bu durumda kaydettiğin her şey cihazında kalır ve bize hiçbir zaman ulaşmaz. Giriş yapmayı seçersen, başka bir telefonda geri alabilmen için antrenman kayıtların sunucumuzda da tutulur. Bunun dışında cihazından çıkan veriler yalnızca satın almalarla ve, izin verirsen, reklamlarımızın işe yarayıp yaramadığını ölçmekle ilgilidir.",
+    "sections": [
+      {
+        "h": "Geliştirici",
+        "company": true
+      },
+      {
+        "h": "Cihazında saklanan veriler",
+        "list": [
+          "Antrenman kayıtları: antrenmanlar, egzersizler, setler, ağırlıklar, tekrarlar, notlar, rutinler, eklediğin egzersizler, kişisel rekorlar, haftalık hedef ve seri.",
+          "Girmeyi seçtiğin vücut kayıtları: vücut ağırlığı, vücut yağ oranı ve ölçüler.",
+          "İsteğe bağlı ilerleme fotoğrafları: yalnızca uygulamanın cihazındaki kendi klasöründe tutulur. Fotoğraf arşivine eklenmez, uygulamanın oluşturduğu yedek dosyasına dahil edilmez ve sunucumuza hiçbir zaman yüklenmez.",
+          "Tercihler: birimler, tema, dinlenme süresi, plakalar, hatırlatıcı günleri ve saati ile sağlık eşitlemesi ve reklam ölçümü seçimlerin."
+        ],
+        "p": [
+          "Bu bilgiler, uygulamanın cihazındaki yerel veritabanında saklanır. Bir Repmore hesabına giriş yapmadığın sürece (sonraki bölüm) bize veya başka herhangi bir sunucuya gönderilmez. Hatırlatıcılar ve dinlenme sayacı uyarıları cihazında zamanlanır. Ana Ekran widget'ları, Kilitli Ekran dinlenme sayacı ve Apple Watch uygulaması yalnızca kendi cihazlarında kendilerine aktarılan bilgileri gösterir."
+        ]
+      },
+      {
+        "h": "İsteğe bağlı hesap ve bulut yedeği",
+        "p": [
+          "Hesap isteğe bağlıdır. Apple ile veya Google ile giriş yaparak bir hesap oluşturursun; parolanı hiçbir zaman görmeyiz ve saklamayız. Apple'dan veya Google'dan, onlardaki hesabına ait bir tanımlayıcıyı ve, paylaşırlarsa, e-posta adresini alırız. Apple ile e-postanı gizleyebilirsin; bu durumda onun yerine bir aktarma adresi alırız. Adını veya kişilerini almayız.",
+          "Giriş yapmış olduğun sürece antrenman kayıtların (antrenmanlar, setler, notlar, rutinler, eklediğin egzersizler ve kişisel rekorlar), girdiğin vücut ağırlığı, vücut yağ oranı ve ölçüler ile tercihlerin, bunları başka bir telefonda geri yükleyebilmen için Repmore'un sunucusunda saklanır. İlerleme fotoğrafları hiçbir zaman yüklenmez ve Apple Health'ten veya Health Connect'ten hiçbir şey okunmaz.",
+          "Sunucu, Almanya'da Hetzner Online GmbH tarafından barındırılır. Bağlantılar şifrelidir ve bizim adımıza ağ trafiğini yöneten Cloudflare, Inc. üzerinden geçer; Cloudflare, IP adresin gibi bağlantı verilerini Amerika Birleşik Devletleri'nde işleyebilir. Sunucudaki kayıtları reklam için kullanmayız, satmayız ve başka kimseyle paylaşmayız.",
+          "Apple ile giriş yaparsan Apple'ın verdiği bir belirteci (token) de saklarız. Bunun tek kullanımı, Repmore hesabını sildiğinde Apple'a Apple Hesabın ile Repmore arasındaki bağlantıyı sona erdirmesini bildirmektir.",
+          "Hukuki dayanak: sözleşmenin ifası, yani istediğin yedeği sağlamak (KVKK md. 5/2-c, GDPR md. 6(1)(b)).",
+          "Çıkış yapmak, kayıtları telefonunda ve kopyayı hesabında bırakır. Hesabı ve sunucumuzdaki kopyayı silmek için Profil › Hesap › Hesabı sil yolunu kullan. Bu işlem hemen geçerli olur ve geri alınamaz. Telefonundaki kayıtlar kalır. Hesabı silmek aboneliği iptal etmez; aboneliğini App Store veya Google Play aboneliklerinden iptal et."
+        ]
+      },
+      {
+        "h": "Apple Health ve Health Connect",
+        "p": [
+          "Sağlık eşitlemesi, sen Profil'de açana kadar kapalıdır. Açar ve izin verirsen Repmore, tamamlanan her antrenmanı Apple Health'e (iPhone) veya Health Connect'e (Android) bir kuvvet antrenmanı oturumu olarak yazar: türü, başlangıç saati, bitiş saati ve adı. Egzersizler, ağırlıklar ve tekrarlar yazılmaz.",
+          "Repmore, Apple Health'ten veya Health Connect'ten hiçbir veri okumaz. Yalnızca yazma izni ister.",
+          "Sağlık verileri bize veya başka birine gönderilmez. Hiçbir zaman reklam, pazarlama veya reklam ölçümü için kullanılmaz, hiçbir zaman satılmaz ve hiçbir zaman üçüncü taraflarla paylaşılmaz. Repmore'un Health Connect'ten aldığı bilgileri kullanması, Sınırlı Kullanım gereklilikleri dahil Health Connect İzinleri politikasına uygundur.",
+          "İzni istediğin zaman Sağlık uygulamasından (iPhone) veya Health Connect ayarlarından (Android) geri alabilir ve Repmore'un yazdığı antrenmanları oradan silebilirsin."
+        ]
+      },
+      {
+        "h": "Satın almalar",
+        "p": [
+          "Repmore Pro ödemeleri Apple (App Store) veya Google (Google Play) tarafından yürütülür. Kart bilgilerin bize hiçbir zaman ulaşmaz.",
+          "Satın alımının etkin olup olmadığını denetlemek için RevenueCat, Inc. (ABD) hizmetini kullanırız. RevenueCat rastgele üretilmiş anonim bir kullanıcı ID'si (ya da giriş yaptıysan, aboneliğinin hesabı izlemesi için Repmore hesabının tanımlayıcısı), satın alma ve yenileme bilgileri (ürün, tarihler, mağaza makbuzu), cihaz platformu ve ülke bilgisini alır. Adın, e-postan ve antrenman kayıtların gönderilmez.",
+          "Hukuki dayanak: sözleşmenin ifası (KVKK md. 5/2-c, GDPR md. 6(1)(b)). Yurt dışına aktarımlar KVKK md. 9'a ve GDPR standart sözleşme maddelerine dayanır."
+        ]
+      },
+      {
+        "h": "Reklam ölçümü (yalnızca açık rızanla)",
+        "p": [
+          "Repmore'un reklamını Facebook ve Instagram'da yapıyoruz. Rıza verirsen uygulama Meta SDK'yı (Meta Platforms Ireland Limited) kullanır ve satın alma sağlayıcımız RevenueCat deneme ve abonelik olaylarını Meta'ya iletir. Sen rıza vermeden Meta'ya hiçbir şey gönderilmez; reddedersen de uygulama tamamen aynı şekilde çalışır. Repmore'un içinde reklam yoktur.",
+          "Uygulama bunu kurulumdan sonra bir kez, iki eşit seçenek sunan bir ekranda sorar. Aynı ekran her ülkede, iPhone'da ve Android'de gösterilir. iPhone'da sistemin izleme istemi yalnızca sen rıza verdikten sonra görünür; orada reddedersen cihazının reklam tanımlayıcısı kullanılmaz ve satın alma olayları iletilmez.",
+          "Paylaşılanlar: genel uygulama olayları (uygulamayı yükleme ve açma, kurulumu tamamlama, abonelik ekranını görüntüleme, ücretsiz denemeyi başlatma, abonelik başlatma ya da yenileme; fiyatı ve para birimiyle), cihaz ve bağlantı bilgisi (işletim sistemi, cihaz modeli, uygulama sürümü, dil, saat dilimi, IP adresi) ve tanımlayıcılar (Meta SDK'nın kurulum tanımlayıcısı ve cihaz ayarların izin veriyorsa cihazının reklam tanımlayıcısı).",
+          "Hiçbir zaman paylaşılmayanlar: egzersizlerin, ağırlıkların, tekrarların, vücut ölçülerin, fotoğrafların ve sağlık verilerin, kesin konumun, özel nitelikli kişisel veriler ve çocuklara ait veriler.",
+          "Amaç: reklamlarımızın yüklemelere ve satın almalara yol açıp açmadığını ölçmek ve reklamlarımızı sana ve benzer kişilere göstermek (ya da göstermemek). Meta bu bilgiyi ayrıca kendi reklam yayınını yürütmek ve iyileştirmek, kendi ürünlerini geliştirmek ve güvenli tutmak için kullanır (facebook.com/privacy/policy). Hukuki dayanak: açık rızan (KVKK md. 5/1; GDPR md. 6(1)(a)). Meta verileri İrlanda'da ve Amerika Birleşik Devletleri'nde işler; bu, KVKK md. 9 ve GDPR V. Bölüm kapsamında bir yurt dışına aktarımdır ve Meta bunun için AB-ABD Veri Gizliliği Çerçevesi'ne ve standart sözleşme maddelerine dayanır. Bu verilerin toplanması ve Meta'ya gönderilmesi bakımından Meta ile ortak veri sorumlusuyuz.",
+          "Rızayı geri alma: seçimini istediğin zaman Profil'deki Reklam ölçümü anahtarıyla, iPhone'da ayrıca Ayarlar › Gizlilik ve Güvenlik › Takip bölümünden değiştirebilirsin. O andan itibaren Meta'ya başka hiçbir şey gönderilmez ve satın alma olaylarını iletmek için kullanılan tanımlayıcı silinir; geri alma, daha önce yapılanları etkilemez. Seçiminin kaydı (karar, tarih, metin sürümü) cihazında ve RevenueCat'te tutulur. 12 ay sonra veya bu metin değiştiğinde yeniden sorarız."
+        ]
+      },
+      {
+        "h": "Senin başlattığın paylaşımlar",
+        "p": [
+          "Özet kartı, kişisel rekor paylaşım metni, yedek dosyası ve CSV dışa aktarımı yalnızca bunları paylaşmayı veya kaydetmeyi seçtiğinde oluşturulur. Dosyanın nereye gideceğine sen karar verirsin.",
+          "Cihaz yedeklemesi (iCloud veya Google) açıksa, uygulamanın cihazındaki verileri, ilerleme fotoğrafları dahil, bu yedeğe eklenebilir. Bu yedekler Apple veya Google hesabının koşullarına tabidir."
+        ]
+      },
+      {
+        "h": "Saklama ve silme",
+        "p": [
+          "Verilerin, sen silene kadar cihazında kalır. Tek tek antrenmanları, rutinleri, ölçüleri ve fotoğrafları uygulamada silebilir, Profil › Yardım › Tüm verileri sil ile tüm kayıtları bir kerede kaldırabilir ya da uygulamayı silerek sakladığı her şeyi kaldırabilirsin. Hiç giriş yapmadıysan hiçbir kopya tutmayız; dolayısıyla senin adına silebileceğimiz bir sunucu kaydı yoktur.",
+          "Hesabın varsa sunucumuzdaki kopya, sen Profil › Hesap › Hesabı sil ile hesabı silene kadar tutulur. Uygulamayı açamıyorsan giriş yaptığın adresten bize e-posta gönder; hesabı ve kayıtlarını 30 gün içinde sileriz.",
+          "RevenueCat'teki satın alma kaydının silinmesini istersen bize e-posta gönder. Mağaza faturalandırma kayıtları Apple'ın veya Google'ın yasal saklama sürelerine tabidir."
+        ]
+      },
+      {
+        "h": "Çocuklar",
+        "p": [
+          "Repmore yetişkinler için tasarlanmıştır. Çocuklara yönelik değildir ve çocuklardan bilerek veri toplamayız."
+        ]
+      },
+      {
+        "h": "Hakların",
+        "p": [
+          "KVKK md. 11 ve GDPR uyarınca verilerinin işlenip işlenmediğini öğrenme, bilgi, düzeltme, silme veya kısıtlama talep etme, itiraz etme, rızanı geri alma ve zararların giderilmesini talep etme hakkına sahipsin.",
+          "Taleplerini yukarıdaki e-posta adresine gönder. 30 gün içinde yanıt veririz. Ayrıca Kişisel Verileri Koruma Kurumu'na veya bulunduğun AB ülkesinin denetim makamına şikâyette bulunabilirsin."
+        ]
+      },
+      {
+        "h": "Değişiklikler",
+        "p": [
+          "Bu politikayı değiştirirsek yeni sürümü bu sayfada yayımlar ve tarihini güncelleriz."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Repmore kullanım koşulları · Puhu Software",
+    "description": "Repmore uygulamasının ve Repmore Pro'nun kullanım koşulları.",
+    "kicker": "Kullanım koşulları",
+    "h1": "Repmore kullanım koşulları",
+    "intro": "Repmore'u kullanarak aşağıdaki koşulları kabul etmiş olursun. Uygulamayı App Store'dan indirdiysen Apple'ın Standart Son Kullanıcı Lisans Sözleşmesi (Standart EULA) de geçerlidir; ikisi çeliştiğinde Apple'ın sözleşmesi esas alınır.",
+    "eulaLink": "Apple Standart Lisans Sözleşmesi (Apple Standard EULA)",
+    "sections": [
+      {
+        "h": "Hizmet",
+        "p": [
+          "Repmore, kuvvet antrenmanı için bir antrenman günlüğüdür. Girdiğin antrenmanları kaydeder, geçen sefer ne yaptığını gösterir ve kendi kayıtlarına dayanarak hedefler önerir. Kayıtlar cihazında tutulur."
+        ]
+      },
+      {
+        "h": "Tıbbi veya antrenman tavsiyesi değildir",
+        "list": [
+          "Repmore bir tıbbi cihaz değildir ve tıbbi, sakatlıkla ilgili veya rehabilitasyon tavsiyesi vermez.",
+          "Hedefler, kaydettiğin rakamlardan basit bir kural kullanılarak hesaplanır. Sağlığını, tekniğini veya toparlanmanı hesaba katmaz. Bir ağırlığın senin için güvenli olup olmadığına kendin karar ver.",
+          "Egzersiz talimatları genel açıklamalardır. Yeni bir antrenman programına başlamadan önce yetkin bir uzmanla görüş ve bir yerin ağrırsa dur.",
+          "Tahmini tek tekrar maksimum değerleri bir formülden elde edilen tahminlerdir, ölçüm değildir.",
+          "Uyarıların zamanında gelmesi cihazının bildirim, Odak ve pil ayarlarına bağlıdır."
+        ]
+      },
+      {
+        "h": "Repmore Pro",
+        "list": [
+          "Antrenman kaydetmek, egzersiz kütüphanesi, dinlenme sayacı, plaka hesaplayıcı, kişisel rekorlar ve en fazla üç rutin ücretsizdir. Her set için hedefler, sınırsız rutin, gelişmiş grafikler, vücut haritası ile yedekleme ve dışa aktarma Repmore Pro gerektirir.",
+          "Repmore Pro aylık abonelik ve yıllık abonelik olarak sunulur. Güncel fiyatlar uygulamada ve mağazada yerel para biriminle gösterilir. Yıllık plan, yeni aboneler için 3 günlük ücretsiz deneme süresiyle başlayabilir; deneme süresi bitmeden iptal etmezsen planın ücreti tahsil edilir.",
+          "Ödeme, satın alma onaylandığında Apple Hesabından veya Google hesabından tahsil edilir. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmediği sürece otomatik olarak yenilenir.",
+          "Aboneliğini App Store veya Google Play abonelik ayarlarından yönetebilir ve iptal edebilirsin. İadeler mağazanın kurallarına tabidir ve mağaza üzerinden talep edilir."
+        ]
+      },
+      {
+        "h": "Verilerin ve yedekler",
+        "p": [
+          "Hesap olmadan kayıtların yalnızca cihazında tutulur; bu nedenle cihazı kaybetmen veya uygulamayı silmen verilerini kaybetmene yol açabilir. Kayıtlarının hesabına yedeklenmesi için giriş yapmanı, zaman zaman bir yedek dosyası kaydetmeni ya da cihaz yedeklemesini açık tutmanı öneririz. İlerleme fotoğrafları hesap yedeğine veya yedek dosyasına dahil değildir.",
+          "Hesap isteğe bağlıdır ve Apple veya Google ile giriş yaparak oluşturulur. Bu Apple veya Google hesabına erişimini korumak senin sorumluluğundadır. Repmore hesabını istediğin zaman Profil › Hesap bölümünden silebilirsin; silmek aboneliği iptal etmez."
+        ]
+      },
+      {
+        "h": "Egzersiz kütüphanesi",
+        "p": [
+          "Egzersiz kütüphanesi, kamu malı olarak (Unlicense) yayımlanan free-exercise-db'ye dayanır."
+        ]
+      },
+      {
+        "h": "Kabul edilebilir kullanım",
+        "list": [
+          "Uygulamayı yasalara uygun biçimde ve kişisel antrenman kayıtların için kullan.",
+          "Uygulamayı kopyalama, üzerinde tersine mühendislik yapma ve koruma önlemlerini aşmaya çalışma."
+        ]
+      },
+      {
+        "h": "Sorumluluğun sınırlandırılması",
+        "p": [
+          "Repmore “olduğu gibi” sunulur. Yasanın izin verdiği ölçüde; uygulamaya dayanarak verilen antrenman kararlarından, ulaşmayan uyarılardan veya cihazındaki veri kaybından doğan yaralanma veya zararlardan sorumlu değiliz. Tüketici olarak yasal hakların etkilenmez. Apple, Google, Meta ve RevenueCat bu hizmetten sorumlu değildir."
+        ]
+      },
+      {
+        "h": "Değişiklikler ve iletişim",
+        "p": [
+          "Bu koşulları değiştirirsek güncel sürümü bu sayfada yayımlarız. Her türlü sorun için bize ulaş."
+        ]
+      },
+      {
+        "h": "Hizmeti sunan",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Repmore destek · Puhu Software",
+    "description": "Repmore hedefleri, dinlenme sayacı, Apple Watch, Apple Health ve Health Connect, satın almalar, verilerin ve sık sorulan sorular.",
+    "kicker": "Destek",
+    "h1": "Repmore destek",
+    "intro": "Takılırsan aşağıdaki yanıtlara bak. Aradığını bulamazsan bize e-posta gönder; telefon modelini, uygulama sürümünü (Profil › Yardım) ve ne gördüğünü yazman, sana daha hızlı yardım etmemizi sağlar.",
+    "contactHead": "İletişim",
+    "contactText": "E-posta:",
+    "faqHead": "Sık sorulan sorular",
+    "faq": [
+      {
+        "q": "Repmore ücretsiz mi?",
+        "a": [
+          "Antrenman kaydetmek, egzersiz kütüphanesi, dinlenme sayacı, plaka hesaplayıcı, kişisel rekorlar ve en fazla üç rutin ücretsizdir. Repmore Pro her set için bir hedef, sınırsız rutin, gelişmiş grafikler, vücut haritası ile yedekleme ve dışa aktarma ekler. Yıllık plan 3 günlük ücretsiz deneme süresiyle başlayabilir."
+        ]
+      },
+      {
+        "q": "Verilerim nerede? Hesaba ihtiyacım var mı?",
+        "a": [
+          "Hesaba ihtiyacın yok. Hesap olmadan tüm kayıtların telefonunda kalır ve bize hiçbir zaman gönderilmez. Telefon değiştirdiğinde iCloud'u veya Google cihaz aktarımını kullan ya da Profil › Yedekleme ve dışa aktarma bölümünde bir yedek dosyası kaydedip yeni telefonda geri yükle. Geri yükleme ücretsizdir.",
+          "Profil › Hesap bölümünde Apple veya Google ile giriş yaparsan antrenmanların, rutinlerin, rekorların ve ölçülerin hesabına da yedeklenir ve başka bir telefonda giriş yaptığında geri gelir. İlerleme fotoğrafları her zaman telefonda kalır."
+        ]
+      },
+      {
+        "q": "Hedeflerim nasıl hesaplanıyor?",
+        "a": [
+          "Repmore çift progresyon kullanır. Geçen sefer her çalışma seti tekrar aralığının üst sınırına ulaştıysa hedef bir ağırlık adımı ekler ve aralığın alt sınırına döner. Aksi halde ağırlık aynı kalır ve her set bir tekrar daha ister. Tekrar aralığını rutinde, ağırlık adımını Profil › Ağırlık artışları bölümünde değiştirebilirsin."
+        ]
+      },
+      {
+        "q": "Dinlenme sayacı Kilitli Ekranımda görünmüyor",
+        "a": [
+          "iPhone'da Kilitli Ekran sayacı için iOS 17 veya sonrası gerekir ve Ayarlar'da Repmore için Canlı Etkinlikler'e izin verilmiş olmalıdır. Android'de Repmore için bildirimlere izin ver. Her iki durumda da Profil › Bildirimler, dinlenme sayacı uyarılarının açık olup olmadığını gösterir."
+        ]
+      },
+      {
+        "q": "Hatırlatıcılar gelmiyor",
+        "a": [
+          "Telefonunun Ayarlar'ında Repmore için bildirimlere izin verildiğini ve bir Odak ya da Rahatsız Etme modunun bunları engellemediğini kontrol et. Antrenman hatırlatıcıları Profil › Bildirimler bölümünden ayarlanır. Zaten antrenman yaptığın bir günde hatırlatıcı gelmez."
+        ]
+      },
+      {
+        "q": "Apple Watch uygulamasını nasıl kullanırım?",
+        "a": [
+          "Repmore'u iPhone'undaki Watch uygulamasından saatine yükle, sonra telefonda bir antrenman başlat. Saat mevcut seti ve dinlenme sayacını gösterir; setleri bileğinden kaydedebilirsin."
+        ]
+      },
+      {
+        "q": "Apple Health'i veya Health Connect'i nasıl bağlarım?",
+        "a": [
+          "Profil'de sağlık eşitlemesi anahtarını aç ve izin sayfasında antrenmanlara izin ver. Repmore yalnızca tamamlanan antrenmanları kaydeder; sağlık verilerini okumaz. İzni daha sonra iPhone'da Sağlık uygulamasından veya Android'de Health Connect ayarlarından değiştirebilirsin."
+        ]
+      },
+      {
+        "q": "Aboneliğimi nasıl iptal ederim?",
+        "a": [
+          "iPhone'da: Ayarlar › adın › Abonelikler › Repmore. Android'de: Google Play › profil › Ödemeler ve abonelikler › Abonelikler › Repmore. İptal, mevcut dönemin sonunda geçerli olur."
+        ]
+      },
+      {
+        "q": "Telefon değiştirdim. Pro'm nerede?",
+        "a": [
+          "Bir Repmore hesabı oluşturduysan Profil › Hesap bölümünden giriş yap: Pro hesabı izler.",
+          "Aksi halde Repmore'u aynı Apple Hesabı veya Google hesabıyla aç ve Repmore Pro ekranında Satın alımları geri yükle'ye dokun."
+        ]
+      },
+      {
+        "q": "Verilerimi nasıl silerim?",
+        "a": [
+          "Profil › Yardım › Tüm verileri sil, antrenmanlarını, rutinlerini, rekorlarını ve vücut günlüğünü telefonundan kaldırır; bu işlem geri alınamaz. Öğeleri tek tek de silebilirsin. Uygulamayı silmek, sakladığı her şeyi kaldırır. Giriş yapmadıysan verilerinin hiçbir kopyasını tutmayız. Giriş yaptıysan kayıtlar, hesaba giriş yapılmış her telefonda, hesabından da kaldırılır."
+        ]
+      },
+      {
+        "q": "Hesabımı nasıl silerim?",
+        "a": [
+          "Profil › Hesap › Hesabı sil'i aç ve iki kez onayla. Hesap ve kayıtlarının sunucumuzdaki kopyası hemen silinir. Telefonundaki kayıtlar kalır; onları da kaldırmak için Profil › Yardım › Tüm verileri sil'i kullan.",
+          "Uygulamayı açamıyorsan giriş yaptığın adresten bize e-posta gönder; hesabı 30 gün içinde sileriz. Hesabı silmek Repmore Pro'yu iptal etmez; aboneliğini App Store veya Google Play aboneliklerinden iptal et."
+        ]
+      }
+    ]
+  }
+}

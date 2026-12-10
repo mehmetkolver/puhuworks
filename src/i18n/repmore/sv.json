@@ -1,0 +1,308 @@
+{
+  "nav": {
+    "home": "Repmore",
+    "privacy": "Integritet",
+    "terms": "Användarvillkor",
+    "support": "Support",
+    "language": "Språk",
+    "by": "En produkt från Puhu Software",
+    "skip": "Hoppa till innehåll",
+    "updated": "Senast uppdaterad: 9 december 2026",
+    "back": "Tillbaka till Repmores startsida",
+    "contact": "Kontakta oss",
+    "copy": "© 2026 Puhu Software. Alla rättigheter förbehållna."
+  },
+  "landing": {
+    "title": "Repmore · Träningslogg för gymmet med progressiv överbelastning",
+    "description": "En snabb träningslogg som visar vad du lyfte förra gången och vad du ska lyfta i dag. Inget konto behövs, din träningslogg stannar på din telefon.",
+    "kicker": "För iPhone och Android",
+    "h1": "Slå ditt förra pass",
+    "lead": "Repmore är en snabb träningslogg byggd kring progressiv överbelastning. För varje övning visar den vad du gjorde förra gången och ger dig ett tydligt mål för i dag: en repetition till, eller mer vikt när du har förtjänat det.",
+    "badge": "Finns nu på App Store, snart på Google Play",
+    "shotCaption": "Repmores skärm för pågående pass (med exempeldata)",
+    "featuresHead": "Vad gör den?",
+    "features": [
+      {
+        "icon": "pen",
+        "h": "Logga ett set med två tryck",
+        "p": "Stora knappar för vikt och repetitioner, en Samma som sist-knapp och dina tidigare siffror bredvid dagens set."
+      },
+      {
+        "icon": "spark",
+        "h": "Ett mål för varje set",
+        "p": "Dubbel progression utifrån din egen logg: lägg till repetitioner tills du når toppen av ditt intervall, öka sedan vikten och börja om."
+      },
+      {
+        "icon": "bell",
+        "h": "Vilotimer överallt",
+        "p": "Startar av sig själv efter varje set. På låsskärmen, i Dynamic Island, på din Apple Watch och i en Android-notis."
+      },
+      {
+        "icon": "chart",
+        "h": "Rekord och framsteg",
+        "p": "Personliga rekord, trender för uppskattat 1RM, veckovolym, en kroppskarta över musklerna du har tränat och en svitkalender."
+      },
+      {
+        "icon": "mail",
+        "h": "880 övningar och färdiga program",
+        "p": "Sök efter muskel eller utrustning, läs instruktioner steg för steg, börja med ett färdigt program eller bygg din egen rutin."
+      },
+      {
+        "icon": "lock",
+        "h": "Dina data förblir dina",
+        "p": "Inget konto behövs. Din träningslogg stannar på din telefon, och du kan logga in om du vill ha en säkerhetskopia i molnet. Foton lämnar aldrig din telefon."
+      }
+    ],
+    "note": "Repmore är en träningslogg. Den ger inga medicinska råd eller råd om skador. Tala med en kvalificerad yrkesperson innan du börjar med ett nytt träningsprogram."
+  },
+  "privacy": {
+    "title": "Repmores integritetspolicy · Puhu Software",
+    "description": "Repmores integritetspolicy: vad appen sparar, var den sparar det och vilka uppgifter som lämnar din enhet.",
+    "kicker": "Integritet",
+    "h1": "Repmores integritetspolicy",
+    "intro": "Den här policyn förklarar hur mobilappen Repmore (iOS, watchOS och Android), utvecklad av Puhu Software, hanterar personuppgifter, i enlighet med artikel 10 i den turkiska lagen om skydd av personuppgifter (KVKK) och artikel 13 i EU:s allmänna dataskyddsförordning (GDPR). I korthet: Repmore fungerar utan konto, och då stannar allt du loggar på din enhet och når aldrig oss. Om du väljer att logga in sparas dina träningsposter även på vår server så att du kan få tillbaka dem på en annan telefon. Utöver det är de enda uppgifter som lämnar din enhet sådana som gäller köp och, om du tillåter det, mätning av om våra annonser fungerar.",
+    "sections": [
+      {
+        "h": "Utvecklare",
+        "company": true
+      },
+      {
+        "h": "Uppgifter som sparas på din enhet",
+        "list": [
+          "Träningsposter: pass, övningar, set, vikter, repetitioner, anteckningar, rutiner, övningar du lägger till, personliga rekord, veckomål och svit.",
+          "Kroppsuppgifter som du väljer att ange: kroppsvikt, kroppsfettprocent och mått.",
+          "Valfria framstegsbilder: sparas endast i appens egen mapp på din enhet. De läggs inte till i ditt fotobibliotek, ingår inte i den säkerhetskopieringsfil som appen skapar och laddas aldrig upp till vår server.",
+          "Inställningar: enheter, tema, vilotid, viktskivor, dagar och tid för påminnelser samt dina val för hälsosynk och annonsmätning."
+        ],
+        "p": [
+          "Uppgifterna lagras i appens lokala databas på din enhet. Om du inte loggar in på ett Repmore-konto (nästa avsnitt) skickas de inte till oss eller till någon annan server. Påminnelser och aviseringar från vilotimern schemaläggs på din enhet. Widgetar på hemskärmen, vilotimern på låsskärmen och Apple Watch-appen visar uppgifter som skickas till dem endast på dina egna enheter."
+        ]
+      },
+      {
+        "h": "Valfritt konto och säkerhetskopia i molnet",
+        "p": [
+          "Ett konto är valfritt. Du skapar ett genom att logga in med Apple eller med Google; vi ser eller sparar aldrig något lösenord. Från Apple eller Google får vi en identifierare för ditt konto hos dem och, om de delar den, din e-postadress. Med Apple kan du dölja din e-postadress, och då får vi i stället en vidarebefordringsadress. Vi får inte ditt namn eller dina kontakter.",
+          "Så länge du är inloggad lagras dina träningsposter (pass, set, anteckningar, rutiner, övningar du lägger till och personliga rekord), den kroppsvikt, kroppsfettprocent och de mått du anger samt dina inställningar på Repmores server så att du kan återställa dem på en annan telefon. Framstegsbilder laddas aldrig upp, och ingenting läses från Apple Health eller Health Connect.",
+          "Servern hostas av Hetzner Online GmbH i Tyskland. Anslutningarna är krypterade och går via Cloudflare, Inc., som hanterar nätverkstrafik åt oss och kan behandla anslutningsuppgifter som din IP-adress i USA. Vi använder inte posterna på servern för annonsering, säljer dem inte och delar dem inte med någon annan.",
+          "Om du loggar in med Apple sparar vi också en token som Apple har utfärdat. Den används enbart för att be Apple avsluta kopplingen mellan ditt Apple-konto och Repmore när du raderar ditt Repmore-konto.",
+          "Rättslig grund: fullgörande av ett avtal, det vill säga att tillhandahålla den säkerhetskopia du har bett om (KVKK Art. 5/2-c, GDPR Art. 6(1)(b)).",
+          "När du loggar ut ligger posterna kvar på din telefon och kopian finns kvar i ditt konto. För att radera kontot och kopian på vår server använder du Profil › Konto › Radera konto. Det gäller omedelbart och kan inte ångras. Posterna på din telefon finns kvar. Att radera kontot säger inte upp en prenumeration; säg upp den bland dina prenumerationer i App Store eller Google Play."
+        ]
+      },
+      {
+        "h": "Apple Health och Health Connect",
+        "p": [
+          "Hälsosynk är avstängd tills du slår på den i Profil. Om du slår på den och ger tillstånd skriver Repmore varje avslutat pass till Apple Health (iPhone) eller Health Connect (Android) som ett styrketräningspass: dess typ, starttid, sluttid och namn. Övningar, vikter och repetitioner skrivs inte.",
+          "Repmore läser inga uppgifter från Apple Health eller Health Connect. Appen ber endast om skrivbehörighet.",
+          "Hälsouppgifter skickas inte till oss eller till någon annan. De används aldrig för annonsering, marknadsföring eller annonsmätning, säljs aldrig och delas aldrig med tredje parter. Repmores användning av information som tas emot från Health Connect följer Health Connect Permissions policy, inklusive kraven på begränsad användning (Limited Use).",
+          "Du kan när som helst återkalla tillståndet i appen Hälsa (iPhone) eller i inställningarna för Health Connect (Android), och du kan radera pass som Repmore har skrivit därifrån."
+        ]
+      },
+      {
+        "h": "Köp",
+        "p": [
+          "Betalningar för Repmore Pro hanteras av Apple (App Store) eller Google (Google Play). Dina kortuppgifter når oss aldrig.",
+          "För att kontrollera om ditt köp är aktivt använder vi RevenueCat, Inc. (USA). RevenueCat får ett slumpmässigt genererat anonymt användar-ID (eller, om du är inloggad, identifieraren för ditt Repmore-konto, så att din prenumeration följer med kontot), köp- och förnyelseinformation (produkt, datum, butikskvitto), enhetsplattform och land. Ditt namn, din e-postadress och dina träningsposter skickas inte.",
+          "Rättslig grund: fullgörande av ett avtal (KVKK Art. 5/2-c, GDPR Art. 6(1)(b)). Internationella överföringar stöder sig på KVKK Art. 9 och GDPR:s standardavtalsklausuler."
+        ]
+      },
+      {
+        "h": "Annonsmätning (endast med ditt uttryckliga samtycke)",
+        "p": [
+          "Vi annonserar för Repmore på Facebook och Instagram. Om du samtycker använder appen Meta SDK (Meta Platforms Ireland Limited), och vår köpleverantör RevenueCat vidarebefordrar händelser om provperiod och prenumeration till Meta. Ingenting skickas till Meta innan du samtycker, och appen fungerar precis likadant om du säger nej. Det finns inga annonser i Repmore.",
+          "Appen frågar en gång, efter konfigurationen, på en skärm med två likvärdiga val. Samma skärm visas i alla länder, på iPhone och på Android. På iPhone visas systemets fråga om spårning först efter att du har samtyckt; om du säger nej där används inte enhetens annonsidentifierare och köphändelser vidarebefordras inte.",
+          "Vad som delas: allmänna apphändelser (att appen installeras och öppnas, att konfigurationen slutförs, att prenumerationsskärmen visas, att en gratis provperiod startas, att en prenumeration startas eller förnyas, med pris och valuta), enhets- och anslutningsuppgifter (operativsystem, enhetsmodell, appversion, språk, tidszon, IP-adress) och identifierare (Meta SDK:s installationsidentifierare och, om dina enhetsinställningar tillåter det, enhetens annonsidentifierare).",
+          "Vad som aldrig delas: dina övningar, vikter, repetitioner, kroppsmått, foton och hälsouppgifter, din exakta position, särskilda kategorier av personuppgifter och uppgifter om barn.",
+          "Varför: för att mäta om våra annonser leder till installationer och köp, och för att visa (eller inte visa) våra annonser för dig och liknande personer. Meta använder också uppgifterna för att leverera och förbättra sin annonsering och för att förbättra och skydda sina egna produkter (facebook.com/privacy/policy). Rättslig grund: ditt uttryckliga samtycke (KVKK Art. 5/1; GDPR Art. 6(1)(a)). Meta behandlar uppgifterna i Irland och USA; det är en överföring till utlandet enligt KVKK Art. 9 och kapitel V i GDPR, där Meta stöder sig på EU-USA Data Privacy Framework och standardavtalsklausuler. För insamlingen av uppgifterna och överföringen till Meta är vi och Meta gemensamt personuppgiftsansvariga.",
+          "Återkalla samtycke: du kan när som helst ändra ditt val med reglaget Annonsmätning i Profil, och på iPhone även i Inställningar › Integritet och säkerhet › Spårning. Från det ögonblicket skickas inget mer till Meta och identifieraren som används för att vidarebefordra köphändelser raderas; återkallelsen påverkar inte det som gjorts tidigare. Uppgiften om ditt val (beslut, datum, textversion) sparas på din enhet och hos RevenueCat. Vi frågar igen efter 12 månader eller när den här texten ändras."
+        ]
+      },
+      {
+        "h": "Delning som du själv startar",
+        "p": [
+          "Sammanfattningskortet, delningstexten för personliga rekord, säkerhetskopieringsfilen och CSV-exporten skapas endast när du väljer att dela eller spara dem. Du bestämmer vart filen tar vägen.",
+          "Om enhetens säkerhetskopiering (iCloud eller Google) är på kan appens data på din enhet, inklusive framstegsbilder, ingå i den säkerhetskopian. Dessa säkerhetskopior omfattas av villkoren för ditt Apple- eller Google-konto."
+        ]
+      },
+      {
+        "h": "Lagring och radering",
+        "p": [
+          "Dina uppgifter finns kvar på din enhet tills du raderar dem. Du kan radera enskilda pass, rutiner, mått och foton i appen, ta bort alla poster på en gång med Profil › Hjälp › Radera alla data, eller radera appen, vilket tar bort allt som den har sparat. Om du aldrig har loggat in sparar vi inga kopior, så det finns ingen serverpost som vi skulle kunna radera åt dig.",
+          "Om du har ett konto sparas kopian på vår server tills du raderar kontot i Profil › Konto › Radera konto. Om du inte kan öppna appen kan du mejla oss från den adress du loggade in med, så raderar vi kontot och dess poster inom 30 dagar.",
+          "Om du vill att köpposten hos RevenueCat ska raderas, mejla oss. Butikernas faktureringsuppgifter omfattas av Apples eller Googles lagstadgade lagringstider."
+        ]
+      },
+      {
+        "h": "Barn",
+        "p": [
+          "Repmore är avsedd för vuxna. Den riktar sig inte till barn och vi samlar inte medvetet in uppgifter från barn."
+        ]
+      },
+      {
+        "h": "Dina rättigheter",
+        "p": [
+          "Enligt KVKK Art. 11 och GDPR har du rätt att få veta om dina uppgifter behandlas, att begära information, rättelse, radering eller begränsning, att invända, att återkalla samtycke och att begära ersättning för skador.",
+          "Skicka dina förfrågningar till e-postadressen ovan. Vi svarar inom 30 dagar. Du kan också klaga hos den turkiska myndigheten för skydd av personuppgifter eller hos tillsynsmyndigheten i ditt EU-land."
+        ]
+      },
+      {
+        "h": "Ändringar",
+        "p": [
+          "Om vi ändrar den här policyn publicerar vi den nya versionen på den här sidan och uppdaterar dess datum."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Repmores användarvillkor · Puhu Software",
+    "description": "Användarvillkor för appen Repmore och Repmore Pro.",
+    "kicker": "Användarvillkor",
+    "h1": "Repmores användarvillkor",
+    "intro": "Genom att använda Repmore godkänner du villkoren nedan. Om du har laddat ned appen från App Store gäller även Apples standardlicensavtal för slutanvändare (standard-EULA); om villkoren strider mot varandra har Apples avtal företräde.",
+    "eulaLink": "Apples standard-EULA (Apple Standard EULA)",
+    "sections": [
+      {
+        "h": "Tjänsten",
+        "p": [
+          "Repmore är en träningslogg för styrketräning. Den registrerar de pass du anger, visar vad du gjorde förra gången och föreslår mål utifrån dina egna poster. Posterna sparas på din enhet."
+        ]
+      },
+      {
+        "h": "Inte medicinska råd eller träningsråd",
+        "list": [
+          "Repmore är inte en medicinteknisk produkt och ger inga medicinska råd eller råd om skador eller rehabilitering.",
+          "Målen beräknas utifrån de siffror du har loggat, med en enkel regel. De tar inte hänsyn till din hälsa, din teknik eller din återhämtning. Avgör själv om en vikt är säker för dig.",
+          "Övningsinstruktionerna är allmänna beskrivningar. Tala med en kvalificerad yrkesperson innan du börjar med ett nytt träningsprogram, och sluta om något gör ont.",
+          "Värden för uppskattat 1RM är uppskattningar från en formel, inte mätningar.",
+          "Att aviseringar kommer i tid beror på enhetens inställningar för notiser, fokus och batteri."
+        ]
+      },
+      {
+        "h": "Repmore Pro",
+        "list": [
+          "Att logga pass, övningsbiblioteket, vilotimern, skivkalkylatorn, personliga rekord och upp till tre rutiner är gratis. Mål för varje set, obegränsat antal rutiner, avancerade diagram, kroppskartan samt säkerhetskopiering och export kräver Repmore Pro.",
+          "Repmore Pro erbjuds som månadsprenumeration och årsprenumeration. Aktuella priser visas i appen och i butiken i din lokala valuta. Årsprenumerationen kan börja med en gratis provperiod på 3 dagar för nya prenumeranter; om du inte säger upp den innan provperioden är slut debiteras prenumerationen.",
+          "Betalningen debiteras ditt Apple-konto eller Google-konto när köpet bekräftas. Prenumerationer förnyas automatiskt om de inte sägs upp minst 24 timmar före den aktuella periodens slut.",
+          "Du kan hantera och säga upp din prenumeration i prenumerationsinställningarna i App Store eller Google Play. Återbetalningar följer butikens regler och begärs via butiken."
+        ]
+      },
+      {
+        "h": "Dina data och säkerhetskopior",
+        "p": [
+          "Utan konto sparas dina poster bara på din enhet, så om du tappar bort enheten eller raderar appen kan dina data gå förlorade. Vi rekommenderar att du loggar in så att dina poster säkerhetskopieras till ditt konto, att du då och då sparar en säkerhetskopieringsfil eller att du har enhetens säkerhetskopiering påslagen. Framstegsbilder ingår inte i kontots säkerhetskopia eller i säkerhetskopieringsfilen.",
+          "Ett konto är valfritt och skapas genom inloggning med Apple eller Google. Du ansvarar för att behålla åtkomsten till det Apple- eller Google-kontot. Du kan när som helst radera ditt Repmore-konto i Profil › Konto; att radera det säger inte upp en prenumeration."
+        ]
+      },
+      {
+        "h": "Övningsbibliotek",
+        "p": [
+          "Övningsbiblioteket bygger på free-exercise-db, som är släppt som allmän egendom (Unlicense)."
+        ]
+      },
+      {
+        "h": "Tillåten användning",
+        "list": [
+          "Använd appen lagligt och för personliga träningsposter.",
+          "Kopiera inte appen, bakåtkompilera den inte och försök inte kringgå dess skyddsåtgärder."
+        ]
+      },
+      {
+        "h": "Ansvarsbegränsning",
+        "p": [
+          "Repmore tillhandahålls ”i befintligt skick”. I den utsträckning lagen tillåter ansvarar vi inte för skador på person eller egendom som uppstår till följd av träningsbeslut som fattats utifrån appen, av aviseringar som inte kommer fram eller av dataförlust på din enhet. Dina lagstadgade rättigheter som konsument påverkas inte. Apple, Google, Meta och RevenueCat ansvarar inte för den här tjänsten."
+        ]
+      },
+      {
+        "h": "Ändringar och kontakt",
+        "p": [
+          "Om vi ändrar de här villkoren publicerar vi den aktuella versionen på den här sidan. Kontakta oss om du har frågor."
+        ]
+      },
+      {
+        "h": "Tillhandahålls av",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Support för Repmore · Puhu Software",
+    "description": "Repmores mål, vilotimer, Apple Watch, Apple Health och Health Connect, köp, dina data och vanliga frågor.",
+    "kicker": "Support",
+    "h1": "Support för Repmore",
+    "intro": "Om du kör fast kan du titta bland svaren nedan. Hittar du inte ditt svar kan du mejla oss; om du anger din telefonmodell, appversionen (Profil › Hjälp) och vad du ser kan vi hjälpa dig snabbare.",
+    "contactHead": "Kontakt",
+    "contactText": "E-post:",
+    "faqHead": "Vanliga frågor",
+    "faq": [
+      {
+        "q": "Är Repmore gratis?",
+        "a": [
+          "Att logga pass, övningsbiblioteket, vilotimern, skivkalkylatorn, personliga rekord och upp till tre rutiner är gratis. Repmore Pro lägger till ett mål för varje set, obegränsat antal rutiner, avancerade diagram, kroppskartan samt säkerhetskopiering och export. Årsprenumerationen kan börja med en gratis provperiod på 3 dagar."
+        ]
+      },
+      {
+        "q": "Var finns mina data? Behöver jag ett konto?",
+        "a": [
+          "Du behöver inget konto. Utan konto stannar alla dina poster på din telefon och skickas aldrig till oss. När du byter telefon kan du använda överföring mellan enheter via iCloud eller Google, eller spara en säkerhetskopieringsfil i Profil › Backup och export och återställa den på den nya telefonen. Det är gratis att återställa.",
+          "Om du loggar in med Apple eller Google i Profil › Konto säkerhetskopieras även dina pass, rutiner, poster och mått till ditt konto och kommer tillbaka när du loggar in på en annan telefon. Framstegsbilder stannar alltid på telefonen."
+        ]
+      },
+      {
+        "q": "Hur beräknas mina mål?",
+        "a": [
+          "Repmore använder dubbel progression. Om alla arbetsset förra gången nådde toppen av ditt repetitionsintervall lägger målet till ett viktsteg och går tillbaka till intervallets nedre gräns. Annars ligger vikten kvar och varje set ber om en repetition till. Du kan ändra repetitionsintervallet i rutinen och viktsteget i Profil › Viktsteg."
+        ]
+      },
+      {
+        "q": "Vilotimern visas inte på låsskärmen",
+        "a": [
+          "På iPhone kräver timern på låsskärmen iOS 17 eller senare och att Live-aktiviteter är tillåtna för Repmore i Inställningar. På Android tillåter du notiser för Repmore. I båda fallen visar Profil › Notiser om aviseringarna från vilotimern är på."
+        ]
+      },
+      {
+        "q": "Jag får inga påminnelser",
+        "a": [
+          "Kontrollera att notiser är tillåtna för Repmore i telefonens Inställningar och att ett fokusläge eller Stör ej inte blockerar dem. Träningspåminnelser ställs in i Profil › Notiser. Det kommer ingen påminnelse en dag då du redan har tränat."
+        ]
+      },
+      {
+        "q": "Hur använder jag Apple Watch-appen?",
+        "a": [
+          "Installera Repmore på klockan från appen Watch på din iPhone och starta sedan ett pass på telefonen. Klockan visar det aktuella setet och din vilotimer, och du kan logga set från handleden."
+        ]
+      },
+      {
+        "q": "Hur ansluter jag Apple Health eller Health Connect?",
+        "a": [
+          "Slå på reglaget för hälsosynk i Profil och tillåt träningspass i behörighetsrutan. Repmore sparar bara avslutade pass; appen läser inte dina hälsouppgifter. Du kan ändra behörigheten senare i appen Hälsa på iPhone eller i inställningarna för Health Connect på Android."
+        ]
+      },
+      {
+        "q": "Hur säger jag upp min prenumeration?",
+        "a": [
+          "På iPhone: Inställningar › ditt namn › Prenumerationer › Repmore. På Android: Google Play › profil › Betalningar och prenumerationer › Prenumerationer › Repmore. Uppsägningen gäller från slutet av den aktuella perioden."
+        ]
+      },
+      {
+        "q": "Jag har bytt telefon. Var är mitt Pro?",
+        "a": [
+          "Om du har skapat ett Repmore-konto loggar du in på det i Profil › Konto: Pro följer med kontot.",
+          "Annars öppnar du Repmore med samma Apple-konto eller Google-konto och trycker på Återställ köp på Repmore Pro-skärmen."
+        ]
+      },
+      {
+        "q": "Hur raderar jag mina data?",
+        "a": [
+          "Profil › Hjälp › Radera alla data tar bort dina pass, rutiner, poster och kroppslogg från din telefon; det kan inte ångras. Du kan också radera saker en i taget. Om du raderar appen tas allt bort som den har sparat. Om du inte är inloggad har vi ingen kopia av dina data. Om du är inloggad tas posterna även bort från ditt konto, på alla telefoner som är inloggade på det."
+        ]
+      },
+      {
+        "q": "Hur raderar jag mitt konto?",
+        "a": [
+          "Öppna Profil › Konto › Radera konto och bekräfta två gånger. Kontot och kopian av dina poster på vår server raderas omedelbart. Posterna på din telefon finns kvar; för att ta bort dem också använder du Profil › Hjälp › Radera alla data.",
+          "Om du inte kan öppna appen kan du mejla oss från den adress du loggade in med, så raderar vi kontot inom 30 dagar. Att radera kontot säger inte upp Repmore Pro; säg upp det bland dina prenumerationer i App Store eller Google Play."
+        ]
+      }
+    ]
+  }
+}

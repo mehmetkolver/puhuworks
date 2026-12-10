@@ -1,0 +1,308 @@
+{
+  "nav": {
+    "home": "Repmore",
+    "privacy": "Confidentialité",
+    "terms": "Conditions d'utilisation",
+    "support": "Assistance",
+    "language": "Langue",
+    "by": "Un produit Puhu Software",
+    "skip": "Aller au contenu",
+    "updated": "Dernière mise à jour : 9 décembre 2026",
+    "back": "Retour à l'accueil de Repmore",
+    "contact": "Nous contacter",
+    "copy": "© 2026 Puhu Software. Tous droits réservés."
+  },
+  "landing": {
+    "title": "Repmore · Carnet de musculation et suivi de la surcharge progressive",
+    "description": "Un carnet de musculation rapide qui te montre ce que tu as soulevé la dernière fois et ce que tu dois soulever aujourd'hui. Aucun compte nécessaire, ton carnet d'entraînement reste sur ton téléphone.",
+    "kicker": "Pour iPhone et Android",
+    "h1": "Bats ta dernière séance",
+    "lead": "Repmore est un carnet de musculation rapide conçu autour de la surcharge progressive. Pour chaque exercice, il te montre ce que tu as fait la dernière fois et te donne un objectif clair pour aujourd'hui : une répétition de plus, ou plus de poids quand tu l'as mérité.",
+    "badge": "Disponible sur l'App Store, bientôt sur Google Play",
+    "shotCaption": "Écran de séance en cours de Repmore (avec des données d'exemple)",
+    "featuresHead": "Que fait l'app ?",
+    "features": [
+      {
+        "icon": "pen",
+        "h": "Note une série en deux touches",
+        "p": "De grands boutons plus et moins pour le poids et les répétitions, un bouton Comme la dernière et tes chiffres précédents à côté de la série du jour."
+      },
+      {
+        "icon": "spark",
+        "h": "Un objectif pour chaque série",
+        "p": "Double progression à partir de ton propre carnet : ajoute des répétitions jusqu'au haut de ta fourchette, puis ajoute du poids et recommence."
+      },
+      {
+        "icon": "bell",
+        "h": "Minuteur de repos partout",
+        "p": "Il démarre tout seul après chaque série. Sur ton écran verrouillé, dans la Dynamic Island, sur ton Apple Watch et dans une notification Android."
+      },
+      {
+        "icon": "chart",
+        "h": "Records et progrès",
+        "p": "Records personnels, évolution du maximum estimé sur une répétition, volume hebdomadaire, carte corporelle des muscles travaillés et calendrier de séries de jours."
+      },
+      {
+        "icon": "mail",
+        "h": "880 exercices et programmes prêts à l'emploi",
+        "p": "Cherche par muscle ou par équipement, lis des instructions pas à pas, commence avec un programme prêt à l'emploi ou crée ta propre routine."
+      },
+      {
+        "icon": "lock",
+        "h": "Tes données restent à toi",
+        "p": "Aucun compte nécessaire. Ton carnet d'entraînement reste sur ton téléphone, et tu peux te connecter si tu veux une sauvegarde dans le cloud. Les photos ne quittent jamais ton téléphone."
+      }
+    ],
+    "note": "Repmore est un carnet d'entraînement. Il ne donne aucun conseil médical ni aucun conseil sur les blessures. Parle à un professionnel qualifié avant de commencer un nouveau programme d'entraînement."
+  },
+  "privacy": {
+    "title": "Politique de confidentialité de Repmore · Puhu Software",
+    "description": "La politique de confidentialité de Repmore : ce que l'app enregistre, où elle l'enregistre et quelles données quittent ton appareil.",
+    "kicker": "Confidentialité",
+    "h1": "Politique de confidentialité de Repmore",
+    "intro": "Cette politique explique comment l'application mobile Repmore (iOS, watchOS et Android), développée par Puhu Software, traite les données personnelles, conformément à l'article 10 de la loi turque sur la protection des données personnelles (KVKK) et à l'article 13 du Règlement général sur la protection des données de l'UE (RGPD). En bref : Repmore fonctionne sans compte, et dans ce cas tout ce que tu enregistres reste sur ton appareil et ne nous parvient jamais. Si tu choisis de te connecter, tes données d'entraînement sont aussi conservées sur notre serveur pour que tu puisses les récupérer sur un autre téléphone. En dehors de cela, les seules données qui quittent ton appareil concernent les achats et, si tu l'autorises, la mesure de l'efficacité de nos publicités.",
+    "sections": [
+      {
+        "h": "Développeur",
+        "company": true
+      },
+      {
+        "h": "Données enregistrées sur ton appareil",
+        "list": [
+          "Données d'entraînement : séances, exercices, séries, poids, répétitions, notes, routines, exercices que tu ajoutes, records personnels, objectif hebdomadaire et série de jours.",
+          "Données corporelles que tu choisis de saisir : poids corporel, taux de masse grasse et mensurations.",
+          "Photos de progression facultatives : elles sont conservées uniquement dans le dossier propre de l'app sur ton appareil. Elles ne sont pas ajoutées à ta photothèque, ne font pas partie du fichier de sauvegarde créé par l'app et ne sont jamais envoyées sur notre serveur.",
+          "Préférences : unités, thème, temps de repos, disques, jours et heure des rappels, ainsi que tes choix concernant la synchronisation santé et la mesure publicitaire."
+        ],
+        "p": [
+          "Ces informations sont enregistrées dans la base de données locale de l'app sur ton appareil. Sauf si tu te connectes à un compte Repmore (section suivante), elles ne sont envoyées ni à nous ni à aucun autre serveur. Les rappels et les alertes du minuteur de repos sont programmés sur ton appareil. Les widgets de l'écran d'accueil, le minuteur de repos sur l'écran verrouillé et l'app Apple Watch affichent des informations qui leur sont transmises uniquement sur tes propres appareils."
+        ]
+      },
+      {
+        "h": "Compte et sauvegarde dans le cloud facultatifs",
+        "p": [
+          "Un compte est facultatif. Tu en crées un en te connectant avec Apple ou avec Google ; nous ne voyons et ne conservons jamais de mot de passe. Apple ou Google nous transmet un identifiant de ton compte chez eux et, s'ils la partagent, ton adresse e-mail. Avec Apple, tu peux masquer ton adresse e-mail ; nous recevons alors une adresse relais à la place. Nous ne recevons ni ton nom ni tes contacts.",
+          "Tant que tu es connecté, tes données d'entraînement (séances, séries, notes, routines, exercices que tu ajoutes et records personnels), le poids corporel, le taux de masse grasse et les mensurations que tu saisis, ainsi que tes préférences sont conservés sur le serveur de Repmore pour que tu puisses les restaurer sur un autre téléphone. Les photos de progression ne sont jamais envoyées, et rien n'est lu dans Apple Santé ni dans Health Connect.",
+          "Le serveur est hébergé par Hetzner Online GmbH en Allemagne. Les connexions sont chiffrées et passent par Cloudflare, Inc., qui gère le trafic réseau pour notre compte et peut traiter des données de connexion telles que ton adresse IP aux États-Unis. Nous n'utilisons pas les données du serveur à des fins publicitaires, ne les vendons pas et ne les partageons avec personne d'autre.",
+          "Si tu te connectes avec Apple, nous conservons aussi un jeton délivré par Apple. Son seul usage est de demander à Apple de mettre fin au lien entre ton compte Apple et Repmore lorsque tu supprimes ton compte Repmore.",
+          "Base juridique : l'exécution d'un contrat, c'est-à-dire la fourniture de la sauvegarde que tu as demandée (KVKK Art. 5/2-c, RGPD Art. 6(1)(b)).",
+          "La déconnexion laisse les données sur ton téléphone et la copie dans ton compte. Pour supprimer le compte et la copie sur notre serveur, utilise Profil › Compte › Supprimer le compte. La suppression prend effet immédiatement et est irréversible. Les données sur ton téléphone restent. Supprimer le compte ne résilie pas un abonnement ; résilie-le dans tes abonnements App Store ou Google Play."
+        ]
+      },
+      {
+        "h": "Apple Santé et Health Connect",
+        "p": [
+          "La synchronisation santé est désactivée jusqu'à ce que tu l'actives dans Profil. Si tu l'actives et donnes l'autorisation, Repmore enregistre chaque séance terminée dans Apple Santé (iPhone) ou Health Connect (Android) comme une séance de musculation : son type, son heure de début, son heure de fin et son nom. Les exercices, les poids et les répétitions ne sont pas enregistrés.",
+          "Repmore ne lit aucune donnée dans Apple Santé ni dans Health Connect. Il demande uniquement un accès en écriture.",
+          "Les données de santé ne sont envoyées ni à nous ni à personne d'autre. Elles ne sont jamais utilisées pour la publicité, le marketing ou la mesure publicitaire, jamais vendues et jamais partagées avec des tiers. L'utilisation par Repmore des informations reçues de Health Connect respecte la politique relative aux autorisations Health Connect, y compris les exigences d'utilisation limitée.",
+          "Tu peux retirer l'autorisation à tout moment dans l'app Santé (iPhone) ou dans les réglages de Health Connect (Android), et y supprimer les séances enregistrées par Repmore."
+        ]
+      },
+      {
+        "h": "Achats",
+        "p": [
+          "Les paiements de Repmore Pro sont traités par Apple (App Store) ou Google (Google Play). Tes données de carte ne nous parviennent jamais.",
+          "Pour vérifier si ton achat est actif, nous utilisons RevenueCat, Inc. (États-Unis). RevenueCat reçoit un identifiant utilisateur anonyme généré aléatoirement (ou, si tu es connecté, l'identifiant de ton compte Repmore, pour que ton abonnement suive le compte), des informations d'achat et de renouvellement (produit, dates, reçu du store), la plateforme de l'appareil et le pays. Ton nom, ton adresse e-mail et tes données d'entraînement ne sont pas envoyés.",
+          "Base juridique : l'exécution d'un contrat (KVKK Art. 5/2-c, RGPD Art. 6(1)(b)). Les transferts internationaux reposent sur KVKK Art. 9 et sur les clauses contractuelles types du RGPD."
+        ]
+      },
+      {
+        "h": "Mesure publicitaire (uniquement avec ton consentement explicite)",
+        "p": [
+          "Nous faisons la publicité de Repmore sur Facebook et Instagram. Si tu y consens, l'app utilise le Meta SDK (Meta Platforms Ireland Limited), et notre prestataire d'achats RevenueCat transmet à Meta les événements d'essai et d'abonnement. Rien n'est envoyé à Meta avant ton consentement, et l'app fonctionne exactement de la même façon si tu refuses. Il n'y a aucune publicité dans Repmore.",
+          "L'app pose la question une seule fois, après la configuration, sur un écran proposant deux choix équivalents. Le même écran est affiché dans tous les pays, sur iPhone et sur Android. Sur iPhone, la demande de suivi du système n'apparaît qu'après ton consentement ; si tu la refuses, l'identifiant publicitaire de ton appareil n'est pas utilisé et les événements d'achat ne sont pas transmis.",
+          "Ce qui est partagé : des événements généraux de l'app (installation et ouverture de l'app, fin de la configuration, affichage de l'écran d'abonnement, début d'un essai gratuit, début ou renouvellement d'un abonnement, avec son prix et sa devise), des informations sur l'appareil et la connexion (système d'exploitation, modèle de l'appareil, version de l'app, langue, fuseau horaire, adresse IP) et des identifiants (l'identifiant d'installation du Meta SDK et, si les réglages de ton appareil le permettent, l'identifiant publicitaire de ton appareil).",
+          "Ce qui n'est jamais partagé : tes exercices, poids, répétitions, mensurations, photos et données de santé, ta position précise, les catégories particulières de données personnelles et les données concernant des enfants.",
+          "Finalités : mesurer si nos publicités conduisent à des installations et à des achats, et te présenter (ou non) nos publicités, à toi et à des personnes similaires. Meta utilise aussi ces informations pour diffuser et améliorer ses publicités ainsi que pour améliorer et sécuriser ses propres produits (facebook.com/privacy/policy). Base juridique : ton consentement explicite (KVKK Art. 5/1 ; RGPD Art. 6(1)(a)). Meta traite les données en Irlande et aux États-Unis ; il s'agit d'un transfert à l'étranger au sens de KVKK Art. 9 et du chapitre V du RGPD, pour lequel Meta s'appuie sur le cadre de protection des données UE-États-Unis et sur des clauses contractuelles types. Pour la collecte de ces données et leur envoi à Meta, nous sommes responsables conjoints du traitement avec Meta.",
+          "Retrait du consentement : tu peux modifier ton choix à tout moment avec l'interrupteur Mesure publicitaire dans Profil, et sur iPhone également dans Réglages › Confidentialité et sécurité › Suivi. Dès cet instant, plus rien n'est envoyé à Meta et l'identifiant utilisé pour transmettre les événements d'achat est supprimé ; le retrait n'affecte pas ce qui a été fait auparavant. L'enregistrement de ton choix (décision, date, version du texte) est conservé sur ton appareil et chez RevenueCat. Nous te reposons la question après 12 mois ou lorsque ce texte change."
+        ]
+      },
+      {
+        "h": "Partages que tu lances",
+        "p": [
+          "La carte récapitulative, le texte de partage d'un record personnel, le fichier de sauvegarde et l'export CSV ne sont créés que lorsque tu choisis de les partager ou de les enregistrer. C'est toi qui décides où va le fichier.",
+          "Si la sauvegarde de l'appareil (iCloud ou Google) est activée, les données de l'app sur ton appareil, y compris les photos de progression, peuvent être incluses dans cette sauvegarde. Ces sauvegardes sont régies par les conditions de ton compte Apple ou Google."
+        ]
+      },
+      {
+        "h": "Conservation et suppression",
+        "p": [
+          "Tes données restent sur ton appareil jusqu'à ce que tu les supprimes. Tu peux supprimer des séances, routines, mensurations et photos une par une dans l'app, supprimer toutes les données d'un coup avec Profil › Aide › Supprimer toutes les données, ou supprimer l'app, ce qui efface tout ce qu'elle a enregistré. Si tu ne t'es jamais connecté, nous ne conservons aucune copie ; il n'existe donc aucun enregistrement sur le serveur que nous pourrions supprimer pour toi.",
+          "Si tu as un compte, la copie sur notre serveur est conservée jusqu'à ce que tu supprimes le compte dans Profil › Compte › Supprimer le compte. Si tu ne peux pas ouvrir l'app, écris-nous depuis l'adresse avec laquelle tu t'es connecté, et nous supprimerons le compte et ses données dans un délai de 30 jours.",
+          "Si tu veux que l'enregistrement d'achat chez RevenueCat soit supprimé, écris-nous. Les données de facturation des stores sont soumises aux durées légales de conservation d'Apple ou de Google."
+        ]
+      },
+      {
+        "h": "Enfants",
+        "p": [
+          "Repmore est destiné aux adultes. Il ne s'adresse pas aux enfants et nous ne collectons pas sciemment de données auprès d'enfants."
+        ]
+      },
+      {
+        "h": "Tes droits",
+        "p": [
+          "En vertu de KVKK Art. 11 et du RGPD, tu as le droit de savoir si tes données sont traitées, de demander des informations, la rectification, l'effacement ou la limitation, de t'opposer, de retirer ton consentement et de demander réparation des dommages.",
+          "Envoie tes demandes à l'adresse e-mail ci-dessus. Nous répondons dans un délai de 30 jours. Tu peux également déposer une plainte auprès de l'autorité turque de protection des données personnelles ou de l'autorité de contrôle de ton pays de l'UE."
+        ]
+      },
+      {
+        "h": "Modifications",
+        "p": [
+          "Si nous modifions cette politique, nous publierons la nouvelle version sur cette page et mettrons à jour sa date."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Conditions d'utilisation de Repmore · Puhu Software",
+    "description": "Conditions d'utilisation de l'app Repmore et de Repmore Pro.",
+    "kicker": "Conditions d'utilisation",
+    "h1": "Conditions d'utilisation de Repmore",
+    "intro": "En utilisant Repmore, tu acceptes les conditions ci-dessous. Si tu as téléchargé l'app depuis l'App Store, le contrat de licence utilisateur final standard d'Apple (Standard EULA) s'applique également ; en cas de contradiction, le contrat d'Apple prévaut.",
+    "eulaLink": "Contrat de licence standard d'Apple (EULA)",
+    "sections": [
+      {
+        "h": "Le service",
+        "p": [
+          "Repmore est un carnet d'entraînement pour la musculation. Il enregistre les séances que tu saisis, montre ce que tu as fait la dernière fois et propose des objectifs à partir de tes propres données. Les données sont conservées sur ton appareil."
+        ]
+      },
+      {
+        "h": "Pas un conseil médical ni un conseil d'entraînement",
+        "list": [
+          "Repmore n'est pas un dispositif médical et ne donne aucun conseil médical, ni aucun conseil sur les blessures ou la rééducation.",
+          "Les objectifs sont calculés à partir des chiffres que tu as enregistrés, selon une règle simple. Ils ne tiennent pas compte de ta santé, de ta technique ni de ta récupération. C'est à toi de décider si une charge est sûre pour toi.",
+          "Les instructions des exercices sont des descriptions générales. Parle à un professionnel qualifié avant de commencer un nouveau programme d'entraînement, et arrête si quelque chose te fait mal.",
+          "Les valeurs de maximum estimé sur une répétition sont des estimations issues d'une formule, pas des mesures.",
+          "La réception des alertes à temps dépend des réglages de notifications, de concentration et de batterie de ton appareil."
+        ]
+      },
+      {
+        "h": "Repmore Pro",
+        "list": [
+          "L'enregistrement des séances, la bibliothèque d'exercices, le minuteur de repos, le calculateur de disques, les records personnels et jusqu'à trois routines sont gratuits. Les objectifs pour chaque série, les routines illimitées, les graphiques avancés, la carte corporelle ainsi que la sauvegarde et l'export nécessitent Repmore Pro.",
+          "Repmore Pro est proposé sous forme d'abonnement mensuel et d'abonnement annuel. Les prix en vigueur sont affichés dans l'app et dans le store dans ta devise locale. Le forfait annuel peut commencer par un essai gratuit de 3 jours pour les nouveaux abonnés ; si tu ne résilies pas avant la fin de l'essai, le forfait est facturé.",
+          "Le paiement est débité sur ton compte Apple ou ton compte Google à la confirmation de l'achat. Les abonnements se renouvellent automatiquement, sauf s'ils sont résiliés au moins 24 heures avant la fin de la période en cours.",
+          "Tu peux gérer et résilier ton abonnement dans les réglages d'abonnement de l'App Store ou de Google Play. Les remboursements suivent les règles du store et se demandent auprès du store."
+        ]
+      },
+      {
+        "h": "Tes données et sauvegardes",
+        "p": [
+          "Sans compte, tes données sont conservées uniquement sur ton appareil ; perdre l'appareil ou supprimer l'app peut donc te faire perdre tes données. Nous te recommandons de te connecter pour que tes données soient sauvegardées dans ton compte, d'enregistrer de temps en temps un fichier de sauvegarde ou de laisser la sauvegarde de l'appareil activée. Les photos de progression ne font partie ni de la sauvegarde du compte ni du fichier de sauvegarde.",
+          "Un compte est facultatif et se crée en te connectant avec Apple ou Google. Il t'incombe de conserver l'accès à ce compte Apple ou Google. Tu peux supprimer ton compte Repmore à tout moment dans Profil › Compte ; le supprimer ne résilie pas un abonnement."
+        ]
+      },
+      {
+        "h": "Bibliothèque d'exercices",
+        "p": [
+          "La bibliothèque d'exercices est basée sur free-exercise-db, placée dans le domaine public (Unlicense)."
+        ]
+      },
+      {
+        "h": "Utilisation acceptable",
+        "list": [
+          "Utilise l'app de manière licite et pour tes données d'entraînement personnelles.",
+          "Ne copie pas l'app, ne la soumets pas à de l'ingénierie inverse et n'essaie pas de contourner ses mesures de protection."
+        ]
+      },
+      {
+        "h": "Limitation de responsabilité",
+        "p": [
+          "Repmore est fourni « en l'état ». Dans la mesure permise par la loi, nous ne sommes pas responsables des blessures ou dommages résultant de décisions d'entraînement prises sur la base de l'app, d'alertes qui n'arrivent pas ou d'une perte de données sur ton appareil. Tes droits légaux en tant que consommateur ne sont pas affectés. Apple, Google, Meta et RevenueCat ne sont pas responsables de ce service."
+        ]
+      },
+      {
+        "h": "Modifications et contact",
+        "p": [
+          "Si nous modifions ces conditions, nous publierons la version en vigueur sur cette page. Contacte-nous pour toute question."
+        ]
+      },
+      {
+        "h": "Fourni par",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Assistance Repmore · Puhu Software",
+    "description": "Objectifs Repmore, minuteur de repos, Apple Watch, Apple Santé et Health Connect, achats, tes données et questions fréquentes.",
+    "kicker": "Assistance",
+    "h1": "Assistance Repmore",
+    "intro": "Si tu bloques, consulte les réponses ci-dessous. Si tu ne trouves pas la tienne, écris-nous ; indiquer ton modèle de téléphone, la version de l'app (Profil › Aide) et ce que tu vois nous aide à t'aider plus vite.",
+    "contactHead": "Contact",
+    "contactText": "E-mail :",
+    "faqHead": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Repmore est-il gratuit ?",
+        "a": [
+          "L'enregistrement des séances, la bibliothèque d'exercices, le minuteur de repos, le calculateur de disques, les records personnels et jusqu'à trois routines sont gratuits. Repmore Pro ajoute un objectif pour chaque série, des routines illimitées, des graphiques avancés, la carte corporelle ainsi que la sauvegarde et l'export. Le forfait annuel peut commencer par un essai gratuit de 3 jours."
+        ]
+      },
+      {
+        "q": "Où sont mes données ? Ai-je besoin d'un compte ?",
+        "a": [
+          "Tu n'as pas besoin de compte. Sans compte, toutes tes données restent sur ton téléphone et ne nous sont jamais envoyées. Quand tu changes de téléphone, utilise le transfert d'appareil d'iCloud ou de Google, ou enregistre un fichier de sauvegarde dans Profil › Sauvegarde et export et restaure-le sur le nouveau téléphone. La restauration est gratuite.",
+          "Si tu te connectes avec Apple ou Google dans Profil › Compte, tes séances, routines, records et mensurations sont aussi sauvegardés dans ton compte et reviennent quand tu te connectes sur un autre téléphone. Les photos de progression restent toujours sur le téléphone."
+        ]
+      },
+      {
+        "q": "Comment mes objectifs sont-ils calculés ?",
+        "a": [
+          "Repmore utilise la double progression. Si, la dernière fois, chaque série de travail a atteint le haut de ta fourchette de répétitions, l'objectif ajoute un palier de charge et revient au bas de la fourchette. Sinon, la charge reste la même et chaque série demande une répétition de plus. Tu peux modifier la fourchette de répétitions dans la routine et le palier de charge dans Profil › Paliers de charge."
+        ]
+      },
+      {
+        "q": "Le minuteur de repos ne s'affiche pas sur mon écran verrouillé",
+        "a": [
+          "Sur iPhone, le minuteur sur l'écran verrouillé nécessite iOS 17 ou une version ultérieure et l'autorisation des Activités en direct pour Repmore dans Réglages. Sur Android, autorise les notifications pour Repmore. Dans les deux cas, Profil › Notifications indique si les alertes du minuteur de repos sont activées."
+        ]
+      },
+      {
+        "q": "Je ne reçois pas les rappels",
+        "a": [
+          "Vérifie que les notifications sont autorisées pour Repmore dans les réglages de ton téléphone et qu'aucun mode de concentration ou Ne pas déranger ne les bloque. Les rappels d'entraînement se règlent dans Profil › Notifications. Il n'y a pas de rappel un jour où tu t'es déjà entraîné."
+        ]
+      },
+      {
+        "q": "Comment utiliser l'app Apple Watch ?",
+        "a": [
+          "Installe Repmore sur ta montre depuis l'app Watch de ton iPhone, puis lance une séance sur le téléphone. La montre affiche la série en cours et ton minuteur de repos, et tu peux enregistrer tes séries depuis ton poignet."
+        ]
+      },
+      {
+        "q": "Comment connecter Apple Santé ou Health Connect ?",
+        "a": [
+          "Active l'interrupteur de synchronisation santé dans Profil et autorise les entraînements dans la fenêtre d'autorisation. Repmore enregistre uniquement les séances terminées ; il ne lit pas tes données de santé. Tu peux modifier l'autorisation plus tard dans l'app Santé sur iPhone ou dans les réglages de Health Connect sur Android."
+        ]
+      },
+      {
+        "q": "Comment résilier mon abonnement ?",
+        "a": [
+          "Sur iPhone : Réglages › ton nom › Abonnements › Repmore. Sur Android : Google Play › profil › Paiements et abonnements › Abonnements › Repmore. La résiliation prend effet à la fin de la période en cours."
+        ]
+      },
+      {
+        "q": "J'ai changé de téléphone. Où est mon Pro ?",
+        "a": [
+          "Si tu as créé un compte Repmore, connecte-toi dans Profil › Compte : Pro suit le compte.",
+          "Sinon, ouvre Repmore avec le même compte Apple ou compte Google et touche Restaurer les achats sur l'écran Repmore Pro."
+        ]
+      },
+      {
+        "q": "Comment supprimer mes données ?",
+        "a": [
+          "Profil › Aide › Supprimer toutes les données efface tes séances, routines, records et ton suivi corporel de ton téléphone ; cette action est irréversible. Tu peux aussi supprimer les éléments un par un. Supprimer l'app efface tout ce qu'elle a enregistré. Si tu n'es pas connecté, nous ne détenons aucune copie de tes données. Si tu es connecté, les données sont aussi supprimées de ton compte, sur chaque téléphone connecté à ce compte."
+        ]
+      },
+      {
+        "q": "Comment supprimer mon compte ?",
+        "a": [
+          "Ouvre Profil › Compte › Supprimer le compte et confirme deux fois. Le compte et la copie de tes données sur notre serveur sont supprimés immédiatement. Les données sur ton téléphone restent ; pour les supprimer aussi, utilise Profil › Aide › Supprimer toutes les données.",
+          "Si tu ne peux pas ouvrir l'app, écris-nous depuis l'adresse avec laquelle tu t'es connecté et nous supprimerons le compte dans un délai de 30 jours. Supprimer le compte ne résilie pas Repmore Pro ; résilie-le dans tes abonnements App Store ou Google Play."
+        ]
+      }
+    ]
+  }
+}

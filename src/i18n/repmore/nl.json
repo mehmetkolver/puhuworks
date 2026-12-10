@@ -1,0 +1,308 @@
+{
+  "nav": {
+    "home": "Repmore",
+    "privacy": "Privacy",
+    "terms": "Gebruiksvoorwaarden",
+    "support": "Ondersteuning",
+    "language": "Taal",
+    "by": "Een product van Puhu Software",
+    "skip": "Naar de inhoud",
+    "updated": "Laatst bijgewerkt: 9 december 2026",
+    "back": "Terug naar de startpagina van Repmore",
+    "contact": "Neem contact op",
+    "copy": "© 2026 Puhu Software. Alle rechten voorbehouden."
+  },
+  "landing": {
+    "title": "Repmore · Trainingslogboek en tracker voor progressieve overbelasting",
+    "description": "Een snel trainingslogboek dat laat zien wat je de vorige keer tilde en wat je vandaag moet tillen. Geen account nodig, je trainingslogboek blijft op je telefoon.",
+    "kicker": "Voor iPhone en Android",
+    "h1": "Verbeter je vorige training",
+    "lead": "Repmore is een snel trainingslogboek dat draait om progressieve overbelasting. Bij elke oefening zie je wat je de vorige keer deed en krijg je een duidelijk doel voor vandaag: één herhaling meer, of meer gewicht als je dat hebt verdiend.",
+    "badge": "Nu in de App Store, binnenkort in Google Play",
+    "shotCaption": "Scherm van een actieve training in Repmore (met voorbeeldgegevens)",
+    "featuresHead": "Wat doet het?",
+    "features": [
+      {
+        "icon": "pen",
+        "h": "Een set vastleggen in twee tikken",
+        "p": "Grote plus- en minknoppen voor gewicht en herhalingen, een knop Zelfde als vorige en je vorige cijfers naast de set van vandaag."
+      },
+      {
+        "icon": "spark",
+        "h": "Een doel voor elke set",
+        "p": "Dubbele progressie op basis van je eigen logboek: voeg herhalingen toe tot de bovenkant van je bereik, voeg dan gewicht toe en begin opnieuw."
+      },
+      {
+        "icon": "bell",
+        "h": "Rusttimer overal",
+        "p": "Start vanzelf na elke set. Op je toegangsscherm, in het Dynamic Island, op je Apple Watch en in een Android-melding."
+      },
+      {
+        "icon": "chart",
+        "h": "Records en voortgang",
+        "p": "Persoonlijke records, trends van je geschatte one-rep max, wekelijks volume, een lichaamskaart van de spieren die je hebt getraind en een reeksenkalender."
+      },
+      {
+        "icon": "mail",
+        "h": "880 oefeningen en kant-en-klare programma's",
+        "p": "Zoek op spier of materiaal, lees stapsgewijze instructies, begin met een kant-en-klaar programma of stel je eigen routine samen."
+      },
+      {
+        "icon": "lock",
+        "h": "Je gegevens blijven van jou",
+        "p": "Geen account nodig. Je trainingslogboek blijft op je telefoon, en je kunt inloggen als je een cloudback-up wilt. Foto's verlaten je telefoon nooit."
+      }
+    ],
+    "note": "Repmore is een trainingslogboek. Het geeft geen medisch advies en geen advies over blessures. Overleg met een gekwalificeerde professional voordat je aan een nieuw trainingsprogramma begint."
+  },
+  "privacy": {
+    "title": "Privacybeleid van Repmore · Puhu Software",
+    "description": "Het privacybeleid van Repmore: wat de app opslaat, waar de app het opslaat en welke gegevens je apparaat verlaten.",
+    "kicker": "Privacy",
+    "h1": "Privacybeleid van Repmore",
+    "intro": "Dit beleid legt uit hoe de mobiele app Repmore (iOS, watchOS en Android), ontwikkeld door Puhu Software, persoonsgegevens verwerkt, in overeenstemming met artikel 10 van de Turkse wet op de bescherming van persoonsgegevens (KVKK) en artikel 13 van de Algemene Verordening Gegevensbescherming van de EU (AVG). Kort gezegd: Repmore werkt zonder account, en dan blijft alles wat je vastlegt op je apparaat en bereikt het ons nooit. Als je ervoor kiest in te loggen, worden je trainingsgegevens ook op onze server bewaard, zodat je ze op een andere telefoon terug kunt krijgen. Verder hebben de enige gegevens die je apparaat verlaten betrekking op aankopen en, als je dat toestaat, op het meten of onze advertenties werken.",
+    "sections": [
+      {
+        "h": "Ontwikkelaar",
+        "company": true
+      },
+      {
+        "h": "Gegevens die op je apparaat worden opgeslagen",
+        "list": [
+          "Trainingsgegevens: trainingen, oefeningen, sets, gewichten, herhalingen, notities, routines, oefeningen die je toevoegt, persoonlijke records, weekdoel en reeks.",
+          "Lichaamsgegevens die je zelf invoert: lichaamsgewicht, vetpercentage en lichaamsmaten.",
+          "Optionele voortgangsfoto's: deze worden alleen bewaard in de eigen map van de app op je apparaat. Ze worden niet toegevoegd aan je fotobibliotheek, maken geen deel uit van het back-upbestand dat de app maakt en worden nooit naar onze server geüpload.",
+          "Voorkeuren: eenheden, thema, rusttijd, halterschijven, herinneringsdagen en -tijd, en je keuzes voor gezondheidssynchronisatie en advertentiemeting."
+        ],
+        "p": [
+          "Deze informatie wordt opgeslagen in de lokale database van de app op je apparaat. Tenzij je inlogt op een Repmore-account (volgende sectie), wordt ze niet naar ons of naar een andere server gestuurd. Herinneringen en meldingen van de rusttimer worden op je apparaat ingepland. Widgets op het beginscherm, de rusttimer op het toegangsscherm en de Apple Watch-app tonen informatie die uitsluitend op je eigen apparaten aan ze wordt doorgegeven."
+        ]
+      },
+      {
+        "h": "Optioneel account en cloudback-up",
+        "p": [
+          "Een account is optioneel. Je maakt er een aan door in te loggen met Apple of met Google; we zien of bewaren nooit een wachtwoord. Van Apple of Google ontvangen we een ID van je account bij hen en, als zij dat delen, je e-mailadres. Bij Apple kun je je e-mailadres verbergen; in dat geval ontvangen we in plaats daarvan een doorstuuradres. We ontvangen je naam of je contacten niet.",
+          "Zolang je bent ingelogd, worden je trainingsgegevens (trainingen, sets, notities, routines, oefeningen die je toevoegt en persoonlijke records), het lichaamsgewicht, het vetpercentage en de lichaamsmaten die je invoert, en je voorkeuren op de server van Repmore bewaard, zodat je ze op een andere telefoon kunt herstellen. Voortgangsfoto's worden nooit geüpload en er wordt niets gelezen uit Apple Gezondheid of Health Connect.",
+          "De server wordt gehost door Hetzner Online GmbH in Duitsland. Verbindingen zijn versleuteld en lopen via Cloudflare, Inc., dat het netwerkverkeer voor ons afhandelt en verbindingsgegevens zoals je IP-adres in de Verenigde Staten kan verwerken. We gebruiken de gegevens op de server niet voor advertenties, verkopen ze niet en delen ze met niemand anders.",
+          "Als je inlogt met Apple, bewaren we ook een door Apple uitgegeven token. Het enige gebruik daarvan is Apple te laten weten dat de koppeling tussen je Apple Account en Repmore moet worden beëindigd wanneer je je Repmore-account verwijdert.",
+          "Rechtsgrond: uitvoering van een overeenkomst, namelijk het leveren van de back-up waarom je hebt gevraagd (KVKK Art. 5/2-c, AVG Art. 6(1)(b)).",
+          "Bij uitloggen blijven de gegevens op je telefoon en de kopie in je account bestaan. Om het account en de kopie op onze server te verwijderen, gebruik je Profiel › Account › Account verwijderen. Dit gaat direct in en kan niet ongedaan worden gemaakt. De gegevens op je telefoon blijven bestaan. Het verwijderen van het account zegt een abonnement niet op; zeg het op via je abonnementen in de App Store of Google Play."
+        ]
+      },
+      {
+        "h": "Apple Gezondheid en Health Connect",
+        "p": [
+          "Gezondheidssynchronisatie staat uit totdat je die in Profiel aanzet. Als je die aanzet en toestemming geeft, schrijft Repmore elke afgeronde training naar Apple Gezondheid (iPhone) of Health Connect (Android) als krachttrainingssessie: het type, de begintijd, de eindtijd en de naam. Oefeningen, gewichten en herhalingen worden niet geschreven.",
+          "Repmore leest geen gegevens uit Apple Gezondheid of Health Connect. Het vraagt alleen schrijftoegang.",
+          "Gezondheidsgegevens worden niet naar ons of naar iemand anders gestuurd. Ze worden nooit gebruikt voor advertenties, marketing of advertentiemeting, nooit verkocht en nooit met derden gedeeld. Het gebruik door Repmore van informatie die van Health Connect wordt ontvangen, voldoet aan het machtigingsbeleid van Health Connect, inclusief de vereisten voor beperkt gebruik.",
+          "Je kunt de toestemming op elk moment intrekken in de Gezondheid-app (iPhone) of in de instellingen van Health Connect (Android), en daar kun je trainingen verwijderen die Repmore heeft geschreven."
+        ]
+      },
+      {
+        "h": "Aankopen",
+        "p": [
+          "Betalingen voor Repmore Pro worden afgehandeld door Apple (App Store) of Google (Google Play). Je kaartgegevens bereiken ons nooit.",
+          "Om te controleren of je aankoop actief is, gebruiken we RevenueCat, Inc. (VS). RevenueCat ontvangt een willekeurig gegenereerde anonieme gebruikers-ID (of, als je bent ingelogd, de ID van je Repmore-account, zodat je abonnement het account volgt), aankoop- en verlengingsinformatie (product, data, aankoopbewijs van de store), het apparaatplatform en het land. Je naam, je e-mailadres en je trainingsgegevens worden niet verstuurd.",
+          "Rechtsgrond: uitvoering van een overeenkomst (KVKK Art. 5/2-c, AVG Art. 6(1)(b)). Internationale doorgiften berusten op KVKK Art. 9 en de standaardcontractbepalingen van de AVG."
+        ]
+      },
+      {
+        "h": "Advertentiemeting (alleen met je uitdrukkelijke toestemming)",
+        "p": [
+          "We adverteren voor Repmore op Facebook en Instagram. Als je toestemming geeft, gebruikt de app de Meta SDK (Meta Platforms Ireland Limited) en stuurt onze aankoopprovider RevenueCat proefperiode- en abonnementsgebeurtenissen door naar Meta. Er wordt niets naar Meta gestuurd voordat je toestemming geeft, en de app werkt precies hetzelfde als je weigert. In Repmore staan geen advertenties.",
+          "De app vraagt het één keer, na de installatie, op een scherm met twee gelijkwaardige keuzes. Hetzelfde scherm wordt in elk land getoond, op iPhone en op Android. Op de iPhone verschijnt de trackingvraag van het systeem pas nadat je toestemming hebt gegeven; als je die daar weigert, wordt de advertentie-ID van je apparaat niet gebruikt en worden aankoopgebeurtenissen niet doorgestuurd.",
+          "Wat wordt gedeeld: algemene app-gebeurtenissen (de app installeren en openen, de installatie voltooien, het abonnementsscherm bekijken, een gratis proefperiode starten, een abonnement starten of verlengen, met prijs en valuta), apparaat- en verbindingsgegevens (besturingssysteem, apparaatmodel, appversie, taal, tijdzone, IP-adres) en ID's (de installatie-ID van de Meta SDK en, als de instellingen van je apparaat dat toestaan, de advertentie-ID van je apparaat).",
+          "Wat nooit wordt gedeeld: je oefeningen, gewichten, herhalingen, lichaamsmaten, foto's en gezondheidsgegevens, je precieze locatie, bijzondere categorieën persoonsgegevens en gegevens over kinderen.",
+          "Waarom: om te meten of onze advertenties leiden tot installaties en aankopen, en om onze advertenties aan jou en aan vergelijkbare personen te tonen (of niet te tonen). Meta gebruikt deze informatie ook om advertenties te leveren en te verbeteren en om de eigen producten te verbeteren en te beveiligen (facebook.com/privacy/policy). Rechtsgrond: je uitdrukkelijke toestemming (KVKK Art. 5/1; AVG Art. 6(1)(a)). Meta verwerkt de gegevens in Ierland en de Verenigde Staten; dit is een doorgifte naar het buitenland op grond van KVKK Art. 9 en hoofdstuk V van de AVG, waarvoor Meta zich baseert op het EU-VS-kader voor gegevensbescherming en standaardcontractbepalingen. Voor het verzamelen van deze gegevens en het versturen ervan naar Meta zijn wij en Meta gezamenlijk verwerkingsverantwoordelijken.",
+          "Toestemming intrekken: je kunt je keuze op elk moment wijzigen met de schakelaar Advertentiemeting in Profiel, en op de iPhone ook via Instellingen › Privacy en beveiliging › Tracking. Vanaf dat moment wordt er niets meer naar Meta gestuurd en wordt de ID die wordt gebruikt om aankoopgebeurtenissen door te sturen verwijderd; intrekking heeft geen invloed op wat eerder is gebeurd. De registratie van je keuze (beslissing, datum, tekstversie) wordt bewaard op je apparaat en bij RevenueCat. We vragen het opnieuw na 12 maanden of wanneer deze tekst verandert."
+        ]
+      },
+      {
+        "h": "Delen dat je zelf start",
+        "p": [
+          "De samenvattingskaart, de deeltekst voor een persoonlijk record, het back-upbestand en de CSV-export worden alleen gemaakt wanneer je ervoor kiest ze te delen of op te slaan. Jij bepaalt waar het bestand naartoe gaat.",
+          "Als apparaatback-up (iCloud of Google) aanstaat, kunnen de gegevens van de app op je apparaat, inclusief voortgangsfoto's, in die back-up worden opgenomen. Voor die back-ups gelden de voorwaarden van je Apple- of Google-account."
+        ]
+      },
+      {
+        "h": "Bewaren en verwijderen",
+        "p": [
+          "Je gegevens blijven op je apparaat totdat je ze verwijdert. Je kunt afzonderlijke trainingen, routines, maten en foto's in de app verwijderen, alle gegevens in één keer wissen met Profiel › Hulp › Alle gegevens wissen, of de app verwijderen, waarmee alles wordt verwijderd wat de app heeft opgeslagen. Als je nooit hebt ingelogd, bewaren we geen kopieën, dus er is geen servergegeven dat we namens jou zouden kunnen verwijderen.",
+          "Als je een account hebt, wordt de kopie op onze server bewaard totdat je het account verwijdert via Profiel › Account › Account verwijderen. Als je de app niet kunt openen, stuur ons dan een e-mail vanaf het adres waarmee je bent ingelogd; we verwijderen het account en de bijbehorende gegevens binnen 30 dagen.",
+          "Als je wilt dat het aankoopgegeven bij RevenueCat wordt verwijderd, stuur ons dan een e-mail. Factureringsgegevens van de stores vallen onder de wettelijke bewaartermijnen van Apple of Google."
+        ]
+      },
+      {
+        "h": "Kinderen",
+        "p": [
+          "Repmore is bedoeld voor volwassenen. Het is niet gericht op kinderen en we verzamelen niet bewust gegevens van kinderen."
+        ]
+      },
+      {
+        "h": "Je rechten",
+        "p": [
+          "Op grond van KVKK Art. 11 en de AVG heb je het recht om te weten of je gegevens worden verwerkt, om informatie, rectificatie, wissing of beperking te vragen, om bezwaar te maken, om toestemming in te trekken en om vergoeding van schade te vorderen.",
+          "Stuur je verzoeken naar het e-mailadres hierboven. We antwoorden binnen 30 dagen. Je kunt ook een klacht indienen bij de Turkse autoriteit voor de bescherming van persoonsgegevens of bij de toezichthoudende autoriteit van je EU-land."
+        ]
+      },
+      {
+        "h": "Wijzigingen",
+        "p": [
+          "Als we dit beleid wijzigen, publiceren we de nieuwe versie op deze pagina en werken we de datum bij."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Gebruiksvoorwaarden van Repmore · Puhu Software",
+    "description": "Gebruiksvoorwaarden voor de Repmore-app en Repmore Pro.",
+    "kicker": "Gebruiksvoorwaarden",
+    "h1": "Gebruiksvoorwaarden van Repmore",
+    "intro": "Door Repmore te gebruiken, ga je akkoord met de onderstaande voorwaarden. Als je de app uit de App Store hebt gedownload, geldt ook de standaardlicentieovereenkomst voor eindgebruikers van Apple (Standard EULA); bij strijdigheid gaat de overeenkomst van Apple voor.",
+    "eulaLink": "Standaardlicentieovereenkomst van Apple (EULA)",
+    "sections": [
+      {
+        "h": "De dienst",
+        "p": [
+          "Repmore is een trainingslogboek voor krachttraining. Het legt de trainingen vast die je invoert, laat zien wat je de vorige keer deed en stelt doelen voor op basis van je eigen gegevens. De gegevens worden op je apparaat bewaard."
+        ]
+      },
+      {
+        "h": "Geen medisch advies of trainingsadvies",
+        "list": [
+          "Repmore is geen medisch hulpmiddel en geeft geen medisch advies, geen advies over blessures en geen revalidatieadvies.",
+          "Doelen worden met een eenvoudige regel berekend uit de cijfers die je hebt vastgelegd. Ze houden geen rekening met je gezondheid, techniek of herstel. Bepaal zelf of een gewicht veilig voor je is.",
+          "Instructies bij oefeningen zijn algemene beschrijvingen. Overleg met een gekwalificeerde professional voordat je aan een nieuw trainingsprogramma begint, en stop als iets pijn doet.",
+          "Waarden voor de geschatte one-rep max zijn schattingen op basis van een formule, geen metingen.",
+          "Of meldingen op tijd binnenkomen, hangt af van de instellingen voor meldingen, Focus en batterij van je apparaat."
+        ]
+      },
+      {
+        "h": "Repmore Pro",
+        "list": [
+          "Trainingen vastleggen, de oefeningenbibliotheek, de rusttimer, de schijvencalculator, persoonlijke records en maximaal drie routines zijn gratis. Doelen voor elke set, onbeperkte routines, geavanceerde grafieken, de lichaamskaart en back-up en export vereisen Repmore Pro.",
+          "Repmore Pro wordt aangeboden als maandabonnement en als jaarabonnement. Actuele prijzen worden in de app en in de store in je lokale valuta getoond. Het jaarabonnement kan voor nieuwe abonnees beginnen met een gratis proefperiode van 3 dagen; als je niet opzegt voordat de proefperiode afloopt, wordt het abonnement in rekening gebracht.",
+          "De betaling wordt bij bevestiging van de aankoop in rekening gebracht via je Apple Account of Google-account. Abonnementen worden automatisch verlengd, tenzij ze ten minste 24 uur voor het einde van de lopende periode worden opgezegd.",
+          "Je kunt je abonnement beheren en opzeggen in de abonnementsinstellingen van de App Store of Google Play. Terugbetalingen volgen de regels van de store en worden via de store aangevraagd."
+        ]
+      },
+      {
+        "h": "Je gegevens en back-ups",
+        "p": [
+          "Zonder account worden je gegevens alleen op je apparaat bewaard; als je het apparaat kwijtraakt of de app verwijdert, kun je je gegevens dus kwijtraken. We raden je aan in te loggen zodat er een back-up van je gegevens in je account wordt gemaakt, af en toe een back-upbestand op te slaan of apparaatback-up aan te laten staan. Voortgangsfoto's maken geen deel uit van de accountback-up of het back-upbestand.",
+          "Een account is optioneel en wordt aangemaakt door in te loggen met Apple of Google. Je bent er zelf verantwoordelijk voor dat je toegang houdt tot dat Apple- of Google-account. Je kunt je Repmore-account op elk moment verwijderen via Profiel › Account; verwijderen zegt een abonnement niet op."
+        ]
+      },
+      {
+        "h": "Oefeningenbibliotheek",
+        "p": [
+          "De oefeningenbibliotheek is gebaseerd op free-exercise-db, dat in het publieke domein is vrijgegeven (Unlicense)."
+        ]
+      },
+      {
+        "h": "Aanvaardbaar gebruik",
+        "list": [
+          "Gebruik de app rechtmatig en voor persoonlijke trainingsgegevens.",
+          "Kopieer de app niet, pas geen reverse engineering toe en probeer de beveiligingsmaatregelen van de app niet te omzeilen."
+        ]
+      },
+      {
+        "h": "Beperking van aansprakelijkheid",
+        "p": [
+          "Repmore wordt geleverd „zoals het is”. Voor zover de wet dat toestaat, zijn we niet aansprakelijk voor letsel of schade als gevolg van trainingsbeslissingen die op basis van de app zijn genomen, van meldingen die niet aankomen of van gegevensverlies op je apparaat. Je wettelijke rechten als consument worden niet aangetast. Apple, Google, Meta en RevenueCat zijn niet verantwoordelijk voor deze dienst."
+        ]
+      },
+      {
+        "h": "Wijzigingen en contact",
+        "p": [
+          "Als we deze voorwaarden wijzigen, publiceren we de actuele versie op deze pagina. Neem contact met ons op als je vragen hebt."
+        ]
+      },
+      {
+        "h": "Aangeboden door",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Ondersteuning voor Repmore · Puhu Software",
+    "description": "Doelen in Repmore, rusttimer, Apple Watch, Apple Gezondheid en Health Connect, aankopen, je gegevens en veelgestelde vragen.",
+    "kicker": "Ondersteuning",
+    "h1": "Ondersteuning voor Repmore",
+    "intro": "Kom je er niet uit, bekijk dan de antwoorden hieronder. Vind je jouw antwoord niet, stuur ons dan een e-mail; als je je telefoonmodel, de appversie (Profiel › Hulp) en wat je ziet vermeldt, kunnen we je sneller helpen.",
+    "contactHead": "Contact",
+    "contactText": "E-mail:",
+    "faqHead": "Veelgestelde vragen",
+    "faq": [
+      {
+        "q": "Is Repmore gratis?",
+        "a": [
+          "Trainingen vastleggen, de oefeningenbibliotheek, de rusttimer, de schijvencalculator, persoonlijke records en maximaal drie routines zijn gratis. Repmore Pro voegt een doel voor elke set, onbeperkte routines, geavanceerde grafieken, de lichaamskaart en back-up en export toe. Het jaarabonnement kan beginnen met een gratis proefperiode van 3 dagen."
+        ]
+      },
+      {
+        "q": "Waar staan mijn gegevens? Heb ik een account nodig?",
+        "a": [
+          "Je hebt geen account nodig. Zonder account blijven al je gegevens op je telefoon en worden ze nooit naar ons gestuurd. Als je van telefoon wisselt, gebruik dan de apparaatoverdracht van iCloud of Google, of sla een back-upbestand op via Profiel › Back-up en export en herstel het op de nieuwe telefoon. Herstellen is gratis.",
+          "Als je via Profiel › Account inlogt met Apple of Google, wordt er van je trainingen, routines, records en maten ook een back-up in je account gemaakt en komen ze terug wanneer je op een andere telefoon inlogt. Voortgangsfoto's blijven altijd op de telefoon."
+        ]
+      },
+      {
+        "q": "Hoe worden mijn doelen berekend?",
+        "a": [
+          "Repmore gebruikt dubbele progressie. Als de vorige keer elke werkset de bovenkant van je herhalingsbereik haalde, voegt het doel één gewichtsstap toe en gaat het terug naar de onderkant van het bereik. Anders blijft het gewicht gelijk en vraagt elke set één herhaling meer. Je kunt het herhalingsbereik in de routine wijzigen en de gewichtsstap via Profiel › Gewichtsstappen."
+        ]
+      },
+      {
+        "q": "De rusttimer verschijnt niet op mijn toegangsscherm",
+        "a": [
+          "Op de iPhone heeft de timer op het toegangsscherm iOS 17 of nieuwer nodig, en moeten Live Activities voor Repmore zijn toegestaan in Instellingen. Sta op Android meldingen voor Repmore toe. In beide gevallen zie je in Profiel › Meldingen of meldingen van de rusttimer aanstaan."
+        ]
+      },
+      {
+        "q": "Ik krijg geen herinneringen",
+        "a": [
+          "Controleer of meldingen voor Repmore zijn toegestaan in de instellingen van je telefoon en of een Focus- of Niet storen-modus ze niet blokkeert. Trainingsherinneringen stel je in via Profiel › Meldingen. Op een dag waarop je al hebt getraind, krijg je geen herinnering."
+        ]
+      },
+      {
+        "q": "Hoe gebruik ik de Apple Watch-app?",
+        "a": [
+          "Installeer Repmore op je horloge via de Watch-app op je iPhone en start daarna een training op je telefoon. Het horloge toont de huidige set en je rusttimer, en je kunt sets vastleggen vanaf je pols."
+        ]
+      },
+      {
+        "q": "Hoe koppel ik Apple Gezondheid of Health Connect?",
+        "a": [
+          "Zet in Profiel de schakelaar voor gezondheidssynchronisatie aan en sta trainingen toe in het toestemmingsvenster. Repmore slaat alleen afgeronde trainingen op; het leest je gezondheidsgegevens niet. Je kunt de toestemming later wijzigen in de Gezondheid-app op de iPhone of in de instellingen van Health Connect op Android."
+        ]
+      },
+      {
+        "q": "Hoe zeg ik mijn abonnement op?",
+        "a": [
+          "Op de iPhone: Instellingen › je naam › Abonnementen › Repmore. Op Android: Google Play › profiel › Betalingen en abonnementen › Abonnementen › Repmore. De opzegging gaat in aan het einde van de lopende periode."
+        ]
+      },
+      {
+        "q": "Ik heb een nieuwe telefoon. Waar is mijn Pro?",
+        "a": [
+          "Als je een Repmore-account hebt aangemaakt, log dan in via Profiel › Account: Pro volgt het account.",
+          "Open anders Repmore met hetzelfde Apple Account of Google-account en tik op Aankopen herstellen op het Repmore Pro-scherm."
+        ]
+      },
+      {
+        "q": "Hoe verwijder ik mijn gegevens?",
+        "a": [
+          "Profiel › Hulp › Alle gegevens wissen verwijdert je trainingen, routines, records en lichaamslogboek van je telefoon; dit kan niet ongedaan worden gemaakt. Je kunt items ook een voor een verwijderen. Als je de app verwijdert, wordt alles verwijderd wat de app heeft opgeslagen. Als je niet bent ingelogd, hebben we geen kopie van je gegevens. Als je bent ingelogd, worden de gegevens ook uit je account verwijderd, op elke telefoon die op dat account is ingelogd."
+        ]
+      },
+      {
+        "q": "Hoe verwijder ik mijn account?",
+        "a": [
+          "Open Profiel › Account › Account verwijderen en bevestig twee keer. Het account en de kopie van je gegevens op onze server worden direct verwijderd. De gegevens op je telefoon blijven bestaan; gebruik Profiel › Hulp › Alle gegevens wissen om die ook te verwijderen.",
+          "Als je de app niet kunt openen, stuur ons dan een e-mail vanaf het adres waarmee je bent ingelogd; we verwijderen het account binnen 30 dagen. Het verwijderen van het account zegt Repmore Pro niet op; zeg het op via je abonnementen in de App Store of Google Play."
+        ]
+      }
+    ]
+  }
+}

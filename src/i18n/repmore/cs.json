@@ -1,0 +1,308 @@
+{
+  "nav": {
+    "home": "Repmore",
+    "privacy": "Soukromí",
+    "terms": "Podmínky použití",
+    "support": "Podpora",
+    "language": "Jazyk",
+    "by": "Produkt společnosti Puhu Software",
+    "skip": "Přejít na obsah",
+    "updated": "Poslední aktualizace: 9. prosince 2026",
+    "back": "Zpět na domovskou stránku Repmore",
+    "contact": "Kontaktuj nás",
+    "copy": "© 2026 Puhu Software. Všechna práva vyhrazena."
+  },
+  "landing": {
+    "title": "Repmore · Tréninkový deník do posilovny s progresivním přetížením",
+    "description": "Rychlý tréninkový deník, který ti ukáže, co jsi zvedal minule a co máš zvednout dnes. Bez účtu, tvůj tréninkový deník zůstává v telefonu.",
+    "kicker": "Pro iPhone a Android",
+    "h1": "Překonej svůj poslední trénink",
+    "lead": "Repmore je rychlý tréninkový deník postavený na progresivním přetížení. U každého cviku ti ukáže, co jsi udělal minule, a dá ti jasný cíl na dnešek: o jedno opakování víc, nebo vyšší váhu, když sis ji zasloužil.",
+    "badge": "Už v App Store, brzy i na Google Play",
+    "shotCaption": "Obrazovka probíhajícího tréninku v Repmore (s ukázkovými daty)",
+    "featuresHead": "Co umí?",
+    "features": [
+      {
+        "icon": "pen",
+        "h": "Zapiš sérii dvěma klepnutími",
+        "p": "Velká tlačítka pro váhu a opakování, tlačítko Stejně jako minule a tvoje předchozí čísla vedle dnešní série."
+      },
+      {
+        "icon": "spark",
+        "h": "Cíl pro každou sérii",
+        "p": "Dvojitá progrese z tvého vlastního deníku: přidávej opakování až po horní hranici rozsahu, pak přidej váhu a začni znovu."
+      },
+      {
+        "icon": "bell",
+        "h": "Časovač odpočinku všude",
+        "p": "Spustí se sám po každé sérii. Na zamčené obrazovce, v Dynamic Island, na Apple Watch a v oznámení na Androidu."
+      },
+      {
+        "icon": "chart",
+        "h": "Rekordy a pokrok",
+        "p": "Osobní rekordy, vývoj odhadovaného 1RM, týdenní objem, mapa těla s procvičenými svaly a kalendář šňůry."
+      },
+      {
+        "icon": "mail",
+        "h": "880 cviků a hotové programy",
+        "p": "Hledej podle svalu nebo vybavení, čti návody krok za krokem, začni s hotovým programem nebo si sestav vlastní rutinu."
+      },
+      {
+        "icon": "lock",
+        "h": "Tvoje data zůstávají tvoje",
+        "p": "Účet není potřeba. Tvůj tréninkový deník zůstává v telefonu a přihlásit se můžeš, pokud chceš zálohu v cloudu. Fotky nikdy neopustí tvůj telefon."
+      }
+    ],
+    "note": "Repmore je tréninkový deník. Neposkytuje lékařské rady ani rady ohledně zranění. Než začneš s novým tréninkovým programem, poraď se s kvalifikovaným odborníkem."
+  },
+  "privacy": {
+    "title": "Zásady ochrany osobních údajů Repmore · Puhu Software",
+    "description": "Zásady ochrany osobních údajů Repmore: co aplikace ukládá, kam to ukládá a která data opouštějí tvoje zařízení.",
+    "kicker": "Soukromí",
+    "h1": "Zásady ochrany osobních údajů Repmore",
+    "intro": "Tyto zásady vysvětlují, jak mobilní aplikace Repmore (iOS, watchOS a Android), kterou vyvinula Puhu Software, nakládá s osobními údaji, v souladu s článkem 10 tureckého zákona o ochraně osobních údajů (KVKK) a článkem 13 obecného nařízení EU o ochraně osobních údajů (GDPR). Stručně: Repmore funguje bez účtu a v takovém případě vše, co zapíšeš, zůstává v tvém zařízení a nikdy se k nám nedostane. Pokud se rozhodneš přihlásit, uchovávají se tvoje tréninkové záznamy také na našem serveru, abys je mohl získat zpět v jiném telefonu. Kromě toho tvoje zařízení opouštějí pouze data související s nákupy a, pokud to povolíš, s měřením, zda naše reklamy fungují.",
+    "sections": [
+      {
+        "h": "Vývojář",
+        "company": true
+      },
+      {
+        "h": "Data uložená v tvém zařízení",
+        "list": [
+          "Tréninkové záznamy: tréninky, cviky, série, váhy, opakování, poznámky, rutiny, cviky, které přidáš, osobní rekordy, týdenní cíl a šňůra.",
+          "Tělesné údaje, které se rozhodneš zadat: tělesná hmotnost, procento tělesného tuku a míry.",
+          "Volitelné fotky pokroku: uchovávají se pouze ve vlastní složce aplikace v tvém zařízení. Nepřidávají se do tvé knihovny fotografií, nejsou součástí souboru zálohy, který aplikace vytváří, a nikdy se nenahrávají na náš server.",
+          "Předvolby: jednotky, motiv, doba odpočinku, kotouče, dny a čas připomenutí a tvoje volby synchronizace se zdravím a měření reklam."
+        ],
+        "p": [
+          "Tyto informace se ukládají v místní databázi aplikace v tvém zařízení. Pokud se nepřihlásíš k účtu Repmore (další oddíl), neodesílají se nám ani na žádný jiný server. Připomenutí a upozornění časovače odpočinku se plánují v tvém zařízení. Widgety na ploše, časovač odpočinku na zamčené obrazovce a aplikace pro Apple Watch zobrazují informace, které se jim předávají pouze v rámci tvých vlastních zařízení."
+        ]
+      },
+      {
+        "h": "Volitelný účet a záloha v cloudu",
+        "p": [
+          "Účet je volitelný. Vytvoříš ho přihlášením přes Apple nebo Google; žádné heslo nikdy nevidíme ani neukládáme. Od Apple nebo Google obdržíme identifikátor tvého účtu u nich a, pokud ji sdílejí, tvoji e-mailovou adresu. U Apple můžeš svůj e-mail skrýt a v takovém případě místo něj obdržíme přeposílací adresu. Tvoje jméno ani kontakty neobdržíme.",
+          "Dokud jsi přihlášený, ukládají se tvoje tréninkové záznamy (tréninky, série, poznámky, rutiny, cviky, které přidáš, a osobní rekordy), tělesná hmotnost, procento tělesného tuku a míry, které zadáš, a tvoje předvolby na serveru Repmore, abys je mohl obnovit v jiném telefonu. Fotky pokroku se nikdy nenahrávají a z Apple Health ani Health Connect se nic nečte.",
+          "Server hostuje Hetzner Online GmbH v Německu. Připojení jsou šifrována a procházejí přes Cloudflare, Inc., která pro nás zajišťuje síťový provoz a může zpracovávat údaje o připojení, například tvoji IP adresu, ve Spojených státech. Záznamy na serveru nepoužíváme k reklamě, neprodáváme je a nesdílíme je s nikým dalším.",
+          "Pokud se přihlásíš přes Apple, uchováváme také token vydaný společností Apple. Jediným jeho účelem je požádat Apple o ukončení propojení mezi tvým účtem Apple a Repmore, když svůj účet Repmore smažeš.",
+          "Právní základ: plnění smlouvy, tedy poskytování zálohy, o kterou jsi požádal (KVKK čl. 5/2-c, GDPR čl. 6(1)(b)).",
+          "Odhlášením zůstanou záznamy v tvém telefonu i kopie v tvém účtu. Chceš-li smazat účet a kopii na našem serveru, použij Profil › Účet › Smazat účet. Smazání se projeví okamžitě a nelze ho vrátit zpět. Záznamy v tvém telefonu zůstanou. Smazáním účtu se předplatné nezruší; zruš ho v předplatných v App Store nebo Google Play."
+        ]
+      },
+      {
+        "h": "Apple Health a Health Connect",
+        "p": [
+          "Synchronizace se zdravím je vypnutá, dokud ji nezapneš v Profilu. Pokud ji zapneš a udělíš oprávnění, Repmore zapíše každý dokončený trénink do Apple Health (iPhone) nebo Health Connect (Android) jako silový trénink: jeho typ, čas začátku, čas konce a název. Cviky, váhy a opakování se nezapisují.",
+          "Repmore z Apple Health ani Health Connect nečte žádná data. Žádá pouze o oprávnění k zápisu.",
+          "Zdravotní data se neodesílají nám ani nikomu jinému. Nikdy se nepoužívají k reklamě, marketingu ani měření reklam, nikdy se neprodávají a nikdy se nesdílejí se třetími stranami. Používání informací získaných z Health Connect aplikací Repmore se řídí zásadami Health Connect Permissions policy, včetně požadavků na omezené použití (Limited Use).",
+          "Oprávnění můžeš kdykoli odvolat v aplikaci Zdraví (iPhone) nebo v nastavení Health Connect (Android) a odtud můžeš také smazat tréninky, které Repmore zapsal."
+        ]
+      },
+      {
+        "h": "Nákupy",
+        "p": [
+          "Platby za Repmore Pro zpracovává Apple (App Store) nebo Google (Google Play). Údaje o tvé kartě se k nám nikdy nedostanou.",
+          "Ke kontrole, zda je tvůj nákup aktivní, používáme RevenueCat, Inc. (USA). RevenueCat obdrží náhodně vygenerované anonymní ID uživatele (nebo, pokud jsi přihlášený, identifikátor tvého účtu Repmore, aby předplatné následovalo účet), informace o nákupu a obnovení (produkt, data, účtenka z obchodu), platformu zařízení a zemi. Tvoje jméno, e-mail a tréninkové záznamy se neodesílají.",
+          "Právní základ: plnění smlouvy (KVKK čl. 5/2-c, GDPR čl. 6(1)(b)). Mezinárodní předávání se opírá o KVKK čl. 9 a standardní smluvní doložky GDPR."
+        ]
+      },
+      {
+        "h": "Měření reklam (pouze s tvým výslovným souhlasem)",
+        "p": [
+          "Repmore propagujeme na sítích Facebook a Instagram. Pokud udělíš souhlas, aplikace používá Meta SDK (Meta Platforms Ireland Limited) a náš poskytovatel nákupů RevenueCat předává společnosti Meta události zkušebního období a předplatného. Před udělením souhlasu se společnosti Meta nic neodesílá a aplikace funguje úplně stejně, i když odmítneš. V aplikaci Repmore nejsou žádné reklamy.",
+          "Aplikace se zeptá jednou, po dokončení nastavení, na obrazovce se dvěma rovnocennými volbami. Stejná obrazovka se zobrazuje v každé zemi, na iPhonu i na Androidu. Na iPhonu se systémová výzva ke sledování zobrazí až poté, co souhlas udělíš; pokud tam odmítneš, reklamní identifikátor tvého zařízení se nepoužije a události nákupů se nepředávají.",
+          "Co se předává: obecné události v aplikaci (instalace a otevření aplikace, dokončení nastavení, zobrazení obrazovky předplatného, zahájení bezplatného zkušebního období, zahájení nebo obnovení předplatného včetně ceny a měny), informace o zařízení a připojení (operační systém, model zařízení, verze aplikace, jazyk, časové pásmo, IP adresa) a identifikátory (instalační identifikátor Meta SDK a, pokud to nastavení tvého zařízení dovoluje, reklamní identifikátor tvého zařízení).",
+          "Co se nikdy nepředává: tvoje cviky, váhy, opakování, tělesné míry, fotky a zdravotní data, tvoje přesná poloha, zvláštní kategorie osobních údajů ani data o dětech.",
+          "Proč: abychom změřili, zda naše reklamy vedou k instalacím a nákupům, a abychom naše reklamy zobrazovali (nebo nezobrazovali) tobě a podobným lidem. Meta tyto informace používá také k doručování a zlepšování své reklamy a ke zlepšování a zabezpečení vlastních produktů (facebook.com/privacy/policy). Právní základ: tvůj výslovný souhlas (KVKK čl. 5/1; GDPR čl. 6(1)(a)). Meta data zpracovává v Irsku a ve Spojených státech; jde o předání do zahraničí podle KVKK čl. 9 a kapitoly V GDPR, při kterém se Meta opírá o Rámec ochrany údajů EU-USA a standardní smluvní doložky. Pro shromažďování těchto dat a jejich odesílání společnosti Meta jsme my a Meta společnými správci.",
+          "Odvolání souhlasu: svou volbu můžeš kdykoli změnit přepínačem Měření reklam v Profilu a na iPhonu také v Nastavení › Soukromí a zabezpečení › Sledování. Od té chvíle se společnosti Meta nic dalšího neodesílá a identifikátor používaný k předávání událostí nákupů se smaže; odvolání nemá vliv na to, co bylo provedeno dříve. Záznam o tvé volbě (rozhodnutí, datum, verze textu) je uložen v tvém zařízení a u RevenueCat. Znovu se zeptáme po 12 měsících nebo při změně tohoto textu."
+        ]
+      },
+      {
+        "h": "Sdílení, které zahájíš ty",
+        "p": [
+          "Souhrnná karta, text ke sdílení osobního rekordu, soubor zálohy a export do CSV se vytvářejí pouze tehdy, když se je rozhodneš sdílet nebo uložit. O tom, kam soubor půjde, rozhoduješ ty.",
+          "Pokud je zapnuté zálohování zařízení (iCloud nebo Google), mohou být data aplikace v tvém zařízení, včetně fotek pokroku, součástí této zálohy. Tyto zálohy se řídí podmínkami tvého účtu Apple nebo Google."
+        ]
+      },
+      {
+        "h": "Uchovávání a mazání",
+        "p": [
+          "Tvoje data zůstávají v tvém zařízení, dokud je nesmažeš. V aplikaci můžeš mazat jednotlivé tréninky, rutiny, míry a fotky, odstranit všechny záznamy najednou přes Profil › Nápověda › Smazat všechna data, nebo smazat aplikaci, čímž se odstraní vše, co uložila. Pokud ses nikdy nepřihlásil, neuchováváme žádné kopie, takže neexistuje žádný záznam na serveru, který bychom za tebe mohli smazat.",
+          "Pokud máš účet, kopie na našem serveru se uchovává, dokud účet nesmažeš v Profil › Účet › Smazat účet. Pokud nemůžeš aplikaci otevřít, napiš nám e-mail z adresy, se kterou ses přihlásil, a účet i jeho záznamy smažeme do 30 dnů.",
+          "Pokud chceš, aby byl záznam o nákupu u RevenueCat smazán, napiš nám e-mail. Fakturační záznamy obchodu podléhají zákonným dobám uchovávání platným pro Apple nebo Google."
+        ]
+      },
+      {
+        "h": "Děti",
+        "p": [
+          "Repmore je určen pro dospělé. Není zaměřen na děti a vědomě neshromažďujeme data od dětí."
+        ]
+      },
+      {
+        "h": "Tvoje práva",
+        "p": [
+          "Podle KVKK čl. 11 a GDPR máš právo vědět, zda jsou tvoje data zpracovávána, požadovat informace, opravu, výmaz nebo omezení, vznést námitku, odvolat souhlas a požadovat náhradu škody.",
+          "Své žádosti zasílej na výše uvedenou e-mailovou adresu. Odpovídáme do 30 dnů. Stížnost můžeš podat také u tureckého Úřadu pro ochranu osobních údajů nebo u dozorového úřadu ve tvé zemi EU."
+        ]
+      },
+      {
+        "h": "Změny",
+        "p": [
+          "Pokud tyto zásady změníme, zveřejníme novou verzi na této stránce a aktualizujeme její datum."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Podmínky použití Repmore · Puhu Software",
+    "description": "Podmínky použití aplikace Repmore a Repmore Pro.",
+    "kicker": "Podmínky použití",
+    "h1": "Podmínky použití Repmore",
+    "intro": "Používáním aplikace Repmore přijímáš níže uvedené podmínky. Pokud sis aplikaci stáhl z App Store, platí také standardní licenční smlouva s koncovým uživatelem společnosti Apple (Standard EULA); v případě rozporu má přednost smlouva společnosti Apple.",
+    "eulaLink": "Standardní EULA společnosti Apple",
+    "sections": [
+      {
+        "h": "Služba",
+        "p": [
+          "Repmore je tréninkový deník pro silový trénink. Zaznamenává tréninky, které zadáš, ukazuje, co jsi udělal minule, a navrhuje cíle na základě tvých vlastních záznamů. Záznamy se uchovávají v tvém zařízení."
+        ]
+      },
+      {
+        "h": "Nejde o lékařské ani tréninkové poradenství",
+        "list": [
+          "Repmore není zdravotnický prostředek a neposkytuje lékařské rady ani rady ohledně zranění nebo rehabilitace.",
+          "Cíle se počítají z čísel, která jsi zapsal, pomocí jednoduchého pravidla. Neberou v úvahu tvoje zdraví, techniku ani regeneraci. Sám rozhodni, zda je pro tebe určitá váha bezpečná.",
+          "Návody ke cvikům jsou obecné popisy. Než začneš s novým tréninkovým programem, poraď se s kvalifikovaným odborníkem, a pokud tě něco bolí, přestaň.",
+          "Hodnoty odhadovaného 1RM jsou odhady podle vzorce, nikoli měření.",
+          "Včasné doručení upozornění závisí na nastavení oznámení, režimu Soustředění a baterie tvého zařízení."
+        ]
+      },
+      {
+        "h": "Repmore Pro",
+        "list": [
+          "Zapisování tréninků, knihovna cviků, časovač odpočinku, kalkulačka kotoučů, osobní rekordy a až tři rutiny jsou zdarma. Cíle pro každou sérii, neomezený počet rutin, pokročilé grafy, mapa těla a záloha a export vyžadují Repmore Pro.",
+          "Repmore Pro se nabízí jako měsíční předplatné a roční předplatné. Aktuální ceny se zobrazují v aplikaci a v obchodě ve tvé místní měně. Roční tarif může pro nové předplatitele začínat 3denním bezplatným zkušebním obdobím; pokud ho nezrušíš před koncem zkušebního období, bude tarif naúčtován.",
+          "Platba je při potvrzení nákupu stržena z tvého účtu Apple nebo účtu Google. Předplatné se automaticky obnovuje, pokud není zrušeno nejméně 24 hodin před koncem aktuálního období.",
+          "Předplatné můžeš spravovat a zrušit v nastavení předplatného v App Store nebo Google Play. Vrácení peněz se řídí pravidly obchodu a žádá se o ně prostřednictvím obchodu."
+        ]
+      },
+      {
+        "h": "Tvoje data a zálohy",
+        "p": [
+          "Bez účtu se tvoje záznamy uchovávají pouze v tvém zařízení, takže ztrátou zařízení nebo smazáním aplikace můžeš o svá data přijít. Doporučujeme přihlásit se, aby se tvoje záznamy zálohovaly do tvého účtu, čas od času si uložit soubor zálohy nebo mít zapnuté zálohování zařízení. Fotky pokroku nejsou součástí zálohy v účtu ani souboru zálohy.",
+          "Účet je volitelný a vytváří se přihlášením přes Apple nebo Google. Odpovídáš za to, že si zachováš přístup k danému účtu Apple nebo Google. Svůj účet Repmore můžeš kdykoli smazat v Profil › Účet; jeho smazáním se předplatné nezruší."
+        ]
+      },
+      {
+        "h": "Knihovna cviků",
+        "p": [
+          "Knihovna cviků vychází z free-exercise-db, která je uvolněna jako volné dílo (Unlicense)."
+        ]
+      },
+      {
+        "h": "Přípustné používání",
+        "list": [
+          "Používej aplikaci v souladu se zákonem a pro osobní tréninkové záznamy.",
+          "Aplikaci nekopíruj, neprováděj její zpětnou analýzu a nepokoušej se obejít její ochranná opatření."
+        ]
+      },
+      {
+        "h": "Omezení odpovědnosti",
+        "p": [
+          "Repmore je poskytován „tak, jak je“. V rozsahu povoleném zákonem neodpovídáme za zranění ani škodu vzniklou v důsledku tréninkových rozhodnutí učiněných na základě aplikace, upozornění, která nedorazí, ani ztráty dat v tvém zařízení. Tvoje zákonná práva spotřebitele tím nejsou dotčena. Apple, Google, Meta a RevenueCat za tuto službu neodpovídají."
+        ]
+      },
+      {
+        "h": "Změny a kontakt",
+        "p": [
+          "Pokud tyto podmínky změníme, zveřejníme aktuální verzi na této stránce. S jakýmikoli dotazy se na nás obrať."
+        ]
+      },
+      {
+        "h": "Poskytovatel",
+        "company": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Podpora Repmore · Puhu Software",
+    "description": "Cíle v Repmore, časovač odpočinku, Apple Watch, Apple Health a Health Connect, nákupy, tvoje data a časté dotazy.",
+    "kicker": "Podpora",
+    "h1": "Podpora Repmore",
+    "intro": "Pokud si nevíš rady, podívej se na odpovědi níže. Pokud tu svou nenajdeš, napiš nám e-mail; když uvedeš model telefonu, verzi aplikace (Profil › Nápověda) a to, co vidíš, pomůžeme ti rychleji.",
+    "contactHead": "Kontakt",
+    "contactText": "E-mail:",
+    "faqHead": "Časté dotazy",
+    "faq": [
+      {
+        "q": "Je Repmore zdarma?",
+        "a": [
+          "Zapisování tréninků, knihovna cviků, časovač odpočinku, kalkulačka kotoučů, osobní rekordy a až tři rutiny jsou zdarma. Repmore Pro přidává cíl pro každou sérii, neomezený počet rutin, pokročilé grafy, mapu těla a zálohu a export. Roční tarif může začínat 3denním bezplatným zkušebním obdobím."
+        ]
+      },
+      {
+        "q": "Kde jsou moje data? Potřebuji účet?",
+        "a": [
+          "Účet nepotřebuješ. Bez něj zůstávají všechny tvoje záznamy v telefonu a nikdy se nám neodesílají. Když měníš telefon, použij přenos zařízení přes iCloud nebo Google, nebo si ulož soubor zálohy v Profil › Záloha a export a obnov ho v novém telefonu. Obnovení je zdarma.",
+          "Pokud se přihlásíš přes Apple nebo Google v Profil › Účet, tvoje tréninky, rutiny, záznamy a míry se zálohují také do tvého účtu a vrátí se, když se přihlásíš v jiném telefonu. Fotky pokroku vždy zůstávají v telefonu."
+        ]
+      },
+      {
+        "q": "Jak se počítají moje cíle?",
+        "a": [
+          "Repmore používá dvojitou progresi. Pokud minule každá pracovní série dosáhla horní hranice tvého rozsahu opakování, cíl přidá jeden krok váhy a vrátí se na spodní hranici rozsahu. Jinak váha zůstane a každá série požaduje o jedno opakování víc. Rozsah opakování můžeš změnit v rutině a krok váhy v Profil › Přírůstky váhy."
+        ]
+      },
+      {
+        "q": "Časovač odpočinku se nezobrazuje na zamčené obrazovce",
+        "a": [
+          "Na iPhonu vyžaduje časovač na zamčené obrazovce iOS 17 nebo novější a povolené Živé aktivity pro Repmore v Nastavení. Na Androidu povol pro Repmore oznámení. V obou případech v Profil › Oznámení uvidíš, zda jsou upozornění časovače odpočinku zapnutá."
+        ]
+      },
+      {
+        "q": "Nechodí mi připomenutí",
+        "a": [
+          "Zkontroluj, že jsou pro Repmore v Nastavení telefonu povolená oznámení a že je neblokuje režim Soustředění nebo Nerušit. Připomenutí tréninku se nastavují v Profil › Oznámení. V den, kdy jsi už trénoval, žádné připomenutí nepřijde."
+        ]
+      },
+      {
+        "q": "Jak používat aplikaci pro Apple Watch?",
+        "a": [
+          "Nainstaluj Repmore do hodinek z aplikace Watch v iPhonu a pak spusť trénink v telefonu. Hodinky zobrazují aktuální sérii a tvůj časovač odpočinku a série můžeš zapisovat přímo ze zápěstí."
+        ]
+      },
+      {
+        "q": "Jak propojit Apple Health nebo Health Connect?",
+        "a": [
+          "Zapni v Profilu přepínač synchronizace se zdravím a v okně oprávnění povol tréninky. Repmore ukládá pouze dokončené tréninky; tvoje zdravotní data nečte. Oprávnění můžeš později změnit v aplikaci Zdraví na iPhonu nebo v nastavení Health Connect na Androidu."
+        ]
+      },
+      {
+        "q": "Jak zrušit předplatné?",
+        "a": [
+          "Na iPhonu: Nastavení › tvoje jméno › Předplatné › Repmore. Na Androidu: Google Play › profil › Platby a předplatná › Předplatná › Repmore. Zrušení nabude účinnosti na konci aktuálního období."
+        ]
+      },
+      {
+        "q": "Změnil jsem telefon. Kde je moje Pro?",
+        "a": [
+          "Pokud sis vytvořil účet Repmore, přihlas se k němu v Profil › Účet: Pro následuje účet.",
+          "Jinak otevři Repmore se stejným účtem Apple nebo účtem Google a na obrazovce Repmore Pro klepni na Obnovit nákupy."
+        ]
+      },
+      {
+        "q": "Jak smazat svoje data?",
+        "a": [
+          "Profil › Nápověda › Smazat všechna data odstraní z telefonu tvoje tréninky, rutiny, záznamy a tělesný deník; tento krok nelze vrátit zpět. Položky můžeš mazat i jednotlivě. Smazáním aplikace se odstraní vše, co uložila. Pokud nejsi přihlášený, nemáme žádnou kopii tvých dat. Pokud jsi přihlášený, záznamy se odstraní také z tvého účtu, a to v každém telefonu, který je k němu přihlášený."
+        ]
+      },
+      {
+        "q": "Jak smazat svůj účet?",
+        "a": [
+          "Otevři Profil › Účet › Smazat účet a dvakrát potvrď. Účet i kopie tvých záznamů na našem serveru se okamžitě smažou. Záznamy v tvém telefonu zůstanou; chceš-li odstranit i ty, použij Profil › Nápověda › Smazat všechna data.",
+          "Pokud nemůžeš aplikaci otevřít, napiš nám e-mail z adresy, se kterou ses přihlásil, a účet smažeme do 30 dnů. Smazáním účtu se Repmore Pro nezruší; zruš ho v předplatných v App Store nebo Google Play."
+        ]
+      }
+    ]
+  }
+}
