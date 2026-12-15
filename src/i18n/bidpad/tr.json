@@ -14,6 +14,7 @@
     "description": "Bidpad gizlilik politikası: uygulamanın cihazınızda neleri sakladığı, giriş yaptığınızda veya bir bağlantı paylaştığınızda sunucumuzda nelerin tutulduğu ve hangi verilerin başka hizmetlere gittiği.",
     "kicker": "Gizlilik",
     "h1": "Bidpad gizlilik politikası",
+    "updated": "Son güncelleme: 15 Aralık 2026",
     "intro": "Bu politika, Puhu Software tarafından geliştirilen Bidpad mobil uygulamasının (iOS ve Android) kişisel verileri nasıl işlediğini, Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi ve AB Genel Veri Koruma Tüzüğü'nün (GDPR) 13. maddesi uyarınca açıklar. Kısaca: Bidpad cihazınızda çalışır ve hesap gerektirmez. Kayıtlarınız cihazınızdan yalnızca eşitlemek için giriş yaptığınızda, Bidpad'den sesinizden veya bir fotoğraftan teklif taslağı hazırlamasını istediğinizde, bir fişi taradığınızda, bir belge için bağlantı oluşturduğunuzda ya da bir belgeyi kendiniz paylaştığınızda çıkar. Müşterileriniz, teklifleriniz, faturalarınız, masraflarınız ve tutarlarınız hiçbir zaman reklamverenlerle paylaşılmaz.",
     "sections": [
       {
@@ -31,7 +32,8 @@
         ],
         "p": [
           "Bu bilgiler, uygulamanın cihazınızdaki yerel veritabanında tutulur. Hatırlatıcılar cihazınızda zamanlanır ve tekrarlayan faturalar orada taslak olarak hazırlanır; müşterilerinize hiçbir şey kendiliğinden gönderilmez. Giriş yapmazsanız bunların hiçbiri sunucumuzda saklanmaz.",
-          "PDF belgeleri cihazınızda oluşturulur. Gereken yazı tipleri uygulamanın bir parçasıdır; bu nedenle belge oluşturmak hiçbir sunucuyla bağlantı kurmaz. Profilinize eklediğiniz ödeme bağlantısı, faturalarınıza bağlantı ve QR kodu olarak basılır; bu bağlantı kendi ödeme sağlayıcınıza götürür ve Bidpad ödemeyi görmez ve işlemez."
+          "PDF belgeleri cihazınızda oluşturulur. Gereken yazı tipleri uygulamanın bir parçasıdır; bu nedenle belge oluşturmak hiçbir sunucuyla bağlantı kurmaz. Profilinize eklediğiniz ödeme bağlantısı, faturalarınıza bağlantı ve QR kodu olarak basılır; bu bağlantı kendi ödeme sağlayıcınıza götürür ve Bidpad ödemeyi görmez ve işlemez.",
+          "Bu kayıtlardan ayrı olarak uygulama, Bidpad'i kaç cihazın kullandığını sayabilmemiz için açıldığını günde en çok bir kez sunucumuza bildirir. Bu bildirim yalnız uygulamanın iOS'ta mı Android'de mi çalıştığını ve o cihazda ilk kez mi sayıldığını söyler. Adınızı, hesabınızı, kurulum ID'sini, dilinizi ya da uygulama sürümünü taşımaz; sunucumuz yalnız o günün toplamına ekler. IP adresiniz, kötüye kullanımı sınırlamak için kısa süreliğine bellekte kullanılır ve kaydedilmez. Bu sayım giriş yapsanız da yapmasanız da yapılır ve uygulamanın ne kadar yaygın kullanıldığını bilmeye yönelik meşru menfaatimize dayanır (KVKK md. 5/2-f, GDPR md. 6(1)(f))."
         ]
       },
       {

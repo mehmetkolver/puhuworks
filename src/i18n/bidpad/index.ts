@@ -13,8 +13,8 @@ export { COMPANY };
 export interface BSection { h: string; p?: string[]; list?: string[]; company?: boolean }
 export interface BDict {
   nav: { privacy: string; terms: string; support: string; language: string; skip: string; updated: string; contact: string; copy: string };
-  privacy: { title: string; description: string; kicker: string; h1: string; intro: string; sections: BSection[] };
-  terms: { title: string; description: string; kicker: string; h1: string; intro: string; eulaLink: string; sections: BSection[] };
+  privacy: { title: string; description: string; kicker: string; h1: string; updated?: string; intro: string; sections: BSection[] };
+  terms: { title: string; description: string; kicker: string; h1: string; updated?: string; intro: string; eulaLink: string; sections: BSection[] };
   support: { title: string; description: string; kicker: string; h1: string; intro: string; contactHead: string; contactText: string; faqHead: string; faq: { q: string; a: string[] }[] };
 }
 

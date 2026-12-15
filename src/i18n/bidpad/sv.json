@@ -14,6 +14,7 @@
     "description": "Bidpads integritetspolicy: vad appen lagrar på din enhet, vad som sparas på vår server när du loggar in eller delar en länk och vilka uppgifter som går till andra tjänster.",
     "kicker": "Integritet",
     "h1": "Bidpads integritetspolicy",
+    "updated": "Senast uppdaterad: 15 december 2026",
     "intro": "Den här policyn förklarar hur mobilappen Bidpad (iOS och Android), utvecklad av Puhu Software, hanterar personuppgifter, i enlighet med artikel 10 i den turkiska lagen om skydd av personuppgifter (KVKK) och artikel 13 i EU:s allmänna dataskyddsförordning (GDPR). I korthet: Bidpad fungerar på din enhet och kräver inget konto. Dina uppgifter lämnar din enhet endast när du loggar in för att synkronisera dem, när du ber Bidpad att ta fram ett utkast till en offert utifrån din röst eller ett foto, när du skannar ett kvitto, när du skapar en länk till ett dokument, eller när du själv delar ett dokument. Dina kunder, offerter, fakturor, utgifter och belopp delas aldrig med annonsörer.",
     "sections": [
       {
@@ -31,7 +32,8 @@
         ],
         "p": [
           "Den här informationen sparas i appens lokala databas på din enhet. Påminnelser schemaläggs på din enhet, och återkommande fakturor förbereds där som utkast; inget skickas automatiskt till dina kunder. Om du inte loggar in lagras inget av detta på vår server.",
-          "PDF-dokument skapas på din enhet. Typsnitten som behövs ingår i appen, så när ett dokument skapas kontaktas ingen server. En betalningslänk som du lägger till i din profil skrivs ut på dina fakturor som en länk och en QR-kod; den leder till din egen betalningsleverantör, och Bidpad ser inte betalningen och hanterar den inte."
+          "PDF-dokument skapas på din enhet. Typsnitten som behövs ingår i appen, så när ett dokument skapas kontaktas ingen server. En betalningslänk som du lägger till i din profil skrivs ut på dina fakturor som en länk och en QR-kod; den leder till din egen betalningsleverantör, och Bidpad ser inte betalningen och hanterar den inte.",
+          "Fristående från dessa uppgifter meddelar appen vår server högst en gång per dag att den har öppnats, så att vi kan räkna hur många enheter som använder Bidpad. Meddelandet anger bara om appen körs på iOS eller Android och om den räknas på den enheten för första gången. Det innehåller inget namn, konto, installations-ID, språk eller appversion, och vår server lägger bara till det i dagens summa. Din IP-adress används kortvarigt i minnet för att begränsa missbruk och sparas inte. Räkningen görs oavsett om du loggar in eller inte och grundar sig på vårt berättigade intresse av att veta hur mycket appen används (KVKK Art. 5/2-f, GDPR Art. 6(1)(f))."
         ]
       },
       {

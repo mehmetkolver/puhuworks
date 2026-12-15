@@ -14,6 +14,7 @@
     "description": "Zásady ochrany osobních údajů aplikace Bidpad: co aplikace ukládá ve vašem zařízení, co se po přihlášení nebo při sdílení odkazu uchovává na našem serveru a která data putují do jiných služeb.",
     "kicker": "Soukromí",
     "h1": "Zásady ochrany osobních údajů Bidpad",
+    "updated": "Poslední aktualizace: 15. prosince 2026",
     "intro": "Tyto zásady vysvětlují, jak mobilní aplikace Bidpad (iOS a Android), kterou vyvinula Puhu Software, nakládá s osobními údaji, v souladu s článkem 10 tureckého zákona o ochraně osobních údajů (KVKK) a článkem 13 obecného nařízení EU o ochraně osobních údajů (GDPR). Stručně: Bidpad funguje ve vašem zařízení a nepotřebuje žádný účet. Vaše záznamy opouštějí vaše zařízení pouze tehdy, když se přihlásíte, abyste je synchronizovali, když Bidpad požádáte, aby z vašeho hlasu nebo z fotografie připravil návrh nabídky, když naskenujete účtenku, když vytvoříte odkaz na dokument, nebo když dokument sami sdílíte. Vaši zákazníci, nabídky, faktury, výdaje a částky nejsou nikdy sdíleny s inzerenty.",
     "sections": [
       {
@@ -31,7 +32,8 @@
         ],
         "p": [
           "Tyto informace jsou uloženy v místní databázi aplikace ve vašem zařízení. Připomenutí se plánují ve vašem zařízení a opakované faktury se tam připravují jako návrhy; vašim zákazníkům se nic neodesílá automaticky. Pokud se nepřihlásíte, nic z toho se neukládá na našem serveru.",
-          "Dokumenty PDF se vytvářejí ve vašem zařízení. Písma, která potřebují, jsou součástí aplikace, takže se při vytváření dokumentu nekontaktuje žádný server. Platební odkaz, který přidáte do svého profilu, se na vaše faktury tiskne jako odkaz a QR kód; vede k vašemu vlastnímu poskytovateli plateb a Bidpad platbu nevidí ani ji nezpracovává."
+          "Dokumenty PDF se vytvářejí ve vašem zařízení. Písma, která potřebují, jsou součástí aplikace, takže se při vytváření dokumentu nekontaktuje žádný server. Platební odkaz, který přidáte do svého profilu, se na vaše faktury tiskne jako odkaz a QR kód; vede k vašemu vlastnímu poskytovateli plateb a Bidpad platbu nevidí ani ji nezpracovává.",
+          "Nezávisle na těchto údajích aplikace nejvýše jednou denně oznámí našemu serveru, že byla otevřena, abychom mohli spočítat, kolik zařízení Bidpad používá. Zpráva uvádí pouze to, zda aplikace běží v systému iOS nebo Android a zda se na daném zařízení počítá poprvé. Neobsahuje jméno, účet, ID instalace, jazyk ani verzi aplikace a náš server ji pouze přičte k součtu za daný den. Vaše IP adresa se krátce použije v paměti k omezení zneužívání a neukládá se. Toto počítání probíhá bez ohledu na to, zda se přihlásíte, a opírá se o náš oprávněný zájem vědět, jak široce se aplikace používá (KVKK čl. 5/2-f, GDPR čl. 6(1)(f))."
         ]
       },
       {

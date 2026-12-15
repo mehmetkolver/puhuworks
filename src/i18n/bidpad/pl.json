@@ -14,6 +14,7 @@
     "description": "Polityka prywatności Bidpad: co aplikacja przechowuje na Państwa urządzeniu, co jest przechowywane na naszym serwerze po zalogowaniu lub udostępnieniu linku i które dane trafiają do innych usług.",
     "kicker": "Prywatność",
     "h1": "Polityka prywatności Bidpad",
+    "updated": "Ostatnia aktualizacja: 15 grudnia 2026 r.",
     "intro": "Niniejsza polityka wyjaśnia, w jaki sposób aplikacja mobilna Bidpad (iOS i Android), opracowana przez Puhu Software, postępuje z danymi osobowymi, zgodnie z art. 10 tureckiej ustawy o ochronie danych osobowych (KVKK) oraz art. 13 ogólnego rozporządzenia UE o ochronie danych (RODO, ang. GDPR). W skrócie: Bidpad działa na Państwa urządzeniu i nie wymaga konta. Państwa zapisy opuszczają urządzenie tylko wtedy, gdy logują się Państwo, aby je zsynchronizować, gdy proszą Państwo Bidpad o przygotowanie projektu wyceny na podstawie głosu lub zdjęcia, gdy skanują Państwo paragon, gdy tworzą Państwo link do dokumentu albo gdy sami udostępniają Państwo dokument. Państwa klienci, wyceny, faktury, wydatki i kwoty nigdy nie są udostępniane reklamodawcom.",
     "sections": [
       {
@@ -31,7 +32,8 @@
         ],
         "p": [
           "Informacje te są przechowywane w lokalnej bazie danych aplikacji na Państwa urządzeniu. Przypomnienia są planowane na Państwa urządzeniu, a faktury cykliczne są na nim przygotowywane jako projekty; nic nie jest automatycznie wysyłane do Państwa klientów. Jeśli nie zalogują się Państwo, żadna z tych informacji nie jest przechowywana na naszym serwerze.",
-          "Dokumenty PDF są tworzone na Państwa urządzeniu. Potrzebne do nich czcionki są częścią aplikacji, dlatego utworzenie dokumentu nie powoduje połączenia z żadnym serwerem. Link do płatności dodany przez Państwa do profilu jest drukowany na Państwa fakturach jako link i kod QR; prowadzi do Państwa własnego dostawcy płatności, a Bidpad nie widzi płatności ani jej nie obsługuje."
+          "Dokumenty PDF są tworzone na Państwa urządzeniu. Potrzebne do nich czcionki są częścią aplikacji, dlatego utworzenie dokumentu nie powoduje połączenia z żadnym serwerem. Link do płatności dodany przez Państwa do profilu jest drukowany na Państwa fakturach jako link i kod QR; prowadzi do Państwa własnego dostawcy płatności, a Bidpad nie widzi płatności ani jej nie obsługuje.",
+          "Niezależnie od tych danych aplikacja najwyżej raz dziennie informuje nasz serwer, że została otwarta, abyśmy mogli policzyć, ile urządzeń korzysta z Bidpad. Wiadomość zawiera tylko informację, czy aplikacja działa w systemie iOS czy Android i czy na tym urządzeniu jest liczona po raz pierwszy. Nie zawiera imienia i nazwiska, konta, ID instalacji, języka ani wersji aplikacji, a nasz serwer jedynie dolicza ją do sumy z danego dnia. Państwa adres IP jest krótko używany w pamięci w celu ograniczania nadużyć i nie jest zapisywany. Liczenie odbywa się niezależnie od tego, czy się Państwo zalogują, i opiera się na naszym prawnie uzasadnionym interesie polegającym na poznaniu skali korzystania z aplikacji (KVKK art. 5/2-f, RODO art. 6(1)(f))."
         ]
       },
       {

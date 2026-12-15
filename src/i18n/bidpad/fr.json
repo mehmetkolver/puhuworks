@@ -14,6 +14,7 @@
     "description": "La politique de confidentialité de Bidpad : ce que l'application stocke sur votre appareil, ce qui est conservé sur notre serveur lorsque vous vous connectez ou partagez un lien, et quelles données sont transmises à d'autres services.",
     "kicker": "Confidentialité",
     "h1": "Politique de confidentialité de Bidpad",
+    "updated": "Dernière mise à jour : 15 décembre 2026",
     "intro": "Cette politique explique comment l'application mobile Bidpad (iOS et Android), développée par Puhu Software, traite les données personnelles, conformément à l'article 10 de la loi turque sur la protection des données personnelles (KVKK) et à l'article 13 du règlement général sur la protection des données de l'UE (RGPD). En bref : Bidpad fonctionne sur votre appareil et ne nécessite aucun compte. Vos données ne quittent votre appareil que lorsque vous vous connectez pour les synchroniser, lorsque vous demandez à Bidpad de rédiger un devis à partir de votre voix ou d'une photo, lorsque vous scannez un ticket, lorsque vous créez un lien vers un document, ou lorsque vous partagez vous-même un document. Vos clients, devis, factures, dépenses et montants ne sont jamais partagés avec des annonceurs.",
     "sections": [
       {
@@ -31,7 +32,8 @@
         ],
         "p": [
           "Ces informations sont conservées dans la base de données locale de l'application, sur votre appareil. Les rappels sont programmés sur votre appareil, et les factures récurrentes y sont préparées sous forme de brouillons ; rien n'est envoyé automatiquement à vos clients. Si vous ne vous connectez pas, rien de tout cela n'est stocké sur notre serveur.",
-          "Les documents PDF sont créés sur votre appareil. Les polices nécessaires font partie de l'application ; la création d'un document ne contacte donc aucun serveur. Un lien de paiement que vous ajoutez à votre profil est imprimé sur vos factures sous forme de lien et de code QR ; il mène à votre propre prestataire de paiement, et Bidpad ne voit pas le paiement et ne le traite pas."
+          "Les documents PDF sont créés sur votre appareil. Les polices nécessaires font partie de l'application ; la création d'un document ne contacte donc aucun serveur. Un lien de paiement que vous ajoutez à votre profil est imprimé sur vos factures sous forme de lien et de code QR ; il mène à votre propre prestataire de paiement, et Bidpad ne voit pas le paiement et ne le traite pas.",
+          "Indépendamment de ces données, l'application signale à notre serveur, au plus une fois par jour, qu'elle a été ouverte, afin que nous puissions compter le nombre d'appareils qui utilisent Bidpad. Ce message indique seulement si l'application fonctionne sous iOS ou Android et si elle est comptée pour la première fois sur cet appareil. Il ne contient ni nom, ni compte, ni ID d'installation, ni langue, ni version de l'application, et notre serveur l'ajoute simplement au total du jour. Votre adresse IP est utilisée brièvement en mémoire pour limiter les abus et n'est pas enregistrée. Ce comptage a lieu que vous vous connectiez ou non et repose sur notre intérêt légitime à savoir dans quelle mesure l'application est utilisée (KVKK Art. 5/2-f, RGPD Art. 6(1)(f))."
         ]
       },
       {

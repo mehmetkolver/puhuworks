@@ -14,6 +14,7 @@
     "description": "Pravila privatnosti za Bidpad: što aplikacija sprema na vaš uređaj, što se čuva na našem poslužitelju kada se prijavite ili podijelite poveznicu i koji podaci odlaze drugim uslugama.",
     "kicker": "Privatnost",
     "h1": "Pravila privatnosti za Bidpad",
+    "updated": "Zadnje ažuriranje: 15. prosinca 2026.",
     "intro": "Ova pravila objašnjavaju kako mobilna aplikacija Bidpad (iOS i Android), koju je razvio Puhu Software, postupa s osobnim podacima, u skladu s člankom 10. turskog Zakona o zaštiti osobnih podataka (KVKK) i člankom 13. Opće uredbe EU-a o zaštiti podataka (GDPR). Ukratko: Bidpad radi na vašem uređaju i ne treba korisnički račun. Vaši zapisi napuštaju vaš uređaj samo kada se prijavite radi njihove sinkronizacije, kada od aplikacije Bidpad zatražite da iz vašeg glasa ili iz fotografije izradi nacrt ponude, kada skenirate račun za trošak, kada izradite poveznicu na dokument ili kada sami podijelite dokument. Vaši klijenti, ponude, računi, troškovi i iznosi nikada se ne dijele s oglašivačima.",
     "sections": [
       {
@@ -31,7 +32,8 @@
         ],
         "p": [
           "Ti se podaci čuvaju u lokalnoj bazi podataka aplikacije na vašem uređaju. Podsjetnici se zakazuju na vašem uređaju, a ponavljajući računi ondje se pripremaju kao nacrti; vašim klijentima ništa se ne šalje automatski. Ako se ne prijavite, ništa od toga ne pohranjuje se na našem poslužitelju.",
-          "PDF dokumenti izrađuju se na vašem uređaju. Fontovi koji su im potrebni dio su aplikacije, pa se pri izradi dokumenta ne kontaktira nijedan poslužitelj. Poveznica za plaćanje koju dodate u svoj profil ispisuje se na vašim računima kao poveznica i QR kod; vodi do vašeg vlastitog pružatelja usluga plaćanja, a Bidpad to plaćanje ne vidi niti ga obrađuje."
+          "PDF dokumenti izrađuju se na vašem uređaju. Fontovi koji su im potrebni dio su aplikacije, pa se pri izradi dokumenta ne kontaktira nijedan poslužitelj. Poveznica za plaćanje koju dodate u svoj profil ispisuje se na vašim računima kao poveznica i QR kod; vodi do vašeg vlastitog pružatelja usluga plaćanja, a Bidpad to plaćanje ne vidi niti ga obrađuje.",
+          "Neovisno o tim podacima, aplikacija najviše jednom dnevno javlja našem poslužitelju da je otvorena, kako bismo mogli izbrojiti koliko uređaja upotrebljava Bidpad. Poruka navodi samo radi li aplikacija na iOS-u ili Androidu i broji li se na tom uređaju prvi put. Ne sadrži ime, korisnički račun, ID instalacije, jezik ni verziju aplikacije, a naš je poslužitelj samo pribraja ukupnom broju za taj dan. Vaša IP adresa kratko se upotrebljava u memoriji radi ograničavanja zlouporabe i ne sprema se. To se brojanje provodi bez obzira na to prijavite li se ili ne i temelji se na našem legitimnom interesu da znamo koliko se aplikacija upotrebljava (KVKK čl. 5/2-f, GDPR čl. 6(1)(f))."
         ]
       },
       {

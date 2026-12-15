@@ -14,6 +14,7 @@
     "description": "Het privacybeleid van Bidpad: wat de app op uw apparaat opslaat, wat op onze server wordt bewaard wanneer u inlogt of een link deelt, en welke gegevens naar andere diensten gaan.",
     "kicker": "Privacy",
     "h1": "Privacybeleid van Bidpad",
+    "updated": "Laatst bijgewerkt: 15 december 2026",
     "intro": "Dit beleid legt uit hoe de mobiele app Bidpad (iOS en Android), ontwikkeld door Puhu Software, omgaat met persoonsgegevens, in overeenstemming met artikel 10 van de Turkse wet op de bescherming van persoonsgegevens (KVKK) en artikel 13 van de Algemene Verordening Gegevensbescherming van de EU (AVG). Kort gezegd: Bidpad werkt op uw apparaat en heeft geen account nodig. Uw gegevens verlaten uw apparaat alleen wanneer u inlogt om ze te synchroniseren, wanneer u Bidpad vraagt een offerte op te stellen op basis van uw stem of een foto, wanneer u een bon scant, wanneer u een link naar een document maakt, of wanneer u zelf een document deelt. Uw klanten, offertes, facturen, uitgaven en bedragen worden nooit gedeeld met adverteerders.",
     "sections": [
       {
@@ -31,7 +32,8 @@
         ],
         "p": [
           "Deze informatie wordt bewaard in de lokale database van de app op uw apparaat. Herinneringen worden op uw apparaat ingepland, en terugkerende facturen worden daar als concept klaargezet; er wordt niets automatisch naar uw klanten verstuurd. Als u niet inlogt, wordt niets daarvan op onze server opgeslagen.",
-          "PDF-documenten worden op uw apparaat gemaakt. De benodigde lettertypen maken deel uit van de app, dus bij het maken van een document wordt met geen enkele server contact gelegd. Een betaallink die u aan uw profiel toevoegt, wordt als link en als QR-code op uw facturen afgedrukt; hij leidt naar uw eigen betaalprovider, en Bidpad ziet de betaling niet en handelt deze niet af."
+          "PDF-documenten worden op uw apparaat gemaakt. De benodigde lettertypen maken deel uit van de app, dus bij het maken van een document wordt met geen enkele server contact gelegd. Een betaallink die u aan uw profiel toevoegt, wordt als link en als QR-code op uw facturen afgedrukt; hij leidt naar uw eigen betaalprovider, en Bidpad ziet de betaling niet en handelt deze niet af.",
+          "Los van deze gegevens meldt de app hoogstens één keer per dag aan onze server dat hij is geopend, zodat wij kunnen tellen hoeveel apparaten Bidpad gebruiken. Het bericht vermeldt alleen of de app op iOS of Android draait en of hij op dat apparaat voor het eerst wordt geteld. Het bevat geen naam, account, installatie-ID, taal of appversie, en onze server telt het alleen op bij het totaal van die dag. Uw IP-adres wordt kort in het geheugen gebruikt om misbruik te beperken en wordt niet opgeslagen. Deze telling vindt plaats of u nu inlogt of niet en berust op ons gerechtvaardigd belang om te weten hoe breed de app wordt gebruikt (KVKK Art. 5/2-f, AVG Art. 6(1)(f))."
         ]
       },
       {

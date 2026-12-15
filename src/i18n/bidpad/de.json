@@ -14,6 +14,7 @@
     "description": "Die Datenschutzerklärung von Bidpad: was die App auf Ihrem Gerät speichert, was auf unserem Server aufbewahrt wird, wenn Sie sich anmelden oder einen Link teilen, und welche Daten an andere Dienste gehen.",
     "kicker": "Datenschutz",
     "h1": "Datenschutzerklärung von Bidpad",
+    "updated": "Zuletzt aktualisiert: 15. Dezember 2026",
     "intro": "Diese Datenschutzerklärung erläutert, wie die von Puhu Software entwickelte mobile App Bidpad (iOS und Android) mit personenbezogenen Daten umgeht, im Einklang mit Artikel 10 des türkischen Gesetzes zum Schutz personenbezogener Daten (KVKK) und Artikel 13 der EU-Datenschutz-Grundverordnung (DSGVO). Kurz gesagt: Bidpad arbeitet auf Ihrem Gerät und benötigt kein Konto. Ihre Datensätze verlassen Ihr Gerät nur, wenn Sie sich anmelden, um sie abzugleichen, wenn Sie Bidpad bitten, aus Ihrer Sprache oder aus einem Foto ein Angebot zu entwerfen, wenn Sie einen Beleg scannen, wenn Sie einen Link zu einem Dokument erstellen oder wenn Sie selbst ein Dokument teilen. Ihre Kunden, Angebote, Rechnungen, Ausgaben und Beträge werden niemals an Werbetreibende weitergegeben.",
     "sections": [
       {
@@ -31,7 +32,8 @@
         ],
         "p": [
           "Diese Informationen werden in der lokalen Datenbank der App auf Ihrem Gerät gespeichert. Erinnerungen werden auf Ihrem Gerät geplant, und wiederkehrende Rechnungen werden dort als Entwürfe vorbereitet; nichts wird automatisch an Ihre Kunden gesendet. Wenn Sie sich nicht anmelden, wird nichts davon auf unserem Server gespeichert.",
-          "PDF-Dokumente werden auf Ihrem Gerät erstellt. Die dafür benötigten Schriftarten sind Teil der App, sodass beim Erstellen eines Dokuments kein Server kontaktiert wird. Ein Zahlungslink, den Sie Ihrem Profil hinzufügen, wird als Link und als QR-Code auf Ihre Rechnungen gedruckt; er führt zu Ihrem eigenen Zahlungsanbieter, und Bidpad sieht die Zahlung nicht und wickelt sie nicht ab."
+          "PDF-Dokumente werden auf Ihrem Gerät erstellt. Die dafür benötigten Schriftarten sind Teil der App, sodass beim Erstellen eines Dokuments kein Server kontaktiert wird. Ein Zahlungslink, den Sie Ihrem Profil hinzufügen, wird als Link und als QR-Code auf Ihre Rechnungen gedruckt; er führt zu Ihrem eigenen Zahlungsanbieter, und Bidpad sieht die Zahlung nicht und wickelt sie nicht ab.",
+          "Unabhängig von diesen Daten teilt die App unserem Server höchstens einmal am Tag mit, dass sie geöffnet wurde, damit wir zählen können, wie viele Geräte Bidpad nutzen. Die Mitteilung enthält nur, ob die App unter iOS oder Android läuft und ob sie auf diesem Gerät zum ersten Mal gezählt wird. Sie enthält keinen Namen, kein Konto, keine Installations-ID, keine Sprache und keine App-Version; unser Server zählt sie nur zur Summe des Tages hinzu. Ihre IP-Adresse wird kurzzeitig im Arbeitsspeicher verwendet, um Missbrauch zu begrenzen, und wird nicht gespeichert. Diese Zählung erfolgt unabhängig davon, ob Sie sich anmelden, und beruht auf unserem berechtigten Interesse zu wissen, wie verbreitet die App genutzt wird (KVKK Art. 5/2-f, DSGVO Art. 6(1)(f))."
         ]
       },
       {
