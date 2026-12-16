@@ -42,7 +42,7 @@
           "Signing in is optional. You can sign in with Apple or Google, or with a one-time code sent to your email address where that option is offered. For your account we keep your email address (or the relay address Apple gives us), the identifier of your sign-in, and a scrambled copy of your session key.",
           "While you are signed in, your business profile, clients, price list, estimates, invoices, payments, follow-ups, recurring invoice schedules, saved versions, expenses and images (logo, job photos, signatures, receipt photos) are stored on Bidpad's server so that you can reach them from another phone. The server is hosted by Hetzner Online GmbH in Germany. Connections are encrypted and pass through Cloudflare, Inc., which handles network traffic for us.",
           "We use this data only to keep your devices in sync. We do not use it for advertising, we do not sell it and we do not share it with anyone else. Our server log records events and counts only; it does not record the content of your records, your email address or your session key.",
-          "Signing out stops the sync and leaves the data on your device. To delete your account, use Settings › Account › Delete account: your account and every record, image and shared link stored for it are removed from our server straight away. The data on your device stays until you delete it there."
+          "Signing out stops the sync and leaves the data on your device. To delete your account, use Settings › Account › Delete account: your account and every record, image and shared link stored for it are removed from our server straight away. The data on your device stays until you delete it there. Encrypted backups keep a copy for up to 31 days."
         ]
       },
       {
@@ -118,6 +118,7 @@
         "h": "Retention and deletion",
         "p": [
           "Data on your device stays there until you delete it or remove the app. Synced data stays on our server until you delete your account. A shared document stays on our server until you turn its link off, and at most 90 days after you last updated it. Text and photos sent for drafting or receipt scanning are not stored by us.",
+          "Our server is backed up every night in encrypted form so that we can restore the service after a failure. One copy is kept on the server in Germany and one in Cloudflare storage restricted to the European Union. Data you delete can remain in these backups for up to 31 days; after that the backups themselves are deleted. We use them only to restore the service.",
           "If you want the anonymous subscription record at RevenueCat deleted, email us. Store billing records are subject to Apple's or Google's legal retention periods."
         ]
       },
@@ -448,7 +449,7 @@
       {
         "q": "How do I delete my account and my data?",
         "a": [
-          "Settings › Account › Delete account removes your account and the copy of your data on Bidpad's server straight away. What is on your phone stays until you delete the app."
+          "Settings › Account › Delete account removes your account and the copy of your data on Bidpad's server straight away. What is on your phone stays until you delete the app. Encrypted backups keep a copy for up to 31 days."
         ]
       }
     ]

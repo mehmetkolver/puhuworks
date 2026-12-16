@@ -42,7 +42,7 @@
           "Iniciar sesión es opcional. Puede iniciar sesión con Apple o con Google o, donde se ofrezca esa opción, con un código de un solo uso enviado a su dirección de correo electrónico. Para su cuenta conservamos su dirección de correo electrónico (o la dirección de retransmisión que nos facilita Apple), el identificador de su inicio de sesión y una copia codificada de su clave de sesión.",
           "Mientras tenga la sesión iniciada, su perfil de empresa, clientes, lista de precios, presupuestos, facturas, pagos, seguimientos, programaciones de facturas recurrentes, versiones guardadas, gastos e imágenes (logotipo, fotos del trabajo, firmas, fotos de recibos) se almacenan en el servidor de Bidpad para que pueda acceder a ellos desde otro teléfono. El servidor está alojado por Hetzner Online GmbH en Alemania. Las conexiones están cifradas y pasan por Cloudflare, Inc., que gestiona el tráfico de red por nosotros.",
           "Usamos estos datos únicamente para mantener sincronizados sus dispositivos. No los usamos para publicidad, no los vendemos y no los compartimos con nadie más. El registro de nuestro servidor solo anota eventos y recuentos; no anota el contenido de sus registros, su dirección de correo electrónico ni su clave de sesión.",
-          "Cerrar sesión detiene la sincronización y deja los datos en su dispositivo. Para eliminar su cuenta, use Ajustes › Cuenta › Eliminar cuenta: su cuenta y todos los registros, imágenes y enlaces compartidos almacenados para ella se eliminan de nuestro servidor de inmediato. Los datos de su dispositivo permanecen hasta que usted los elimine allí."
+          "Cerrar sesión detiene la sincronización y deja los datos en su dispositivo. Para eliminar su cuenta, use Ajustes › Cuenta › Eliminar cuenta: su cuenta y todos los registros, imágenes y enlaces compartidos almacenados para ella se eliminan de nuestro servidor de inmediato. Los datos de su dispositivo permanecen hasta que usted los elimine allí. En las copias de seguridad cifradas queda una copia hasta 31 días."
         ]
       },
       {
@@ -118,6 +118,7 @@
         "h": "Conservación y eliminación",
         "p": [
           "Los datos de su dispositivo permanecen en él hasta que usted los elimine o desinstale la aplicación. Los datos sincronizados permanecen en nuestro servidor hasta que elimine su cuenta. Un documento compartido permanece en nuestro servidor hasta que usted desactive su enlace y, como máximo, 90 días después de la última vez que lo actualizó. Los textos y fotos enviados para la redacción o para el escaneo de recibos no los almacenamos.",
+          "Cada noche se hace una copia de seguridad cifrada de nuestro servidor para poder restablecer el servicio después de un fallo. Una copia se guarda en el servidor de Alemania y otra en un almacenamiento de Cloudflare limitado a la Unión Europea. Los datos que usted elimine pueden permanecer en estas copias de seguridad hasta 31 días; después se eliminan las propias copias. Solo las usamos para restablecer el servicio.",
           "Si desea que se elimine el registro de suscripción anónimo en RevenueCat, escríbanos por correo electrónico. Los registros de facturación de las tiendas están sujetos a los plazos legales de conservación de Apple o de Google."
         ]
       },
@@ -448,7 +449,7 @@
       {
         "q": "¿Cómo elimino mi cuenta y mis datos?",
         "a": [
-          "Ajustes › Cuenta › Eliminar cuenta elimina de inmediato su cuenta y la copia de sus datos que hay en el servidor de Bidpad. Lo que hay en su teléfono permanece hasta que elimine la aplicación."
+          "Ajustes › Cuenta › Eliminar cuenta elimina de inmediato su cuenta y la copia de sus datos que hay en el servidor de Bidpad. Lo que hay en su teléfono permanece hasta que elimine la aplicación. En las copias de seguridad cifradas queda una copia hasta 31 días."
         ]
       }
     ]

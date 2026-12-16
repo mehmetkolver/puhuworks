@@ -42,7 +42,7 @@
           "Prijava je neobavezna. Možete se prijaviti putem usluge Apple ili Google ili jednokratnim kodom poslanim na vašu adresu e-pošte, ondje gdje je ta mogućnost ponuđena. Za vaš korisnički račun čuvamo vašu adresu e-pošte (ili relejnu adresu koju nam daje Apple), identifikator vaše prijave i kopiju vašeg ključa sesije pretvorenu u nečitljiv oblik.",
           "Dok ste prijavljeni, vaš profil tvrtke, klijenti, cjenik, ponude, računi, plaćanja, naknadni kontakti, rasporedi ponavljajućih računa, spremljene verzije, troškovi i slike (logotip, fotografije posla, potpisi, fotografije računa za troškove) pohranjuju se na poslužitelju aplikacije Bidpad kako biste im mogli pristupiti s drugog telefona. Poslužitelj je smješten kod tvrtke Hetzner Online GmbH u Njemačkoj. Veze su šifrirane i prolaze kroz Cloudflare, Inc., koji za nas upravlja mrežnim prometom.",
           "Te podatke upotrebljavamo samo kako bi vaši uređaji ostali sinkronizirani. Ne upotrebljavamo ih za oglašavanje, ne prodajemo ih i ne dijelimo ih ni s kim drugim. Zapisnik našeg poslužitelja bilježi samo događaje i brojeve; ne bilježi sadržaj vaših zapisa, vašu adresu e-pošte ni vaš ključ sesije.",
-          "Odjavom se sinkronizacija zaustavlja, a podaci ostaju na vašem uređaju. Da biste izbrisali svoj korisnički račun, upotrijebite Postavke › Račun korisnika › Obriši korisnički račun: vaš korisnički račun te svaki zapis, slika i podijeljena poveznica pohranjeni za njega odmah se uklanjaju s našeg poslužitelja. Podaci na vašem uređaju ostaju dok ih ondje ne izbrišete."
+          "Odjavom se sinkronizacija zaustavlja, a podaci ostaju na vašem uređaju. Da biste izbrisali svoj korisnički račun, upotrijebite Postavke › Račun korisnika › Obriši korisnički račun: vaš korisnički račun te svaki zapis, slika i podijeljena poveznica pohranjeni za njega odmah se uklanjaju s našeg poslužitelja. Podaci na vašem uređaju ostaju dok ih ondje ne izbrišete. U šifriranim sigurnosnim kopijama kopija ostaje najdulje 31 dan."
         ]
       },
       {
@@ -118,6 +118,7 @@
         "h": "Čuvanje i brisanje",
         "p": [
           "Podaci na vašem uređaju ostaju ondje dok ih ne izbrišete ili ne uklonite aplikaciju. Sinkronizirani podaci ostaju na našem poslužitelju dok ne izbrišete svoj korisnički račun. Podijeljeni dokument ostaje na našem poslužitelju dok ne isključite njegovu poveznicu, a najdulje 90 dana nakon što ste ga zadnji put ažurirali. Tekst i fotografije poslane radi izrade nacrta ili skeniranja računa za trošak ne pohranjujemo.",
+          "Svake noći izrađuje se šifrirana sigurnosna kopija našeg poslužitelja kako bismo mogli ponovno uspostaviti uslugu nakon kvara. Jedna kopija čuva se na poslužitelju u Njemačkoj, a druga u Cloudflareovoj pohrani ograničenoj na Europsku uniju. Podaci koje izbrišete mogu ostati u tim sigurnosnim kopijama najdulje 31 dan; nakon toga brišu se i same sigurnosne kopije. Upotrebljavamo ih samo za ponovnu uspostavu usluge.",
           "Ako želite da se anonimni zapis o pretplati kod tvrtke RevenueCat izbriše, pošaljite nam e-poruku. Evidencije naplate trgovine podliježu zakonskim rokovima čuvanja koji vrijede za Apple ili Google."
         ]
       },
@@ -448,7 +449,7 @@
       {
         "q": "Kako izbrisati svoj korisnički račun i podatke?",
         "a": [
-          "Postavke › Račun korisnika › Obriši korisnički račun odmah uklanja vaš korisnički račun i kopiju vaših podataka na poslužitelju aplikacije Bidpad. Ono što je na vašem telefonu ostaje dok ne izbrišete aplikaciju."
+          "Postavke › Račun korisnika › Obriši korisnički račun odmah uklanja vaš korisnički račun i kopiju vaših podataka na poslužitelju aplikacije Bidpad. Ono što je na vašem telefonu ostaje dok ne izbrišete aplikaciju. U šifriranim sigurnosnim kopijama kopija ostaje najdulje 31 dan."
         ]
       }
     ]

@@ -42,7 +42,7 @@
           "Die Anmeldung ist optional. Sie können sich mit Apple oder Google anmelden oder, wo diese Möglichkeit angeboten wird, mit einem Einmalcode, der an Ihre E-Mail-Adresse gesendet wird. Für Ihr Konto speichern wir Ihre E-Mail-Adresse (oder die Relay-Adresse, die Apple uns gibt), die Kennung Ihrer Anmeldung und eine unkenntlich gemachte Kopie Ihres Sitzungsschlüssels.",
           "Solange Sie angemeldet sind, werden Ihr Unternehmensprofil, Ihre Kunden, Ihre Preisliste, Angebote, Rechnungen, Zahlungen, Nachfassaktionen, Zeitpläne für wiederkehrende Rechnungen, gespeicherte Versionen, Ausgaben und Bilder (Logo, Auftragsfotos, Unterschriften, Belegfotos) auf dem Server von Bidpad gespeichert, damit Sie von einem anderen Telefon aus darauf zugreifen können. Der Server wird von Hetzner Online GmbH in Deutschland gehostet. Verbindungen sind verschlüsselt und laufen über Cloudflare, Inc., das den Netzwerkverkehr für uns abwickelt.",
           "Wir verwenden diese Daten ausschließlich, um Ihre Geräte abgeglichen zu halten. Wir verwenden sie nicht für Werbung, wir verkaufen sie nicht und wir geben sie an niemanden sonst weiter. Unser Serverprotokoll erfasst nur Ereignisse und Zählwerte; es erfasst weder den Inhalt Ihrer Datensätze noch Ihre E-Mail-Adresse oder Ihren Sitzungsschlüssel.",
-          "Wenn Sie sich abmelden, endet der Abgleich und die Daten bleiben auf Ihrem Gerät. Um Ihr Konto zu löschen, nutzen Sie Einstellungen › Konto › Konto löschen: Ihr Konto sowie alle dafür gespeicherten Datensätze, Bilder und geteilten Links werden sofort von unserem Server entfernt. Die Daten auf Ihrem Gerät bleiben erhalten, bis Sie sie dort löschen."
+          "Wenn Sie sich abmelden, endet der Abgleich und die Daten bleiben auf Ihrem Gerät. Um Ihr Konto zu löschen, nutzen Sie Einstellungen › Konto › Konto löschen: Ihr Konto sowie alle dafür gespeicherten Datensätze, Bilder und geteilten Links werden sofort von unserem Server entfernt. Die Daten auf Ihrem Gerät bleiben erhalten, bis Sie sie dort löschen. In verschlüsselten Sicherungen bleibt eine Kopie noch bis zu 31 Tage erhalten."
         ]
       },
       {
@@ -118,6 +118,7 @@
         "h": "Aufbewahrung und Löschung",
         "p": [
           "Daten auf Ihrem Gerät bleiben dort, bis Sie sie löschen oder die App entfernen. Abgeglichene Daten bleiben auf unserem Server, bis Sie Ihr Konto löschen. Ein geteiltes Dokument bleibt auf unserem Server, bis Sie seinen Link deaktivieren, und höchstens 90 Tage, nachdem Sie es zuletzt aktualisiert haben. Texte und Fotos, die zum Entwerfen oder zum Scannen von Belegen gesendet werden, werden von uns nicht gespeichert.",
+          "Unser Server wird jede Nacht verschlüsselt gesichert, damit wir den Dienst nach einem Ausfall wiederherstellen können. Eine Kopie liegt auf dem Server in Deutschland, eine weitere in einem auf die Europäische Union beschränkten Speicher von Cloudflare. Daten, die Sie löschen, können in diesen Sicherungen noch bis zu 31 Tage enthalten sein; danach werden die Sicherungen selbst gelöscht. Wir verwenden sie nur, um den Dienst wiederherzustellen.",
           "Wenn Sie möchten, dass der anonyme Abonnementdatensatz bei RevenueCat gelöscht wird, schreiben Sie uns eine E-Mail. Abrechnungsunterlagen der Stores unterliegen den gesetzlichen Aufbewahrungsfristen von Apple oder Google."
         ]
       },
@@ -448,7 +449,7 @@
       {
         "q": "Wie lösche ich mein Konto und meine Daten?",
         "a": [
-          "Einstellungen › Konto › Konto löschen entfernt Ihr Konto und die Kopie Ihrer Daten auf dem Server von Bidpad sofort. Was auf Ihrem Telefon ist, bleibt, bis Sie die App löschen."
+          "Einstellungen › Konto › Konto löschen entfernt Ihr Konto und die Kopie Ihrer Daten auf dem Server von Bidpad sofort. Was auf Ihrem Telefon ist, bleibt, bis Sie die App löschen. In verschlüsselten Sicherungen bleibt eine Kopie noch bis zu 31 Tage erhalten."
         ]
       }
     ]

@@ -42,7 +42,7 @@
           "La connexion est facultative. Vous pouvez vous connecter avec Apple ou Google ou, lorsque cette option est proposée, avec un code à usage unique envoyé à votre adresse e-mail. Pour votre compte, nous conservons votre adresse e-mail (ou l'adresse relais que nous fournit Apple), l'identifiant de votre connexion et une copie brouillée de votre clé de session.",
           "Tant que vous êtes connecté, votre profil d'entreprise, vos clients, votre liste de prix, vos devis, factures, paiements, relances, calendriers de factures récurrentes, versions enregistrées, dépenses et images (logo, photos de chantier, signatures, photos de tickets) sont stockés sur le serveur de Bidpad afin que vous puissiez y accéder depuis un autre téléphone. Le serveur est hébergé par Hetzner Online GmbH en Allemagne. Les connexions sont chiffrées et passent par Cloudflare, Inc., qui gère le trafic réseau pour nous.",
           "Nous utilisons ces données uniquement pour garder vos appareils synchronisés. Nous ne les utilisons pas à des fins publicitaires, nous ne les vendons pas et nous ne les partageons avec personne d'autre. Le journal de notre serveur n'enregistre que des événements et des décomptes ; il n'enregistre ni le contenu de vos données, ni votre adresse e-mail, ni votre clé de session.",
-          "La déconnexion arrête la synchronisation et laisse les données sur votre appareil. Pour supprimer votre compte, utilisez Réglages › Compte › Supprimer le compte : votre compte ainsi que toutes les données, toutes les images et tous les liens partagés stockés pour celui-ci sont immédiatement supprimés de notre serveur. Les données présentes sur votre appareil y restent jusqu'à ce que vous les y supprimiez."
+          "La déconnexion arrête la synchronisation et laisse les données sur votre appareil. Pour supprimer votre compte, utilisez Réglages › Compte › Supprimer le compte : votre compte ainsi que toutes les données, toutes les images et tous les liens partagés stockés pour celui-ci sont immédiatement supprimés de notre serveur. Les données présentes sur votre appareil y restent jusqu'à ce que vous les y supprimiez. Une copie reste dans les sauvegardes chiffrées pendant 31 jours au plus."
         ]
       },
       {
@@ -118,6 +118,7 @@
         "h": "Conservation et suppression",
         "p": [
           "Les données présentes sur votre appareil y restent jusqu'à ce que vous les supprimiez ou que vous désinstalliez l'application. Les données synchronisées restent sur notre serveur jusqu'à ce que vous supprimiez votre compte. Un document partagé reste sur notre serveur jusqu'à ce que vous désactiviez son lien, et au plus 90 jours après votre dernière mise à jour de ce document. Les textes et photos envoyés pour la rédaction ou le scan de tickets ne sont pas stockés par nous.",
+          "Notre serveur est sauvegardé chaque nuit sous forme chiffrée afin que nous puissions rétablir le service après une panne. Une copie est conservée sur le serveur en Allemagne et une autre dans un espace de stockage Cloudflare limité à l'Union européenne. Les données que vous supprimez peuvent rester dans ces sauvegardes pendant 31 jours au plus ; ensuite, les sauvegardes elles-mêmes sont supprimées. Nous ne les utilisons que pour rétablir le service.",
           "Si vous souhaitez que la fiche d'abonnement anonyme chez RevenueCat soit supprimée, écrivez-nous par e-mail. Les données de facturation des boutiques sont soumises aux durées légales de conservation d'Apple ou de Google."
         ]
       },
@@ -448,7 +449,7 @@
       {
         "q": "Comment supprimer mon compte et mes données ?",
         "a": [
-          "Réglages › Compte › Supprimer le compte supprime immédiatement votre compte et la copie de vos données présente sur le serveur de Bidpad. Ce qui se trouve sur votre téléphone y reste jusqu'à ce que vous supprimiez l'application."
+          "Réglages › Compte › Supprimer le compte supprime immédiatement votre compte et la copie de vos données présente sur le serveur de Bidpad. Ce qui se trouve sur votre téléphone y reste jusqu'à ce que vous supprimiez l'application. Une copie reste dans les sauvegardes chiffrées pendant 31 jours au plus."
         ]
       }
     ]

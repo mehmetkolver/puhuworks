@@ -42,7 +42,7 @@
           "L'accesso è facoltativo. Può accedere con Apple o con Google oppure, dove questa opzione è offerta, con un codice monouso inviato al Suo indirizzo e-mail. Per il Suo account conserviamo il Suo indirizzo e-mail (o l'indirizzo di inoltro che Apple ci fornisce), l'identificativo del Suo accesso e una copia resa illeggibile della Sua chiave di sessione.",
           "Finché ha effettuato l'accesso, il Suo profilo aziendale, i clienti, il listino prezzi, i preventivi, le fatture, i pagamenti, i solleciti, le pianificazioni delle fatture ricorrenti, le versioni salvate, le spese e le immagini (logo, foto dei lavori, firme, foto degli scontrini) sono conservati sul server di Bidpad, così che possa raggiungerli da un altro telefono. Il server è ospitato da Hetzner Online GmbH in Germania. Le connessioni sono cifrate e passano attraverso Cloudflare, Inc., che gestisce per noi il traffico di rete.",
           "Usiamo questi dati solo per mantenere sincronizzati i Suoi dispositivi. Non li usiamo per la pubblicità, non li vendiamo e non li condividiamo con nessun altro. Il registro del nostro server annota solo eventi e conteggi; non annota il contenuto dei Suoi dati, il Suo indirizzo e-mail o la Sua chiave di sessione.",
-          "Uscendo dall'account la sincronizzazione si interrompe e i dati restano sul Suo dispositivo. Per eliminare il Suo account, usi Impostazioni › Account › Elimina account: il Suo account e tutti i dati, le immagini e i link condivisi conservati per esso vengono rimossi subito dal nostro server. I dati sul Suo dispositivo restano finché non li elimina da lì."
+          "Uscendo dall'account la sincronizzazione si interrompe e i dati restano sul Suo dispositivo. Per eliminare il Suo account, usi Impostazioni › Account › Elimina account: il Suo account e tutti i dati, le immagini e i link condivisi conservati per esso vengono rimossi subito dal nostro server. I dati sul Suo dispositivo restano finché non li elimina da lì. Nei backup cifrati una copia resta per un massimo di 31 giorni."
         ]
       },
       {
@@ -118,6 +118,7 @@
         "h": "Conservazione ed eliminazione",
         "p": [
           "I dati sul Suo dispositivo vi restano finché non li elimina o non rimuove l'app. I dati sincronizzati restano sul nostro server finché non elimina il Suo account. Un documento condiviso resta sul nostro server finché Lei non ne disattiva il link, e al massimo per 90 giorni dopo l'ultimo aggiornamento da parte Sua. Il testo e le foto inviati per la preparazione delle bozze o per la scansione degli scontrini non vengono conservati da noi.",
+          "Ogni notte viene eseguito un backup cifrato del nostro server, per poter ripristinare il servizio dopo un guasto. Una copia è conservata sul server in Germania e una in uno spazio di archiviazione Cloudflare limitato all'Unione europea. I dati che Lei elimina possono restare in questi backup per un massimo di 31 giorni; dopo, i backup stessi vengono eliminati. Li usiamo solo per ripristinare il servizio.",
           "Se desidera che il record anonimo dell'abbonamento presso RevenueCat venga eliminato, ci scriva un'e-mail. I dati di fatturazione degli store sono soggetti ai periodi di conservazione previsti dalla legge per Apple o Google."
         ]
       },
@@ -448,7 +449,7 @@
       {
         "q": "Come elimino il mio account e i miei dati?",
         "a": [
-          "Impostazioni › Account › Elimina account rimuove subito il Suo account e la copia dei Suoi dati sul server di Bidpad. Ciò che si trova sul telefono resta finché non elimina l'app."
+          "Impostazioni › Account › Elimina account rimuove subito il Suo account e la copia dei Suoi dati sul server di Bidpad. Ciò che si trova sul telefono resta finché non elimina l'app. Nei backup cifrati una copia resta per un massimo di 31 giorni."
         ]
       }
     ]

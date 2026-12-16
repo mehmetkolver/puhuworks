@@ -42,7 +42,7 @@
           "Det är valfritt att logga in. Du kan logga in med Apple eller Google, eller med en engångskod som skickas till din e-postadress där det alternativet erbjuds. För ditt konto sparar vi din e-postadress (eller den vidarebefordringsadress som Apple ger oss), identifieraren för din inloggning och en förvrängd kopia av din sessionsnyckel.",
           "Så länge du är inloggad lagras din företagsprofil, dina kunder, din prislista, dina offerter, fakturor, betalningar, uppföljningar, scheman för återkommande fakturor, sparade versioner, utgifter och bilder (logotyp, jobbfoton, signaturer, foton av kvitton) på Bidpads server så att du kan nå dem från en annan telefon. Servern hostas av Hetzner Online GmbH i Tyskland. Anslutningarna är krypterade och går via Cloudflare, Inc., som hanterar nätverkstrafik åt oss.",
           "Vi använder dessa uppgifter enbart för att hålla dina enheter synkroniserade. Vi använder dem inte för annonsering, vi säljer dem inte och vi delar dem inte med någon annan. Vår serverlogg registrerar endast händelser och antal; den registrerar inte innehållet i dina poster, din e-postadress eller din sessionsnyckel.",
-          "När du loggar ut stoppas synkroniseringen och uppgifterna ligger kvar på din enhet. För att radera ditt konto använder du Inställningar › Konto › Radera konto: ditt konto och alla poster, bilder och delade länkar som lagras för det tas bort från vår server omedelbart. Uppgifterna på din enhet finns kvar tills du raderar dem där."
+          "När du loggar ut stoppas synkroniseringen och uppgifterna ligger kvar på din enhet. För att radera ditt konto använder du Inställningar › Konto › Radera konto: ditt konto och alla poster, bilder och delade länkar som lagras för det tas bort från vår server omedelbart. Uppgifterna på din enhet finns kvar tills du raderar dem där. I krypterade säkerhetskopior finns en kopia kvar i högst 31 dagar."
         ]
       },
       {
@@ -118,6 +118,7 @@
         "h": "Lagring och radering",
         "p": [
           "Uppgifter på din enhet finns kvar där tills du raderar dem eller tar bort appen. Synkroniserade uppgifter finns kvar på vår server tills du raderar ditt konto. Ett delat dokument finns kvar på vår server tills du stänger av dess länk, och som längst 90 dagar efter att du senast uppdaterade det. Text och foton som skickas för att ta fram utkast eller skanna kvitton lagras inte av oss.",
+          "Vår server säkerhetskopieras varje natt i krypterad form så att vi kan återställa tjänsten efter ett fel. En kopia finns på servern i Tyskland och en i lagring hos Cloudflare som är begränsad till Europeiska unionen. Uppgifter som du raderar kan finnas kvar i dessa säkerhetskopior i högst 31 dagar; därefter raderas själva säkerhetskopiorna. Vi använder dem bara för att återställa tjänsten.",
           "Om du vill att den anonyma prenumerationsposten hos RevenueCat ska raderas, mejla oss. Butikernas faktureringsuppgifter omfattas av Apples eller Googles lagstadgade lagringstider."
         ]
       },
@@ -448,7 +449,7 @@
       {
         "q": "Hur raderar jag mitt konto och mina data?",
         "a": [
-          "Inställningar › Konto › Radera konto tar bort ditt konto och kopian av dina data på Bidpads server omedelbart. Det som finns på din telefon ligger kvar tills du raderar appen."
+          "Inställningar › Konto › Radera konto tar bort ditt konto och kopian av dina data på Bidpads server omedelbart. Det som finns på din telefon ligger kvar tills du raderar appen. I krypterade säkerhetskopior finns en kopia kvar i högst 31 dagar."
         ]
       }
     ]

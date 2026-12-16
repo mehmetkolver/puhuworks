@@ -42,7 +42,7 @@
           "Přihlášení je volitelné. Můžete se přihlásit přes Apple nebo Google, případně pomocí jednorázového kódu zaslaného na vaši e-mailovou adresu, pokud je tato možnost nabízena. Pro váš účet uchováváme vaši e-mailovou adresu (nebo přeposílací adresu, kterou nám poskytne Apple), identifikátor vašeho přihlášení a kopii vašeho klíče relace převedenou do nečitelné podoby.",
           "Dokud jste přihlášeni, jsou váš profil firmy, zákazníci, ceník, nabídky, faktury, platby, následné kontakty, rozvrhy opakovaných faktur, uložené verze, výdaje a obrázky (logo, fotky zakázek, podpisy, fotky účtenek) uloženy na serveru Bidpad, abyste se k nim dostali z jiného telefonu. Server hostuje Hetzner Online GmbH v Německu. Připojení jsou šifrována a procházejí přes Cloudflare, Inc., která pro nás zajišťuje síťový provoz.",
           "Tato data používáme pouze k tomu, aby vaše zařízení zůstala synchronizovaná. Nepoužíváme je k reklamě, neprodáváme je a nesdílíme je s nikým dalším. Protokol našeho serveru zaznamenává pouze události a počty; nezaznamenává obsah vašich záznamů, vaši e-mailovou adresu ani váš klíč relace.",
-          "Odhlášením se synchronizace zastaví a data zůstanou ve vašem zařízení. Chcete-li smazat svůj účet, použijte Nastavení › Účet › Smazat účet: váš účet a všechny záznamy, obrázky a sdílené odkazy pro něj uložené jsou z našeho serveru okamžitě odstraněny. Data ve vašem zařízení zůstávají, dokud je tam nesmažete."
+          "Odhlášením se synchronizace zastaví a data zůstanou ve vašem zařízení. Chcete-li smazat svůj účet, použijte Nastavení › Účet › Smazat účet: váš účet a všechny záznamy, obrázky a sdílené odkazy pro něj uložené jsou z našeho serveru okamžitě odstraněny. Data ve vašem zařízení zůstávají, dokud je tam nesmažete. V šifrovaných zálohách zůstává kopie ještě nejvýše 31 dní."
         ]
       },
       {
@@ -118,6 +118,7 @@
         "h": "Uchovávání a mazání",
         "p": [
           "Data ve vašem zařízení tam zůstávají, dokud je nesmažete nebo aplikaci neodeberete. Synchronizovaná data zůstávají na našem serveru, dokud nesmažete svůj účet. Sdílený dokument zůstává na našem serveru, dokud jeho odkaz nevypnete, a nejdéle 90 dní poté, co jste jej naposledy aktualizovali. Text a fotografie odeslané k přípravě návrhu nebo ke skenování účtenky neukládáme.",
+          "Náš server se každou noc zálohuje v šifrované podobě, abychom mohli službu po výpadku obnovit. Jedna kopie je uložena na serveru v Německu a jedna v úložišti Cloudflare omezeném na Evropskou unii. Data, která smažete, mohou v těchto zálohách zůstat ještě nejvýše 31 dní; poté se smažou i samotné zálohy. Používáme je pouze k obnovení služby.",
           "Pokud chcete, aby byl anonymní záznam o předplatném u RevenueCat smazán, napište nám e-mail. Fakturační záznamy obchodu podléhají zákonným dobám uchovávání platným pro Apple nebo Google."
         ]
       },
@@ -448,7 +449,7 @@
       {
         "q": "Jak smažu svůj účet a svá data?",
         "a": [
-          "Nastavení › Účet › Smazat účet okamžitě odstraní váš účet a kopii vašich dat na serveru Bidpad. To, co je ve vašem telefonu, zůstane, dokud aplikaci nesmažete."
+          "Nastavení › Účet › Smazat účet okamžitě odstraní váš účet a kopii vašich dat na serveru Bidpad. To, co je ve vašem telefonu, zůstane, dokud aplikaci nesmažete. V šifrovaných zálohách zůstává kopie ještě nejvýše 31 dní."
         ]
       }
     ]

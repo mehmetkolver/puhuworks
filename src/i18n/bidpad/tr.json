@@ -42,7 +42,7 @@
           "Giriş yapmak isteğe bağlıdır. Apple veya Google ile ya da, bu seçeneğin sunulduğu yerlerde, e-posta adresinize gönderilen tek kullanımlık kodla giriş yapabilirsiniz. Hesabınız için e-posta adresinizi (veya Apple'ın bize verdiği aktarma adresini), girişinizin tanımlayıcısını ve oturum anahtarınızın karıştırılmış bir kopyasını tutarız.",
           "Giriş yapmış olduğunuz sürece işletme profiliniz, müşterileriniz, fiyat listeniz, teklifleriniz, faturalarınız, ödemeleriniz, takipleriniz, tekrarlayan fatura takvimleriniz, kaydedilen sürümleriniz, masraflarınız ve görselleriniz (logo, iş fotoğrafları, imzalar, fiş fotoğrafları), bunlara başka bir telefondan ulaşabilmeniz için Bidpad'in sunucusunda saklanır. Sunucu, Almanya'da Hetzner Online GmbH tarafından barındırılır. Bağlantılar şifrelidir ve bizim adımıza ağ trafiğini yöneten Cloudflare, Inc. üzerinden geçer.",
           "Bu verileri yalnızca cihazlarınızı eşitlenmiş tutmak için kullanırız. Reklam için kullanmayız, satmayız ve başka kimseyle paylaşmayız. Sunucu günlüğümüz yalnızca olayları ve sayıları kaydeder; kayıtlarınızın içeriğini, e-posta adresinizi veya oturum anahtarınızı kaydetmez.",
-          "Çıkış yapmak eşitlemeyi durdurur ve verileri cihazınızda bırakır. Hesabınızı silmek için Ayarlar › Hesap › Hesabı sil yolunu kullanın: hesabınız ve onun için saklanan her kayıt, görsel ve paylaşılan bağlantı sunucumuzdan hemen kaldırılır. Cihazınızdaki veriler, siz orada silene kadar kalır."
+          "Çıkış yapmak eşitlemeyi durdurur ve verileri cihazınızda bırakır. Hesabınızı silmek için Ayarlar › Hesap › Hesabı sil yolunu kullanın: hesabınız ve onun için saklanan her kayıt, görsel ve paylaşılan bağlantı sunucumuzdan hemen kaldırılır. Cihazınızdaki veriler, siz orada silene kadar kalır. Şifreli yedeklerde bir kopya en fazla 31 gün daha kalır."
         ]
       },
       {
@@ -118,6 +118,7 @@
         "h": "Saklama ve silme",
         "p": [
           "Cihazınızdaki veriler, siz silene veya uygulamayı kaldırana kadar orada kalır. Eşitlenen veriler, hesabınızı silene kadar sunucumuzda kalır. Paylaşılan bir belge, siz bağlantısını kapatana kadar ve onu son güncellemenizden sonra en fazla 90 gün sunucumuzda kalır. Taslak hazırlama veya fiş tarama için gönderilen metin ve fotoğraflar tarafımızca saklanmaz.",
+          "Bir arızadan sonra hizmeti geri getirebilmek için sunucumuzun her gece şifreli yedeği alınır. Bir kopya Almanya'daki sunucuda, bir kopya da Cloudflare'in Avrupa Birliği ile sınırlı depolama alanında tutulur. Sildiğiniz veriler bu yedeklerde en fazla 31 gün daha kalabilir; sonra yedeklerin kendisi silinir. Yedekleri yalnızca hizmeti geri getirmek için kullanırız.",
           "RevenueCat'teki anonim abonelik kaydının silinmesini isterseniz bize e-posta gönderin. Mağaza faturalandırma kayıtları Apple'ın veya Google'ın yasal saklama sürelerine tabidir."
         ]
       },
@@ -448,7 +449,7 @@
       {
         "q": "Hesabımı ve verilerimi nasıl silerim?",
         "a": [
-          "Ayarlar › Hesap › Hesabı sil, hesabınızı ve verilerinizin Bidpad'in sunucusundaki kopyasını hemen kaldırır. Telefonunuzdakiler, uygulamayı silene kadar kalır."
+          "Ayarlar › Hesap › Hesabı sil, hesabınızı ve verilerinizin Bidpad'in sunucusundaki kopyasını hemen kaldırır. Telefonunuzdakiler, uygulamayı silene kadar kalır. Şifreli yedeklerde bir kopya en fazla 31 gün daha kalır."
         ]
       }
     ]

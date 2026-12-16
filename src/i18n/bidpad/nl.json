@@ -42,7 +42,7 @@
           "Inloggen is optioneel. U kunt inloggen met Apple of Google, of met een eenmalige code die naar uw e-mailadres wordt gestuurd, waar die mogelijkheid wordt aangeboden. Voor uw account bewaren wij uw e-mailadres (of het doorstuuradres dat Apple ons geeft), de identificatie van uw login en een onleesbaar gemaakte kopie van uw sessiesleutel.",
           "Zolang u bent ingelogd, worden uw bedrijfsprofiel, klanten, prijslijst, offertes, facturen, betalingen, opvolgingen, schema's voor terugkerende facturen, opgeslagen versies, uitgaven en afbeeldingen (logo, foto's van het werk, handtekeningen, foto's van bonnen) op de server van Bidpad opgeslagen, zodat u er vanaf een andere telefoon bij kunt. De server wordt gehost door Hetzner Online GmbH in Duitsland. Verbindingen zijn versleuteld en lopen via Cloudflare, Inc., dat het netwerkverkeer voor ons afhandelt.",
           "Wij gebruiken deze gegevens alleen om uw apparaten gesynchroniseerd te houden. Wij gebruiken ze niet voor advertenties, wij verkopen ze niet en wij delen ze met niemand anders. Ons serverlogboek registreert alleen gebeurtenissen en aantallen; het registreert niet de inhoud van uw gegevens, uw e-mailadres of uw sessiesleutel.",
-          "Uitloggen stopt de synchronisatie en laat de gegevens op uw apparaat staan. Om uw account te verwijderen gebruikt u Instellingen › Account › Account verwijderen: uw account en alle gegevens, afbeeldingen en gedeelde links die daarvoor zijn opgeslagen, worden direct van onze server verwijderd. De gegevens op uw apparaat blijven staan totdat u ze daar verwijdert."
+          "Uitloggen stopt de synchronisatie en laat de gegevens op uw apparaat staan. Om uw account te verwijderen gebruikt u Instellingen › Account › Account verwijderen: uw account en alle gegevens, afbeeldingen en gedeelde links die daarvoor zijn opgeslagen, worden direct van onze server verwijderd. De gegevens op uw apparaat blijven staan totdat u ze daar verwijdert. In versleutelde back-ups blijft nog maximaal 31 dagen een kopie staan."
         ]
       },
       {
@@ -118,6 +118,7 @@
         "h": "Bewaring en verwijdering",
         "p": [
           "Gegevens op uw apparaat blijven daar totdat u ze verwijdert of de app verwijdert. Gesynchroniseerde gegevens blijven op onze server totdat u uw account verwijdert. Een gedeeld document blijft op onze server totdat u de link ervan uitschakelt, en ten hoogste 90 dagen nadat u het voor het laatst hebt bijgewerkt. Tekst en foto's die voor het opstellen of voor het scannen van bonnen worden verzonden, worden door ons niet opgeslagen.",
+          "Van onze server wordt elke nacht een versleutelde back-up gemaakt, zodat we de dienst na een storing kunnen herstellen. Eén kopie staat op de server in Duitsland en één in opslag van Cloudflare die tot de Europese Unie is beperkt. Gegevens die u verwijdert, kunnen nog maximaal 31 dagen in deze back-ups staan; daarna worden de back-ups zelf verwijderd. We gebruiken ze alleen om de dienst te herstellen.",
           "Als u wilt dat het anonieme abonnementsrecord bij RevenueCat wordt verwijderd, stuur ons dan een e-mail. Factureringsgegevens van de winkels vallen onder de wettelijke bewaartermijnen van Apple of Google."
         ]
       },
@@ -448,7 +449,7 @@
       {
         "q": "Hoe verwijder ik mijn account en mijn gegevens?",
         "a": [
-          "Met Instellingen › Account › Account verwijderen worden uw account en de kopie van uw gegevens op de server van Bidpad direct verwijderd. Wat op uw telefoon staat, blijft daar totdat u de app verwijdert."
+          "Met Instellingen › Account › Account verwijderen worden uw account en de kopie van uw gegevens op de server van Bidpad direct verwijderd. Wat op uw telefoon staat, blijft daar totdat u de app verwijdert. In versleutelde back-ups blijft nog maximaal 31 dagen een kopie staan."
         ]
       }
     ]

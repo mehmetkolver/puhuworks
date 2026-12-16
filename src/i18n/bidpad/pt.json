@@ -42,7 +42,7 @@
           "Entrar na conta é opcional. Você pode entrar com a Apple ou com o Google ou, onde essa opção for oferecida, com um código de uso único enviado ao seu endereço de e-mail. Para a sua conta, guardamos o seu endereço de e-mail (ou o endereço de retransmissão que a Apple nos fornece), o identificador do seu login e uma cópia embaralhada da sua chave de sessão.",
           "Enquanto você estiver conectado, seu perfil comercial, clientes, lista de preços, orçamentos, faturas, pagamentos, acompanhamentos, programações de faturas recorrentes, versões salvas, despesas e imagens (logotipo, fotos do serviço, assinaturas, fotos de recibos) ficam armazenados no servidor do Bidpad para que você possa acessá-los de outro telefone. O servidor é hospedado pela Hetzner Online GmbH na Alemanha. As conexões são criptografadas e passam pela Cloudflare, Inc., que cuida do tráfego de rede para nós.",
           "Usamos esses dados apenas para manter seus dispositivos sincronizados. Não os usamos para publicidade, não os vendemos e não os compartilhamos com mais ninguém. O log do nosso servidor registra apenas eventos e contagens; ele não registra o conteúdo dos seus registros, o seu endereço de e-mail nem a sua chave de sessão.",
-          "Sair da conta interrompe a sincronização e deixa os dados no seu dispositivo. Para excluir a sua conta, use Ajustes › Conta › Excluir conta: a sua conta e todos os registros, imagens e links compartilhados armazenados para ela são removidos do nosso servidor imediatamente. Os dados no seu dispositivo permanecem até que você os exclua ali."
+          "Sair da conta interrompe a sincronização e deixa os dados no seu dispositivo. Para excluir a sua conta, use Ajustes › Conta › Excluir conta: a sua conta e todos os registros, imagens e links compartilhados armazenados para ela são removidos do nosso servidor imediatamente. Os dados no seu dispositivo permanecem até que você os exclua ali. Nos backups criptografados, uma cópia permanece por até 31 dias."
         ]
       },
       {
@@ -118,6 +118,7 @@
         "h": "Retenção e exclusão",
         "p": [
           "Os dados no seu dispositivo permanecem nele até que você os exclua ou remova o aplicativo. Os dados sincronizados permanecem no nosso servidor até que você exclua a sua conta. Um documento compartilhado permanece no nosso servidor até que você desative o link dele, e por no máximo 90 dias depois da última vez que você o atualizou. Textos e fotos enviados para a elaboração de rascunhos ou para o escaneamento de recibos não são armazenados por nós.",
+          "Todas as noites é feito um backup criptografado do nosso servidor, para podermos restaurar o serviço depois de uma falha. Uma cópia fica no servidor na Alemanha e outra em um armazenamento da Cloudflare restrito à União Europeia. Os dados que você excluir podem permanecer nesses backups por até 31 dias; depois disso, os próprios backups são excluídos. Nós os usamos apenas para restaurar o serviço.",
           "Se você quiser que o registro anônimo de assinatura na RevenueCat seja excluído, envie um e-mail para nós. Os registros de cobrança das lojas estão sujeitos aos prazos legais de retenção da Apple ou do Google."
         ]
       },
@@ -448,7 +449,7 @@
       {
         "q": "Como excluo minha conta e meus dados?",
         "a": [
-          "Ajustes › Conta › Excluir conta remove imediatamente a sua conta e a cópia dos seus dados no servidor do Bidpad. O que está no seu telefone permanece até que você exclua o aplicativo."
+          "Ajustes › Conta › Excluir conta remove imediatamente a sua conta e a cópia dos seus dados no servidor do Bidpad. O que está no seu telefone permanece até que você exclua o aplicativo. Nos backups criptografados, uma cópia permanece por até 31 dias."
         ]
       }
     ]
