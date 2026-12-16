@@ -56,6 +56,7 @@
     "note": "Repmore je dnevnik treninga. Ne daje medicinske savjete ni savjete o ozljedama. Prije početka novog programa treninga posavjetuj se s kvalificiranim stručnjakom."
   },
   "privacy": {
+    "updated": "Zadnje ažuriranje: 16. prosinca 2026.",
     "title": "Pravila privatnosti za Repmore · Puhu Software",
     "description": "Pravila privatnosti za Repmore: što aplikacija pohranjuje, gdje to pohranjuje i koji podaci napuštaju tvoj uređaj.",
     "kicker": "Privatnost",
@@ -110,7 +111,7 @@
         "h": "Mjerenje oglasa (samo uz tvoju izričitu privolu)",
         "p": [
           "Repmore oglašavamo na platformama Facebook i Instagram. Ako daš privolu, aplikacija upotrebljava Meta SDK (Meta Platforms Ireland Limited), a naš pružatelj usluge kupnji RevenueCat prosljeđuje tvrtki Meta događaje probnog razdoblja i pretplate. Prije tvoje privole tvrtki Meta ne šalje se ništa, a aplikacija radi potpuno jednako i ako odbiješ. U Repmoreu nema oglasa.",
-          "Aplikacija pita jednom, nakon postavljanja, na zaslonu s dva ravnopravna izbora. Isti zaslon prikazuje se u svakoj državi, na iPhoneu i na Androidu. Na iPhoneu se sustavski upit za praćenje prikazuje tek nakon što daš privolu; ako ondje odbiješ, oglašivački identifikator tvog uređaja ne upotrebljava se i događaji kupnje ne prosljeđuju se.",
+          "Aplikacija pita jednom, nakon postavljanja, na zaslonu s dva ravnopravna izbora. Isti zaslon prikazuje se u svakoj državi, na iPhoneu i na Androidu. Na iPhoneu se najprije prikazuje sustavski upit za praćenje; ovaj se zaslon prikazuje samo ako ondje dopustiš praćenje. Ako ga ne dopustiš, tvrtki Meta ništa se ne šalje.",
           "Što se dijeli: opći događaji u aplikaciji (instalacija i otvaranje aplikacije, dovršetak postavljanja, prikaz zaslona pretplate, početak besplatnog probnog razdoblja, početak ili obnova pretplate, s cijenom i valutom), podaci o uređaju i vezi (operativni sustav, model uređaja, verzija aplikacije, jezik, vremenska zona, IP adresa) i identifikatori (instalacijski identifikator Meta SDK-a i, ako postavke tvog uređaja to dopuštaju, oglašivački identifikator tvog uređaja).",
           "Što se nikada ne dijeli: tvoje vježbe, težine, ponavljanja, tjelesne mjere, fotografije i zdravstveni podaci, tvoja točna lokacija, posebne kategorije osobnih podataka i podaci o djeci.",
           "Zašto: kako bismo izmjerili dovode li naši oglasi do instalacija i kupnji te kako bismo naše oglase prikazivali (ili ne prikazivali) tebi i sličnim osobama. Meta te informacije upotrebljava i za isporuku i poboljšanje svojeg oglašavanja te za poboljšanje i zaštitu vlastitih proizvoda (facebook.com/privacy/policy). Pravna osnova: tvoja izričita privola (KVKK čl. 5/1; GDPR čl. 6(1)(a)). Meta podatke obrađuje u Irskoj i Sjedinjenim Američkim Državama; riječ je o prijenosu u inozemstvo prema KVKK čl. 9 i poglavlju V. uredbe GDPR, pri čemu se Meta oslanja na Okvir za privatnost podataka EU-a i SAD-a i standardne ugovorne klauzule. Za prikupljanje tih podataka i njihovo slanje tvrtki Meta mi i Meta zajednički smo voditelji obrade.",

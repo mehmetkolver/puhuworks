@@ -56,6 +56,7 @@
     "note": "Repmore is een trainingslogboek. Het geeft geen medisch advies en geen advies over blessures. Overleg met een gekwalificeerde professional voordat je aan een nieuw trainingsprogramma begint."
   },
   "privacy": {
+    "updated": "Laatst bijgewerkt: 16 december 2026",
     "title": "Privacybeleid van Repmore · Puhu Software",
     "description": "Het privacybeleid van Repmore: wat de app opslaat, waar de app het opslaat en welke gegevens je apparaat verlaten.",
     "kicker": "Privacy",
@@ -110,7 +111,7 @@
         "h": "Advertentiemeting (alleen met je uitdrukkelijke toestemming)",
         "p": [
           "We adverteren voor Repmore op Facebook en Instagram. Als je toestemming geeft, gebruikt de app de Meta SDK (Meta Platforms Ireland Limited) en stuurt onze aankoopprovider RevenueCat proefperiode- en abonnementsgebeurtenissen door naar Meta. Er wordt niets naar Meta gestuurd voordat je toestemming geeft, en de app werkt precies hetzelfde als je weigert. In Repmore staan geen advertenties.",
-          "De app vraagt het één keer, na de installatie, op een scherm met twee gelijkwaardige keuzes. Hetzelfde scherm wordt in elk land getoond, op iPhone en op Android. Op de iPhone verschijnt de trackingvraag van het systeem pas nadat je toestemming hebt gegeven; als je die daar weigert, wordt de advertentie-ID van je apparaat niet gebruikt en worden aankoopgebeurtenissen niet doorgestuurd.",
+          "De app vraagt het één keer, na de installatie, op een scherm met twee gelijkwaardige keuzes. Hetzelfde scherm wordt in elk land getoond, op iPhone en op Android. Op de iPhone verschijnt eerst de trackingvraag van het systeem; dit scherm wordt alleen getoond als je tracking daar toestaat. Als je dat niet doet, wordt er niets naar Meta gestuurd.",
           "Wat wordt gedeeld: algemene app-gebeurtenissen (de app installeren en openen, de installatie voltooien, het abonnementsscherm bekijken, een gratis proefperiode starten, een abonnement starten of verlengen, met prijs en valuta), apparaat- en verbindingsgegevens (besturingssysteem, apparaatmodel, appversie, taal, tijdzone, IP-adres) en ID's (de installatie-ID van de Meta SDK en, als de instellingen van je apparaat dat toestaan, de advertentie-ID van je apparaat).",
           "Wat nooit wordt gedeeld: je oefeningen, gewichten, herhalingen, lichaamsmaten, foto's en gezondheidsgegevens, je precieze locatie, bijzondere categorieën persoonsgegevens en gegevens over kinderen.",
           "Waarom: om te meten of onze advertenties leiden tot installaties en aankopen, en om onze advertenties aan jou en aan vergelijkbare personen te tonen (of niet te tonen). Meta gebruikt deze informatie ook om advertenties te leveren en te verbeteren en om de eigen producten te verbeteren en te beveiligen (facebook.com/privacy/policy). Rechtsgrond: je uitdrukkelijke toestemming (KVKK Art. 5/1; AVG Art. 6(1)(a)). Meta verwerkt de gegevens in Ierland en de Verenigde Staten; dit is een doorgifte naar het buitenland op grond van KVKK Art. 9 en hoofdstuk V van de AVG, waarvoor Meta zich baseert op het EU-VS-kader voor gegevensbescherming en standaardcontractbepalingen. Voor het verzamelen van deze gegevens en het versturen ervan naar Meta zijn wij en Meta gezamenlijk verwerkingsverantwoordelijken.",

@@ -56,6 +56,7 @@
     "note": "Repmore är en träningslogg. Den ger inga medicinska råd eller råd om skador. Tala med en kvalificerad yrkesperson innan du börjar med ett nytt träningsprogram."
   },
   "privacy": {
+    "updated": "Senast uppdaterad: 16 december 2026",
     "title": "Repmores integritetspolicy · Puhu Software",
     "description": "Repmores integritetspolicy: vad appen sparar, var den sparar det och vilka uppgifter som lämnar din enhet.",
     "kicker": "Integritet",
@@ -110,7 +111,7 @@
         "h": "Annonsmätning (endast med ditt uttryckliga samtycke)",
         "p": [
           "Vi annonserar för Repmore på Facebook och Instagram. Om du samtycker använder appen Meta SDK (Meta Platforms Ireland Limited), och vår köpleverantör RevenueCat vidarebefordrar händelser om provperiod och prenumeration till Meta. Ingenting skickas till Meta innan du samtycker, och appen fungerar precis likadant om du säger nej. Det finns inga annonser i Repmore.",
-          "Appen frågar en gång, efter konfigurationen, på en skärm med två likvärdiga val. Samma skärm visas i alla länder, på iPhone och på Android. På iPhone visas systemets fråga om spårning först efter att du har samtyckt; om du säger nej där används inte enhetens annonsidentifierare och köphändelser vidarebefordras inte.",
+          "Appen frågar en gång, efter konfigurationen, på en skärm med två likvärdiga val. Samma skärm visas i alla länder, på iPhone och på Android. På iPhone visas först systemets fråga om spårning; den här skärmen visas bara om du tillåter spårning där. Om du inte tillåter det skickas ingenting till Meta.",
           "Vad som delas: allmänna apphändelser (att appen installeras och öppnas, att konfigurationen slutförs, att prenumerationsskärmen visas, att en gratis provperiod startas, att en prenumeration startas eller förnyas, med pris och valuta), enhets- och anslutningsuppgifter (operativsystem, enhetsmodell, appversion, språk, tidszon, IP-adress) och identifierare (Meta SDK:s installationsidentifierare och, om dina enhetsinställningar tillåter det, enhetens annonsidentifierare).",
           "Vad som aldrig delas: dina övningar, vikter, repetitioner, kroppsmått, foton och hälsouppgifter, din exakta position, särskilda kategorier av personuppgifter och uppgifter om barn.",
           "Varför: för att mäta om våra annonser leder till installationer och köp, och för att visa (eller inte visa) våra annonser för dig och liknande personer. Meta använder också uppgifterna för att leverera och förbättra sin annonsering och för att förbättra och skydda sina egna produkter (facebook.com/privacy/policy). Rättslig grund: ditt uttryckliga samtycke (KVKK Art. 5/1; GDPR Art. 6(1)(a)). Meta behandlar uppgifterna i Irland och USA; det är en överföring till utlandet enligt KVKK Art. 9 och kapitel V i GDPR, där Meta stöder sig på EU-USA Data Privacy Framework och standardavtalsklausuler. För insamlingen av uppgifterna och överföringen till Meta är vi och Meta gemensamt personuppgiftsansvariga.",

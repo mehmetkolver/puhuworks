@@ -56,6 +56,7 @@
     "note": "Repmore to dziennik treningowy. Nie udziela porad medycznych ani porad dotyczących urazów. Zanim zaczniesz nowy program treningowy, porozmawiaj z wykwalifikowanym specjalistą."
   },
   "privacy": {
+    "updated": "Ostatnia aktualizacja: 16 grudnia 2026 r.",
     "title": "Polityka prywatności Repmore · Puhu Software",
     "description": "Polityka prywatności Repmore: co aplikacja przechowuje, gdzie to przechowuje i jakie dane opuszczają twoje urządzenie.",
     "kicker": "Prywatność",
@@ -110,7 +111,7 @@
         "h": "Pomiar reklam (tylko za twoją wyraźną zgodą)",
         "p": [
           "Reklamujemy Repmore w serwisach Facebook i Instagram. Jeśli wyrazisz zgodę, aplikacja korzysta z Meta SDK (Meta Platforms Ireland Limited), a nasz dostawca obsługi zakupów RevenueCat przekazuje do Meta zdarzenia dotyczące okresu próbnego i subskrypcji. Przed wyrażeniem przez ciebie zgody nic nie jest wysyłane do Meta, a aplikacja działa dokładnie tak samo, jeśli odmówisz. W Repmore nie ma reklam.",
-          "Aplikacja pyta o to raz, po konfiguracji, na ekranie z dwiema równorzędnymi opcjami. Ten sam ekran jest wyświetlany w każdym kraju, na iPhonie i na Androidzie. Na iPhonie systemowy komunikat o śledzeniu pojawia się dopiero po wyrażeniu przez ciebie zgody; jeśli tam odmówisz, identyfikator reklamowy twojego urządzenia nie jest używany, a zdarzenia zakupu nie są przekazywane.",
+          "Aplikacja pyta o to raz, po konfiguracji, na ekranie z dwiema równorzędnymi opcjami. Ten sam ekran jest wyświetlany w każdym kraju, na iPhonie i na Androidzie. Na iPhonie najpierw pojawia się systemowy komunikat o śledzeniu; ten ekran jest wyświetlany tylko wtedy, gdy zezwolisz tam na śledzenie. Jeśli nie zezwolisz, do Meta nic nie jest wysyłane.",
           "Co jest przekazywane: ogólne zdarzenia w aplikacji (instalacja i otwarcie aplikacji, ukończenie konfiguracji, wyświetlenie ekranu subskrypcji, rozpoczęcie bezpłatnego okresu próbnego, rozpoczęcie lub odnowienie subskrypcji wraz z ceną i walutą), informacje o urządzeniu i połączeniu (system operacyjny, model urządzenia, wersja aplikacji, język, strefa czasowa, adres IP) oraz identyfikatory (identyfikator instalacji Meta SDK i, jeśli pozwalają na to ustawienia twojego urządzenia, identyfikator reklamowy twojego urządzenia).",
           "Co nigdy nie jest przekazywane: twoje ćwiczenia, ciężary, powtórzenia, wymiary ciała, zdjęcia i dane o zdrowiu, twoja dokładna lokalizacja, szczególne kategorie danych osobowych ani dane dotyczące dzieci.",
           "Cel: zmierzenie, czy nasze reklamy prowadzą do instalacji i zakupów, oraz wyświetlanie (lub niewyświetlanie) naszych reklam tobie i podobnym osobom. Meta wykorzystuje te informacje także do emisji i ulepszania reklam oraz do ulepszania i zabezpieczania własnych produktów (facebook.com/privacy/policy). Podstawa prawna: twoja wyraźna zgoda (KVKK art. 5/1; RODO art. 6(1)(a)). Meta przetwarza dane w Irlandii i Stanach Zjednoczonych; jest to przekazanie za granicę w rozumieniu KVKK art. 9 i rozdziału V RODO, przy którym Meta opiera się na Ramach ochrony danych UE-USA i standardowych klauzulach umownych. W zakresie zbierania tych danych i przesyłania ich do Meta my i Meta jesteśmy współadministratorami.",

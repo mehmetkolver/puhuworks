@@ -56,6 +56,7 @@
     "note": "O Repmore é um diário de treino. Ele não dá orientação médica nem sobre lesões. Converse com um profissional qualificado antes de começar um novo programa de treino."
   },
   "privacy": {
+    "updated": "Última atualização: 16 de dezembro de 2026",
     "title": "Política de privacidade do Repmore · Puhu Software",
     "description": "A política de privacidade do Repmore: o que o app armazena, onde armazena e quais dados saem do seu dispositivo.",
     "kicker": "Privacidade",
@@ -110,7 +111,7 @@
         "h": "Medição de anúncios (somente com o seu consentimento explícito)",
         "p": [
           "Anunciamos o Repmore no Facebook e no Instagram. Se você consentir, o app usa o Meta SDK (Meta Platforms Ireland Limited), e o nosso provedor de compras RevenueCat encaminha à Meta os eventos de teste e de assinatura. Nada é enviado à Meta antes do seu consentimento, e o app funciona exatamente do mesmo jeito se você recusar. Não há anúncios dentro do Repmore.",
-          "O app pergunta uma única vez, depois da configuração, em uma tela com duas opções equivalentes. A mesma tela é exibida em todos os países, no iPhone e no Android. No iPhone, o aviso de rastreamento do sistema só aparece depois que você consente; se você recusar ali, o identificador de publicidade do seu dispositivo não é usado e os eventos de compra não são encaminhados.",
+          "O app pergunta uma única vez, depois da configuração, em uma tela com duas opções equivalentes. A mesma tela é exibida em todos os países, no iPhone e no Android. No iPhone, o aviso de rastreamento do sistema aparece primeiro; esta tela só é exibida se você permitir o rastreamento ali. Se você não permitir, nada é enviado à Meta.",
           "O que é compartilhado: eventos gerais do app (instalar e abrir o app, concluir a configuração, ver a tela de assinatura, iniciar um teste gratuito, iniciar ou renovar uma assinatura, com preço e moeda), informações do dispositivo e da conexão (sistema operacional, modelo do dispositivo, versão do app, idioma, fuso horário, endereço IP) e identificadores (o identificador de instalação do Meta SDK e, se os ajustes do seu dispositivo permitirem, o identificador de publicidade do seu dispositivo).",
           "O que nunca é compartilhado: seus exercícios, pesos, repetições, medidas corporais, fotos e dados de saúde, sua localização precisa, categorias especiais de dados pessoais e dados sobre crianças.",
           "Por quê: para medir se os nossos anúncios levam a instalações e compras e para exibir (ou não exibir) os nossos anúncios para você e para pessoas semelhantes. A Meta também usa essas informações para veicular e melhorar sua publicidade e para melhorar e proteger seus próprios produtos (facebook.com/privacy/policy). Base legal: o seu consentimento explícito (KVKK Art. 5/1; RGPD Art. 6(1)(a)). A Meta trata os dados na Irlanda e nos Estados Unidos; trata-se de uma transferência para o exterior nos termos de KVKK Art. 9 e do capítulo V do RGPD, para a qual a Meta se apoia no Data Privacy Framework UE-EUA e em cláusulas contratuais padrão. Para a coleta desses dados e o envio deles à Meta, nós e a Meta somos controladores conjuntos.",

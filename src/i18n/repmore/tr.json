@@ -56,6 +56,7 @@
     "note": "Repmore bir antrenman günlüğüdür. Tıbbi veya sakatlıkla ilgili tavsiye vermez. Yeni bir antrenman programına başlamadan önce yetkin bir uzmanla görüş."
   },
   "privacy": {
+    "updated": "Son güncelleme: 16 Aralık 2026",
     "title": "Repmore gizlilik politikası · Puhu Software",
     "description": "Repmore gizlilik politikası: uygulamanın neleri sakladığı, nerede sakladığı ve hangi verilerin cihazından çıktığı.",
     "kicker": "Gizlilik",
@@ -110,7 +111,7 @@
         "h": "Reklam ölçümü (yalnızca açık rızanla)",
         "p": [
           "Repmore'un reklamını Facebook ve Instagram'da yapıyoruz. Rıza verirsen uygulama Meta SDK'yı (Meta Platforms Ireland Limited) kullanır ve satın alma sağlayıcımız RevenueCat deneme ve abonelik olaylarını Meta'ya iletir. Sen rıza vermeden Meta'ya hiçbir şey gönderilmez; reddedersen de uygulama tamamen aynı şekilde çalışır. Repmore'un içinde reklam yoktur.",
-          "Uygulama bunu kurulumdan sonra bir kez, iki eşit seçenek sunan bir ekranda sorar. Aynı ekran her ülkede, iPhone'da ve Android'de gösterilir. iPhone'da sistemin izleme istemi yalnızca sen rıza verdikten sonra görünür; orada reddedersen cihazının reklam tanımlayıcısı kullanılmaz ve satın alma olayları iletilmez.",
+          "Uygulama bunu kurulumdan sonra bir kez, iki eşit seçenek sunan bir ekranda sorar. Aynı ekran her ülkede, iPhone'da ve Android'de gösterilir. iPhone'da önce sistemin izleme istemi görünür; bu ekran yalnızca orada izin verirsen gösterilir. İzin vermezsen Meta'ya hiçbir şey gönderilmez.",
           "Paylaşılanlar: genel uygulama olayları (uygulamayı yükleme ve açma, kurulumu tamamlama, abonelik ekranını görüntüleme, ücretsiz denemeyi başlatma, abonelik başlatma ya da yenileme; fiyatı ve para birimiyle), cihaz ve bağlantı bilgisi (işletim sistemi, cihaz modeli, uygulama sürümü, dil, saat dilimi, IP adresi) ve tanımlayıcılar (Meta SDK'nın kurulum tanımlayıcısı ve cihaz ayarların izin veriyorsa cihazının reklam tanımlayıcısı).",
           "Hiçbir zaman paylaşılmayanlar: egzersizlerin, ağırlıkların, tekrarların, vücut ölçülerin, fotoğrafların ve sağlık verilerin, kesin konumun, özel nitelikli kişisel veriler ve çocuklara ait veriler.",
           "Amaç: reklamlarımızın yüklemelere ve satın almalara yol açıp açmadığını ölçmek ve reklamlarımızı sana ve benzer kişilere göstermek (ya da göstermemek). Meta bu bilgiyi ayrıca kendi reklam yayınını yürütmek ve iyileştirmek, kendi ürünlerini geliştirmek ve güvenli tutmak için kullanır (facebook.com/privacy/policy). Hukuki dayanak: açık rızan (KVKK md. 5/1; GDPR md. 6(1)(a)). Meta verileri İrlanda'da ve Amerika Birleşik Devletleri'nde işler; bu, KVKK md. 9 ve GDPR V. Bölüm kapsamında bir yurt dışına aktarımdır ve Meta bunun için AB-ABD Veri Gizliliği Çerçevesi'ne ve standart sözleşme maddelerine dayanır. Bu verilerin toplanması ve Meta'ya gönderilmesi bakımından Meta ile ortak veri sorumlusuyuz.",

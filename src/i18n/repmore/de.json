@@ -56,6 +56,7 @@
     "note": "Repmore ist ein Trainingstagebuch. Es gibt keine medizinischen Ratschläge und keine Ratschläge zu Verletzungen. Sprich mit einer qualifizierten Fachperson, bevor du ein neues Trainingsprogramm beginnst."
   },
   "privacy": {
+    "updated": "Zuletzt aktualisiert: 16. Dezember 2026",
     "title": "Repmore Datenschutzerklärung · Puhu Software",
     "description": "Die Datenschutzerklärung von Repmore: was die App speichert, wo sie es speichert und welche Daten dein Gerät verlassen.",
     "kicker": "Datenschutz",
@@ -110,7 +111,7 @@
         "h": "Werbemessung (nur mit deiner ausdrücklichen Einwilligung)",
         "p": [
           "Wir bewerben Repmore auf Facebook und Instagram. Wenn du einwilligst, nutzt die App das Meta SDK (Meta Platforms Ireland Limited), und unser Kaufanbieter RevenueCat leitet Ereignisse zu Probezeitraum und Abonnement an Meta weiter. Vor deiner Einwilligung wird nichts an Meta gesendet, und die App funktioniert genauso, wenn du ablehnst. In Repmore gibt es keine Werbung.",
-          "Die App fragt einmal, nach der Einrichtung, auf einem Bildschirm mit zwei gleichwertigen Optionen. Derselbe Bildschirm wird in jedem Land angezeigt, auf dem iPhone und auf Android. Auf dem iPhone erscheint die Tracking-Abfrage des Systems erst nach deiner Einwilligung; lehnst du dort ab, wird die Werbekennung deines Geräts nicht verwendet und Kaufereignisse werden nicht weitergeleitet.",
+          "Die App fragt einmal, nach der Einrichtung, auf einem Bildschirm mit zwei gleichwertigen Optionen. Derselbe Bildschirm wird in jedem Land angezeigt, auf dem iPhone und auf Android. Auf dem iPhone erscheint zuerst die Tracking-Abfrage des Systems; dieser Bildschirm wird nur angezeigt, wenn du das Tracking dort erlaubst. Erlaubst du es nicht, wird nichts an Meta gesendet.",
           "Was übermittelt wird: allgemeine App-Ereignisse (Installation und Öffnen der App, Abschluss der Einrichtung, Aufruf des Abonnementbildschirms, Start eines kostenlosen Probezeitraums, Abschluss oder Verlängerung eines Abonnements mit Preis und Währung), Geräte- und Verbindungsdaten (Betriebssystem, Gerätemodell, App-Version, Sprache, Zeitzone, IP-Adresse) und Kennungen (die Installationskennung des Meta SDK und, sofern deine Geräteeinstellungen es erlauben, die Werbekennung deines Geräts).",
           "Was nie übermittelt wird: deine Übungen, Gewichte, Wiederholungen, Körpermaße, Fotos und Gesundheitsdaten, dein genauer Standort, besondere Kategorien personenbezogener Daten und Daten über Kinder.",
           "Zweck: zu messen, ob unsere Werbung zu Installationen und Käufen führt, und unsere Werbung dir und ähnlichen Personen anzuzeigen (oder nicht anzuzeigen). Meta nutzt diese Informationen außerdem, um Werbung auszuliefern und zu verbessern sowie die eigenen Produkte zu verbessern und zu sichern (facebook.com/privacy/policy). Rechtsgrundlage: deine ausdrückliche Einwilligung (KVKK Art. 5/1; DSGVO Art. 6(1)(a)). Meta verarbeitet die Daten in Irland und den Vereinigten Staaten; dies ist eine Übermittlung ins Ausland nach KVKK Art. 9 und Kapitel V DSGVO, für die sich Meta auf das EU-US Data Privacy Framework und Standardvertragsklauseln stützt. Für die Erhebung dieser Daten und ihre Übermittlung an Meta sind wir und Meta gemeinsam Verantwortliche.",

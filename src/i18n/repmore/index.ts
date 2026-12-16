@@ -27,8 +27,8 @@ export interface RDict {
     title: string; description: string; kicker: string; h1: string; lead: string; badge: string; shotCaption: string;
     featuresHead: string; features: { icon: IconName; h: string; p: string }[]; note: string;
   };
-  privacy: { title: string; description: string; kicker: string; h1: string; intro: string; sections: RSection[] };
-  terms: { title: string; description: string; kicker: string; h1: string; intro: string; eulaLink: string; sections: RSection[] };
+  privacy: { updated?: string; title: string; description: string; kicker: string; h1: string; intro: string; sections: RSection[] };
+  terms: { updated?: string; title: string; description: string; kicker: string; h1: string; intro: string; eulaLink: string; sections: RSection[] };
   support: { title: string; description: string; kicker: string; h1: string; intro: string; contactHead: string; contactText: string; faqHead: string; faq: { q: string; a: string[] }[] };
 }
 

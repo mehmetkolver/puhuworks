@@ -56,6 +56,7 @@
     "note": "Repmore is a training log. It does not give medical or injury advice. Talk to a qualified professional before starting a new training program."
   },
   "privacy": {
+    "updated": "Last updated: 16 December 2026",
     "title": "Repmore privacy policy · Puhu Software",
     "description": "The Repmore privacy policy: what the app stores, where it stores it, and which data leaves your device.",
     "kicker": "Privacy",
@@ -110,7 +111,7 @@
         "h": "Ad measurement (only with your explicit consent)",
         "p": [
           "We advertise Repmore on Facebook and Instagram. If you consent, the app uses the Meta SDK (Meta Platforms Ireland Limited), and our purchase provider RevenueCat forwards trial and subscription events to Meta. Nothing is sent to Meta before you consent, and the app works exactly the same if you decline. There are no ads inside Repmore.",
-          "The app asks once, after setup, on a screen with two equal choices. The same screen is shown in every country, on iPhone and on Android. On iPhone the system tracking prompt appears only after you consent; if you decline it there, your device's advertising identifier is not used and purchase events are not forwarded.",
+          "The app asks once, after setup, on a screen with two equal choices. The same screen is shown in every country, on iPhone and on Android. On iPhone the system tracking prompt appears first, and this screen is shown only if you allow tracking there. If you don't allow it, nothing is sent to Meta.",
           "What is shared: general app events (installing and opening the app, finishing setup, viewing the subscription screen, starting a free trial, starting or renewing a subscription, with its price and currency), device and connection information (operating system, device model, app version, language, time zone, IP address) and identifiers (the Meta SDK's installation identifier and, where your device settings allow it, your device's advertising identifier).",
           "What is never shared: your exercises, weights, reps, body measurements, photos and health data, your precise location, special categories of personal data, and data about children.",
           "Why: to measure whether our ads lead to installs and purchases, and to show (or not show) our ads to you and to similar people. Meta also uses this information to deliver and improve its advertising and to improve and secure its own products (facebook.com/privacy/policy). Legal basis: your explicit consent (KVKK Art. 5/1; GDPR Art. 6(1)(a)). Meta processes the data in Ireland and the United States; this is a transfer abroad under KVKK Art. 9 and GDPR Chapter V, for which Meta relies on the EU-U.S. Data Privacy Framework and standard contractual clauses. For collecting this data and sending it to Meta, we and Meta are joint controllers.",

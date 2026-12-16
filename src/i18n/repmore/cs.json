@@ -56,6 +56,7 @@
     "note": "Repmore je tréninkový deník. Neposkytuje lékařské rady ani rady ohledně zranění. Než začneš s novým tréninkovým programem, poraď se s kvalifikovaným odborníkem."
   },
   "privacy": {
+    "updated": "Poslední aktualizace: 16. prosince 2026",
     "title": "Zásady ochrany osobních údajů Repmore · Puhu Software",
     "description": "Zásady ochrany osobních údajů Repmore: co aplikace ukládá, kam to ukládá a která data opouštějí tvoje zařízení.",
     "kicker": "Soukromí",
@@ -110,7 +111,7 @@
         "h": "Měření reklam (pouze s tvým výslovným souhlasem)",
         "p": [
           "Repmore propagujeme na sítích Facebook a Instagram. Pokud udělíš souhlas, aplikace používá Meta SDK (Meta Platforms Ireland Limited) a náš poskytovatel nákupů RevenueCat předává společnosti Meta události zkušebního období a předplatného. Před udělením souhlasu se společnosti Meta nic neodesílá a aplikace funguje úplně stejně, i když odmítneš. V aplikaci Repmore nejsou žádné reklamy.",
-          "Aplikace se zeptá jednou, po dokončení nastavení, na obrazovce se dvěma rovnocennými volbami. Stejná obrazovka se zobrazuje v každé zemi, na iPhonu i na Androidu. Na iPhonu se systémová výzva ke sledování zobrazí až poté, co souhlas udělíš; pokud tam odmítneš, reklamní identifikátor tvého zařízení se nepoužije a události nákupů se nepředávají.",
+          "Aplikace se zeptá jednou, po dokončení nastavení, na obrazovce se dvěma rovnocennými volbami. Stejná obrazovka se zobrazuje v každé zemi, na iPhonu i na Androidu. Na iPhonu se nejprve zobrazí systémová výzva ke sledování; tato obrazovka se zobrazí jen tehdy, když tam sledování povolíš. Pokud ho nepovolíš, společnosti Meta se nic neodesílá.",
           "Co se předává: obecné události v aplikaci (instalace a otevření aplikace, dokončení nastavení, zobrazení obrazovky předplatného, zahájení bezplatného zkušebního období, zahájení nebo obnovení předplatného včetně ceny a měny), informace o zařízení a připojení (operační systém, model zařízení, verze aplikace, jazyk, časové pásmo, IP adresa) a identifikátory (instalační identifikátor Meta SDK a, pokud to nastavení tvého zařízení dovoluje, reklamní identifikátor tvého zařízení).",
           "Co se nikdy nepředává: tvoje cviky, váhy, opakování, tělesné míry, fotky a zdravotní data, tvoje přesná poloha, zvláštní kategorie osobních údajů ani data o dětech.",
           "Proč: abychom změřili, zda naše reklamy vedou k instalacím a nákupům, a abychom naše reklamy zobrazovali (nebo nezobrazovali) tobě a podobným lidem. Meta tyto informace používá také k doručování a zlepšování své reklamy a ke zlepšování a zabezpečení vlastních produktů (facebook.com/privacy/policy). Právní základ: tvůj výslovný souhlas (KVKK čl. 5/1; GDPR čl. 6(1)(a)). Meta data zpracovává v Irsku a ve Spojených státech; jde o předání do zahraničí podle KVKK čl. 9 a kapitoly V GDPR, při kterém se Meta opírá o Rámec ochrany údajů EU-USA a standardní smluvní doložky. Pro shromažďování těchto dat a jejich odesílání společnosti Meta jsme my a Meta společnými správci.",
