@@ -7,7 +7,7 @@
     "language": "Dil",
     "by": "Puhu Software ürünü",
     "skip": "İçeriğe geç",
-    "updated": "Son güncelleme: 7 Aralık 2026",
+    "updated": "Son güncelleme: 19 Aralık 2026",
     "back": "Shotday ana sayfasına dön",
     "contact": "Bize yazın",
     "copy": "© 2026 Puhu Software. Tüm hakları saklıdır."
@@ -169,8 +169,8 @@
       {
         "h": "Shotday Plus aboneliği",
         "list": [
-          "İğne kaydı ve Bugün ekranı ücretsizdir. Doktor raporu, yan etki örüntüsü, widget'tan hızlı ekleme ve özel fotoğraflar Shotday Plus gerektirir.",
-          "Yıllık ve haftalık planlar sunulur; güncel fiyatlar uygulamada ve mağazada yerel para biriminizle gösterilir. Yıllık plan yeni abonelere 7 günlük ücretsiz denemeyle başlayabilir; deneme bitmeden iptal etmezseniz plan ücretlendirilir.",
+          "İğne kaydı ve Bugün ekranı ücretsizdir. Tahmini ilaç düzeyi grafiği, Apple Sağlık ve Health Connect eşitlemesi, doktor raporu, yan etki örüntüsü, widget'tan hızlı ekleme ve özel fotoğraflar Shotday Plus gerektirir.",
+          "Yıllık ve aylık planlar sunulur; güncel fiyatlar uygulamada ve mağazada yerel para biriminizle gösterilir. Yıllık plan yeni abonelere 7 günlük ücretsiz denemeyle başlayabilir; deneme bitmeden iptal etmezseniz plan ücretlendirilir.",
           "Ödeme, satın alma onaylandığında Apple Kimliğinize ya da Google hesabınıza yansıtılır. Abonelik, dönem bitmeden en az 24 saat önce iptal edilmedikçe kendiliğinden yenilenir.",
           "Aboneliğinizi App Store ya da Google Play'deki abonelik ayarlarından yönetebilir ve iptal edebilirsiniz. İadeler mağazanın kurallarına tabidir ve mağaza üzerinden istenir."
         ]
@@ -225,7 +225,7 @@
       {
         "q": "Shotday ücretsiz mi?",
         "a": [
-          "İğne kaydı, geri sayım ve Bugün ekranı ücretsizdir. Doktor raporu, yan etki örüntüsü, widget'tan hızlı ekleme ve özel fotoğraflar Shotday Plus ile açılır. Yıllık plan 7 günlük ücretsiz denemeyle başlayabilir."
+          "İğne kaydı, geri sayım ve Bugün ekranı ücretsizdir. Tahmini ilaç düzeyi grafiği, Apple Sağlık ve Health Connect eşitlemesi, doktor raporu, yan etki örüntüsü, widget'tan hızlı ekleme ve özel fotoğraflar Shotday Plus ile açılır. Yıllık plan 7 günlük ücretsiz denemeyle başlayabilir."
         ]
       },
       {
@@ -243,7 +243,7 @@
       {
         "q": "Apple Sağlık ya da Health Connect nasıl bağlanır?",
         "a": [
-          "Ben sayfasındaki Sağlık eşitleme anahtarını açın ve izin penceresinde kilo ve boy izinlerini verin. İzinleri daha sonra iPhone'da Sağlık uygulamasından, Android'de Health Connect ayarlarından değiştirebilirsiniz."
+          "Ben sayfasındaki Sağlık eşitleme anahtarını açın ve izin penceresinde kilo ve boy izinlerini verin. İzinleri daha sonra iPhone'da Sağlık uygulamasından, Android'de Health Connect ayarlarından değiştirebilirsiniz. Sağlık eşitlemesi Shotday Plus ile açılır."
         ]
       },
       {

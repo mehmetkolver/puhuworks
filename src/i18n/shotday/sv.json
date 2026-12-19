@@ -7,7 +7,7 @@
     "language": "Språk",
     "by": "En produkt från Puhu Software",
     "skip": "Hoppa till innehållet",
-    "updated": "Senast uppdaterad: 7 december 2026",
+    "updated": "Senast uppdaterad: 19 december 2026",
     "back": "Tillbaka till Shotdays startsida",
     "contact": "Kontakta oss",
     "copy": "© 2026 Puhu Software. Alla rättigheter förbehållna."
@@ -169,8 +169,8 @@
       {
         "h": "Prenumerationen Shotday Plus",
         "list": [
-          "Loggning av injektioner och Idag-skärmen är gratis. Läkarrapport, biverkningsmönster, snabbtillägg från widgetar och privata foton kräver Shotday Plus.",
-          "Års- och veckoplaner erbjuds; aktuella priser visas i appen och i butiken i din lokala valuta. Årsplanen kan börja med en 7 dagars gratis provperiod för nya prenumeranter; om du inte avslutar innan provperioden tar slut debiteras planen.",
+          "Loggning av injektioner och Idag-skärmen är gratis. Diagrammet över uppskattad läkemedelsnivå, synk med Apple Hälsa och Health Connect, läkarrapport, biverkningsmönster, snabbtillägg från widgetar och privata foton kräver Shotday Plus.",
+          "Års- och månadsplaner erbjuds; aktuella priser visas i appen och i butiken i din lokala valuta. Årsplanen kan börja med en 7 dagars gratis provperiod för nya prenumeranter; om du inte avslutar innan provperioden tar slut debiteras planen.",
           "Betalningen debiteras ditt Apple-ID eller Google-konto när köpet bekräftas. Prenumerationer förnyas automatiskt om de inte avslutas minst 24 timmar innan den aktuella perioden tar slut.",
           "Du kan hantera och avsluta din prenumeration i prenumerationsinställningarna i App Store eller Google Play. Återbetalningar följer butikens regler och begärs via butiken."
         ]
@@ -225,7 +225,7 @@
       {
         "q": "Är Shotday gratis?",
         "a": [
-          "Loggning av injektioner, nedräkningen och Idag-skärmen är gratis. Läkarrapport, biverkningsmönster, snabbtillägg från widgetar och privata foton ingår i Shotday Plus. Årsplanen kan börja med en 7 dagars gratis provperiod."
+          "Loggning av injektioner, nedräkningen och Idag-skärmen är gratis. Diagrammet över uppskattad läkemedelsnivå, synk med Apple Hälsa och Health Connect, läkarrapport, biverkningsmönster, snabbtillägg från widgetar och privata foton ingår i Shotday Plus. Årsplanen kan börja med en 7 dagars gratis provperiod."
         ]
       },
       {
@@ -243,7 +243,7 @@
       {
         "q": "Hur kopplar jag Apple Hälsa eller Health Connect?",
         "a": [
-          "Slå på reglaget ”Synk med Apple Hälsa” eller ”Synk med Health Connect” på Jag-skärmen och tillåt vikt och längd i behörighetsrutan. Du kan ändra behörigheterna senare i appen Hälsa på iPhone eller i inställningarna för Health Connect på Android."
+          "Slå på reglaget ”Synk med Apple Hälsa” eller ”Synk med Health Connect” på Jag-skärmen och tillåt vikt och längd i behörighetsrutan. Du kan ändra behörigheterna senare i appen Hälsa på iPhone eller i inställningarna för Health Connect på Android. Hälsosynken ingår i Shotday Plus."
         ]
       },
       {

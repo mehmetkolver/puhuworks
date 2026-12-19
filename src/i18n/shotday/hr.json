@@ -7,7 +7,7 @@
     "language": "Jezik",
     "by": "Proizvod tvrtke Puhu Software",
     "skip": "Preskoči na sadržaj",
-    "updated": "Zadnje ažuriranje: 7. prosinca 2026.",
+    "updated": "Zadnje ažuriranje: 19. prosinca 2026.",
     "back": "Natrag na početnu stranicu Shotdaya",
     "contact": "Pišite nam",
     "copy": "© 2026 Puhu Software. Sva prava pridržana."
@@ -169,8 +169,8 @@
       {
         "h": "Pretplata Shotday Plus",
         "list": [
-          "Bilježenje injekcija i zaslon Danas besplatni su. Izvješće za liječnika, obrasci nuspojava, brzo dodavanje iz widgeta i privatne fotografije zahtijevaju Shotday Plus.",
-          "Nude se godišnji i tjedni plan; aktualne cijene prikazane su u aplikaciji i u trgovini u vašoj lokalnoj valuti. Godišnji plan za nove pretplatnike može započeti besplatnim probnim razdobljem od 7 dana; ako ne otkažete prije isteka probnog razdoblja, plan se naplaćuje.",
+          "Bilježenje injekcija i zaslon Danas besplatni su. Grafikon procijenjene razine lijeka, sinkronizacija s aplikacijom Zdravlje i Health Connectom, izvješće za liječnika, obrasci nuspojava, brzo dodavanje iz widgeta i privatne fotografije zahtijevaju Shotday Plus.",
+          "Nude se godišnji i mjesečni plan; aktualne cijene prikazane su u aplikaciji i u trgovini u vašoj lokalnoj valuti. Godišnji plan za nove pretplatnike može započeti besplatnim probnim razdobljem od 7 dana; ako ne otkažete prije isteka probnog razdoblja, plan se naplaćuje.",
           "Plaćanje se naplaćuje s vašeg Apple ID-a ili Google računa pri potvrdi kupnje. Pretplate se automatski obnavljaju, osim ako se ne otkažu najmanje 24 sata prije isteka tekućeg razdoblja.",
           "Pretplatom možete upravljati i otkazati je u postavkama pretplata na App Storeu ili Google Playu. Povrati novca podliježu pravilima trgovine i traže se putem trgovine."
         ]
@@ -225,7 +225,7 @@
       {
         "q": "Je li Shotday besplatan?",
         "a": [
-          "Bilježenje injekcija, odbrojavanje i zaslon Danas besplatni su. Izvješće za liječnika, obrasci nuspojava, brzo dodavanje iz widgeta i privatne fotografije dio su paketa Shotday Plus. Godišnji plan može započeti besplatnim probnim razdobljem od 7 dana."
+          "Bilježenje injekcija, odbrojavanje i zaslon Danas besplatni su. Grafikon procijenjene razine lijeka, sinkronizacija s aplikacijom Zdravlje i Health Connectom, izvješće za liječnika, obrasci nuspojava, brzo dodavanje iz widgeta i privatne fotografije dio su paketa Shotday Plus. Godišnji plan može započeti besplatnim probnim razdobljem od 7 dana."
         ]
       },
       {
@@ -243,7 +243,7 @@
       {
         "q": "Kako povezati Zdravlje ili Health Connect?",
         "a": [
-          "Na zaslonu Ja uključite prekidač „Sinkronizacija s aplikacijom Zdravlje” ili „Health Connect sinkronizacija” i u prozoru za dopuštenja dopustite tjelesnu težinu i visinu. Dopuštenja kasnije možete promijeniti u aplikaciji Zdravlje na iPhoneu ili u postavkama Health Connecta na Androidu."
+          "Na zaslonu Ja uključite prekidač „Sinkronizacija s aplikacijom Zdravlje” ili „Health Connect sinkronizacija” i u prozoru za dopuštenja dopustite tjelesnu težinu i visinu. Dopuštenja kasnije možete promijeniti u aplikaciji Zdravlje na iPhoneu ili u postavkama Health Connecta na Androidu. Sinkronizacija zdravstvenih podataka dio je paketa Shotday Plus."
         ]
       },
       {

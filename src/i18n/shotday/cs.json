@@ -7,7 +7,7 @@
     "language": "Jazyk",
     "by": "Produkt společnosti Puhu Software",
     "skip": "Přejít k obsahu",
-    "updated": "Poslední aktualizace: 7. prosince 2026",
+    "updated": "Poslední aktualizace: 19. prosince 2026",
     "back": "Zpět na domovskou stránku Shotday",
     "contact": "Napište nám",
     "copy": "© 2026 Puhu Software. Všechna práva vyhrazena."
@@ -169,8 +169,8 @@
       {
         "h": "Předplatné Shotday Plus",
         "list": [
-          "Zapisování injekcí a obrazovka Dnes jsou zdarma. Zpráva pro lékaře, vzorce vedlejších účinků, rychlé přidání z widgetů a soukromé fotky vyžadují Shotday Plus.",
-          "Nabízíme roční a týdenní plán; aktuální ceny jsou uvedeny v aplikaci a v obchodě ve vaší místní měně. Roční plán může pro nové předplatitele začínat 7denní bezplatnou zkušební verzí; pokud ji nezrušíte před jejím koncem, bude plán zpoplatněn.",
+          "Zapisování injekcí a obrazovka Dnes jsou zdarma. Graf odhadované hladiny léku, synchronizace s aplikací Zdraví a Health Connect, zpráva pro lékaře, vzorce vedlejších účinků, rychlé přidání z widgetů a soukromé fotky vyžadují Shotday Plus.",
+          "Nabízíme roční a měsíční plán; aktuální ceny jsou uvedeny v aplikaci a v obchodě ve vaší místní měně. Roční plán může pro nové předplatitele začínat 7denní bezplatnou zkušební verzí; pokud ji nezrušíte před jejím koncem, bude plán zpoplatněn.",
           "Platba se při potvrzení nákupu strhne z vašeho Apple ID nebo účtu Google. Předplatné se automaticky obnovuje, pokud není zrušeno alespoň 24 hodin před koncem aktuálního období.",
           "Předplatné můžete spravovat a zrušit v nastavení předplatného v App Storu nebo na Google Play. Vrácení peněz se řídí pravidly obchodu a žádá se o ně prostřednictvím obchodu."
         ]
@@ -225,7 +225,7 @@
       {
         "q": "Je Shotday zdarma?",
         "a": [
-          "Zapisování injekcí, odpočet a obrazovka Dnes jsou zdarma. Zpráva pro lékaře, vzorce vedlejších účinků, rychlé přidání z widgetů a soukromé fotky jsou součástí Shotday Plus. Roční plán může začínat 7denní bezplatnou zkušební verzí."
+          "Zapisování injekcí, odpočet a obrazovka Dnes jsou zdarma. Graf odhadované hladiny léku, synchronizace s aplikací Zdraví a Health Connect, zpráva pro lékaře, vzorce vedlejších účinků, rychlé přidání z widgetů a soukromé fotky jsou součástí Shotday Plus. Roční plán může začínat 7denní bezplatnou zkušební verzí."
         ]
       },
       {
@@ -243,7 +243,7 @@
       {
         "q": "Jak připojím Zdraví nebo Health Connect?",
         "a": [
-          "Na obrazovce Já zapněte přepínač „Synchronizace s aplikací Zdraví“ nebo „Synchronizace s Health Connect“ a v okně oprávnění povolte váhu a výšku. Oprávnění můžete později změnit v aplikaci Zdraví na iPhonu nebo v nastavení Health Connect v Androidu."
+          "Na obrazovce Já zapněte přepínač „Synchronizace s aplikací Zdraví“ nebo „Synchronizace s Health Connect“ a v okně oprávnění povolte váhu a výšku. Oprávnění můžete později změnit v aplikaci Zdraví na iPhonu nebo v nastavení Health Connect v Androidu. Synchronizace zdravotních údajů je součástí Shotday Plus."
         ]
       },
       {

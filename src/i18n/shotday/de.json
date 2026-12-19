@@ -7,7 +7,7 @@
     "language": "Sprache",
     "by": "Ein Produkt von Puhu Software",
     "skip": "Zum Inhalt springen",
-    "updated": "Zuletzt aktualisiert: 7. Dezember 2026",
+    "updated": "Zuletzt aktualisiert: 19. Dezember 2026",
     "back": "Zurück zur Shotday-Startseite",
     "contact": "Schreib uns",
     "copy": "© 2026 Puhu Software. Alle Rechte vorbehalten."
@@ -169,8 +169,8 @@
       {
         "h": "Abo Shotday Plus",
         "list": [
-          "Das Erfassen von Spritzen und der Bildschirm „Heute“ sind kostenlos. Arztbericht, Nebenwirkungsmuster, schnelles Hinzufügen über Widgets und private Fotos erfordern Shotday Plus.",
-          "Angeboten werden ein Jahres- und ein Wochenplan; die aktuellen Preise werden in der App und im Store in deiner Landeswährung angezeigt. Der Jahresplan kann für neue Abonnentinnen und Abonnenten mit einer 7-tägigen kostenlosen Testphase beginnen; wenn du nicht vor Ende der Testphase kündigst, wird der Plan berechnet.",
+          "Das Erfassen von Spritzen und der Bildschirm „Heute“ sind kostenlos. Die Kurve des geschätzten Medikamentenspiegels, der Sync mit Apple Health und Health Connect, Arztbericht, Nebenwirkungsmuster, schnelles Hinzufügen über Widgets und private Fotos erfordern Shotday Plus.",
+          "Angeboten werden ein Jahres- und ein Monatsplan; die aktuellen Preise werden in der App und im Store in deiner Landeswährung angezeigt. Der Jahresplan kann für neue Abonnentinnen und Abonnenten mit einer 7-tägigen kostenlosen Testphase beginnen; wenn du nicht vor Ende der Testphase kündigst, wird der Plan berechnet.",
           "Die Zahlung wird bei Bestätigung des Kaufs deiner Apple-ID oder deinem Google-Konto belastet. Abos verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums gekündigt werden.",
           "Du kannst dein Abo in den Abo-Einstellungen des App Store oder von Google Play verwalten und kündigen. Erstattungen richten sich nach den Regeln des jeweiligen Stores und werden über den Store beantragt."
         ]
@@ -225,7 +225,7 @@
       {
         "q": "Ist Shotday kostenlos?",
         "a": [
-          "Das Erfassen von Spritzen, der Countdown und der Bildschirm „Heute“ sind kostenlos. Arztbericht, Nebenwirkungsmuster, schnelles Hinzufügen über Widgets und private Fotos sind in Shotday Plus enthalten. Der Jahresplan kann mit einer 7-tägigen kostenlosen Testphase beginnen."
+          "Das Erfassen von Spritzen, der Countdown und der Bildschirm „Heute“ sind kostenlos. Die Kurve des geschätzten Medikamentenspiegels, der Sync mit Apple Health und Health Connect, Arztbericht, Nebenwirkungsmuster, schnelles Hinzufügen über Widgets und private Fotos sind in Shotday Plus enthalten. Der Jahresplan kann mit einer 7-tägigen kostenlosen Testphase beginnen."
         ]
       },
       {
@@ -243,7 +243,7 @@
       {
         "q": "Wie verbinde ich Apple Health oder Health Connect?",
         "a": [
-          "Schalte auf dem Bildschirm „Ich“ den Schalter „Apple Health-Sync“ bzw. „Health Connect-Sync“ ein und erlaube Gewicht und Größe im Berechtigungsfenster. Du kannst die Berechtigungen später in der Health-App auf dem iPhone oder in den Health Connect-Einstellungen unter Android ändern."
+          "Schalte auf dem Bildschirm „Ich“ den Schalter „Apple Health-Sync“ bzw. „Health Connect-Sync“ ein und erlaube Gewicht und Größe im Berechtigungsfenster. Du kannst die Berechtigungen später in der Health-App auf dem iPhone oder in den Health Connect-Einstellungen unter Android ändern. Der Health-Sync ist in Shotday Plus enthalten."
         ]
       },
       {

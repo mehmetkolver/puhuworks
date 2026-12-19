@@ -7,7 +7,7 @@
     "language": "Język",
     "by": "Produkt Puhu Software",
     "skip": "Przejdź do treści",
-    "updated": "Ostatnia aktualizacja: 7 grudnia 2026 r.",
+    "updated": "Ostatnia aktualizacja: 19 grudnia 2026 r.",
     "back": "Wróć na stronę główną Shotday",
     "contact": "Napisz do nas",
     "copy": "© 2026 Puhu Software. Wszelkie prawa zastrzeżone."
@@ -169,8 +169,8 @@
       {
         "h": "Subskrypcja Shotday Plus",
         "list": [
-          "Zapisywanie zastrzyków i ekran Dziś są bezpłatne. Raport dla lekarza, wzorce skutków ubocznych, szybkie dodawanie z widżetów i prywatne zdjęcia wymagają Shotday Plus.",
-          "Dostępne są plany roczny i tygodniowy; aktualne ceny są wyświetlane w aplikacji i w sklepie w Twojej lokalnej walucie. Plan roczny może zaczynać się od 7-dniowego bezpłatnego okresu próbnego dla nowych subskrybentów; jeśli nie anulujesz przed końcem okresu próbnego, zostanie naliczona opłata za plan.",
+          "Zapisywanie zastrzyków i ekran Dziś są bezpłatne. Wykres szacowanego poziomu leku, synchronizacja z aplikacją Zdrowie i Health Connect, raport dla lekarza, wzorce skutków ubocznych, szybkie dodawanie z widżetów i prywatne zdjęcia wymagają Shotday Plus.",
+          "Dostępne są plany roczny i miesięczny; aktualne ceny są wyświetlane w aplikacji i w sklepie w Twojej lokalnej walucie. Plan roczny może zaczynać się od 7-dniowego bezpłatnego okresu próbnego dla nowych subskrybentów; jeśli nie anulujesz przed końcem okresu próbnego, zostanie naliczona opłata za plan.",
           "Płatność jest pobierana z Twojego Apple ID lub konta Google po potwierdzeniu zakupu. Subskrypcje odnawiają się automatycznie, chyba że zostaną anulowane co najmniej 24 godziny przed końcem bieżącego okresu.",
           "Subskrypcją możesz zarządzać i anulować ją w ustawieniach subskrypcji w App Store lub Google Play. Zwroty podlegają zasadom sklepu i składa się o nie za pośrednictwem sklepu."
         ]
@@ -225,7 +225,7 @@
       {
         "q": "Czy Shotday jest bezpłatny?",
         "a": [
-          "Zapisywanie zastrzyków, odliczanie i ekran Dziś są bezpłatne. Raport dla lekarza, wzorce skutków ubocznych, szybkie dodawanie z widżetów i prywatne zdjęcia są dostępne w Shotday Plus. Plan roczny może zaczynać się od 7-dniowego bezpłatnego okresu próbnego."
+          "Zapisywanie zastrzyków, odliczanie i ekran Dziś są bezpłatne. Wykres szacowanego poziomu leku, synchronizacja z aplikacją Zdrowie i Health Connect, raport dla lekarza, wzorce skutków ubocznych, szybkie dodawanie z widżetów i prywatne zdjęcia są dostępne w Shotday Plus. Plan roczny może zaczynać się od 7-dniowego bezpłatnego okresu próbnego."
         ]
       },
       {
@@ -243,7 +243,7 @@
       {
         "q": "Jak połączyć aplikację Zdrowie lub Health Connect?",
         "a": [
-          "Na ekranie Ja włącz przełącznik „Synchronizacja z aplikacją Zdrowie” lub „Synchronizacja z Health Connect” i zezwól na wagę i wzrost w oknie uprawnień. Później możesz zmienić uprawnienia w aplikacji Zdrowie na iPhonie lub w ustawieniach Health Connect na Androidzie."
+          "Na ekranie Ja włącz przełącznik „Synchronizacja z aplikacją Zdrowie” lub „Synchronizacja z Health Connect” i zezwól na wagę i wzrost w oknie uprawnień. Później możesz zmienić uprawnienia w aplikacji Zdrowie na iPhonie lub w ustawieniach Health Connect na Androidzie. Synchronizacja danych zdrowotnych jest dostępna w Shotday Plus."
         ]
       },
       {

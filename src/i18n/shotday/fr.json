@@ -7,7 +7,7 @@
     "language": "Langue",
     "by": "Un produit Puhu Software",
     "skip": "Aller au contenu",
-    "updated": "Dernière mise à jour : 7 décembre 2026",
+    "updated": "Dernière mise à jour : 19 décembre 2026",
     "back": "Retour à l’accueil de Shotday",
     "contact": "Nous écrire",
     "copy": "© 2026 Puhu Software. Tous droits réservés."
@@ -169,8 +169,8 @@
       {
         "h": "Abonnement Shotday Plus",
         "list": [
-          "L’enregistrement des injections et l’écran Aujourd’hui sont gratuits. Le rapport médecin, les schémas d’effets secondaires, l’ajout rapide depuis les widgets et les photos privées nécessitent Shotday Plus.",
-          "Des formules annuelle et hebdomadaire sont proposées ; les prix en vigueur sont affichés dans l’app et dans le store dans votre devise locale. La formule annuelle peut commencer par un essai gratuit de 7 jours pour les nouveaux abonnés ; si vous ne résiliez pas avant la fin de l’essai, la formule est facturée.",
+          "L’enregistrement des injections et l’écran Aujourd’hui sont gratuits. La courbe du niveau de médicament estimé, la synchronisation avec Apple Santé et Health Connect, le rapport médecin, les schémas d’effets secondaires, l’ajout rapide depuis les widgets et les photos privées nécessitent Shotday Plus.",
+          "Des formules annuelle et mensuelle sont proposées ; les prix en vigueur sont affichés dans l’app et dans le store dans votre devise locale. La formule annuelle peut commencer par un essai gratuit de 7 jours pour les nouveaux abonnés ; si vous ne résiliez pas avant la fin de l’essai, la formule est facturée.",
           "Le paiement est débité de votre identifiant Apple ou de votre compte Google à la confirmation de l’achat. Les abonnements se renouvellent automatiquement, sauf résiliation au moins 24 heures avant la fin de la période en cours.",
           "Vous pouvez gérer et résilier votre abonnement dans les réglages d’abonnement de l’App Store ou de Google Play. Les remboursements suivent les règles du store et se demandent auprès du store."
         ]
@@ -225,7 +225,7 @@
       {
         "q": "Shotday est-il gratuit ?",
         "a": [
-          "L’enregistrement des injections, le compte à rebours et l’écran Aujourd’hui sont gratuits. Le rapport médecin, les schémas d’effets secondaires, l’ajout rapide depuis les widgets et les photos privées sont inclus dans Shotday Plus. La formule annuelle peut commencer par un essai gratuit de 7 jours."
+          "L’enregistrement des injections, le compte à rebours et l’écran Aujourd’hui sont gratuits. La courbe du niveau de médicament estimé, la synchronisation avec Apple Santé et Health Connect, le rapport médecin, les schémas d’effets secondaires, l’ajout rapide depuis les widgets et les photos privées sont inclus dans Shotday Plus. La formule annuelle peut commencer par un essai gratuit de 7 jours."
         ]
       },
       {
@@ -243,7 +243,7 @@
       {
         "q": "Comment connecter Apple Santé ou Health Connect ?",
         "a": [
-          "Activez l’option « Synchro Apple Santé » ou « Synchro Health Connect » sur l’écran Moi et autorisez le poids et la taille dans la fenêtre d’autorisation. Vous pourrez modifier les autorisations plus tard dans l’app Santé sur iPhone ou dans les réglages de Health Connect sur Android."
+          "Activez l’option « Synchro Apple Santé » ou « Synchro Health Connect » sur l’écran Moi et autorisez le poids et la taille dans la fenêtre d’autorisation. Vous pourrez modifier les autorisations plus tard dans l’app Santé sur iPhone ou dans les réglages de Health Connect sur Android. La synchronisation santé est incluse dans Shotday Plus."
         ]
       },
       {

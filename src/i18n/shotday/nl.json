@@ -7,7 +7,7 @@
     "language": "Taal",
     "by": "Een product van Puhu Software",
     "skip": "Naar de inhoud",
-    "updated": "Laatst bijgewerkt: 7 december 2026",
+    "updated": "Laatst bijgewerkt: 19 december 2026",
     "back": "Terug naar de homepage van Shotday",
     "contact": "Neem contact op",
     "copy": "© 2026 Puhu Software. Alle rechten voorbehouden."
@@ -169,8 +169,8 @@
       {
         "h": "Abonnement Shotday Plus",
         "list": [
-          "Injecties vastleggen en het scherm Vandaag zijn gratis. Het artsenrapport, patronen in bijwerkingen, snel toevoegen via widgets en privéfoto’s vereisen Shotday Plus.",
-          "Er zijn jaar- en weekabonnementen; de actuele prijzen worden in de app en in de store in je lokale valuta getoond. Het jaarabonnement kan voor nieuwe abonnees beginnen met een gratis proefperiode van 7 dagen; als je niet opzegt voordat de proefperiode afloopt, wordt het abonnement in rekening gebracht.",
+          "Injecties vastleggen en het scherm Vandaag zijn gratis. De grafiek met het geschatte medicijnniveau, de sync met Apple Gezondheid en Health Connect, het artsenrapport, patronen in bijwerkingen, snel toevoegen via widgets en privéfoto’s vereisen Shotday Plus.",
+          "Er zijn jaar- en maandabonnementen; de actuele prijzen worden in de app en in de store in je lokale valuta getoond. Het jaarabonnement kan voor nieuwe abonnees beginnen met een gratis proefperiode van 7 dagen; als je niet opzegt voordat de proefperiode afloopt, wordt het abonnement in rekening gebracht.",
           "De betaling wordt bij bevestiging van de aankoop in rekening gebracht via je Apple ID of Google-account. Abonnementen worden automatisch verlengd, tenzij ze ten minste 24 uur vóór het einde van de lopende periode worden opgezegd.",
           "Je kunt je abonnement beheren en opzeggen in de abonnementsinstellingen van de App Store of Google Play. Terugbetalingen volgen de regels van de store en worden via de store aangevraagd."
         ]
@@ -225,7 +225,7 @@
       {
         "q": "Is Shotday gratis?",
         "a": [
-          "Injecties vastleggen, het aftellen en het scherm Vandaag zijn gratis. Het artsenrapport, patronen in bijwerkingen, snel toevoegen via widgets en privéfoto’s zitten bij Shotday Plus. Het jaarabonnement kan beginnen met een gratis proefperiode van 7 dagen."
+          "Injecties vastleggen, het aftellen en het scherm Vandaag zijn gratis. De grafiek met het geschatte medicijnniveau, de sync met Apple Gezondheid en Health Connect, het artsenrapport, patronen in bijwerkingen, snel toevoegen via widgets en privéfoto’s zitten bij Shotday Plus. Het jaarabonnement kan beginnen met een gratis proefperiode van 7 dagen."
         ]
       },
       {
@@ -243,7 +243,7 @@
       {
         "q": "Hoe koppel ik Apple Gezondheid of Health Connect?",
         "a": [
-          "Zet op het scherm Ik de schakelaar ‘Sync met Apple Gezondheid’ of ‘Sync met Health Connect’ aan en sta gewicht en lengte toe in het toestemmingsvenster. Je kunt de toestemmingen later wijzigen in de Gezondheid-app op de iPhone of in de instellingen van Health Connect op Android."
+          "Zet op het scherm Ik de schakelaar ‘Sync met Apple Gezondheid’ of ‘Sync met Health Connect’ aan en sta gewicht en lengte toe in het toestemmingsvenster. Je kunt de toestemmingen later wijzigen in de Gezondheid-app op de iPhone of in de instellingen van Health Connect op Android. De gezondheidssync zit bij Shotday Plus."
         ]
       },
       {

@@ -7,7 +7,7 @@
     "language": "Idioma",
     "by": "Um produto Puhu Software",
     "skip": "Pular para o conteúdo",
-    "updated": "Última atualização: 7 de dezembro de 2026",
+    "updated": "Última atualização: 19 de dezembro de 2026",
     "back": "Voltar à página inicial do Shotday",
     "contact": "Fale conosco",
     "copy": "© 2026 Puhu Software. Todos os direitos reservados."
@@ -169,8 +169,8 @@
       {
         "h": "Assinatura Shotday Plus",
         "list": [
-          "O registro de injeções e a tela Hoje são gratuitos. O relatório para o médico, os padrões de efeitos colaterais, a adição rápida pelos widgets e as fotos privadas exigem o Shotday Plus.",
-          "São oferecidos planos anual e semanal; os preços atuais são exibidos no app e na loja na sua moeda local. O plano anual pode começar com um teste gratuito de 7 dias para novos assinantes; se você não cancelar antes do fim do teste, o plano será cobrado.",
+          "O registro de injeções e a tela Hoje são gratuitos. O gráfico do nível estimado do medicamento, a sincronização com o app Saúde e o Health Connect, o relatório para o médico, os padrões de efeitos colaterais, a adição rápida pelos widgets e as fotos privadas exigem o Shotday Plus.",
+          "São oferecidos planos anual e mensal; os preços atuais são exibidos no app e na loja na sua moeda local. O plano anual pode começar com um teste gratuito de 7 dias para novos assinantes; se você não cancelar antes do fim do teste, o plano será cobrado.",
           "O pagamento é cobrado no seu ID Apple ou na sua conta Google na confirmação da compra. As assinaturas são renovadas automaticamente, a menos que sejam canceladas pelo menos 24 horas antes do fim do período atual.",
           "Você pode gerenciar e cancelar sua assinatura nas configurações de assinaturas da App Store ou do Google Play. Os reembolsos seguem as regras da loja e são solicitados pela loja."
         ]
@@ -225,7 +225,7 @@
       {
         "q": "O Shotday é gratuito?",
         "a": [
-          "O registro de injeções, a contagem regressiva e a tela Hoje são gratuitos. O relatório para o médico, os padrões de efeitos colaterais, a adição rápida pelos widgets e as fotos privadas estão incluídos no Shotday Plus. O plano anual pode começar com um teste gratuito de 7 dias."
+          "O registro de injeções, a contagem regressiva e a tela Hoje são gratuitos. O gráfico do nível estimado do medicamento, a sincronização com o app Saúde e o Health Connect, o relatório para o médico, os padrões de efeitos colaterais, a adição rápida pelos widgets e as fotos privadas estão incluídos no Shotday Plus. O plano anual pode começar com um teste gratuito de 7 dias."
         ]
       },
       {
@@ -243,7 +243,7 @@
       {
         "q": "Como conecto o app Saúde ou o Health Connect?",
         "a": [
-          "Ative a opção “Sincronizar com o app Saúde” ou “Sincronizar com o Health Connect” na tela Eu e permita peso e altura na janela de permissões. Depois, você pode alterar as permissões no app Saúde do iPhone ou nas configurações do Health Connect no Android."
+          "Ative a opção “Sincronizar com o app Saúde” ou “Sincronizar com o Health Connect” na tela Eu e permita peso e altura na janela de permissões. Depois, você pode alterar as permissões no app Saúde do iPhone ou nas configurações do Health Connect no Android. A sincronização de saúde está incluída no Shotday Plus."
         ]
       },
       {

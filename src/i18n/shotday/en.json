@@ -7,7 +7,7 @@
     "language": "Language",
     "by": "A Puhu Software product",
     "skip": "Skip to content",
-    "updated": "Last updated: December 7, 2026",
+    "updated": "Last updated: December 19, 2026",
     "back": "Back to the Shotday home page",
     "contact": "Contact us",
     "copy": "© 2026 Puhu Software. All rights reserved."
@@ -169,8 +169,8 @@
       {
         "h": "Shotday Plus subscription",
         "list": [
-          "Shot logging and the Today screen are free. The doctor report, side effect patterns, quick-add from widgets and private photos require Shotday Plus.",
-          "Annual and weekly plans are offered; current prices are shown in the app and the store in your local currency. The annual plan may start with a 7-day free trial for new subscribers; if you do not cancel before the trial ends, the plan is charged.",
+          "Shot logging and the Today screen are free. The estimated medication level chart, Apple Health and Health Connect sync, the doctor report, side effect patterns, quick-add from widgets and private photos require Shotday Plus.",
+          "Annual and monthly plans are offered; current prices are shown in the app and the store in your local currency. The annual plan may start with a 7-day free trial for new subscribers; if you do not cancel before the trial ends, the plan is charged.",
           "Payment is charged to your Apple ID or Google account at confirmation of purchase. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period.",
           "You can manage and cancel your subscription in your App Store or Google Play subscription settings. Refunds follow the store's rules and are requested through the store."
         ]
@@ -225,7 +225,7 @@
       {
         "q": "Is Shotday free?",
         "a": [
-          "Shot logging, the countdown and the Today screen are free. The doctor report, side effect patterns, quick-add from widgets and private photos are included with Shotday Plus. The annual plan can start with a 7-day free trial."
+          "Shot logging, the countdown and the Today screen are free. The estimated medication level chart, Apple Health and Health Connect sync, the doctor report, side effect patterns, quick-add from widgets and private photos are included with Shotday Plus. The annual plan can start with a 7-day free trial."
         ]
       },
       {
@@ -243,7 +243,7 @@
       {
         "q": "How do I connect Apple Health or Health Connect?",
         "a": [
-          "Turn on the health sync switch on the Me screen and allow weight and height in the permission sheet. You can change the permissions later in the Health app on iPhone or in Health Connect settings on Android."
+          "Turn on the health sync switch on the Me screen and allow weight and height in the permission sheet. You can change the permissions later in the Health app on iPhone or in Health Connect settings on Android. Health sync is included with Shotday Plus."
         ]
       },
       {
