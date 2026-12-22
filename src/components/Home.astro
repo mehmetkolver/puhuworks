@@ -123,7 +123,7 @@ const contactLabels = { ...t.f };
             </div>
             <p class="pw-lead">{p.tx.lead}</p>
             <div class="pw-tags">{p.tx.stack.map((g) => <span class="pw-tag">{g}</span>)}</div>
-            <p class="product-visit"><a class="pw-btn pw-btn--ghost pw-btn--sm" href={p.url} target="_blank" rel="noopener" aria-label={`${p.tx.name}: ${t.pr.visit} (${new URL(p.url).host})`}>{t.pr.visit} <span aria-hidden="true">↗</span></a></p>
+            <p class="product-visit"><a class="pw-btn pw-btn--ghost pw-btn--sm" href={p.url} target="_blank" rel="noopener" aria-label={`${p.tx.name}: ${p.store ? t.pr.store : t.pr.visit} (${new URL(p.url).host})`}>{p.store ? t.pr.store : t.pr.visit} <span aria-hidden="true">↗</span></a></p>
           </div>
           <ul class="pw-points">
             {p.tx.points.map((pt) => (

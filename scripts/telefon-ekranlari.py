@@ -15,7 +15,7 @@ durunca üstleri kayık görünüyordu. Bu betik scripts/ekran-ham/ içindeki ha
 Ham dosyalar: golden testlerden 600 × 1298 (durum çubuğu yok) ya da gerçek cihaz/simülatör çekiminden 600 × 1304
 (durum çubuğu var; g-charging ve g-request 2026-12-04'te 360garaj-app tanıtım çekiminden, g10 ve g13). Shotday (sd-*,
 2026-12-06) glp1-app golden altyapısıyla 393 × 854 pt, 600/393 piksel oranında, üstte 54 pt güvenli alanla çizildi;
-üst bandı boş olduğu için yalnız saat ve simgeler eklenir.
+üst bandı boş olduğu için yalnız saat ve simgeler eklenir. Bidpad (bp-*) ve Repmore (rm-*) 2026-12-22 aynı yolla.
 
 Çalıştırma: python3 scripts/telefon-ekranlari.py   (Pillow gerekir; ham dosyalar değişmez, tekrar çalıştırılabilir)
 """
@@ -59,9 +59,10 @@ def duz_mu(im, satir=6, esik=10):
 
 
 def ust_bant_bos(im):
-    """Durum çubuğu yüksekliğindeki üst bant tamamen tek renk mi (saat/simge yok)?"""
+    """Durum çubuğu yüksekliğindeki üst bantta saat/simge yok mu? Gerçek durum çubuğunda yazı zeminle tam zıt
+    (0–255 aralık); boş bant düz ya da hafif desenli (Repmore rekor ekranının kırmızı ışınları ~15)."""
     lo, hi = im.crop((0, 0, W, 80)).convert('L').getextrema()
-    return hi - lo <= 4
+    return hi - lo <= 40
 
 
 def duz_satirlar(im, y0, y1):
