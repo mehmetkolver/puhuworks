@@ -201,12 +201,12 @@
       {
         "h": "Subskrypcja Bidpad Pro",
         "list": [
-          "Tworzenie wycen i faktur jest bezpłatne, a pierwsze 3 dokumenty (wyceny i faktury łącznie) mogą Państwo wysłać bezpłatnie. Później wysłanie dokumentu wymaga Bidpad Pro. Pro obejmuje także pliki PDF bez linijki „Wykonano w Bidpad”, automatyczne przypomnienia o fakturach, pełne raporty i eksporty. Projekty głosowe i projekty ze zdjęć mają dzienny limit, który w Pro jest wyższy.",
-          "Dostępne są plany miesięczny i roczny; aktualne ceny są wyświetlane w aplikacji i w sklepie w Państwa lokalnej walucie. Plan roczny może dla nowych subskrybentów rozpoczynać się od 7-dniowego bezpłatnego okresu próbnego; jeśli nie anulują Państwo subskrypcji przed końcem okresu próbnego, opłata za plan zostanie pobrana.",
+          "Od wersji 1.1 korzystanie z Bidpad wymaga Bidpad Pro: po krótkiej konfiguracji wybierają Państwo plan miesięczny lub roczny. Jeśli skonfigurowali Państwo Bidpad na telefonie przed wersją 1.1, na tym telefonie zachowują Państwo wcześniejszy bezpłatny plan: tworzenie wycen i faktur jest bezpłatne, a pierwsze 3 dokumenty mogą Państwo wysłać bezpłatnie (wycena i wystawiona na jej podstawie faktura liczą się jako jeden dokument); później wysłanie dokumentu wymaga Bidpad Pro. Pro obejmuje także pliki PDF bez linijki „Wykonano w Bidpad”, automatyczne przypomnienia o fakturach, pełne raporty i eksporty. Projekty głosowe i projekty ze zdjęć mają dzienny limit, który w Pro jest wyższy.",
+          "Dostępne są plany miesięczny i roczny; aktualne ceny są wyświetlane w aplikacji i w sklepie w Państwa lokalnej walucie. Plan roczny może dla nowych subskrybentów rozpoczynać się od 7-dniowego bezpłatnego okresu próbnego; jeśli nie anulują Państwo subskrypcji przed końcem okresu próbnego, opłata za plan zostanie pobrana. Plan miesięczny może dla nowych subskrybentów rozpoczynać się od pierwszego miesiąca w obniżonej cenie; od drugiego miesiąca pobierana jest zwykła cena miesięczna. O tym, czy mogą Państwo skorzystać z tych ofert wprowadzających, decyduje App Store lub Google Play.",
           "Możemy zmieniać ceny subskrypcji. Nowa cena obowiązuje najwcześniej od Państwa następnego odnowienia. Sklep informuje o tym Państwa z wyprzedzeniem i, jeśli wymagają tego jego zasady, prosi o Państwa zgodę.",
           "Płatność obciąża Państwa Apple ID lub konto Google w momencie potwierdzenia zakupu. Subskrypcje odnawiają się automatycznie, chyba że zostaną anulowane co najmniej 24 godziny przed końcem bieżącego okresu.",
           "Subskrypcją mogą Państwo zarządzać i mogą ją Państwo anulować w ustawieniach subskrypcji App Store lub Google Play. Zwroty podlegają zasadom sklepu i należy o nie wnioskować za pośrednictwem sklepu.",
-          "Gdy subskrypcja się kończy, Państwa zapisy pozostają na Państwa urządzeniu i nadal mogą je Państwo otwierać, edytować i eksportować jako kopię zapasową; funkcje Pro przestają działać."
+          "Gdy subskrypcja się kończy, Państwa zapisy pozostają na Państwa urządzeniu. Do czasu ponownego wykupienia subskrypcji aplikacja otwiera się na ekranie planów; w dostępnych tam Ustawieniach nadal mogą Państwo utworzyć kopię zapasową swoich zapisów, zalogować się na swoje konto i skontaktować się z pomocą techniczną. Jeśli korzystają Państwo z wcześniejszego bezpłatnego planu, nadal mogą Państwo otwierać swoje zapisy, edytować je i eksportować jako kopię zapasową; funkcje Pro przestają działać."
         ]
       },
       {
@@ -340,7 +340,7 @@
       {
         "q": "Czy Bidpad jest bezpłatny?",
         "a": [
-          "Tworzenie wycen i faktur jest bezpłatne, a pierwsze 3 dokumenty mogą Państwo wysłać bezpłatnie. Bidpad Pro znosi ten limit, usuwa z Państwa plików PDF linijkę „Wykonano w Bidpad” oraz dodaje automatyczne przypomnienia o fakturach, pełne raporty i eksporty. Plan roczny może rozpoczynać się od 7-dniowego bezpłatnego okresu próbnego."
+          "Bidpad to aplikacja w subskrypcji: po krótkiej konfiguracji wybierają Państwo plan miesięczny lub roczny. Plan roczny może rozpoczynać się od 7-dniowego bezpłatnego okresu próbnego, a plan miesięczny od pierwszego miesiąca w obniżonej cenie. Jeśli skonfigurowali Państwo Bidpad na swoim telefonie przed wersją 1.1, na tym telefonie zachowują Państwo wcześniejszy bezpłatny plan: tworzenie wycen i faktur jest bezpłatne, a pierwsze 3 dokumenty mogą Państwo wysłać bezpłatnie."
         ]
       },
       {
@@ -443,7 +443,7 @@
       {
         "q": "Mam nowy telefon. Gdzie jest moje Pro?",
         "a": [
-          "Należy otworzyć Bidpad z tym samym Apple ID lub kontem Google i dotknąć Ustawienia › Przywróć zakupy."
+          "Należy otworzyć Bidpad z tym samym Apple ID lub kontem Google. Na ekranie planów należy dotknąć Przywróć zakupy. Jeśli aplikacja jest już otwarta, należy dotknąć Ustawienia › Przywróć zakupy."
         ]
       },
       {

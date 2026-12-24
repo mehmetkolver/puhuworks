@@ -201,12 +201,12 @@
       {
         "h": "Abonnement Bidpad Pro",
         "list": [
-          "La création de devis et de factures est gratuite, et vous pouvez envoyer gratuitement vos 3 premiers documents (devis et factures confondus). Ensuite, l'envoi d'un document nécessite Bidpad Pro. Pro comprend également des PDF sans la mention « Créé avec Bidpad », des rappels de facture automatiques, des rapports complets et des exports. Les brouillons à la voix et par photo sont soumis à une limite quotidienne, plus élevée avec Pro.",
-          "Des formules mensuelle et annuelle sont proposées ; les prix en vigueur sont affichés dans l'application et dans la boutique, dans votre devise locale. La formule annuelle peut commencer par un essai gratuit de 7 jours pour les nouveaux abonnés ; si vous ne résiliez pas avant la fin de l'essai, la formule est facturée.",
+          "À partir de la version 1.1, l'utilisation de Bidpad nécessite Bidpad Pro : après une courte configuration, vous choisissez une formule mensuelle ou annuelle. Si vous avez configuré Bidpad sur un téléphone avant la version 1.1, vous conservez l'ancienne formule gratuite sur ce téléphone : la création de devis et de factures est gratuite, et vous pouvez envoyer gratuitement vos 3 premiers documents (un devis et la facture qui en est issue comptent pour un seul document) ; ensuite, l'envoi d'un document nécessite Bidpad Pro. Pro comprend également des PDF sans la mention « Créé avec Bidpad », des rappels de facture automatiques, des rapports complets et des exports. Les brouillons à la voix et par photo sont soumis à une limite quotidienne, plus élevée avec Pro.",
+          "Des formules mensuelle et annuelle sont proposées ; les prix en vigueur sont affichés dans l'application et dans la boutique, dans votre devise locale. La formule annuelle peut commencer par un essai gratuit de 7 jours pour les nouveaux abonnés ; si vous ne résiliez pas avant la fin de l'essai, la formule est facturée. La formule mensuelle peut commencer par un premier mois à prix réduit pour les nouveaux abonnés ; à partir du deuxième mois, le prix mensuel normal est facturé. C'est l'App Store ou Google Play qui détermine si vous pouvez bénéficier de ces offres de lancement.",
           "Nous pouvons modifier les prix de l'abonnement. Un nouveau prix s'applique au plus tôt à partir de votre prochain renouvellement. La boutique vous en informe à l'avance et, lorsque ses règles l'exigent, vous demande votre consentement.",
           "Le paiement est débité de votre Apple ID ou de votre compte Google à la confirmation de l'achat. Les abonnements sont renouvelés automatiquement, sauf résiliation au moins 24 heures avant la fin de la période en cours.",
           "Vous pouvez gérer et résilier votre abonnement dans les réglages d'abonnement de l'App Store ou de Google Play. Les remboursements suivent les règles de la boutique et se demandent auprès de celle-ci.",
-          "Lorsqu'un abonnement prend fin, vos données restent sur votre appareil et vous pouvez toujours les ouvrir, les modifier et les exporter sous forme de sauvegarde ; les fonctionnalités Pro cessent d'être disponibles."
+          "Lorsqu'un abonnement prend fin, vos données restent sur votre appareil. Tant que vous ne vous réabonnez pas, l'application s'ouvre sur l'écran des formules ; depuis les Réglages de cet écran, vous pouvez toujours sauvegarder vos données, vous connecter à votre compte et contacter l'assistance. Si vous êtes sur l'ancienne formule gratuite, vous pouvez toujours ouvrir vos données, les modifier et les exporter sous forme de sauvegarde ; les fonctionnalités Pro cessent d'être disponibles."
         ]
       },
       {
@@ -340,7 +340,7 @@
       {
         "q": "Bidpad est-il gratuit ?",
         "a": [
-          "La création de devis et de factures est gratuite, et vous pouvez envoyer gratuitement vos 3 premiers documents. Bidpad Pro supprime la limite, retire la mention « Créé avec Bidpad » de vos PDF et ajoute des rappels de facture automatiques, des rapports complets et des exports. La formule annuelle peut commencer par un essai gratuit de 7 jours."
+          "Bidpad est une application sur abonnement : après une courte configuration, vous choisissez une formule mensuelle ou annuelle. La formule annuelle peut commencer par un essai gratuit de 7 jours, et la formule mensuelle par un premier mois à prix réduit. Si vous avez configuré Bidpad sur votre téléphone avant la version 1.1, vous conservez l'ancienne formule gratuite sur ce téléphone : la création de devis et de factures est gratuite, et vous pouvez envoyer gratuitement vos 3 premiers documents."
         ]
       },
       {
@@ -443,7 +443,7 @@
       {
         "q": "J'ai changé de téléphone. Où est mon Pro ?",
         "a": [
-          "Ouvrez Bidpad avec le même Apple ID ou le même compte Google et touchez Réglages › Restaurer les achats."
+          "Ouvrez Bidpad avec le même Apple ID ou le même compte Google. Sur l'écran des formules, touchez Restaurer les achats. Si l'application est déjà ouverte, touchez Réglages › Restaurer les achats."
         ]
       },
       {

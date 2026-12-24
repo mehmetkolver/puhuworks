@@ -201,12 +201,12 @@
       {
         "h": "Abbonamento Bidpad Pro",
         "list": [
-          "Creare preventivi e fatture è gratuito, e può inviare gratuitamente i primi 3 documenti (preventivi e fatture insieme). Dopo, per inviare un documento occorre Bidpad Pro. Pro include anche PDF senza la riga «Creato con Bidpad», promemoria automatici delle fatture, report completi ed esportazioni. Le bozze da voce e da foto hanno un limite giornaliero, più alto con Pro.",
-          "Sono offerti piani mensili e annuali; i prezzi correnti sono mostrati nell'app e nello store nella Sua valuta locale. Il piano annuale può iniziare con una prova gratuita di 7 giorni per i nuovi abbonati; se non annulla prima della fine della prova, il piano viene addebitato.",
+          "Dalla versione 1.1, per usare Bidpad occorre Bidpad Pro: dopo una breve configurazione sceglie un piano mensile o annuale. Se ha configurato Bidpad su un telefono prima della versione 1.1, su quel telefono mantiene il precedente piano gratuito: creare preventivi e fatture è gratuito, e può inviare gratuitamente i primi 3 documenti (un preventivo e la fattura che ne deriva contano come un solo documento); dopo, per inviare un documento occorre Bidpad Pro. Pro include anche PDF senza la riga «Creato con Bidpad», promemoria automatici delle fatture, report completi ed esportazioni. Le bozze da voce e da foto hanno un limite giornaliero, più alto con Pro.",
+          "Sono offerti piani mensili e annuali; i prezzi correnti sono mostrati nell'app e nello store nella Sua valuta locale. Il piano annuale può iniziare con una prova gratuita di 7 giorni per i nuovi abbonati; se non annulla prima della fine della prova, il piano viene addebitato. Il piano mensile può iniziare con un primo mese scontato per i nuovi abbonati; dal secondo mese viene addebitato il normale prezzo mensile. È l'App Store o Google Play a stabilire se può usufruire di queste offerte introduttive.",
           "Possiamo modificare i prezzi dell'abbonamento. Un nuovo prezzo si applica al più presto dal Suo rinnovo successivo. Lo store La informa in anticipo e, dove le sue regole lo richiedono, Le chiede il consenso.",
           "Il pagamento viene addebitato sul Suo Apple ID o sul Suo account Google alla conferma dell'acquisto. Gli abbonamenti si rinnovano automaticamente, a meno che non vengano annullati almeno 24 ore prima della fine del periodo in corso.",
           "Può gestire e annullare l'abbonamento nelle impostazioni degli abbonamenti di App Store o Google Play. I rimborsi seguono le regole dello store e vanno richiesti tramite lo store.",
-          "Quando un abbonamento termina, i Suoi dati restano sul Suo dispositivo e può ancora aprirli, modificarli ed esportarli come backup; le funzioni Pro non sono più disponibili."
+          "Quando un abbonamento termina, i Suoi dati restano sul Suo dispositivo. Finché non si abbona di nuovo, l'app si apre sulla schermata dei piani; dalle Impostazioni di quella schermata può ancora eseguire il backup dei Suoi dati, accedere al Suo account e contattare l'assistenza. Se ha il precedente piano gratuito, può ancora aprire i Suoi dati, modificarli ed esportarli come backup; le funzioni Pro non sono più disponibili."
         ]
       },
       {
@@ -340,7 +340,7 @@
       {
         "q": "Bidpad è gratuito?",
         "a": [
-          "Creare preventivi e fatture è gratuito, e può inviare gratuitamente i primi 3 documenti. Bidpad Pro rimuove il limite, toglie la riga «Creato con Bidpad» dai Suoi PDF e aggiunge promemoria automatici delle fatture, report completi ed esportazioni. Il piano annuale può iniziare con una prova gratuita di 7 giorni."
+          "Bidpad è un'app in abbonamento: dopo una breve configurazione sceglie un piano mensile o annuale. Il piano annuale può iniziare con una prova gratuita di 7 giorni, e il piano mensile con un primo mese scontato. Se ha configurato Bidpad sul Suo telefono prima della versione 1.1, su quel telefono mantiene il precedente piano gratuito: creare preventivi e fatture è gratuito, e può inviare gratuitamente i primi 3 documenti."
         ]
       },
       {
@@ -443,7 +443,7 @@
       {
         "q": "Ho cambiato telefono. Dov'è il mio Pro?",
         "a": [
-          "Apra Bidpad con lo stesso Apple ID o lo stesso account Google e tocchi Impostazioni › Ripristina acquisti."
+          "Apra Bidpad con lo stesso Apple ID o lo stesso account Google. Nella schermata dei piani tocchi Ripristina acquisti. Se l'app è già aperta, tocchi Impostazioni › Ripristina acquisti."
         ]
       },
       {

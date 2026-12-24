@@ -201,12 +201,12 @@
       {
         "h": "Abonnement Bidpad Pro",
         "list": [
-          "Das Erstellen von Angeboten und Rechnungen ist kostenlos, und Ihre ersten 3 Dokumente (Angebote und Rechnungen zusammengerechnet) können Sie kostenlos senden. Danach ist zum Senden eines Dokuments Bidpad Pro erforderlich. Pro umfasst außerdem PDFs ohne die Zeile „Erstellt mit Bidpad“, automatische Rechnungserinnerungen, vollständige Berichte und Exporte. Für Entwürfe aus Sprache und Foto gilt ein Tageslimit, das mit Pro höher ist.",
-          "Es werden ein Monats- und ein Jahresabonnement angeboten; die aktuellen Preise werden in der App und im Store in Ihrer Landeswährung angezeigt. Das Jahresabonnement kann für neue Abonnenten mit einem 7-tägigen kostenlosen Probezeitraum beginnen; wenn Sie nicht vor Ende des Probezeitraums kündigen, wird das Abonnement berechnet.",
+          "Ab Version 1.1 setzt die Nutzung von Bidpad ein Abonnement von Bidpad Pro voraus: Nach einer kurzen Einrichtung wählen Sie ein Monats- oder ein Jahresabonnement. Wenn Sie Bidpad vor Version 1.1 auf einem Telefon eingerichtet haben, behalten Sie auf diesem Telefon den früheren kostenlosen Tarif: Das Erstellen von Angeboten und Rechnungen ist kostenlos, und Ihre ersten 3 Dokumente können Sie kostenlos senden (ein Angebot und die daraus erstellte Rechnung zählen als ein Dokument); danach ist zum Senden eines Dokuments Bidpad Pro erforderlich. Pro umfasst außerdem PDFs ohne die Zeile „Erstellt mit Bidpad“, automatische Rechnungserinnerungen, vollständige Berichte und Exporte. Für Entwürfe aus Sprache und Foto gilt ein Tageslimit, das mit Pro höher ist.",
+          "Es werden ein Monats- und ein Jahresabonnement angeboten; die aktuellen Preise werden in der App und im Store in Ihrer Landeswährung angezeigt. Das Jahresabonnement kann für neue Abonnenten mit einem 7-tägigen kostenlosen Probezeitraum beginnen; wenn Sie nicht vor Ende des Probezeitraums kündigen, wird das Abonnement berechnet. Das Monatsabonnement kann für neue Abonnenten mit einem vergünstigten ersten Monat beginnen; ab dem zweiten Monat wird der reguläre Monatspreis berechnet. Ob Sie diese Einführungsangebote nutzen können, entscheidet der App Store bzw. Google Play.",
           "Wir können die Abonnementpreise ändern. Ein neuer Preis gilt frühestens ab Ihrer nächsten Verlängerung. Der Store informiert Sie vorher und holt, soweit seine Regeln es verlangen, Ihre Zustimmung ein.",
           "Die Zahlung wird bei Bestätigung des Kaufs Ihrer Apple ID oder Ihrem Google-Konto belastet. Abonnements verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums gekündigt werden.",
           "Sie können Ihr Abonnement in den Abo-Einstellungen des App Store oder von Google Play verwalten und kündigen. Erstattungen richten sich nach den Regeln des Stores und werden über den Store beantragt.",
-          "Wenn ein Abonnement endet, bleiben Ihre Datensätze auf Ihrem Gerät, und Sie können sie weiterhin öffnen, bearbeiten und als Sicherung exportieren; die Pro-Funktionen stehen nicht mehr zur Verfügung."
+          "Wenn ein Abonnement endet, bleiben Ihre Datensätze auf Ihrem Gerät. Bis Sie erneut ein Abonnement abschließen, öffnet sich die App mit der Abonnementauswahl; über die Einstellungen dort können Sie Ihre Datensätze weiterhin sichern, sich bei Ihrem Konto anmelden und den Support kontaktieren. Wenn Sie den früheren kostenlosen Tarif nutzen, können Sie Ihre Datensätze weiterhin öffnen, bearbeiten und als Sicherung exportieren; die Pro-Funktionen stehen nicht mehr zur Verfügung."
         ]
       },
       {
@@ -340,7 +340,7 @@
       {
         "q": "Ist Bidpad kostenlos?",
         "a": [
-          "Das Erstellen von Angeboten und Rechnungen ist kostenlos, und Ihre ersten 3 Dokumente können Sie kostenlos senden. Bidpad Pro hebt das Limit auf, entfernt die Zeile „Erstellt mit Bidpad“ aus Ihren PDFs und ergänzt automatische Rechnungserinnerungen, vollständige Berichte und Exporte. Das Jahresabonnement kann mit einem 7-tägigen kostenlosen Probezeitraum beginnen."
+          "Bidpad ist eine App im Abonnement: Nach einer kurzen Einrichtung wählen Sie ein Monats- oder ein Jahresabonnement. Das Jahresabonnement kann mit einem 7-tägigen kostenlosen Probezeitraum beginnen, das Monatsabonnement mit einem vergünstigten ersten Monat. Wenn Sie Bidpad vor Version 1.1 auf Ihrem Telefon eingerichtet haben, behalten Sie auf diesem Telefon den früheren kostenlosen Tarif: Das Erstellen von Angeboten und Rechnungen ist kostenlos, und Ihre ersten 3 Dokumente können Sie kostenlos senden."
         ]
       },
       {
@@ -443,7 +443,7 @@
       {
         "q": "Ich habe das Telefon gewechselt. Wo ist mein Pro?",
         "a": [
-          "Öffnen Sie Bidpad mit derselben Apple ID oder demselben Google-Konto und tippen Sie auf Einstellungen › Käufe wiederherstellen."
+          "Öffnen Sie Bidpad mit derselben Apple ID oder demselben Google-Konto. Tippen Sie in der Abonnementauswahl auf Käufe wiederherstellen. Wenn die App bereits geöffnet ist, tippen Sie auf Einstellungen › Käufe wiederherstellen."
         ]
       },
       {

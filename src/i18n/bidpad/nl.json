@@ -201,12 +201,12 @@
       {
         "h": "Abonnement Bidpad Pro",
         "list": [
-          "Offertes en facturen maken is gratis, en uw eerste 3 documenten (offertes en facturen samen) kunt u gratis versturen. Daarna hebt u Bidpad Pro nodig om een document te versturen. Pro omvat ook PDF's zonder de regel “Gemaakt met Bidpad”, automatische factuurherinneringen, volledige rapporten en exports. Voor concepten op basis van spraak en foto's geldt een daglimiet, die met Pro hoger is.",
-          "Er worden maand- en jaarabonnementen aangeboden; de actuele prijzen worden in de app en in de winkel in uw lokale valuta getoond. Het jaarabonnement kan voor nieuwe abonnees beginnen met een gratis proefperiode van 7 dagen; als u niet opzegt voordat de proefperiode afloopt, wordt het abonnement in rekening gebracht.",
+          "Vanaf versie 1.1 hebt u Bidpad Pro nodig om Bidpad te gebruiken: na een korte configuratie kiest u een maand- of jaarabonnement. Als u Bidpad vóór versie 1.1 op een telefoon hebt ingesteld, behoudt u op die telefoon het eerdere gratis abonnement: offertes en facturen maken is gratis, en uw eerste 3 documenten kunt u gratis versturen (een offerte en de factuur die daarvan is gemaakt, tellen als één document); daarna hebt u Bidpad Pro nodig om een document te versturen. Pro omvat ook PDF's zonder de regel “Gemaakt met Bidpad”, automatische factuurherinneringen, volledige rapporten en exports. Voor concepten op basis van spraak en foto's geldt een daglimiet, die met Pro hoger is.",
+          "Er worden maand- en jaarabonnementen aangeboden; de actuele prijzen worden in de app en in de winkel in uw lokale valuta getoond. Het jaarabonnement kan voor nieuwe abonnees beginnen met een gratis proefperiode van 7 dagen; als u niet opzegt voordat de proefperiode afloopt, wordt het abonnement in rekening gebracht. Het maandabonnement kan voor nieuwe abonnees beginnen met een eerste maand met korting; vanaf de tweede maand wordt de normale maandprijs in rekening gebracht. De App Store of Google Play bepaalt of u voor deze introductieaanbiedingen in aanmerking komt.",
           "Wij kunnen de abonnementsprijzen wijzigen. Een nieuwe prijs geldt op zijn vroegst vanaf uw volgende verlenging. De winkel laat u dat vooraf weten en vraagt, waar zijn regels dat vereisen, om uw toestemming.",
           "De betaling wordt bij bevestiging van de aankoop in rekening gebracht via uw Apple ID of Google-account. Abonnementen worden automatisch verlengd, tenzij ze ten minste 24 uur voor het einde van de lopende periode worden opgezegd.",
           "U kunt uw abonnement beheren en opzeggen in de abonnementsinstellingen van de App Store of Google Play. Voor terugbetalingen gelden de regels van de winkel; ze worden via de winkel aangevraagd.",
-          "Wanneer een abonnement afloopt, blijven uw gegevens op uw apparaat staan en kunt u ze nog steeds openen, bewerken en als back-up exporteren; de Pro-functies stoppen."
+          "Wanneer een abonnement afloopt, blijven uw gegevens op uw apparaat staan. Totdat u opnieuw een abonnement neemt, opent de app met het scherm met de abonnementen; via de Instellingen daar kunt u nog steeds een back-up van uw gegevens maken, inloggen bij uw account en contact opnemen met de ondersteuning. Als u het eerdere gratis abonnement hebt, kunt u uw gegevens nog steeds openen, bewerken en als back-up exporteren; de Pro-functies stoppen."
         ]
       },
       {
@@ -340,7 +340,7 @@
       {
         "q": "Is Bidpad gratis?",
         "a": [
-          "Offertes en facturen maken is gratis, en uw eerste 3 documenten kunt u gratis versturen. Bidpad Pro heft de limiet op, haalt de regel “Gemaakt met Bidpad” van uw PDF's en voegt automatische factuurherinneringen, volledige rapporten en exports toe. Het jaarabonnement kan beginnen met een gratis proefperiode van 7 dagen."
+          "Bidpad is een app met een abonnement: na een korte configuratie kiest u een maand- of jaarabonnement. Het jaarabonnement kan beginnen met een gratis proefperiode van 7 dagen, en het maandabonnement met een eerste maand met korting. Als u Bidpad vóór versie 1.1 op uw telefoon hebt ingesteld, behoudt u op die telefoon het eerdere gratis abonnement: offertes en facturen maken is gratis, en uw eerste 3 documenten kunt u gratis versturen."
         ]
       },
       {
@@ -443,7 +443,7 @@
       {
         "q": "Ik heb een andere telefoon. Waar is mijn Pro?",
         "a": [
-          "Open Bidpad met dezelfde Apple ID of hetzelfde Google-account en tik op Instellingen › Aankopen herstellen."
+          "Open Bidpad met dezelfde Apple ID of hetzelfde Google-account. Tik op het scherm met de abonnementen op Aankopen herstellen. Als de app al geopend is, tikt u op Instellingen › Aankopen herstellen."
         ]
       },
       {

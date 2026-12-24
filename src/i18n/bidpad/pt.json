@@ -201,12 +201,12 @@
       {
         "h": "Assinatura Bidpad Pro",
         "list": [
-          "Criar orçamentos e faturas é gratuito, e você pode enviar seus 3 primeiros documentos (orçamentos e faturas somados) gratuitamente. Depois disso, enviar um documento exige o Bidpad Pro. O Pro também inclui PDFs sem a linha “Feito com Bidpad”, lembretes automáticos de faturas, relatórios completos e exportações. Os rascunhos por voz e por foto têm um limite diário, que é maior com o Pro.",
-          "São oferecidos planos mensal e anual; os preços atuais são exibidos no aplicativo e na loja, na sua moeda local. O plano anual pode começar com um teste grátis de 7 dias para novos assinantes; se você não cancelar antes do fim do período de teste, o plano será cobrado.",
+          "A partir da versão 1.1, usar o Bidpad exige o Bidpad Pro: depois de uma configuração rápida, você escolhe um plano mensal ou anual. Se você configurou o Bidpad em um telefone antes da versão 1.1, mantém nesse telefone o plano grátis anterior: criar orçamentos e faturas é gratuito, e você pode enviar seus 3 primeiros documentos gratuitamente (um orçamento e a fatura criada a partir dele contam como um só); depois disso, enviar um documento exige o Bidpad Pro. O Pro também inclui PDFs sem a linha “Feito com Bidpad”, lembretes automáticos de faturas, relatórios completos e exportações. Os rascunhos por voz e por foto têm um limite diário, que é maior com o Pro.",
+          "São oferecidos planos mensal e anual; os preços atuais são exibidos no aplicativo e na loja, na sua moeda local. O plano anual pode começar com um teste grátis de 7 dias para novos assinantes; se você não cancelar antes do fim do período de teste, o plano será cobrado. O plano mensal pode começar com um primeiro mês com desconto para novos assinantes; a partir do segundo mês, é cobrado o preço mensal normal. A App Store ou o Google Play definem se você tem direito a essas ofertas introdutórias.",
           "Podemos alterar os preços da assinatura. Um novo preço não se aplica antes da sua próxima renovação. A loja avisa você com antecedência e, quando as regras dela exigem, pede o seu consentimento.",
           "O pagamento é cobrado no seu Apple ID ou na sua conta do Google na confirmação da compra. As assinaturas são renovadas automaticamente, a menos que sejam canceladas pelo menos 24 horas antes do fim do período atual.",
           "Você pode gerenciar e cancelar sua assinatura nos ajustes de assinaturas da App Store ou do Google Play. Os reembolsos seguem as regras da loja e são solicitados por meio dela.",
-          "Quando uma assinatura termina, seus registros permanecem no seu dispositivo e você ainda pode abri-los, editá-los e exportá-los como backup; os recursos do Pro deixam de funcionar."
+          "Quando uma assinatura termina, seus registros permanecem no seu dispositivo. Até você assinar novamente, o aplicativo abre na tela de planos; pelos Ajustes dessa tela, você ainda pode fazer backup dos seus registros, entrar na sua conta e falar com o suporte. Se você está no plano grátis anterior, ainda pode abrir seus registros, editá-los e exportá-los como backup; os recursos do Pro deixam de funcionar."
         ]
       },
       {
@@ -340,7 +340,7 @@
       {
         "q": "O Bidpad é gratuito?",
         "a": [
-          "Criar orçamentos e faturas é gratuito, e você pode enviar seus 3 primeiros documentos gratuitamente. O Bidpad Pro remove o limite, tira a linha “Feito com Bidpad” dos seus PDFs e adiciona lembretes automáticos de faturas, relatórios completos e exportações. O plano anual pode começar com um teste grátis de 7 dias."
+          "O Bidpad é um aplicativo por assinatura: depois de uma configuração rápida, você escolhe um plano mensal ou anual. O plano anual pode começar com um teste grátis de 7 dias, e o plano mensal com um primeiro mês com desconto. Se você configurou o Bidpad no seu telefone antes da versão 1.1, mantém nesse telefone o plano grátis anterior: criar orçamentos e faturas é gratuito, e você pode enviar seus 3 primeiros documentos gratuitamente."
         ]
       },
       {
@@ -443,7 +443,7 @@
       {
         "q": "Troquei de telefone. Onde está o meu Pro?",
         "a": [
-          "Abra o Bidpad com o mesmo Apple ID ou a mesma conta do Google e toque em Ajustes › Restaurar compras."
+          "Abra o Bidpad com o mesmo Apple ID ou a mesma conta do Google. Na tela de planos, toque em Restaurar compras. Se o aplicativo já estiver aberto, toque em Ajustes › Restaurar compras."
         ]
       },
       {

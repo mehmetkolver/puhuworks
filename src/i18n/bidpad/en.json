@@ -201,12 +201,12 @@
       {
         "h": "Bidpad Pro subscription",
         "list": [
-          "Creating estimates and invoices is free, and you can send your first 3 documents (estimates and invoices together) for free. After that, sending a document requires Bidpad Pro. Pro also includes PDFs without the “Made with Bidpad” line, automatic invoice reminders, full reports and exports. Voice and photo drafts have a daily limit, which is higher with Pro.",
-          "Monthly and yearly plans are offered; current prices are shown in the app and the store in your local currency. The yearly plan may start with a 7-day free trial for new subscribers; if you do not cancel before the trial ends, the plan is charged.",
+          "From version 1.1, using Bidpad requires Bidpad Pro: after a short setup you choose a monthly or yearly plan. If you set up Bidpad on a phone before version 1.1, you keep the earlier free plan on that phone: creating estimates and invoices is free, and you can send your first 3 documents for free (an estimate and the invoice made from it count as one); after that, sending a document requires Bidpad Pro. Pro also includes PDFs without the “Made with Bidpad” line, automatic invoice reminders, full reports and exports. Voice and photo drafts have a daily limit, which is higher with Pro.",
+          "Monthly and yearly plans are offered; current prices are shown in the app and the store in your local currency. The yearly plan may start with a 7-day free trial for new subscribers; if you do not cancel before the trial ends, the plan is charged. The monthly plan may start with a discounted first month for new subscribers; from the second month the regular monthly price is charged. The App Store or Google Play decides whether you are eligible for these introductory offers.",
           "We may change subscription prices. A new price applies from your next renewal at the earliest. The store tells you beforehand and, where its rules require it, asks for your consent.",
           "Payment is charged to your Apple ID or Google account at confirmation of purchase. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period.",
           "You can manage and cancel your subscription in your App Store or Google Play subscription settings. Refunds follow the store's rules and are requested through the store.",
-          "When a subscription ends, your records stay on your device and you can still open, edit and export them as a backup; the Pro features stop."
+          "When a subscription ends, your records stay on your device. Until you subscribe again, the app opens on the plans screen; from the Settings there you can still back up your records, sign in to your account and contact support. If you are on the earlier free plan, you can still open, edit and export your records as a backup; the Pro features stop."
         ]
       },
       {
@@ -340,7 +340,7 @@
       {
         "q": "Is Bidpad free?",
         "a": [
-          "Creating estimates and invoices is free, and you can send your first 3 documents for free. Bidpad Pro removes the limit, takes the “Made with Bidpad” line off your PDFs and adds automatic invoice reminders, full reports and exports. The yearly plan can start with a 7-day free trial."
+          "Bidpad is a subscription app: after a short setup you choose a monthly or yearly plan. The yearly plan can start with a 7-day free trial, and the monthly plan with a discounted first month. If you set up Bidpad on your phone before version 1.1, you keep the earlier free plan on that phone: creating estimates and invoices is free, and you can send your first 3 documents for free."
         ]
       },
       {
@@ -443,7 +443,7 @@
       {
         "q": "I changed phones. Where is my Pro?",
         "a": [
-          "Open Bidpad with the same Apple ID or Google account and tap Settings › Restore purchases."
+          "Open Bidpad with the same Apple ID or Google account. On the plans screen, tap Restore purchases. If the app is already open, tap Settings › Restore purchases."
         ]
       },
       {

@@ -201,12 +201,12 @@
       {
         "h": "Předplatné Bidpad Pro",
         "list": [
-          "Vytváření nabídek a faktur je zdarma a první 3 dokumenty (nabídky a faktury dohromady) můžete odeslat zdarma. Poté je k odeslání dokumentu potřeba Bidpad Pro. Pro zahrnuje také soubory PDF bez řádku „Vytvořeno v Bidpad“, automatická připomenutí faktur, úplné přehledy a exporty. Návrhy z hlasu a z fotografie mají denní limit, který je s Pro vyšší.",
-          "K dispozici je měsíční a roční tarif; aktuální ceny se zobrazují v aplikaci a v obchodě ve vaší místní měně. Roční tarif může pro nové předplatitele začínat 7denním bezplatným zkušebním obdobím; pokud předplatné nezrušíte před koncem zkušebního období, bude tarif naúčtován.",
+          "Od verze 1.1 je k používání aplikace Bidpad potřeba Bidpad Pro: po krátkém nastavení si vyberete měsíční nebo roční tarif. Pokud jste aplikaci Bidpad v telefonu nastavili před verzí 1.1, zůstává vám v tomto telefonu dřívější tarif zdarma: vytváření nabídek a faktur je zdarma a první 3 dokumenty můžete odeslat zdarma (nabídka a faktura z ní vytvořená se počítají jako jeden dokument); poté je k odeslání dokumentu potřeba Bidpad Pro. Pro zahrnuje také soubory PDF bez řádku „Vytvořeno v Bidpad“, automatická připomenutí faktur, úplné přehledy a exporty. Návrhy z hlasu a z fotografie mají denní limit, který je s Pro vyšší.",
+          "K dispozici je měsíční a roční tarif; aktuální ceny se zobrazují v aplikaci a v obchodě ve vaší místní měně. Roční tarif může pro nové předplatitele začínat 7denním bezplatným zkušebním obdobím; pokud předplatné nezrušíte před koncem zkušebního období, bude tarif naúčtován. Měsíční tarif může pro nové předplatitele začínat prvním měsícem za zvýhodněnou cenu; od druhého měsíce se účtuje běžná měsíční cena. O tom, zda můžete tyto zaváděcí nabídky využít, rozhoduje App Store nebo Google Play.",
           "Ceny předplatného můžeme změnit. Nová cena platí nejdříve od vašeho příštího obnovení. Obchod vás na to předem upozorní a tam, kde to jeho pravidla vyžadují, vás požádá o souhlas.",
           "Platba je při potvrzení nákupu stržena z vašeho Apple ID nebo účtu Google. Předplatné se automaticky obnovuje, pokud není zrušeno nejméně 24 hodin před koncem aktuálního období.",
           "Předplatné můžete spravovat a zrušit v nastavení předplatného v App Store nebo Google Play. Vrácení peněz se řídí pravidly obchodu a žádá se o ně prostřednictvím obchodu.",
-          "Když předplatné skončí, vaše záznamy zůstanou ve vašem zařízení a můžete je dál otevírat, upravovat a exportovat jako zálohu; funkce Pro přestanou být dostupné."
+          "Když předplatné skončí, vaše záznamy zůstanou ve vašem zařízení. Dokud si předplatné znovu nepořídíte, aplikace se otevírá na obrazovce s tarify; v tamním Nastavení můžete své záznamy dál zálohovat, přihlásit se ke svému účtu a kontaktovat podporu. Pokud máte dřívější tarif zdarma, můžete své záznamy dál otevírat, upravovat a exportovat jako zálohu; funkce Pro přestanou být dostupné."
         ]
       },
       {
@@ -340,7 +340,7 @@
       {
         "q": "Je Bidpad zdarma?",
         "a": [
-          "Vytváření nabídek a faktur je zdarma a první 3 dokumenty můžete odeslat zdarma. Bidpad Pro limit ruší, odstraní z vašich souborů PDF řádek „Vytvořeno v Bidpad“ a přidá automatická připomenutí faktur, úplné přehledy a exporty. Roční tarif může začínat 7denním bezplatným zkušebním obdobím."
+          "Bidpad je aplikace s předplatným: po krátkém nastavení si vyberete měsíční nebo roční tarif. Roční tarif může začínat 7denním bezplatným zkušebním obdobím a měsíční tarif prvním měsícem za zvýhodněnou cenu. Pokud jste aplikaci Bidpad ve svém telefonu nastavili před verzí 1.1, zůstává vám v tomto telefonu dřívější tarif zdarma: vytváření nabídek a faktur je zdarma a první 3 dokumenty můžete odeslat zdarma."
         ]
       },
       {
@@ -443,7 +443,7 @@
       {
         "q": "Mám nový telefon. Kde je moje Pro?",
         "a": [
-          "Otevřete Bidpad se stejným Apple ID nebo stejným účtem Google a klepněte na Nastavení › Obnovit nákupy."
+          "Otevřete Bidpad se stejným Apple ID nebo stejným účtem Google. Na obrazovce s tarify klepněte na Obnovit nákupy. Pokud je aplikace už otevřená, klepněte na Nastavení › Obnovit nákupy."
         ]
       },
       {

@@ -201,12 +201,12 @@
       {
         "h": "Suscripción Bidpad Pro",
         "list": [
-          "Crear presupuestos y facturas es gratis, y puede enviar gratis sus 3 primeros documentos (presupuestos y facturas en conjunto). A partir de ahí, para enviar un documento se necesita Bidpad Pro. Pro incluye además PDF sin la línea «Hecho con Bidpad», recordatorios automáticos de facturas, informes completos y exportaciones. Los borradores por voz y por foto tienen un límite diario, que es mayor con Pro.",
-          "Se ofrecen planes mensual y anual; los precios vigentes se muestran en la aplicación y en la tienda en su moneda local. El plan anual puede comenzar con una prueba gratuita de 7 días para nuevos suscriptores; si no cancela antes de que termine la prueba, se cobra el plan.",
+          "A partir de la versión 1.1, para usar Bidpad se necesita Bidpad Pro: tras una breve configuración, usted elige un plan mensual o anual. Si configuró Bidpad en un teléfono antes de la versión 1.1, conserva en ese teléfono el plan gratis anterior: crear presupuestos y facturas es gratis, y puede enviar gratis sus 3 primeros documentos (un presupuesto y la factura creada a partir de él cuentan como uno solo); a partir de ahí, para enviar un documento se necesita Bidpad Pro. Pro incluye además PDF sin la línea «Hecho con Bidpad», recordatorios automáticos de facturas, informes completos y exportaciones. Los borradores por voz y por foto tienen un límite diario, que es mayor con Pro.",
+          "Se ofrecen planes mensual y anual; los precios vigentes se muestran en la aplicación y en la tienda en su moneda local. El plan anual puede comenzar con una prueba gratuita de 7 días para nuevos suscriptores; si no cancela antes de que termine la prueba, se cobra el plan. El plan mensual puede comenzar con un primer mes con descuento para nuevos suscriptores; a partir del segundo mes se cobra el precio mensual normal. App Store o Google Play determinan si usted puede acogerse a estas ofertas introductorias.",
           "Podemos cambiar los precios de la suscripción. Un precio nuevo se aplica, como muy pronto, a partir de su siguiente renovación. La tienda se lo comunica de antemano y, cuando sus normas lo exigen, le pide su consentimiento.",
           "El pago se carga a su Apple ID o a su cuenta de Google al confirmar la compra. Las suscripciones se renuevan automáticamente salvo que se cancelen al menos 24 horas antes de que finalice el periodo en curso.",
           "Puede gestionar y cancelar su suscripción en los ajustes de suscripciones del App Store o de Google Play. Los reembolsos se rigen por las normas de la tienda y se solicitan a través de ella.",
-          "Cuando una suscripción termina, sus registros permanecen en su dispositivo y usted puede seguir abriéndolos, editándolos y exportándolos como copia de seguridad; las funciones Pro dejan de estar disponibles."
+          "Cuando una suscripción termina, sus registros permanecen en su dispositivo. Hasta que vuelva a suscribirse, la aplicación se abre en la pantalla de planes; desde los Ajustes de esa pantalla puede seguir haciendo copias de seguridad de sus registros, iniciar sesión en su cuenta y contactar con el soporte. Si está en el plan gratis anterior, puede seguir abriendo sus registros, editándolos y exportándolos como copia de seguridad; las funciones Pro dejan de estar disponibles."
         ]
       },
       {
@@ -340,7 +340,7 @@
       {
         "q": "¿Bidpad es gratis?",
         "a": [
-          "Crear presupuestos y facturas es gratis, y puede enviar gratis sus 3 primeros documentos. Bidpad Pro elimina el límite, quita la línea «Hecho con Bidpad» de sus PDF y añade recordatorios automáticos de facturas, informes completos y exportaciones. El plan anual puede comenzar con una prueba gratuita de 7 días."
+          "Bidpad es una aplicación de suscripción: tras una breve configuración, usted elige un plan mensual o anual. El plan anual puede comenzar con una prueba gratuita de 7 días, y el plan mensual con un primer mes con descuento. Si configuró Bidpad en su teléfono antes de la versión 1.1, conserva en ese teléfono el plan gratis anterior: crear presupuestos y facturas es gratis, y puede enviar gratis sus 3 primeros documentos."
         ]
       },
       {
@@ -443,7 +443,7 @@
       {
         "q": "He cambiado de teléfono. ¿Dónde está mi Pro?",
         "a": [
-          "Abra Bidpad con el mismo Apple ID o la misma cuenta de Google y toque Ajustes › Restaurar compras."
+          "Abra Bidpad con el mismo Apple ID o la misma cuenta de Google. En la pantalla de planes, toque Restaurar compras. Si la aplicación ya está abierta, toque Ajustes › Restaurar compras."
         ]
       },
       {

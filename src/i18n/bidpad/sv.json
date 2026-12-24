@@ -201,12 +201,12 @@
       {
         "h": "Prenumerationen Bidpad Pro",
         "list": [
-          "Det är gratis att skapa offerter och fakturor, och du kan skicka dina första 3 dokument (offerter och fakturor sammanlagt) gratis. Därefter krävs Bidpad Pro för att skicka ett dokument. Pro omfattar också PDF-filer utan raden ”Gjord med Bidpad”, automatiska fakturapåminnelser, fullständiga rapporter och exporter. Röst- och fotoutkast har en daglig gräns som är högre med Pro.",
-          "Månads- och årsprenumerationer erbjuds; aktuella priser visas i appen och i butiken i din lokala valuta. Årsprenumerationen kan börja med en gratis provperiod på 7 dagar för nya prenumeranter; om du inte säger upp den innan provperioden är slut debiteras prenumerationen.",
+          "Från och med version 1.1 krävs Bidpad Pro för att använda Bidpad: efter en kort konfiguration väljer du en månads- eller årsprenumeration. Om du konfigurerade Bidpad på en telefon före version 1.1 behåller du det tidigare gratisabonnemanget på den telefonen: det är gratis att skapa offerter och fakturor, och du kan skicka dina första 3 dokument gratis (en offert och fakturan som skapats från den räknas som ett dokument); därefter krävs Bidpad Pro för att skicka ett dokument. Pro omfattar också PDF-filer utan raden ”Gjord med Bidpad”, automatiska fakturapåminnelser, fullständiga rapporter och exporter. Röst- och fotoutkast har en daglig gräns som är högre med Pro.",
+          "Månads- och årsprenumerationer erbjuds; aktuella priser visas i appen och i butiken i din lokala valuta. Årsprenumerationen kan börja med en gratis provperiod på 7 dagar för nya prenumeranter; om du inte säger upp den innan provperioden är slut debiteras prenumerationen. Månadsprenumerationen kan börja med en rabatterad första månad för nya prenumeranter; från och med den andra månaden debiteras det ordinarie månadspriset. App Store eller Google Play avgör om du kan använda dessa introduktionserbjudanden.",
           "Vi kan ändra prenumerationspriserna. Ett nytt pris gäller tidigast från din nästa förnyelse. Butiken meddelar dig i förväg och ber om ditt samtycke där dess regler kräver det.",
           "Betalningen debiteras ditt Apple ID eller Google-konto när köpet bekräftas. Prenumerationer förnyas automatiskt om de inte sägs upp minst 24 timmar före den aktuella periodens slut.",
           "Du kan hantera och säga upp din prenumeration i prenumerationsinställningarna i App Store eller Google Play. Återbetalningar följer butikens regler och begärs via butiken.",
-          "När en prenumeration upphör finns dina uppgifter kvar på din enhet och du kan fortfarande öppna, redigera och exportera dem som en säkerhetskopia; Pro-funktionerna slutar fungera."
+          "När en prenumeration upphör finns dina uppgifter kvar på din enhet. Tills du prenumererar igen öppnas appen på skärmen med prenumerationerna; via Inställningar där kan du fortfarande säkerhetskopiera dina uppgifter, logga in på ditt konto och kontakta supporten. Om du har det tidigare gratisabonnemanget kan du fortfarande öppna, redigera och exportera dina uppgifter som en säkerhetskopia; Pro-funktionerna slutar fungera."
         ]
       },
       {
@@ -340,7 +340,7 @@
       {
         "q": "Är Bidpad gratis?",
         "a": [
-          "Det är gratis att skapa offerter och fakturor, och du kan skicka dina första 3 dokument gratis. Bidpad Pro tar bort gränsen, tar bort raden ”Gjord med Bidpad” från dina PDF-filer och lägger till automatiska fakturapåminnelser, fullständiga rapporter och exporter. Årsprenumerationen kan börja med en gratis provperiod på 7 dagar."
+          "Bidpad är en app med prenumeration: efter en kort konfiguration väljer du en månads- eller årsprenumeration. Årsprenumerationen kan börja med en gratis provperiod på 7 dagar, och månadsprenumerationen med en rabatterad första månad. Om du konfigurerade Bidpad på din telefon före version 1.1 behåller du det tidigare gratisabonnemanget på den telefonen: det är gratis att skapa offerter och fakturor, och du kan skicka dina första 3 dokument gratis."
         ]
       },
       {
@@ -443,7 +443,7 @@
       {
         "q": "Jag har bytt telefon. Var är mitt Pro?",
         "a": [
-          "Öppna Bidpad med samma Apple ID eller Google-konto och tryck på Inställningar › Återställ köp."
+          "Öppna Bidpad med samma Apple ID eller Google-konto. Tryck på Återställ köp på skärmen med prenumerationerna. Om appen redan är öppen trycker du på Inställningar › Återställ köp."
         ]
       },
       {

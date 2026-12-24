@@ -201,12 +201,12 @@
       {
         "h": "Bidpad Pro aboneliği",
         "list": [
-          "Teklif ve fatura oluşturmak ücretsizdir; ilk 3 belgenizi (teklifler ve faturalar birlikte sayılır) ücretsiz gönderebilirsiniz. Bundan sonra belge göndermek için Bidpad Pro gerekir. Pro ayrıca “Bidpad ile hazırlandı” satırı olmayan PDF'leri, otomatik fatura hatırlatıcılarını, tam raporları ve dışa aktarımları içerir. Sesli ve fotoğraflı taslakların günlük bir sınırı vardır; bu sınır Pro'da daha yüksektir.",
-          "Aylık ve yıllık planlar sunulur; güncel fiyatlar uygulamada ve mağazada yerel para biriminizle gösterilir. Yıllık plan, yeni aboneler için 7 günlük ücretsiz deneme süresiyle başlayabilir; deneme süresi bitmeden iptal etmezseniz planın ücreti tahsil edilir.",
+          "1.1 sürümünden itibaren Bidpad'i kullanmak için Bidpad Pro gerekir: kısa bir kurulumdan sonra aylık ya da yıllık planı seçersiniz. Bidpad'i bir telefonda 1.1 sürümünden önce kurduysanız o telefonda önceki ücretsiz planınız sürer: teklif ve fatura oluşturmak ücretsizdir; ilk 3 belgenizi ücretsiz gönderebilirsiniz (bir teklif ile ondan oluşturulan fatura tek belge sayılır); bundan sonra belge göndermek için Bidpad Pro gerekir. Pro ayrıca “Bidpad ile hazırlandı” satırı olmayan PDF'leri, otomatik fatura hatırlatıcılarını, tam raporları ve dışa aktarımları içerir. Sesli ve fotoğraflı taslakların günlük bir sınırı vardır; bu sınır Pro'da daha yüksektir.",
+          "Aylık ve yıllık planlar sunulur; güncel fiyatlar uygulamada ve mağazada yerel para biriminizle gösterilir. Yıllık plan, yeni aboneler için 7 günlük ücretsiz deneme süresiyle başlayabilir; deneme süresi bitmeden iptal etmezseniz planın ücreti tahsil edilir. Aylık plan, yeni aboneler için indirimli bir ilk ayla başlayabilir; ikinci aydan itibaren normal aylık ücret tahsil edilir. Bu başlangıç tekliflerinden yararlanıp yararlanamayacağınıza App Store ya da Google Play karar verir.",
           "Abonelik fiyatlarını değiştirebiliriz. Yeni fiyat en erken bir sonraki yenilemenizden itibaren geçerli olur. Mağaza size önceden haber verir ve kurallarının gerektirdiği durumlarda onayınızı ister.",
           "Ödeme, satın alma onaylandığında Apple ID'nizden veya Google hesabınızdan tahsil edilir. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmediği sürece otomatik olarak yenilenir.",
           "Aboneliğinizi App Store veya Google Play abonelik ayarlarınızdan yönetebilir ve iptal edebilirsiniz. İadeler mağazanın kurallarına tabidir ve mağaza üzerinden talep edilir.",
-          "Abonelik sona erdiğinde kayıtlarınız cihazınızda kalır; bunları açmaya, düzenlemeye ve yedek olarak dışa aktarmaya devam edebilirsiniz. Pro özellikleri durur."
+          "Abonelik sona erdiğinde kayıtlarınız cihazınızda kalır. Yeniden abone olana kadar uygulama plan ekranıyla açılır; oradaki Ayarlar'dan kayıtlarınızı yedeklemeye, hesabınıza giriş yapmaya ve destek ekibine ulaşmaya devam edebilirsiniz. Önceki ücretsiz plandaysanız kayıtlarınızı açmaya, düzenlemeye ve yedek olarak dışa aktarmaya devam edebilirsiniz; Pro özellikleri durur."
         ]
       },
       {
@@ -340,7 +340,7 @@
       {
         "q": "Bidpad ücretsiz mi?",
         "a": [
-          "Teklif ve fatura oluşturmak ücretsizdir; ilk 3 belgenizi ücretsiz gönderebilirsiniz. Bidpad Pro sınırı kaldırır, PDF'lerinizden “Bidpad ile hazırlandı” satırını çıkarır ve otomatik fatura hatırlatıcılarını, tam raporları ve dışa aktarımları ekler. Yıllık plan 7 günlük ücretsiz deneme süresiyle başlayabilir."
+          "Bidpad abonelikle kullanılan bir uygulamadır: kısa bir kurulumdan sonra aylık ya da yıllık planı seçersiniz. Yıllık plan 7 günlük ücretsiz deneme süresiyle, aylık plan indirimli bir ilk ayla başlayabilir. Bidpad'i telefonunuzda 1.1 sürümünden önce kurduysanız o telefonda önceki ücretsiz planınız sürer: teklif ve fatura oluşturmak ücretsizdir; ilk 3 belgenizi ücretsiz gönderebilirsiniz."
         ]
       },
       {
@@ -443,7 +443,7 @@
       {
         "q": "Telefon değiştirdim. Pro'm nerede?",
         "a": [
-          "Bidpad'i aynı Apple ID veya Google hesabıyla açın ve Ayarlar › Satın alımları geri yükle seçeneğine dokunun."
+          "Bidpad'i aynı Apple ID veya Google hesabıyla açın. Plan ekranında Satın alımları geri yükle seçeneğine dokunun. Uygulama zaten açıksa Ayarlar › Satın alımları geri yükle seçeneğine dokunun."
         ]
       },
       {

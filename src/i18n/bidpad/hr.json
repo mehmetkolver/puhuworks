@@ -201,12 +201,12 @@
       {
         "h": "Pretplata Bidpad Pro",
         "list": [
-          "Izrada ponuda i računa besplatna je, a prva 3 dokumenta (ponude i računi zajedno) možete poslati besplatno. Nakon toga za slanje dokumenta potreban je Bidpad Pro. Pro uključuje i PDF-ove bez retka „Izrađeno u Bidpadu”, automatske podsjetnike za račune, potpune izvještaje i izvoze. Nacrti iz glasa i iz fotografije imaju dnevno ograničenje, koje je uz Pro veće.",
-          "Nude se mjesečni i godišnji plan; trenutačne cijene prikazane su u aplikaciji i u trgovini u vašoj lokalnoj valuti. Godišnji plan može za nove pretplatnike započeti besplatnim probnim razdobljem od 7 dana; ako ne otkažete prije isteka probnog razdoblja, plan se naplaćuje.",
+          "Od verzije 1.1 za korištenje Bidpada potreban je Bidpad Pro: nakon kratkog postavljanja birate mjesečni ili godišnji plan. Ako ste Bidpad na telefonu postavili prije verzije 1.1, na tom telefonu zadržavate raniji besplatni plan: izrada ponuda i računa besplatna je, a prva 3 dokumenta možete poslati besplatno (ponuda i račun izrađen iz nje broje se kao jedan dokument); nakon toga za slanje dokumenta potreban je Bidpad Pro. Pro uključuje i PDF-ove bez retka „Izrađeno u Bidpadu”, automatske podsjetnike za račune, potpune izvještaje i izvoze. Nacrti iz glasa i iz fotografije imaju dnevno ograničenje, koje je uz Pro veće.",
+          "Nude se mjesečni i godišnji plan; trenutačne cijene prikazane su u aplikaciji i u trgovini u vašoj lokalnoj valuti. Godišnji plan može za nove pretplatnike započeti besplatnim probnim razdobljem od 7 dana; ako ne otkažete prije isteka probnog razdoblja, plan se naplaćuje. Mjesečni plan može za nove pretplatnike započeti prvim mjesecem po sniženoj cijeni; od drugog mjeseca naplaćuje se redovna mjesečna cijena. O tome možete li iskoristiti te uvodne ponude odlučuje App Store ili Google Play.",
           "Možemo promijeniti cijene pretplate. Nova cijena primjenjuje se najranije od vaše sljedeće obnove. Trgovina vas o tome unaprijed obavještava i, ako to njezina pravila zahtijevaju, traži vašu suglasnost.",
           "Plaćanje se pri potvrdi kupnje naplaćuje putem vašeg Apple ID-a ili korisničkog računa Google. Pretplate se automatski obnavljaju ako se ne otkažu najmanje 24 sata prije kraja tekućeg razdoblja.",
           "Pretplatom možete upravljati i otkazati je u postavkama pretplata u trgovini App Store ili Google Play. Povrati novca slijede pravila trgovine i traže se putem trgovine.",
-          "Kada pretplata završi, vaši zapisi ostaju na vašem uređaju i dalje ih možete otvarati, uređivati i izvoziti kao sigurnosnu kopiju; značajke Pro prestaju biti dostupne."
+          "Kada pretplata završi, vaši zapisi ostaju na vašem uređaju. Dok se ponovno ne pretplatite, aplikacija se otvara na zaslonu s planovima; u tamošnjim Postavkama i dalje možete izraditi sigurnosnu kopiju svojih zapisa, prijaviti se u svoj korisnički račun i obratiti se podršci. Ako ste na ranijem besplatnom planu, svoje zapise i dalje možete otvarati, uređivati i izvoziti kao sigurnosnu kopiju; značajke Pro prestaju biti dostupne."
         ]
       },
       {
@@ -340,7 +340,7 @@
       {
         "q": "Je li Bidpad besplatan?",
         "a": [
-          "Izrada ponuda i računa besplatna je, a prva 3 dokumenta možete poslati besplatno. Bidpad Pro uklanja ograničenje, miče redak „Izrađeno u Bidpadu” s vaših PDF-ova i dodaje automatske podsjetnike za račune, potpune izvještaje i izvoze. Godišnji plan može započeti besplatnim probnim razdobljem od 7 dana."
+          "Bidpad je aplikacija s pretplatom: nakon kratkog postavljanja birate mjesečni ili godišnji plan. Godišnji plan može započeti besplatnim probnim razdobljem od 7 dana, a mjesečni plan prvim mjesecem po sniženoj cijeni. Ako ste Bidpad na svojem telefonu postavili prije verzije 1.1, na tom telefonu zadržavate raniji besplatni plan: izrada ponuda i računa besplatna je, a prva 3 dokumenta možete poslati besplatno."
         ]
       },
       {
@@ -443,7 +443,7 @@
       {
         "q": "Imam novi telefon. Gdje je moj Pro?",
         "a": [
-          "Otvorite Bidpad s istim Apple ID-om ili istim korisničkim računom Google i dodirnite Postavke › Vrati kupnje."
+          "Otvorite Bidpad s istim Apple ID-om ili istim korisničkim računom Google. Na zaslonu s planovima dodirnite Vrati kupnje. Ako je aplikacija već otvorena, dodirnite Postavke › Vrati kupnje."
         ]
       },
       {
