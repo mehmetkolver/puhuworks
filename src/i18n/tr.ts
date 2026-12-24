@@ -16,7 +16,7 @@ export const tr = {
         s3: { h: 'Yapay zeka entegrasyonu', p: 'Ürününüze giren görsel üretimi, asistanlar ve iş akışı otomasyonları; mevcut uygulamanıza da eklenir.', tags: ['Görsel üretimi', 'Asistan', 'Otomasyon'] },
         s4: { h: 'UI/UX tasarım', p: 'Araştırmadan prototipe, tasarım sistemiyle kurulan ve ilk dokunuşta anlaşılan arayüzler.', tags: ['Tasarım sistemi', 'Prototip', 'Erişilebilirlik'] } },
       pr: { kicker: 'Ürünlerimiz', title: 'Önce kendimiz için yaptık.', lead: 'Size önerdiğimiz süreci kendi ürünlerimizde uyguluyoruz. Aşağıdaki ekranların hepsi uygulamaların kendisinden; her ürünü fikirden mağazaya kadar biz götürdük.',
-        visit: 'Siteyi ziyaret et', store: 'App Store\'da gör', next: 'Sıradaki ürün sizinki olabilir.', nextCta: 'Projeni konuşalım', tabsLabel: 'ekranları' },
+        visit: 'Siteyi ziyaret et', store: 'App Store\'da gör', play: 'Google Play\'de gör', next: 'Sıradaki ürün sizinki olabilir.', nextCta: 'Projeni konuşalım', tabsLabel: 'ekranları' },
       prod: {
         stocky: { name: 'Stocky', tag: 'Stok ve satış yönetimi',
           lead: 'Küçük ve orta ölçekli işletmeler için stok takibi ve satış yönetimi. Barkod okutup satış yapın, stoğu anlık görün, ekibinizi tek yerden yönetin. Telefonda ve tarayıcıda aynı veri.',

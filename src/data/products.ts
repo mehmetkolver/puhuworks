@@ -13,6 +13,8 @@ export interface ProductShape {
   url: string;
   /** Bağlantı ürünün sitesi değil App Store sayfası (Bidpad'in tanıtım sayfası yok, 2026-12-22): düğme "App Store'da gör" der. */
   store?: boolean;
+  /** Google Play sayfası (2026-12-24: Bidpad Android'de yayına girdi). Varsa kartta ikinci düğme çıkar. */
+  play?: string;
   /** Her sekme ya 2–3 telefon ekranı ya da tek bir web paneli ekranı gösterir. */
   tabs: ({ phones: string[] } | { browser: string })[];
 }
@@ -32,7 +34,8 @@ export const PRODUCTS: ProductShape[] = [
   { key: 'servis', url: 'https://360garaj.com/', logos: [img('icon-servis')], inverse: false, tabs: [
     { phones: [img('s-panel'), img('s-randevu'), img('s-talepler')] }, { phones: [img('s-kabul-formu'), img('s-is-emri'), img('s-kalite-kontrol')] }, { phones: [img('s-kasa'), img('s-kampanyalar')] } ] },
   // Bidpad ve Repmore (iOS + Android, 2026-12-22): ekranlar uygulamaların kendi görsel test altyapısıyla, örnek veriyle, Türkçe.
-  { key: 'bidpad', url: 'https://apps.apple.com/tr/app/id6844194589', store: true, logos: [img('icon-bidpad')], inverse: true, tabs: [
+  { key: 'bidpad', url: 'https://apps.apple.com/tr/app/id6844194589', store: true,
+    play: 'https://play.google.com/store/apps/details?id=com.puhusoftware.bidpad', logos: [img('icon-bidpad')], inverse: true, tabs: [
     { phones: [img('bp-sesle-teklif'), img('bp-duzenleyici'), img('bp-gonder')] }, { phones: [img('bp-home'), img('bp-belgeler'), img('bp-odemeler')] }, { phones: [img('bp-raporlar'), img('bp-masraflar')] } ] },
   { key: 'repmore', url: 'https://puhusoftware.com/repmore/', logos: [img('icon-repmore')], inverse: false, tabs: [
     { phones: [img('rm-home'), img('rm-aktif-antrenman'), img('rm-dinlenme')] }, { phones: [img('rm-rekor-kutlama'), img('rm-ozet'), img('rm-plaka')] }, { phones: [img('rm-ilerleme'), img('rm-programlar'), img('rm-hareket-detay')] } ] },

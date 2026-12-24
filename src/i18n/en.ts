@@ -17,7 +17,7 @@ export const en: Dict = {
         s3: { h: 'AI integration', p: 'Image generation, assistants and workflow automation built into your product, including apps you already run.', tags: ['Image generation', 'Assistants', 'Automation'] },
         s4: { h: 'UI/UX design', p: 'From research to prototype: interfaces built on a design system and understood at first touch.', tags: ['Design systems', 'Prototyping', 'Accessibility'] } },
       pr: { kicker: 'Our products', title: 'We built them for ourselves first.', lead: 'We apply the process we offer you to our own products. Every screen below comes from the apps themselves, and we took each one from idea to the app stores.',
-        visit: 'Visit the site', store: 'View on the App Store', next: 'The next product could be yours.', nextCta: 'Let’s talk', tabsLabel: 'screens' },
+        visit: 'Visit the site', store: 'View on the App Store', play: 'View on Google Play', next: 'The next product could be yours.', nextCta: 'Let’s talk', tabsLabel: 'screens' },
       prod: {
         stocky: { name: 'Stocky', tag: 'Inventory and sales',
           lead: 'Inventory tracking and sales for small and mid-sized businesses. Scan a barcode to sell, see stock in real time, manage your team in one place. Same data on phone and browser.',
