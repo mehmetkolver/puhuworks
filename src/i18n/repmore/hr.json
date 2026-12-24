@@ -7,7 +7,7 @@
     "language": "Jezik",
     "by": "Proizvod tvrtke Puhu Software",
     "skip": "Preskoči na sadržaj",
-    "updated": "Zadnje ažuriranje: 9. prosinca 2026.",
+    "updated": "Zadnje ažuriranje: 24. prosinca 2026.",
     "back": "Natrag na početnu stranicu Repmorea",
     "contact": "Kontaktiraj nas",
     "copy": "© 2026 Puhu Software. Sva prava pridržana."
@@ -181,7 +181,7 @@
       {
         "h": "Repmore Pro",
         "list": [
-          "Bilježenje treninga, biblioteka vježbi, mjerač odmora, kalkulator ploča, osobni rekordi i do tri rutine besplatni su. Ciljevi za svaku seriju, neograničen broj rutina, napredni grafikoni, karta tijela te sigurnosna kopija i izvoz zahtijevaju Repmore Pro.",
+          "Od verzije 1.2 za korištenje aplikacije Repmore potreban je Repmore Pro, koji uključuje sve značajke. Ako si besplatni plan na svom mobitelu koristio/la prije verzije 1.2, zadržavaš ga na tom mobitelu: bilježenje treninga, biblioteka vježbi, mjerač odmora, kalkulator ploča, osobni rekordi i do tri rutine. Spremanje i vraćanje datoteke sigurnosne kopije besplatno je za sve.",
           "Repmore Pro nudi se kao mjesečna pretplata i godišnja pretplata. Trenutačne cijene prikazane su u aplikaciji i u trgovini u tvojoj lokalnoj valuti. Godišnji plan može za nove pretplatnike započeti besplatnim probnim razdobljem od 3 dana; ako ne otkažeš prije isteka probnog razdoblja, plan se naplaćuje.",
           "Plaćanje se pri potvrdi kupnje naplaćuje putem tvog Apple računa ili Google računa. Pretplate se automatski obnavljaju ako se ne otkažu najmanje 24 sata prije kraja tekućeg razdoblja.",
           "Pretplatom možeš upravljati i otkazati je u postavkama pretplata u trgovini App Store ili Google Play. Povrati novca slijede pravila trgovine i traže se putem trgovine."
@@ -238,7 +238,7 @@
       {
         "q": "Je li Repmore besplatan?",
         "a": [
-          "Bilježenje treninga, biblioteka vježbi, mjerač odmora, kalkulator ploča, osobni rekordi i do tri rutine besplatni su. Repmore Pro dodaje cilj za svaku seriju, neograničen broj rutina, napredne grafikone, kartu tijela te sigurnosnu kopiju i izvoz. Godišnji plan može započeti besplatnim probnim razdobljem od 3 dana."
+          "Kao novi pretplatnik možeš na godišnjem planu započeti besplatnim probnim razdobljem od 3 dana. Nakon toga Repmore treba mjesečnu ili godišnju pretplatu; obje uključuju sve značajke. Ako si besplatni plan na svom mobitelu koristio/la prije verzije 1.2, zadržavaš ga na tom mobitelu. Spremanje i vraćanje datoteke sigurnosne kopije uvijek je besplatno."
         ]
       },
       {

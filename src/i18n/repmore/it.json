@@ -7,7 +7,7 @@
     "language": "Lingua",
     "by": "Un prodotto Puhu Software",
     "skip": "Vai al contenuto",
-    "updated": "Ultimo aggiornamento: 9 dicembre 2026",
+    "updated": "Ultimo aggiornamento: 24 dicembre 2026",
     "back": "Torna alla home page di Repmore",
     "contact": "Contattaci",
     "copy": "© 2026 Puhu Software. Tutti i diritti riservati."
@@ -181,7 +181,7 @@
       {
         "h": "Repmore Pro",
         "list": [
-          "La registrazione degli allenamenti, la libreria di esercizi, il timer di recupero, il calcolatore dei dischi, i record personali e fino a tre routine sono gratuiti. Gli obiettivi per ogni serie, le routine illimitate, i grafici avanzati, la mappa del corpo e il backup e l'esportazione richiedono Repmore Pro.",
+          "Dalla versione 1.2, per usare Repmore serve Repmore Pro, che include tutte le funzioni. Se usavi già il piano gratuito sul tuo telefono prima della versione 1.2, lo mantieni su quel telefono: registrazione degli allenamenti, libreria di esercizi, timer di recupero, calcolatore dei dischi, record personali e fino a tre routine. Salvare e ripristinare un file di backup è gratuito per tutti.",
           "Repmore Pro è offerto come abbonamento mensile e come abbonamento annuale. I prezzi in vigore sono indicati nell'app e nello store nella tua valuta locale. Il piano annuale può iniziare con una prova gratuita di 3 giorni per i nuovi abbonati; se non annulli prima della fine della prova, il piano viene addebitato.",
           "Il pagamento viene addebitato sul tuo Account Apple o account Google alla conferma dell'acquisto. Gli abbonamenti si rinnovano automaticamente a meno che non vengano annullati almeno 24 ore prima della fine del periodo in corso.",
           "Puoi gestire e annullare il tuo abbonamento nelle impostazioni degli abbonamenti dell'App Store o di Google Play. I rimborsi seguono le regole dello store e si richiedono tramite lo store."
@@ -238,7 +238,7 @@
       {
         "q": "Repmore è gratuito?",
         "a": [
-          "La registrazione degli allenamenti, la libreria di esercizi, il timer di recupero, il calcolatore dei dischi, i record personali e fino a tre routine sono gratuiti. Repmore Pro aggiunge un obiettivo per ogni serie, routine illimitate, grafici avanzati, la mappa del corpo e il backup e l'esportazione. Il piano annuale può iniziare con una prova gratuita di 3 giorni."
+          "Se sei un nuovo abbonato, puoi iniziare con una prova gratuita di 3 giorni sul piano annuale. In seguito Repmore richiede un abbonamento mensile o annuale; entrambi includono tutte le funzioni. Se usavi già il piano gratuito sul tuo telefono prima della versione 1.2, lo mantieni su quel telefono. Salvare e ripristinare un file di backup è sempre gratuito."
         ]
       },
       {

@@ -7,7 +7,7 @@
     "language": "Language",
     "by": "A Puhu Software product",
     "skip": "Skip to content",
-    "updated": "Last updated: 9 December 2026",
+    "updated": "Last updated: 24 December 2026",
     "back": "Back to the Repmore home page",
     "contact": "Contact us",
     "copy": "© 2026 Puhu Software. All rights reserved."
@@ -181,7 +181,7 @@
       {
         "h": "Repmore Pro",
         "list": [
-          "Logging workouts, the exercise library, the rest timer, the plate calculator, personal records and up to three routines are free. Targets for every set, unlimited routines, advanced charts, the body map and backup and export require Repmore Pro.",
+          "From version 1.2, using Repmore requires Repmore Pro, which includes every feature. If you already used the free plan on your phone before version 1.2, you keep it on that phone: logging workouts, the exercise library, the rest timer, the plate calculator, personal records and up to three routines. Saving and restoring a backup file is free for everyone.",
           "Repmore Pro is offered as a monthly subscription and an annual subscription. Current prices are shown in the app and the store in your local currency. The annual plan may start with a 3-day free trial for new subscribers; if you do not cancel before the trial ends, the plan is charged.",
           "Payment is charged to your Apple Account or Google account at confirmation of purchase. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period.",
           "You can manage and cancel your subscription in your App Store or Google Play subscription settings. Refunds follow the store's rules and are requested through the store."
@@ -238,7 +238,7 @@
       {
         "q": "Is Repmore free?",
         "a": [
-          "Logging workouts, the exercise library, the rest timer, the plate calculator, personal records and up to three routines are free. Repmore Pro adds a target for every set, unlimited routines, advanced charts, the body map and backup and export. The annual plan can start with a 3-day free trial."
+          "You can start with a 3-day free trial on the annual plan if you are a new subscriber. After that, Repmore needs a monthly or annual subscription; both include every feature. If you already used the free plan on your phone before version 1.2, you keep it on that phone. Saving and restoring a backup file is always free."
         ]
       },
       {

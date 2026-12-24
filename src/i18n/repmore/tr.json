@@ -7,7 +7,7 @@
     "language": "Dil",
     "by": "Bir Puhu Software ürünü",
     "skip": "İçeriğe geç",
-    "updated": "Son güncelleme: 9 Aralık 2026",
+    "updated": "Son güncelleme: 24 Aralık 2026",
     "back": "Repmore ana sayfasına dön",
     "contact": "Bize ulaş",
     "copy": "© 2026 Puhu Software. Tüm hakları saklıdır."
@@ -181,7 +181,7 @@
       {
         "h": "Repmore Pro",
         "list": [
-          "Antrenman kaydetmek, egzersiz kütüphanesi, dinlenme sayacı, plaka hesaplayıcı, kişisel rekorlar ve en fazla üç rutin ücretsizdir. Her set için hedefler, sınırsız rutin, gelişmiş grafikler, vücut haritası ile yedekleme ve dışa aktarma Repmore Pro gerektirir.",
+          "1.2 sürümünden itibaren Repmore'u kullanmak için bütün özellikleri içeren Repmore Pro gerekir. Ücretsiz planı telefonunda 1.2 sürümünden önce kullandıysan o telefonda sürer: antrenman kaydı, egzersiz kütüphanesi, dinlenme sayacı, plaka hesaplayıcı, kişisel rekorlar ve en fazla üç rutin. Yedek dosyası almak ve geri yüklemek herkese ücretsizdir.",
           "Repmore Pro aylık abonelik ve yıllık abonelik olarak sunulur. Güncel fiyatlar uygulamada ve mağazada yerel para biriminle gösterilir. Yıllık plan, yeni aboneler için 3 günlük ücretsiz deneme süresiyle başlayabilir; deneme süresi bitmeden iptal etmezsen planın ücreti tahsil edilir.",
           "Ödeme, satın alma onaylandığında Apple Hesabından veya Google hesabından tahsil edilir. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmediği sürece otomatik olarak yenilenir.",
           "Aboneliğini App Store veya Google Play abonelik ayarlarından yönetebilir ve iptal edebilirsin. İadeler mağazanın kurallarına tabidir ve mağaza üzerinden talep edilir."
@@ -238,7 +238,7 @@
       {
         "q": "Repmore ücretsiz mi?",
         "a": [
-          "Antrenman kaydetmek, egzersiz kütüphanesi, dinlenme sayacı, plaka hesaplayıcı, kişisel rekorlar ve en fazla üç rutin ücretsizdir. Repmore Pro her set için bir hedef, sınırsız rutin, gelişmiş grafikler, vücut haritası ile yedekleme ve dışa aktarma ekler. Yıllık plan 3 günlük ücretsiz deneme süresiyle başlayabilir."
+          "Yeni aboneysen yıllık planda 3 günlük ücretsiz denemeyle başlayabilirsin. Sonrasında Repmore aylık ya da yıllık abonelik ister; ikisi de bütün özellikleri içerir. Ücretsiz planı telefonunda 1.2 sürümünden önce kullandıysan o telefonda sürer. Yedek dosyası almak ve geri yüklemek her zaman ücretsizdir."
         ]
       },
       {

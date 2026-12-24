@@ -7,7 +7,7 @@
     "language": "Język",
     "by": "Produkt Puhu Software",
     "skip": "Przejdź do treści",
-    "updated": "Ostatnia aktualizacja: 9 grudnia 2026 r.",
+    "updated": "Ostatnia aktualizacja: 24 grudnia 2026 r.",
     "back": "Powrót do strony głównej Repmore",
     "contact": "Kontakt z nami",
     "copy": "© 2026 Puhu Software. Wszelkie prawa zastrzeżone."
@@ -181,7 +181,7 @@
       {
         "h": "Repmore Pro",
         "list": [
-          "Zapisywanie treningów, biblioteka ćwiczeń, minutnik przerwy, kalkulator talerzy, rekordy osobiste i maksymalnie trzy rutyny są bezpłatne. Cele na każdą serię, nieograniczona liczba rutyn, zaawansowane wykresy, mapa ciała oraz kopia zapasowa i eksport wymagają Repmore Pro.",
+          "Od wersji 1.2 korzystanie z Repmore wymaga Repmore Pro, które obejmuje wszystkie funkcje. Jeśli przed wersją 1.2 korzystałeś(-aś) na swoim telefonie z darmowego planu, zachowujesz go na tym telefonie: zapisywanie treningów, biblioteka ćwiczeń, minutnik przerwy, kalkulator talerzy, rekordy osobiste i maksymalnie trzy rutyny. Zapisanie i przywrócenie pliku kopii zapasowej jest bezpłatne dla wszystkich.",
           "Repmore Pro jest oferowany jako subskrypcja miesięczna i subskrypcja roczna. Aktualne ceny są wyświetlane w aplikacji i w sklepie w twojej lokalnej walucie. Plan roczny może zaczynać się od 3-dniowego bezpłatnego okresu próbnego dla nowych subskrybentów; jeśli nie anulujesz przed końcem okresu próbnego, plan zostanie opłacony.",
           "Płatność jest pobierana z twojego konta Apple lub konta Google w momencie potwierdzenia zakupu. Subskrypcje odnawiają się automatycznie, chyba że zostaną anulowane co najmniej 24 godziny przed końcem bieżącego okresu.",
           "Subskrypcją możesz zarządzać i anulować ją w ustawieniach subskrypcji App Store lub Google Play. Zwroty podlegają zasadom sklepu i składa się o nie za pośrednictwem sklepu."
@@ -238,7 +238,7 @@
       {
         "q": "Czy Repmore jest bezpłatny?",
         "a": [
-          "Zapisywanie treningów, biblioteka ćwiczeń, minutnik przerwy, kalkulator talerzy, rekordy osobiste i maksymalnie trzy rutyny są bezpłatne. Repmore Pro dodaje cel na każdą serię, nieograniczoną liczbę rutyn, zaawansowane wykresy, mapę ciała oraz kopię zapasową i eksport. Plan roczny może zaczynać się od 3-dniowego bezpłatnego okresu próbnego."
+          "Jako nowy subskrybent możesz zacząć od 3-dniowego bezpłatnego okresu próbnego w planie rocznym. Potem Repmore wymaga subskrypcji miesięcznej lub rocznej; obie obejmują wszystkie funkcje. Jeśli przed wersją 1.2 korzystałeś(-aś) na swoim telefonie z darmowego planu, zachowujesz go na tym telefonie. Zapisanie i przywrócenie pliku kopii zapasowej jest zawsze bezpłatne."
         ]
       },
       {

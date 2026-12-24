@@ -7,7 +7,7 @@
     "language": "Språk",
     "by": "En produkt från Puhu Software",
     "skip": "Hoppa till innehåll",
-    "updated": "Senast uppdaterad: 9 december 2026",
+    "updated": "Senast uppdaterad: 24 december 2026",
     "back": "Tillbaka till Repmores startsida",
     "contact": "Kontakta oss",
     "copy": "© 2026 Puhu Software. Alla rättigheter förbehållna."
@@ -181,7 +181,7 @@
       {
         "h": "Repmore Pro",
         "list": [
-          "Att logga pass, övningsbiblioteket, vilotimern, skivkalkylatorn, personliga rekord och upp till tre rutiner är gratis. Mål för varje set, obegränsat antal rutiner, avancerade diagram, kroppskartan samt säkerhetskopiering och export kräver Repmore Pro.",
+          "Från och med version 1.2 krävs Repmore Pro, som innehåller alla funktioner, för att använda Repmore. Om du redan använde gratisplanen på din telefon före version 1.2 behåller du den på den telefonen: loggning av pass, övningsbiblioteket, vilotimern, skivkalkylatorn, personliga rekord och upp till tre rutiner. Att spara och återställa en säkerhetskopia som fil är gratis för alla.",
           "Repmore Pro erbjuds som månadsprenumeration och årsprenumeration. Aktuella priser visas i appen och i butiken i din lokala valuta. Årsprenumerationen kan börja med en gratis provperiod på 3 dagar för nya prenumeranter; om du inte säger upp den innan provperioden är slut debiteras prenumerationen.",
           "Betalningen debiteras ditt Apple-konto eller Google-konto när köpet bekräftas. Prenumerationer förnyas automatiskt om de inte sägs upp minst 24 timmar före den aktuella periodens slut.",
           "Du kan hantera och säga upp din prenumeration i prenumerationsinställningarna i App Store eller Google Play. Återbetalningar följer butikens regler och begärs via butiken."
@@ -238,7 +238,7 @@
       {
         "q": "Är Repmore gratis?",
         "a": [
-          "Att logga pass, övningsbiblioteket, vilotimern, skivkalkylatorn, personliga rekord och upp till tre rutiner är gratis. Repmore Pro lägger till ett mål för varje set, obegränsat antal rutiner, avancerade diagram, kroppskartan samt säkerhetskopiering och export. Årsprenumerationen kan börja med en gratis provperiod på 3 dagar."
+          "Som ny prenumerant kan du börja med en gratis provperiod på 3 dagar i årsprenumerationen. Därefter kräver Repmore en månads- eller årsprenumeration; båda innehåller alla funktioner. Om du redan använde gratisplanen på din telefon före version 1.2 behåller du den på den telefonen. Att spara och återställa en säkerhetskopia som fil är alltid gratis."
         ]
       },
       {

@@ -7,7 +7,7 @@
     "language": "Sprache",
     "by": "Ein Produkt von Puhu Software",
     "skip": "Zum Inhalt springen",
-    "updated": "Zuletzt aktualisiert: 9. Dezember 2026",
+    "updated": "Zuletzt aktualisiert: 24. Dezember 2026",
     "back": "Zurück zur Repmore-Startseite",
     "contact": "Kontakt",
     "copy": "© 2026 Puhu Software. Alle Rechte vorbehalten."
@@ -181,7 +181,7 @@
       {
         "h": "Repmore Pro",
         "list": [
-          "Das Erfassen von Trainings, die Übungsbibliothek, der Pausentimer, der Scheibenrechner, persönliche Rekorde und bis zu drei Routinen sind kostenlos. Ziele für jeden Satz, unbegrenzte Routinen, erweiterte Diagramme, die Körperkarte sowie Backup und Export erfordern Repmore Pro.",
+          "Ab Version 1.2 ist für die Nutzung von Repmore Repmore Pro erforderlich, das alle Funktionen enthält. Wenn du den kostenlosen Plan auf deinem Handy schon vor Version 1.2 genutzt hast, behältst du ihn auf diesem Handy: Erfassen von Trainings, Übungsbibliothek, Pausentimer, Scheibenrechner, persönliche Rekorde und bis zu drei Routinen. Das Speichern und Wiederherstellen einer Sicherungsdatei ist für alle kostenlos.",
           "Repmore Pro wird als Monatsabo und als Jahresabo angeboten. Aktuelle Preise werden in der App und im Store in deiner Landeswährung angezeigt. Der Jahresplan kann für neue Abonnenten mit einem 3-tägigen kostenlosen Probezeitraum beginnen; wenn du nicht vor Ende des Probezeitraums kündigst, wird der Plan berechnet.",
           "Die Zahlung wird bei Bestätigung des Kaufs deinem Apple Account oder Google-Konto belastet. Abos verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums gekündigt werden.",
           "Du kannst dein Abo in den Abo-Einstellungen des App Store oder von Google Play verwalten und kündigen. Erstattungen richten sich nach den Regeln des Stores und werden über den Store beantragt."
@@ -238,7 +238,7 @@
       {
         "q": "Ist Repmore kostenlos?",
         "a": [
-          "Das Erfassen von Trainings, die Übungsbibliothek, der Pausentimer, der Scheibenrechner, persönliche Rekorde und bis zu drei Routinen sind kostenlos. Repmore Pro fügt ein Ziel für jeden Satz, unbegrenzte Routinen, erweiterte Diagramme, die Körperkarte sowie Backup und Export hinzu. Der Jahresplan kann mit einem 3-tägigen kostenlosen Probezeitraum beginnen."
+          "Als neuer Abonnent kannst du im Jahresplan mit einem 3-tägigen kostenlosen Probezeitraum beginnen. Danach braucht Repmore ein Monats- oder Jahresabo; beide enthalten alle Funktionen. Wenn du den kostenlosen Plan auf deinem Handy schon vor Version 1.2 genutzt hast, behältst du ihn auf diesem Handy. Das Speichern und Wiederherstellen einer Sicherungsdatei ist immer kostenlos."
         ]
       },
       {

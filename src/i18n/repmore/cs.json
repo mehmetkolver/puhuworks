@@ -7,7 +7,7 @@
     "language": "Jazyk",
     "by": "Produkt společnosti Puhu Software",
     "skip": "Přejít na obsah",
-    "updated": "Poslední aktualizace: 9. prosince 2026",
+    "updated": "Poslední aktualizace: 24. prosince 2026",
     "back": "Zpět na domovskou stránku Repmore",
     "contact": "Kontaktuj nás",
     "copy": "© 2026 Puhu Software. Všechna práva vyhrazena."
@@ -181,7 +181,7 @@
       {
         "h": "Repmore Pro",
         "list": [
-          "Zapisování tréninků, knihovna cviků, časovač odpočinku, kalkulačka kotoučů, osobní rekordy a až tři rutiny jsou zdarma. Cíle pro každou sérii, neomezený počet rutin, pokročilé grafy, mapa těla a záloha a export vyžadují Repmore Pro.",
+          "Od verze 1.2 vyžaduje používání aplikace Repmore předplatné Repmore Pro, které obsahuje všechny funkce. Pokud jsi bezplatný tarif používal(a) ve svém telefonu už před verzí 1.2, v tomto telefonu ti zůstane: zapisování tréninků, knihovna cviků, časovač odpočinku, kalkulačka kotoučů, osobní rekordy a až tři rutiny. Uložení a obnovení záložního souboru je zdarma pro všechny.",
           "Repmore Pro se nabízí jako měsíční předplatné a roční předplatné. Aktuální ceny se zobrazují v aplikaci a v obchodě ve tvé místní měně. Roční tarif může pro nové předplatitele začínat 3denním bezplatným zkušebním obdobím; pokud ho nezrušíš před koncem zkušebního období, bude tarif naúčtován.",
           "Platba je při potvrzení nákupu stržena z tvého účtu Apple nebo účtu Google. Předplatné se automaticky obnovuje, pokud není zrušeno nejméně 24 hodin před koncem aktuálního období.",
           "Předplatné můžeš spravovat a zrušit v nastavení předplatného v App Store nebo Google Play. Vrácení peněz se řídí pravidly obchodu a žádá se o ně prostřednictvím obchodu."
@@ -238,7 +238,7 @@
       {
         "q": "Je Repmore zdarma?",
         "a": [
-          "Zapisování tréninků, knihovna cviků, časovač odpočinku, kalkulačka kotoučů, osobní rekordy a až tři rutiny jsou zdarma. Repmore Pro přidává cíl pro každou sérii, neomezený počet rutin, pokročilé grafy, mapu těla a zálohu a export. Roční tarif může začínat 3denním bezplatným zkušebním obdobím."
+          "Jako nový předplatitel můžeš u ročního tarifu začít 3denním bezplatným zkušebním obdobím. Potom Repmore vyžaduje měsíční nebo roční předplatné; obě obsahují všechny funkce. Pokud jsi bezplatný tarif používal(a) ve svém telefonu už před verzí 1.2, v tomto telefonu ti zůstane. Uložení a obnovení záložního souboru je vždy zdarma."
         ]
       },
       {
