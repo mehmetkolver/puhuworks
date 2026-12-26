@@ -56,7 +56,7 @@
     "note": "Repmore är en träningslogg. Den ger inga medicinska råd eller råd om skador. Tala med en kvalificerad yrkesperson innan du börjar med ett nytt träningsprogram."
   },
   "privacy": {
-    "updated": "Senast uppdaterad: 16 december 2026",
+    "updated": "Senast uppdaterad: 27 december 2026",
     "title": "Repmores integritetspolicy · Puhu Software",
     "description": "Repmores integritetspolicy: vad appen sparar, var den sparar det och vilka uppgifter som lämnar din enhet.",
     "kicker": "Integritet",
@@ -85,6 +85,7 @@
           "Ett konto är valfritt. Du skapar ett genom att logga in med Apple eller med Google; vi ser eller sparar aldrig något lösenord. Från Apple eller Google får vi en identifierare för ditt konto hos dem och, om de delar den, din e-postadress. Med Apple kan du dölja din e-postadress, och då får vi i stället en vidarebefordringsadress. Vi får inte ditt namn eller dina kontakter.",
           "Så länge du är inloggad lagras dina träningsposter (pass, set, anteckningar, rutiner, övningar du lägger till och personliga rekord), den kroppsvikt, kroppsfettprocent och de mått du anger samt dina inställningar på Repmores server så att du kan återställa dem på en annan telefon. Framstegsbilder laddas aldrig upp, och ingenting läses från Apple Health eller Health Connect.",
           "Servern hostas av Hetzner Online GmbH i Tyskland. Anslutningarna är krypterade och går via Cloudflare, Inc., som hanterar nätverkstrafik åt oss och kan behandla anslutningsuppgifter som din IP-adress i USA. Vi använder inte posterna på servern för annonsering, säljer dem inte och delar dem inte med någon annan.",
+          "För att svara på supportärenden och förbättra Repmore kan vi se följande för varje konto: din e-postadress, när kontot skapades och senast användes, din prenumerationsstatus och en kort träningsöversikt (det färdiga program du har valt och hur långt du har kommit, hur många pass du har slutfört och när det senaste var, ditt veckomål och antalet rutiner). Vyn visar inte vikterna du lyfter, dina anteckningar, din kroppsvikt eller dina mått. Rättslig grund: vårt berättigade intresse av att ge support och förbättra appen (KVKK Art. 5/2-f, GDPR Art. 6(1)(f)). Du kan när som helst invända genom att mejla oss.",
           "Om du loggar in med Apple sparar vi också en token som Apple har utfärdat. Den används enbart för att be Apple avsluta kopplingen mellan ditt Apple-konto och Repmore när du raderar ditt Repmore-konto.",
           "Rättslig grund: fullgörande av ett avtal, det vill säga att tillhandahålla den säkerhetskopia du har bett om (KVKK Art. 5/2-c, GDPR Art. 6(1)(b)).",
           "När du loggar ut ligger posterna kvar på din telefon och kopian finns kvar i ditt konto. För att radera kontot och kopian på vår server använder du Profil › Konto › Radera konto. Det gäller omedelbart och kan inte ångras. Posterna på din telefon finns kvar. Att radera kontot säger inte upp en prenumeration; säg upp den bland dina prenumerationer i App Store eller Google Play."

@@ -56,7 +56,7 @@
     "note": "Repmore je tréninkový deník. Neposkytuje lékařské rady ani rady ohledně zranění. Než začneš s novým tréninkovým programem, poraď se s kvalifikovaným odborníkem."
   },
   "privacy": {
-    "updated": "Poslední aktualizace: 16. prosince 2026",
+    "updated": "Poslední aktualizace: 27. prosince 2026",
     "title": "Zásady ochrany osobních údajů Repmore · Puhu Software",
     "description": "Zásady ochrany osobních údajů Repmore: co aplikace ukládá, kam to ukládá a která data opouštějí tvoje zařízení.",
     "kicker": "Soukromí",
@@ -85,6 +85,7 @@
           "Účet je volitelný. Vytvoříš ho přihlášením přes Apple nebo Google; žádné heslo nikdy nevidíme ani neukládáme. Od Apple nebo Google obdržíme identifikátor tvého účtu u nich a, pokud ji sdílejí, tvoji e-mailovou adresu. U Apple můžeš svůj e-mail skrýt a v takovém případě místo něj obdržíme přeposílací adresu. Tvoje jméno ani kontakty neobdržíme.",
           "Dokud jsi přihlášený, ukládají se tvoje tréninkové záznamy (tréninky, série, poznámky, rutiny, cviky, které přidáš, a osobní rekordy), tělesná hmotnost, procento tělesného tuku a míry, které zadáš, a tvoje předvolby na serveru Repmore, abys je mohl obnovit v jiném telefonu. Fotky pokroku se nikdy nenahrávají a z Apple Health ani Health Connect se nic nečte.",
           "Server hostuje Hetzner Online GmbH v Německu. Připojení jsou šifrována a procházejí přes Cloudflare, Inc., která pro nás zajišťuje síťový provoz a může zpracovávat údaje o připojení, například tvoji IP adresu, ve Spojených státech. Záznamy na serveru nepoužíváme k reklamě, neprodáváme je a nesdílíme je s nikým dalším.",
+          "Abychom mohli odpovídat na žádosti o podporu a zlepšovat Repmore, vidíme u každého účtu: tvoji e-mailovou adresu, kdy byl účet vytvořen a naposledy použit, stav tvého předplatného a krátký přehled tréninku (hotový program, který sis vybral, a jak v něm pokračuješ, kolik tréninků jsi dokončil a kdy byl poslední, tvůj týdenní cíl a počet tvých rutin). Tento přehled nezobrazuje váhy, které zvedáš, tvoje poznámky, tělesnou hmotnost ani míry. Právní základ: náš oprávněný zájem na poskytování podpory a zlepšování aplikace (KVKK čl. 5/2-f, GDPR čl. 6(1)(f)). Kdykoli můžeš vznést námitku tím, že nám napíšeš e-mail.",
           "Pokud se přihlásíš přes Apple, uchováváme také token vydaný společností Apple. Jediným jeho účelem je požádat Apple o ukončení propojení mezi tvým účtem Apple a Repmore, když svůj účet Repmore smažeš.",
           "Právní základ: plnění smlouvy, tedy poskytování zálohy, o kterou jsi požádal (KVKK čl. 5/2-c, GDPR čl. 6(1)(b)).",
           "Odhlášením zůstanou záznamy v tvém telefonu i kopie v tvém účtu. Chceš-li smazat účet a kopii na našem serveru, použij Profil › Účet › Smazat účet. Smazání se projeví okamžitě a nelze ho vrátit zpět. Záznamy v tvém telefonu zůstanou. Smazáním účtu se předplatné nezruší; zruš ho v předplatných v App Store nebo Google Play."

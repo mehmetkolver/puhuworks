@@ -56,7 +56,7 @@
     "note": "Repmore is een trainingslogboek. Het geeft geen medisch advies en geen advies over blessures. Overleg met een gekwalificeerde professional voordat je aan een nieuw trainingsprogramma begint."
   },
   "privacy": {
-    "updated": "Laatst bijgewerkt: 16 december 2026",
+    "updated": "Laatst bijgewerkt: 27 december 2026",
     "title": "Privacybeleid van Repmore · Puhu Software",
     "description": "Het privacybeleid van Repmore: wat de app opslaat, waar de app het opslaat en welke gegevens je apparaat verlaten.",
     "kicker": "Privacy",
@@ -85,6 +85,7 @@
           "Een account is optioneel. Je maakt er een aan door in te loggen met Apple of met Google; we zien of bewaren nooit een wachtwoord. Van Apple of Google ontvangen we een ID van je account bij hen en, als zij dat delen, je e-mailadres. Bij Apple kun je je e-mailadres verbergen; in dat geval ontvangen we in plaats daarvan een doorstuuradres. We ontvangen je naam of je contacten niet.",
           "Zolang je bent ingelogd, worden je trainingsgegevens (trainingen, sets, notities, routines, oefeningen die je toevoegt en persoonlijke records), het lichaamsgewicht, het vetpercentage en de lichaamsmaten die je invoert, en je voorkeuren op de server van Repmore bewaard, zodat je ze op een andere telefoon kunt herstellen. Voortgangsfoto's worden nooit geüpload en er wordt niets gelezen uit Apple Gezondheid of Health Connect.",
           "De server wordt gehost door Hetzner Online GmbH in Duitsland. Verbindingen zijn versleuteld en lopen via Cloudflare, Inc., dat het netwerkverkeer voor ons afhandelt en verbindingsgegevens zoals je IP-adres in de Verenigde Staten kan verwerken. We gebruiken de gegevens op de server niet voor advertenties, verkopen ze niet en delen ze met niemand anders.",
+          "Om supportvragen te beantwoorden en Repmore te verbeteren, kunnen we per account het volgende zien: je e-mailadres, wanneer het account is aangemaakt en voor het laatst is gebruikt, de status van je abonnement en een kort trainingsoverzicht (het kant-en-klare programma dat je hebt gekozen en hoe ver je daarin bent, hoeveel trainingen je hebt afgerond en wanneer de laatste was, je weekdoel en het aantal routines). In dit overzicht staan niet de gewichten die je tilt, je notities, je lichaamsgewicht of je lichaamsmaten. Rechtsgrond: ons gerechtvaardigd belang om ondersteuning te bieden en de app te verbeteren (KVKK Art. 5/2-f, AVG Art. 6(1)(f)). Je kunt op elk moment bezwaar maken door ons te e-mailen.",
           "Als je inlogt met Apple, bewaren we ook een door Apple uitgegeven token. Het enige gebruik daarvan is Apple te laten weten dat de koppeling tussen je Apple Account en Repmore moet worden beëindigd wanneer je je Repmore-account verwijdert.",
           "Rechtsgrond: uitvoering van een overeenkomst, namelijk het leveren van de back-up waarom je hebt gevraagd (KVKK Art. 5/2-c, AVG Art. 6(1)(b)).",
           "Bij uitloggen blijven de gegevens op je telefoon en de kopie in je account bestaan. Om het account en de kopie op onze server te verwijderen, gebruik je Profiel › Account › Account verwijderen. Dit gaat direct in en kan niet ongedaan worden gemaakt. De gegevens op je telefoon blijven bestaan. Het verwijderen van het account zegt een abonnement niet op; zeg het op via je abonnementen in de App Store of Google Play."

@@ -56,7 +56,7 @@
     "note": "Repmore is a training log. It does not give medical or injury advice. Talk to a qualified professional before starting a new training program."
   },
   "privacy": {
-    "updated": "Last updated: 16 December 2026",
+    "updated": "Last updated: 27 December 2026",
     "title": "Repmore privacy policy · Puhu Software",
     "description": "The Repmore privacy policy: what the app stores, where it stores it, and which data leaves your device.",
     "kicker": "Privacy",
@@ -85,6 +85,7 @@
           "An account is optional. You create one by signing in with Apple or with Google; we never see or store a password. From Apple or Google we receive an identifier for your account with them and, if they share it, your email address. With Apple you can hide your email, in which case we receive a relay address instead. We do not receive your name or your contacts.",
           "While you are signed in, your training records (workouts, sets, notes, routines, exercises you add and personal records), the body weight, body fat percentage and measurements you enter, and your preferences are stored on Repmore's server so that you can restore them on another phone. Progress photos are never uploaded, and nothing is read from Apple Health or Health Connect.",
           "The server is hosted by Hetzner Online GmbH in Germany. Connections are encrypted and pass through Cloudflare, Inc., which handles network traffic for us and may process connection data such as your IP address in the United States. We do not use the records on the server for advertising, do not sell them and do not share them with anyone else.",
+          "To answer support requests and to improve Repmore, we can see the following for each account: your email address, when the account was created and last used, your subscription status, and a short training summary (the ready program you chose and how far you are in it, how many workouts you finished and when the last one was, your weekly goal and the number of your routines). This view does not show the weights you lift, your notes, your body weight or your measurements. Legal basis: our legitimate interest in supporting and improving the app (KVKK Art. 5/2-f, GDPR Art. 6(1)(f)). You can object at any time by emailing us.",
           "If you sign in with Apple, we also keep a token issued by Apple. Its only use is to tell Apple to end the connection between your Apple Account and Repmore when you delete your Repmore account.",
           "Legal basis: performance of a contract, that is, providing the backup you asked for (KVKK Art. 5/2-c, GDPR Art. 6(1)(b)).",
           "Signing out leaves the records on your phone and the copy in your account. To delete the account and the copy on our server, use Profile › Account › Delete account. It takes effect at once and cannot be undone. The records on your phone stay. Deleting the account does not cancel a subscription; cancel it in your App Store or Google Play subscriptions."

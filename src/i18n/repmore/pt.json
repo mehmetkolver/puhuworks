@@ -56,7 +56,7 @@
     "note": "O Repmore é um diário de treino. Ele não dá orientação médica nem sobre lesões. Converse com um profissional qualificado antes de começar um novo programa de treino."
   },
   "privacy": {
-    "updated": "Última atualização: 16 de dezembro de 2026",
+    "updated": "Última atualização: 27 de dezembro de 2026",
     "title": "Política de privacidade do Repmore · Puhu Software",
     "description": "A política de privacidade do Repmore: o que o app armazena, onde armazena e quais dados saem do seu dispositivo.",
     "kicker": "Privacidade",
@@ -85,6 +85,7 @@
           "A conta é opcional. Você cria uma entrando com a Apple ou com o Google; nunca vemos nem armazenamos uma senha. Da Apple ou do Google recebemos um identificador da sua conta com eles e, se eles compartilharem, seu endereço de e-mail. Com a Apple você pode ocultar seu e-mail; nesse caso, recebemos um endereço de retransmissão no lugar dele. Não recebemos seu nome nem seus contatos.",
           "Enquanto você estiver conectado, seus registros de treino (treinos, séries, notas, rotinas, exercícios que você adiciona e recordes pessoais), o peso corporal, o percentual de gordura corporal e as medidas que você insere e suas preferências são armazenados no servidor do Repmore para que você possa restaurá-los em outro celular. As fotos de progresso nunca são enviadas, e nada é lido do Apple Saúde nem do Health Connect.",
           "O servidor é hospedado pela Hetzner Online GmbH na Alemanha. As conexões são criptografadas e passam pela Cloudflare, Inc., que gerencia o tráfego de rede para nós e pode tratar dados de conexão, como o seu endereço IP, nos Estados Unidos. Não usamos os registros do servidor para publicidade, não os vendemos e não os compartilhamos com mais ninguém.",
+          "Para responder a pedidos de suporte e melhorar o Repmore, podemos ver o seguinte de cada conta: seu endereço de e-mail, quando a conta foi criada e usada pela última vez, o status da sua assinatura e um breve resumo de treino (o programa pronto que você escolheu e em que ponto está, quantos treinos concluiu e quando foi o último, sua meta semanal e o número das suas rotinas). Essa visualização não mostra os pesos que você levanta, suas notas, seu peso corporal nem suas medidas. Base legal: nosso interesse legítimo em dar suporte e melhorar o aplicativo (KVKK Art. 5/2-f, RGPD Art. 6(1)(f)). Você pode se opor a qualquer momento enviando um e-mail para nós.",
           "Se você entrar com a Apple, também guardamos um token emitido pela Apple. O único uso dele é pedir à Apple que encerre a conexão entre a sua Conta Apple e o Repmore quando você excluir sua conta do Repmore.",
           "Base legal: execução de contrato, ou seja, fornecer o backup que você pediu (KVKK Art. 5/2-c, RGPD Art. 6(1)(b)).",
           "Sair da conta mantém os registros no seu celular e a cópia na sua conta. Para excluir a conta e a cópia no nosso servidor, use Perfil › Conta › Excluir conta. A exclusão vale imediatamente e não pode ser desfeita. Os registros no seu celular continuam. Excluir a conta não cancela uma assinatura; cancele-a nas suas assinaturas da App Store ou do Google Play."

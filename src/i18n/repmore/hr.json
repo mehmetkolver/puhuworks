@@ -56,7 +56,7 @@
     "note": "Repmore je dnevnik treninga. Ne daje medicinske savjete ni savjete o ozljedama. Prije početka novog programa treninga posavjetuj se s kvalificiranim stručnjakom."
   },
   "privacy": {
-    "updated": "Zadnje ažuriranje: 16. prosinca 2026.",
+    "updated": "Zadnje ažuriranje: 27. prosinca 2026.",
     "title": "Pravila privatnosti za Repmore · Puhu Software",
     "description": "Pravila privatnosti za Repmore: što aplikacija pohranjuje, gdje to pohranjuje i koji podaci napuštaju tvoj uređaj.",
     "kicker": "Privatnost",
@@ -85,6 +85,7 @@
           "Račun nije obavezan. Izrađuješ ga prijavom putem Applea ili Googlea; nikada ne vidimo niti pohranjujemo lozinku. Od Applea ili Googlea primamo identifikator tvog računa kod njih i, ako ga dijele, tvoju adresu e-pošte. Kod Applea možeš sakriti svoju e-poštu i u tom slučaju umjesto nje primamo adresu za prosljeđivanje. Ne primamo tvoje ime ni tvoje kontakte.",
           "Dok si prijavljen, tvoji zapisi treninga (treninzi, serije, bilješke, rutine, vježbe koje dodaš i osobni rekordi), tjelesna težina, postotak tjelesne masti i mjere koje uneseš te tvoje postavke pohranjuju se na poslužitelju aplikacije Repmore kako bi ih mogao vratiti na drugom telefonu. Fotografije napretka nikada se ne prenose i ništa se ne čita iz aplikacija Apple Health ili Health Connect.",
           "Poslužitelj je smješten kod tvrtke Hetzner Online GmbH u Njemačkoj. Veze su šifrirane i prolaze kroz Cloudflare, Inc., koji za nas upravlja mrežnim prometom i može obrađivati podatke o vezi, kao što je tvoja IP adresa, u Sjedinjenim Američkim Državama. Zapise na poslužitelju ne upotrebljavamo za oglašavanje, ne prodajemo ih i ne dijelimo ih ni s kim drugim.",
+          "Kako bismo odgovarali na upite za podršku i poboljšavali Repmore, za svaki račun možemo vidjeti: tvoju adresu e-pošte, kada je račun izrađen i zadnji put korišten, status tvoje pretplate i kratak pregled treninga (gotov program koji si odabrao i dokle si stigao, koliko si treninga završio i kada je bio zadnji, tvoj tjedni cilj i broj tvojih rutina). Taj prikaz ne pokazuje težine koje dižeš, tvoje bilješke, tjelesnu težinu ni mjere. Pravna osnova: naš legitimni interes za pružanje podrške i poboljšanje aplikacije (KVKK čl. 5/2-f, GDPR čl. 6(1)(f)). Možeš se u svakom trenutku usprotiviti tako da nam pošalješ e-poštu.",
           "Ako se prijaviš putem Applea, čuvamo i token koji je izdao Apple. Jedina mu je svrha da od Applea zatražimo prekid veze između tvog Apple računa i Repmorea kada izbrišeš svoj Repmore račun.",
           "Pravna osnova: izvršenje ugovora, odnosno pružanje sigurnosne kopije koju si zatražio (KVKK čl. 5/2-c, GDPR čl. 6(1)(b)).",
           "Odjavom zapisi ostaju na tvom telefonu, a kopija u tvom računu. Za brisanje računa i kopije na našem poslužitelju upotrijebi Profil › Račun › Izbriši račun. Brisanje stupa na snagu odmah i ne može se poništiti. Zapisi na tvom telefonu ostaju. Brisanje računa ne otkazuje pretplatu; otkaži je u svojim pretplatama u trgovini App Store ili Google Play."

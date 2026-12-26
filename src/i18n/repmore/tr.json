@@ -56,7 +56,7 @@
     "note": "Repmore bir antrenman günlüğüdür. Tıbbi veya sakatlıkla ilgili tavsiye vermez. Yeni bir antrenman programına başlamadan önce yetkin bir uzmanla görüş."
   },
   "privacy": {
-    "updated": "Son güncelleme: 16 Aralık 2026",
+    "updated": "Son güncelleme: 27 Aralık 2026",
     "title": "Repmore gizlilik politikası · Puhu Software",
     "description": "Repmore gizlilik politikası: uygulamanın neleri sakladığı, nerede sakladığı ve hangi verilerin cihazından çıktığı.",
     "kicker": "Gizlilik",
@@ -85,6 +85,7 @@
           "Hesap isteğe bağlıdır. Apple ile veya Google ile giriş yaparak bir hesap oluşturursun; parolanı hiçbir zaman görmeyiz ve saklamayız. Apple'dan veya Google'dan, onlardaki hesabına ait bir tanımlayıcıyı ve, paylaşırlarsa, e-posta adresini alırız. Apple ile e-postanı gizleyebilirsin; bu durumda onun yerine bir aktarma adresi alırız. Adını veya kişilerini almayız.",
           "Giriş yapmış olduğun sürece antrenman kayıtların (antrenmanlar, setler, notlar, rutinler, eklediğin egzersizler ve kişisel rekorlar), girdiğin vücut ağırlığı, vücut yağ oranı ve ölçüler ile tercihlerin, bunları başka bir telefonda geri yükleyebilmen için Repmore'un sunucusunda saklanır. İlerleme fotoğrafları hiçbir zaman yüklenmez ve Apple Health'ten veya Health Connect'ten hiçbir şey okunmaz.",
           "Sunucu, Almanya'da Hetzner Online GmbH tarafından barındırılır. Bağlantılar şifrelidir ve bizim adımıza ağ trafiğini yöneten Cloudflare, Inc. üzerinden geçer; Cloudflare, IP adresin gibi bağlantı verilerini Amerika Birleşik Devletleri'nde işleyebilir. Sunucudaki kayıtları reklam için kullanmayız, satmayız ve başka kimseyle paylaşmayız.",
+          "Destek isteklerini yanıtlamak ve Repmore'u geliştirmek için her hesapta şunları görebiliriz: e-posta adresin, hesabın ne zaman açıldığı ve en son ne zaman kullanıldığı, abonelik durumun ve kısa bir antrenman özeti (seçtiğin hazır program ve programın neresinde olduğun, kaç antrenman bitirdiğin ve sonuncusunun tarihi, haftalık hedefin ve rutin sayın). Bu görünümde kaldırdığın ağırlıklar, notların, vücut ağırlığın ve ölçülerin yer almaz. Hukuki dayanak: uygulamaya destek verme ve onu geliştirme konusundaki meşru menfaatimiz (KVKK md. 5/2-f, GDPR md. 6(1)(f)). Bize e-posta göndererek istediğin zaman itiraz edebilirsin.",
           "Apple ile giriş yaparsan Apple'ın verdiği bir belirteci (token) de saklarız. Bunun tek kullanımı, Repmore hesabını sildiğinde Apple'a Apple Hesabın ile Repmore arasındaki bağlantıyı sona erdirmesini bildirmektir.",
           "Hukuki dayanak: sözleşmenin ifası, yani istediğin yedeği sağlamak (KVKK md. 5/2-c, GDPR md. 6(1)(b)).",
           "Çıkış yapmak, kayıtları telefonunda ve kopyayı hesabında bırakır. Hesabı ve sunucumuzdaki kopyayı silmek için Profil › Hesap › Hesabı sil yolunu kullan. Bu işlem hemen geçerli olur ve geri alınamaz. Telefonundaki kayıtlar kalır. Hesabı silmek aboneliği iptal etmez; aboneliğini App Store veya Google Play aboneliklerinden iptal et."
