@@ -14,7 +14,7 @@
     "description": "Bidpad gizlilik politikası: uygulamanın cihazınızda neleri sakladığı, giriş yaptığınızda veya bir bağlantı paylaştığınızda sunucumuzda nelerin tutulduğu ve hangi verilerin başka hizmetlere gittiği.",
     "kicker": "Gizlilik",
     "h1": "Bidpad gizlilik politikası",
-    "updated": "Son güncelleme: 16 Aralık 2026",
+    "updated": "Son güncelleme: 27 Aralık 2026",
     "intro": "Bu politika, Puhu Software tarafından geliştirilen Bidpad mobil uygulamasının (iOS ve Android) kişisel verileri nasıl işlediğini, Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi ve AB Genel Veri Koruma Tüzüğü'nün (GDPR) 13. maddesi uyarınca açıklar. Kısaca: Bidpad cihazınızda çalışır ve hesap gerektirmez. Kayıtlarınız cihazınızdan yalnızca eşitlemek için giriş yaptığınızda, Bidpad'den sesinizden veya bir fotoğraftan teklif taslağı hazırlamasını istediğinizde, bir fişi taradığınızda, bir belge için bağlantı oluşturduğunuzda ya da bir belgeyi kendiniz paylaştığınızda çıkar. Müşterileriniz, teklifleriniz, faturalarınız, masraflarınız ve tutarlarınız hiçbir zaman reklamverenlerle paylaşılmaz.",
     "sections": [
       {
@@ -68,7 +68,9 @@
         "h": "Abonelikler",
         "p": [
           "Bidpad Pro ödemeleri Apple (App Store) veya Google (Google Play) tarafından yürütülür; kart bilgileriniz bize hiçbir zaman ulaşmaz.",
-          "Aboneliğinizin etkin olup olmadığını denetlemek için RevenueCat, Inc. (ABD) hizmetini kullanırız. RevenueCat rastgele üretilmiş anonim bir kullanıcı ID'si, satın alma ve yenileme bilgileri (ürün, tarihler, mağaza makbuzu), cihaz platformu ve ülke bilgisini alır. Adınız, müşterileriniz ve belgeleriniz gönderilmez. Reklam ölçümüne rıza verirseniz RevenueCat, deneme ve abonelik olaylarını Meta'ya iletebilmesi için Meta SDK'nın kurulum tanımlayıcısını da alır; reklam ölçümü seçiminizin kaydı, rıza verseniz de vermeseniz de anonim kullanıcı ID'nizle birlikte saklanır."
+          "Aboneliğinizin etkin olup olmadığını denetlemek için RevenueCat, Inc. (ABD) hizmetini kullanırız. RevenueCat rastgele üretilmiş anonim bir kullanıcı ID'si, satın alma ve yenileme bilgileri (ürün, tarihler, mağaza makbuzu), cihaz platformu ve ülke bilgisini alır. Adınız, müşterileriniz ve belgeleriniz gönderilmez. Reklam ölçümüne rıza verirseniz RevenueCat, deneme ve abonelik olaylarını Meta'ya iletebilmesi için Meta SDK'nın kurulum tanımlayıcısını da alır; reklam ölçümü seçiminizin kaydı, rıza verseniz de vermeseniz de anonim kullanıcı ID'nizle birlikte saklanır.",
+          "Sunucumuz, anonim abonelik ID'niz altında bir kayıt tutar. Bu kayıtta RevenueCat'in bize bildirdiği abonelik durumu (plan, mağaza, ülke, başlangıç ve bitiş tarihleri, deneme, iptal, ödeme sorunu, iade ve abonelik için ödenen tutarlar) ile bir kullanım özeti bulunur. Aboneliğiniz ya da önceki ücretsiz planınız sürerken uygulama bu özeti sunucumuza gönderir: son üç günün her birinde kaç teklif ve fatura oluşturduğunuz ve kaç belge gönderdiğiniz, uygulamanın iOS'ta mı Android'de mi çalıştığı, uygulama sürümü ve uygulama dili. Sunucumuz ayrıca günde kaç taslak ve fiş tarama isteği yaptığınızı sayar. Giriş yaptıysanız kayıt hesabınızla eşlenir. Özet yalnız sayılardan oluşur; belgelerinizi, müşterilerinizi ya da belgelerinizdeki tutarları hiçbir zaman içermez.",
+          "Bu kaydı abonelik hizmetini yürütmek, destek taleplerini yanıtlamak ve Bidpad'in nasıl kullanıldığını anlamak için kullanırız; dayanağı meşru menfaatimizdir (KVKK md. 5/2-f, GDPR md. 6(1)(f)). Reklam için kullanılmaz ve kimseyle paylaşılmaz. support@puhuworks.com adresine yazarak istediğiniz zaman itiraz edebilirsiniz; bu durumda kullanımınızı saymayı bırakır ve elimizdeki sayıları sileriz."
         ]
       },
       {
@@ -119,7 +121,8 @@
         "p": [
           "Cihazınızdaki veriler, siz silene veya uygulamayı kaldırana kadar orada kalır. Eşitlenen veriler, hesabınızı silene kadar sunucumuzda kalır. Paylaşılan bir belge, siz bağlantısını kapatana kadar ve onu son güncellemenizden sonra en fazla 90 gün sunucumuzda kalır. Taslak hazırlama veya fiş tarama için gönderilen metin ve fotoğraflar tarafımızca saklanmaz.",
           "Bir arızadan sonra hizmeti geri getirebilmek için sunucumuzun her gece şifreli yedeği alınır. Bir kopya Almanya'daki sunucuda, bir kopya da Cloudflare'in Avrupa Birliği ile sınırlı depolama alanında tutulur. Sildiğiniz veriler bu yedeklerde en fazla 31 gün daha kalabilir; sonra yedeklerin kendisi silinir. Yedekleri yalnızca hizmeti geri getirmek için kullanırız.",
-          "RevenueCat'teki anonim abonelik kaydının silinmesini isterseniz bize e-posta gönderin. Mağaza faturalandırma kayıtları Apple'ın veya Google'ın yasal saklama sürelerine tabidir."
+          "RevenueCat'teki anonim abonelik kaydının silinmesini isterseniz bize e-posta gönderin. Mağaza faturalandırma kayıtları Apple'ın veya Google'ın yasal saklama sürelerine tabidir.",
+          "Günlük kullanım sayıları 400 gün, abonelik geçmişi iki yıl saklanır. Hesabınızı silerseniz hesabınıza bağlı kullanım sayıları silinir ve hesapla bağ kaldırılır. Sona ermiş bir aboneliğin kaydı, son hareketinden iki yıl sonra silinir."
         ]
       },
       {

@@ -14,7 +14,7 @@
     "description": "Bidpads integritetspolicy: vad appen lagrar på din enhet, vad som sparas på vår server när du loggar in eller delar en länk och vilka uppgifter som går till andra tjänster.",
     "kicker": "Integritet",
     "h1": "Bidpads integritetspolicy",
-    "updated": "Senast uppdaterad: 16 december 2026",
+    "updated": "Senast uppdaterad: 27 december 2026",
     "intro": "Den här policyn förklarar hur mobilappen Bidpad (iOS och Android), utvecklad av Puhu Software, hanterar personuppgifter, i enlighet med artikel 10 i den turkiska lagen om skydd av personuppgifter (KVKK) och artikel 13 i EU:s allmänna dataskyddsförordning (GDPR). I korthet: Bidpad fungerar på din enhet och kräver inget konto. Dina uppgifter lämnar din enhet endast när du loggar in för att synkronisera dem, när du ber Bidpad att ta fram ett utkast till en offert utifrån din röst eller ett foto, när du skannar ett kvitto, när du skapar en länk till ett dokument, eller när du själv delar ett dokument. Dina kunder, offerter, fakturor, utgifter och belopp delas aldrig med annonsörer.",
     "sections": [
       {
@@ -68,7 +68,9 @@
         "h": "Prenumerationer",
         "p": [
           "Betalningar för Bidpad Pro hanteras av Apple (App Store) eller Google (Google Play); dina kortuppgifter når oss aldrig.",
-          "För att kontrollera om din prenumeration är aktiv använder vi RevenueCat, Inc. (USA). RevenueCat får ett slumpmässigt genererat anonymt användar-ID, köp- och förnyelseinformation (produkt, datum, butikskvitto), enhetsplattform och land. Ditt namn, dina kunder och dina dokument skickas inte. Om du samtycker till annonsmätning får RevenueCat också Meta SDK:s installationsidentifierare för att kunna vidarebefordra händelser om provperiod och prenumeration till Meta; uppgiften om ditt val om annonsmätning sparas tillsammans med ditt anonyma användar-ID oavsett om du samtycker eller säger nej."
+          "För att kontrollera om din prenumeration är aktiv använder vi RevenueCat, Inc. (USA). RevenueCat får ett slumpmässigt genererat anonymt användar-ID, köp- och förnyelseinformation (produkt, datum, butikskvitto), enhetsplattform och land. Ditt namn, dina kunder och dina dokument skickas inte. Om du samtycker till annonsmätning får RevenueCat också Meta SDK:s installationsidentifierare för att kunna vidarebefordra händelser om provperiod och prenumeration till Meta; uppgiften om ditt val om annonsmätning sparas tillsammans med ditt anonyma användar-ID oavsett om du samtycker eller säger nej.",
+          "Vår server sparar en post under ditt anonyma prenumerations-ID. Den innehåller den prenumerationsstatus som RevenueCat rapporterar till oss (abonnemang, butik, land, start- och slutdatum, provperiod, uppsägning, betalningsproblem, återbetalning och de belopp som betalats för prenumerationen) och en användningsöversikt. Så länge din prenumeration eller ditt tidigare gratisabonnemang är aktivt skickar appen denna översikt till vår server: hur många offerter och fakturor du har skapat och hur många dokument du har skickat under var och en av de tre senaste dagarna, om appen körs på iOS eller Android, appversionen och appens språk. Vår server räknar också hur många utkast- och kvittoskanningsförfrågningar du gör per dag. Om du är inloggad kopplas posten till ditt konto. Översikten innehåller bara antal; den innehåller aldrig dina dokument, dina kunder eller beloppen i dina dokument.",
+          "Vi använder denna post för att tillhandahålla prenumerationstjänsten, besvara supportärenden och förstå hur Bidpad används, med stöd av vårt berättigade intresse (KVKK Art. 5/2-f, GDPR Art. 6(1)(f)). Den används inte för annonsering och delas inte med någon. Du kan när som helst invända genom att skriva till support@puhuworks.com; då slutar vi räkna din användning och raderar de antal vi har."
         ]
       },
       {
@@ -119,7 +121,8 @@
         "p": [
           "Uppgifter på din enhet finns kvar där tills du raderar dem eller tar bort appen. Synkroniserade uppgifter finns kvar på vår server tills du raderar ditt konto. Ett delat dokument finns kvar på vår server tills du stänger av dess länk, och som längst 90 dagar efter att du senast uppdaterade det. Text och foton som skickas för att ta fram utkast eller skanna kvitton lagras inte av oss.",
           "Vår server säkerhetskopieras varje natt i krypterad form så att vi kan återställa tjänsten efter ett fel. En kopia finns på servern i Tyskland och en i lagring hos Cloudflare som är begränsad till Europeiska unionen. Uppgifter som du raderar kan finnas kvar i dessa säkerhetskopior i högst 31 dagar; därefter raderas själva säkerhetskopiorna. Vi använder dem bara för att återställa tjänsten.",
-          "Om du vill att den anonyma prenumerationsposten hos RevenueCat ska raderas, mejla oss. Butikernas faktureringsuppgifter omfattas av Apples eller Googles lagstadgade lagringstider."
+          "Om du vill att den anonyma prenumerationsposten hos RevenueCat ska raderas, mejla oss. Butikernas faktureringsuppgifter omfattas av Apples eller Googles lagstadgade lagringstider.",
+          "De dagliga användningsantalen sparas i 400 dagar och prenumerationshistoriken i två år. Om du raderar ditt konto raderas de användningsantal som är kopplade till det och kopplingen till kontot tas bort. Posten för en avslutad prenumeration raderas två år efter den senaste aktiviteten."
         ]
       },
       {

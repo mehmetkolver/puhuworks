@@ -14,7 +14,7 @@
     "description": "Zásady ochrany osobních údajů aplikace Bidpad: co aplikace ukládá ve vašem zařízení, co se po přihlášení nebo při sdílení odkazu uchovává na našem serveru a která data putují do jiných služeb.",
     "kicker": "Soukromí",
     "h1": "Zásady ochrany osobních údajů Bidpad",
-    "updated": "Poslední aktualizace: 16. prosince 2026",
+    "updated": "Poslední aktualizace: 27. prosince 2026",
     "intro": "Tyto zásady vysvětlují, jak mobilní aplikace Bidpad (iOS a Android), kterou vyvinula Puhu Software, nakládá s osobními údaji, v souladu s článkem 10 tureckého zákona o ochraně osobních údajů (KVKK) a článkem 13 obecného nařízení EU o ochraně osobních údajů (GDPR). Stručně: Bidpad funguje ve vašem zařízení a nepotřebuje žádný účet. Vaše záznamy opouštějí vaše zařízení pouze tehdy, když se přihlásíte, abyste je synchronizovali, když Bidpad požádáte, aby z vašeho hlasu nebo z fotografie připravil návrh nabídky, když naskenujete účtenku, když vytvoříte odkaz na dokument, nebo když dokument sami sdílíte. Vaši zákazníci, nabídky, faktury, výdaje a částky nejsou nikdy sdíleny s inzerenty.",
     "sections": [
       {
@@ -68,7 +68,9 @@
         "h": "Předplatné",
         "p": [
           "Platby za Bidpad Pro zpracovává Apple (App Store) nebo Google (Google Play); údaje o vaší kartě se k nám nikdy nedostanou.",
-          "Ke kontrole, zda je vaše předplatné aktivní, používáme RevenueCat, Inc. (USA). RevenueCat obdrží náhodně vygenerované anonymní ID uživatele, informace o nákupu a obnovení (produkt, data, účtenka z obchodu), platformu zařízení a zemi. Vaše jméno, vaši zákazníci a vaše dokumenty se neodesílají. Pokud udělíte souhlas s měřením reklam, RevenueCat obdrží také instalační identifikátor Meta SDK, aby mohl společnosti Meta předávat události zkušebního období a předplatného; záznam o vaší volbě ohledně měření reklam se ukládá spolu s vaším anonymním ID uživatele bez ohledu na to, zda souhlas udělíte, nebo odmítnete."
+          "Ke kontrole, zda je vaše předplatné aktivní, používáme RevenueCat, Inc. (USA). RevenueCat obdrží náhodně vygenerované anonymní ID uživatele, informace o nákupu a obnovení (produkt, data, účtenka z obchodu), platformu zařízení a zemi. Vaše jméno, vaši zákazníci a vaše dokumenty se neodesílají. Pokud udělíte souhlas s měřením reklam, RevenueCat obdrží také instalační identifikátor Meta SDK, aby mohl společnosti Meta předávat události zkušebního období a předplatného; záznam o vaší volbě ohledně měření reklam se ukládá spolu s vaším anonymním ID uživatele bez ohledu na to, zda souhlas udělíte, nebo odmítnete.",
+          "Náš server uchovává záznam pod vaším anonymním ID předplatného. Obsahuje stav předplatného, který nám hlásí RevenueCat (tarif, obchod, země, datum začátku a konce, zkušební období, zrušení, problém s platbou, vrácení peněz a částky zaplacené za předplatné), a přehled používání. Dokud trvá vaše předplatné nebo váš dřívější bezplatný tarif, odesílá aplikace tento přehled na náš server: kolik nabídek a faktur jste vytvořili a kolik dokumentů jste odeslali v každém z posledních tří dnů, zda aplikace běží na iOS nebo Androidu, verzi aplikace a jazyk aplikace. Náš server také počítá, kolik požadavků na návrh a na skenování účtenek denně odešlete. Pokud jste přihlášeni, je záznam propojen s vaším účtem. Přehled obsahuje pouze počty; nikdy neobsahuje vaše dokumenty, vaše zákazníky ani částky ve vašich dokumentech.",
+          "Tento záznam používáme k provozování služby předplatného, k vyřizování žádostí o podporu a k pochopení toho, jak se Bidpad používá, na základě našeho oprávněného zájmu (KVKK čl. 5/2-f, GDPR čl. 6(1)(f)). Nepoužívá se k reklamě a s nikým se nesdílí. Kdykoli můžete vznést námitku napsáním na support@puhuworks.com; vaše používání pak přestaneme počítat a uložené počty smažeme."
         ]
       },
       {
@@ -119,7 +121,8 @@
         "p": [
           "Data ve vašem zařízení tam zůstávají, dokud je nesmažete nebo aplikaci neodeberete. Synchronizovaná data zůstávají na našem serveru, dokud nesmažete svůj účet. Sdílený dokument zůstává na našem serveru, dokud jeho odkaz nevypnete, a nejdéle 90 dní poté, co jste jej naposledy aktualizovali. Text a fotografie odeslané k přípravě návrhu nebo ke skenování účtenky neukládáme.",
           "Náš server se každou noc zálohuje v šifrované podobě, abychom mohli službu po výpadku obnovit. Jedna kopie je uložena na serveru v Německu a jedna v úložišti Cloudflare omezeném na Evropskou unii. Data, která smažete, mohou v těchto zálohách zůstat ještě nejvýše 31 dní; poté se smažou i samotné zálohy. Používáme je pouze k obnovení služby.",
-          "Pokud chcete, aby byl anonymní záznam o předplatném u RevenueCat smazán, napište nám e-mail. Fakturační záznamy obchodu podléhají zákonným dobám uchovávání platným pro Apple nebo Google."
+          "Pokud chcete, aby byl anonymní záznam o předplatném u RevenueCat smazán, napište nám e-mail. Fakturační záznamy obchodu podléhají zákonným dobám uchovávání platným pro Apple nebo Google.",
+          "Denní počty používání se uchovávají 400 dní a historie předplatného dva roky. Pokud smažete svůj účet, počty používání s ním propojené se smažou a propojení s účtem se odstraní. Záznam ukončeného předplatného se smaže dva roky po poslední aktivitě."
         ]
       },
       {

@@ -14,7 +14,7 @@
     "description": "Die Datenschutzerklärung von Bidpad: was die App auf Ihrem Gerät speichert, was auf unserem Server aufbewahrt wird, wenn Sie sich anmelden oder einen Link teilen, und welche Daten an andere Dienste gehen.",
     "kicker": "Datenschutz",
     "h1": "Datenschutzerklärung von Bidpad",
-    "updated": "Zuletzt aktualisiert: 16. Dezember 2026",
+    "updated": "Zuletzt aktualisiert: 27. Dezember 2026",
     "intro": "Diese Datenschutzerklärung erläutert, wie die von Puhu Software entwickelte mobile App Bidpad (iOS und Android) mit personenbezogenen Daten umgeht, im Einklang mit Artikel 10 des türkischen Gesetzes zum Schutz personenbezogener Daten (KVKK) und Artikel 13 der EU-Datenschutz-Grundverordnung (DSGVO). Kurz gesagt: Bidpad arbeitet auf Ihrem Gerät und benötigt kein Konto. Ihre Datensätze verlassen Ihr Gerät nur, wenn Sie sich anmelden, um sie abzugleichen, wenn Sie Bidpad bitten, aus Ihrer Sprache oder aus einem Foto ein Angebot zu entwerfen, wenn Sie einen Beleg scannen, wenn Sie einen Link zu einem Dokument erstellen oder wenn Sie selbst ein Dokument teilen. Ihre Kunden, Angebote, Rechnungen, Ausgaben und Beträge werden niemals an Werbetreibende weitergegeben.",
     "sections": [
       {
@@ -68,7 +68,9 @@
         "h": "Abonnements",
         "p": [
           "Zahlungen für Bidpad Pro werden von Apple (App Store) oder Google (Google Play) abgewickelt; Ihre Kartendaten erreichen uns nie.",
-          "Um zu prüfen, ob Ihr Abonnement aktiv ist, nutzen wir RevenueCat, Inc. (USA). RevenueCat erhält eine zufällig erzeugte anonyme Nutzer-ID, Kauf- und Verlängerungsinformationen (Produkt, Datumsangaben, Store-Beleg), die Geräteplattform und das Land. Ihr Name, Ihre Kunden und Ihre Dokumente werden nicht gesendet. Wenn Sie in die Werbemessung einwilligen, erhält RevenueCat außerdem die Installationskennung des Meta SDK, damit es Ereignisse zu Probezeitraum und Abonnement an Meta weiterleiten kann; der Nachweis Ihrer Wahl zur Werbemessung wird mit Ihrer anonymen Nutzer-ID gespeichert, unabhängig davon, ob Sie einwilligen oder ablehnen."
+          "Um zu prüfen, ob Ihr Abonnement aktiv ist, nutzen wir RevenueCat, Inc. (USA). RevenueCat erhält eine zufällig erzeugte anonyme Nutzer-ID, Kauf- und Verlängerungsinformationen (Produkt, Datumsangaben, Store-Beleg), die Geräteplattform und das Land. Ihr Name, Ihre Kunden und Ihre Dokumente werden nicht gesendet. Wenn Sie in die Werbemessung einwilligen, erhält RevenueCat außerdem die Installationskennung des Meta SDK, damit es Ereignisse zu Probezeitraum und Abonnement an Meta weiterleiten kann; der Nachweis Ihrer Wahl zur Werbemessung wird mit Ihrer anonymen Nutzer-ID gespeichert, unabhängig davon, ob Sie einwilligen oder ablehnen.",
+          "Unser Server führt unter Ihrer anonymen Abonnement-ID einen Datensatz. Er enthält den Abonnementstatus, den RevenueCat uns meldet (Tarif, Store, Land, Beginn und Ende, Testphase, Kündigung, Zahlungsproblem, Erstattung und die für das Abonnement gezahlten Beträge), sowie eine Nutzungsübersicht. Solange Ihr Abonnement oder Ihr früherer kostenloser Tarif läuft, sendet die App diese Übersicht an unseren Server: wie viele Angebote und Rechnungen Sie an jedem der letzten drei Tage erstellt und wie viele Dokumente Sie gesendet haben, ob die App unter iOS oder Android läuft, die App-Version und die App-Sprache. Unser Server zählt außerdem, wie viele Entwurfs- und Belegscan-Anfragen Sie pro Tag stellen. Wenn Sie angemeldet sind, wird der Datensatz mit Ihrem Konto verknüpft. Die Übersicht besteht nur aus Zahlen; sie enthält niemals Ihre Dokumente, Ihre Kunden oder die Beträge in Ihren Dokumenten.",
+          "Wir nutzen diesen Datensatz, um den Abonnementdienst zu betreiben, Supportanfragen zu beantworten und zu verstehen, wie Bidpad genutzt wird; dies beruht auf unserem berechtigten Interesse (KVKK Art. 5/2-f, DSGVO Art. 6(1)(f)). Er wird nicht für Werbung verwendet und an niemanden weitergegeben. Sie können jederzeit widersprechen, indem Sie an support@puhuworks.com schreiben; wir zählen Ihre Nutzung dann nicht mehr und löschen die vorhandenen Zahlen."
         ]
       },
       {
@@ -119,7 +121,8 @@
         "p": [
           "Daten auf Ihrem Gerät bleiben dort, bis Sie sie löschen oder die App entfernen. Abgeglichene Daten bleiben auf unserem Server, bis Sie Ihr Konto löschen. Ein geteiltes Dokument bleibt auf unserem Server, bis Sie seinen Link deaktivieren, und höchstens 90 Tage, nachdem Sie es zuletzt aktualisiert haben. Texte und Fotos, die zum Entwerfen oder zum Scannen von Belegen gesendet werden, werden von uns nicht gespeichert.",
           "Unser Server wird jede Nacht verschlüsselt gesichert, damit wir den Dienst nach einem Ausfall wiederherstellen können. Eine Kopie liegt auf dem Server in Deutschland, eine weitere in einem auf die Europäische Union beschränkten Speicher von Cloudflare. Daten, die Sie löschen, können in diesen Sicherungen noch bis zu 31 Tage enthalten sein; danach werden die Sicherungen selbst gelöscht. Wir verwenden sie nur, um den Dienst wiederherzustellen.",
-          "Wenn Sie möchten, dass der anonyme Abonnementdatensatz bei RevenueCat gelöscht wird, schreiben Sie uns eine E-Mail. Abrechnungsunterlagen der Stores unterliegen den gesetzlichen Aufbewahrungsfristen von Apple oder Google."
+          "Wenn Sie möchten, dass der anonyme Abonnementdatensatz bei RevenueCat gelöscht wird, schreiben Sie uns eine E-Mail. Abrechnungsunterlagen der Stores unterliegen den gesetzlichen Aufbewahrungsfristen von Apple oder Google.",
+          "Die täglichen Nutzungszahlen werden 400 Tage und der Abonnementverlauf zwei Jahre aufbewahrt. Wenn Sie Ihr Konto löschen, werden die damit verknüpften Nutzungszahlen gelöscht und die Verknüpfung mit dem Konto wird entfernt. Der Datensatz eines beendeten Abonnements wird zwei Jahre nach der letzten Aktivität gelöscht."
         ]
       },
       {

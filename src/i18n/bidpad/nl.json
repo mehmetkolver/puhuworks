@@ -14,7 +14,7 @@
     "description": "Het privacybeleid van Bidpad: wat de app op uw apparaat opslaat, wat op onze server wordt bewaard wanneer u inlogt of een link deelt, en welke gegevens naar andere diensten gaan.",
     "kicker": "Privacy",
     "h1": "Privacybeleid van Bidpad",
-    "updated": "Laatst bijgewerkt: 16 december 2026",
+    "updated": "Laatst bijgewerkt: 27 december 2026",
     "intro": "Dit beleid legt uit hoe de mobiele app Bidpad (iOS en Android), ontwikkeld door Puhu Software, omgaat met persoonsgegevens, in overeenstemming met artikel 10 van de Turkse wet op de bescherming van persoonsgegevens (KVKK) en artikel 13 van de Algemene Verordening Gegevensbescherming van de EU (AVG). Kort gezegd: Bidpad werkt op uw apparaat en heeft geen account nodig. Uw gegevens verlaten uw apparaat alleen wanneer u inlogt om ze te synchroniseren, wanneer u Bidpad vraagt een offerte op te stellen op basis van uw stem of een foto, wanneer u een bon scant, wanneer u een link naar een document maakt, of wanneer u zelf een document deelt. Uw klanten, offertes, facturen, uitgaven en bedragen worden nooit gedeeld met adverteerders.",
     "sections": [
       {
@@ -68,7 +68,9 @@
         "h": "Abonnementen",
         "p": [
           "Betalingen voor Bidpad Pro worden afgehandeld door Apple (App Store) of Google (Google Play); uw kaartgegevens bereiken ons nooit.",
-          "Om te controleren of uw abonnement actief is, gebruiken wij RevenueCat, Inc. (VS). RevenueCat ontvangt een willekeurig gegenereerde anonieme gebruikers-ID, aankoop- en verlengingsgegevens (product, datums, aankoopbewijs van de winkel), het platform van het apparaat en het land. Uw naam, uw klanten en uw documenten worden niet verzonden. Als u toestemming geeft voor advertentiemeting, ontvangt RevenueCat ook de installatie-identificatie van de Meta SDK, zodat het gebeurtenissen rond proefperiode en abonnement naar Meta kan doorsturen; de registratie van uw keuze over advertentiemeting wordt bij uw anonieme gebruikers-ID bewaard, of u nu toestemming geeft of weigert."
+          "Om te controleren of uw abonnement actief is, gebruiken wij RevenueCat, Inc. (VS). RevenueCat ontvangt een willekeurig gegenereerde anonieme gebruikers-ID, aankoop- en verlengingsgegevens (product, datums, aankoopbewijs van de winkel), het platform van het apparaat en het land. Uw naam, uw klanten en uw documenten worden niet verzonden. Als u toestemming geeft voor advertentiemeting, ontvangt RevenueCat ook de installatie-identificatie van de Meta SDK, zodat het gebeurtenissen rond proefperiode en abonnement naar Meta kan doorsturen; de registratie van uw keuze over advertentiemeting wordt bij uw anonieme gebruikers-ID bewaard, of u nu toestemming geeft of weigert.",
+          "Onze server bewaart een record bij uw anonieme abonnements-ID. Het bevat de abonnementsstatus die RevenueCat ons meldt (abonnement, winkel, land, begin- en einddatum, proefperiode, opzegging, betalingsprobleem, terugbetaling en de voor het abonnement betaalde bedragen) en een gebruiksoverzicht. Zolang uw abonnement of uw eerdere gratis abonnement loopt, stuurt de app dit overzicht naar onze server: hoeveel offertes en facturen u op elk van de laatste drie dagen hebt gemaakt en hoeveel documenten u hebt verzonden, of de app op iOS of Android draait, de appversie en de taal van de app. Onze server telt ook hoeveel concept- en bonscanverzoeken u per dag doet. Als u bent ingelogd, wordt het record aan uw account gekoppeld. Het overzicht bevat alleen aantallen; het bevat nooit uw documenten, uw klanten of de bedragen in uw documenten.",
+          "Wij gebruiken dit record om de abonnementsdienst te leveren, ondersteuningsvragen te beantwoorden en te begrijpen hoe Bidpad wordt gebruikt, op basis van ons gerechtvaardigd belang (KVKK Art. 5/2-f, AVG Art. 6(1)(f)). Het wordt niet voor reclame gebruikt en met niemand gedeeld. U kunt op elk moment bezwaar maken door te schrijven naar support@puhuworks.com; wij stoppen dan met het tellen van uw gebruik en verwijderen de aantallen die wij hebben."
         ]
       },
       {
@@ -119,7 +121,8 @@
         "p": [
           "Gegevens op uw apparaat blijven daar totdat u ze verwijdert of de app verwijdert. Gesynchroniseerde gegevens blijven op onze server totdat u uw account verwijdert. Een gedeeld document blijft op onze server totdat u de link ervan uitschakelt, en ten hoogste 90 dagen nadat u het voor het laatst hebt bijgewerkt. Tekst en foto's die voor het opstellen of voor het scannen van bonnen worden verzonden, worden door ons niet opgeslagen.",
           "Van onze server wordt elke nacht een versleutelde back-up gemaakt, zodat we de dienst na een storing kunnen herstellen. Eén kopie staat op de server in Duitsland en één in opslag van Cloudflare die tot de Europese Unie is beperkt. Gegevens die u verwijdert, kunnen nog maximaal 31 dagen in deze back-ups staan; daarna worden de back-ups zelf verwijderd. We gebruiken ze alleen om de dienst te herstellen.",
-          "Als u wilt dat het anonieme abonnementsrecord bij RevenueCat wordt verwijderd, stuur ons dan een e-mail. Factureringsgegevens van de winkels vallen onder de wettelijke bewaartermijnen van Apple of Google."
+          "Als u wilt dat het anonieme abonnementsrecord bij RevenueCat wordt verwijderd, stuur ons dan een e-mail. Factureringsgegevens van de winkels vallen onder de wettelijke bewaartermijnen van Apple of Google.",
+          "De dagelijkse gebruiksaantallen worden 400 dagen bewaard en de abonnementsgeschiedenis twee jaar. Als u uw account verwijdert, worden de daaraan gekoppelde gebruiksaantallen verwijderd en wordt de koppeling met het account opgeheven. Het record van een beëindigd abonnement wordt twee jaar na de laatste activiteit verwijderd."
         ]
       },
       {

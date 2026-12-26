@@ -14,7 +14,7 @@
     "description": "A política de privacidade do Bidpad: o que o aplicativo armazena no seu dispositivo, o que fica guardado no nosso servidor quando você entra na conta ou compartilha um link e quais dados vão para outros serviços.",
     "kicker": "Privacidade",
     "h1": "Política de privacidade do Bidpad",
-    "updated": "Última atualização: 16 de dezembro de 2026",
+    "updated": "Última atualização: 27 de dezembro de 2026",
     "intro": "Esta política explica como o aplicativo móvel Bidpad (iOS e Android), desenvolvido pela Puhu Software, trata dados pessoais, em conformidade com o artigo 10 da Lei turca de Proteção de Dados Pessoais (KVKK) e o artigo 13 do Regulamento Geral sobre a Proteção de Dados da UE (RGPD). Em resumo: o Bidpad funciona no seu dispositivo e não precisa de conta. Seus registros só saem do seu dispositivo quando você entra na conta para sincronizá-los, quando pede ao Bidpad que elabore um orçamento a partir da sua voz ou de uma foto, quando escaneia um recibo, quando cria um link para um documento, ou quando você mesmo compartilha um documento. Seus clientes, orçamentos, faturas, despesas e valores nunca são compartilhados com anunciantes.",
     "sections": [
       {
@@ -68,7 +68,9 @@
         "h": "Assinaturas",
         "p": [
           "Os pagamentos do Bidpad Pro são processados pela Apple (App Store) ou pelo Google (Google Play); os dados do seu cartão nunca chegam até nós.",
-          "Para verificar se a sua assinatura está ativa, usamos a RevenueCat, Inc. (EUA). A RevenueCat recebe um ID de usuário anônimo gerado aleatoriamente, informações de compra e renovação (produto, datas, recibo da loja), a plataforma do dispositivo e o país. Seu nome, seus clientes e seus documentos não são enviados. Se você consentir com a medição de anúncios, a RevenueCat também recebe o identificador de instalação do Meta SDK para poder encaminhar à Meta os eventos de teste e de assinatura; o registro da sua escolha sobre a medição de anúncios fica guardado com o seu ID de usuário anônimo, quer você consinta, quer recuse."
+          "Para verificar se a sua assinatura está ativa, usamos a RevenueCat, Inc. (EUA). A RevenueCat recebe um ID de usuário anônimo gerado aleatoriamente, informações de compra e renovação (produto, datas, recibo da loja), a plataforma do dispositivo e o país. Seu nome, seus clientes e seus documentos não são enviados. Se você consentir com a medição de anúncios, a RevenueCat também recebe o identificador de instalação do Meta SDK para poder encaminhar à Meta os eventos de teste e de assinatura; o registro da sua escolha sobre a medição de anúncios fica guardado com o seu ID de usuário anônimo, quer você consinta, quer recuse.",
+          "Nosso servidor mantém um registro associado ao seu ID de assinatura anônimo. Ele contém o status da assinatura que a RevenueCat nos informa (plano, loja, país, datas de início e de término, teste, cancelamento, problema de cobrança, reembolso e os valores pagos pela assinatura) e um resumo de uso. Enquanto a sua assinatura ou o seu plano grátis anterior estiver ativo, o aplicativo envia esse resumo ao nosso servidor: quantos orçamentos e faturas você criou e quantos documentos enviou em cada um dos últimos três dias, se o aplicativo roda no iOS ou no Android, a versão do aplicativo e o idioma do aplicativo. Nosso servidor também conta quantas solicitações de rascunho e de escaneamento de recibos você faz por dia. Se você estiver conectado à sua conta, o registro é vinculado a ela. O resumo contém apenas números; ele nunca contém seus documentos, seus clientes nem os valores dos seus documentos.",
+          "Usamos esse registro para operar o serviço de assinatura, responder a pedidos de suporte e entender como o Bidpad é usado, com base no nosso interesse legítimo (KVKK Art. 5/2-f, RGPD Art. 6(1)(f)). Ele não é usado para publicidade e não é compartilhado com ninguém. Você pode se opor a qualquer momento escrevendo para support@puhuworks.com; nesse caso, deixamos de contar o seu uso e excluímos as contagens que temos."
         ]
       },
       {
@@ -119,7 +121,8 @@
         "p": [
           "Os dados no seu dispositivo permanecem nele até que você os exclua ou remova o aplicativo. Os dados sincronizados permanecem no nosso servidor até que você exclua a sua conta. Um documento compartilhado permanece no nosso servidor até que você desative o link dele, e por no máximo 90 dias depois da última vez que você o atualizou. Textos e fotos enviados para a elaboração de rascunhos ou para o escaneamento de recibos não são armazenados por nós.",
           "Todas as noites é feito um backup criptografado do nosso servidor, para podermos restaurar o serviço depois de uma falha. Uma cópia fica no servidor na Alemanha e outra em um armazenamento da Cloudflare restrito à União Europeia. Os dados que você excluir podem permanecer nesses backups por até 31 dias; depois disso, os próprios backups são excluídos. Nós os usamos apenas para restaurar o serviço.",
-          "Se você quiser que o registro anônimo de assinatura na RevenueCat seja excluído, envie um e-mail para nós. Os registros de cobrança das lojas estão sujeitos aos prazos legais de retenção da Apple ou do Google."
+          "Se você quiser que o registro anônimo de assinatura na RevenueCat seja excluído, envie um e-mail para nós. Os registros de cobrança das lojas estão sujeitos aos prazos legais de retenção da Apple ou do Google.",
+          "As contagens diárias de uso são mantidas por 400 dias e o histórico da assinatura por dois anos. Se você excluir a sua conta, as contagens de uso vinculadas a ela são excluídas e o vínculo com a conta é removido. O registro de uma assinatura encerrada é excluído dois anos após a última atividade."
         ]
       },
       {

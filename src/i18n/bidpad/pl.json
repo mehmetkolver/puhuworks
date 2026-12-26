@@ -14,7 +14,7 @@
     "description": "Polityka prywatności Bidpad: co aplikacja przechowuje na Państwa urządzeniu, co jest przechowywane na naszym serwerze po zalogowaniu lub udostępnieniu linku i które dane trafiają do innych usług.",
     "kicker": "Prywatność",
     "h1": "Polityka prywatności Bidpad",
-    "updated": "Ostatnia aktualizacja: 16 grudnia 2026 r.",
+    "updated": "Ostatnia aktualizacja: 27 grudnia 2026 r.",
     "intro": "Niniejsza polityka wyjaśnia, w jaki sposób aplikacja mobilna Bidpad (iOS i Android), opracowana przez Puhu Software, postępuje z danymi osobowymi, zgodnie z art. 10 tureckiej ustawy o ochronie danych osobowych (KVKK) oraz art. 13 ogólnego rozporządzenia UE o ochronie danych (RODO, ang. GDPR). W skrócie: Bidpad działa na Państwa urządzeniu i nie wymaga konta. Państwa zapisy opuszczają urządzenie tylko wtedy, gdy logują się Państwo, aby je zsynchronizować, gdy proszą Państwo Bidpad o przygotowanie projektu wyceny na podstawie głosu lub zdjęcia, gdy skanują Państwo paragon, gdy tworzą Państwo link do dokumentu albo gdy sami udostępniają Państwo dokument. Państwa klienci, wyceny, faktury, wydatki i kwoty nigdy nie są udostępniane reklamodawcom.",
     "sections": [
       {
@@ -68,7 +68,9 @@
         "h": "Subskrypcje",
         "p": [
           "Płatności za Bidpad Pro są obsługiwane przez Apple (App Store) lub Google (Google Play); dane Państwa karty nigdy do nas nie trafiają.",
-          "Aby sprawdzić, czy Państwa subskrypcja jest aktywna, korzystamy z RevenueCat, Inc. (USA). RevenueCat otrzymuje losowo wygenerowany anonimowy ID użytkownika, informacje o zakupie i odnowieniu (produkt, daty, potwierdzenie ze sklepu), platformę urządzenia i kraj. Państwa imię i nazwisko, Państwa klienci i Państwa dokumenty nie są wysyłane. Jeśli wyrażą Państwo zgodę na pomiar reklam, RevenueCat otrzymuje także identyfikator instalacji Meta SDK, aby móc przekazywać do Meta zdarzenia dotyczące okresu próbnego i subskrypcji; zapis Państwa wyboru dotyczącego pomiaru reklam jest przechowywany razem z Państwa anonimowym ID użytkownika niezależnie od tego, czy wyrażą Państwo zgodę, czy odmówią."
+          "Aby sprawdzić, czy Państwa subskrypcja jest aktywna, korzystamy z RevenueCat, Inc. (USA). RevenueCat otrzymuje losowo wygenerowany anonimowy ID użytkownika, informacje o zakupie i odnowieniu (produkt, daty, potwierdzenie ze sklepu), platformę urządzenia i kraj. Państwa imię i nazwisko, Państwa klienci i Państwa dokumenty nie są wysyłane. Jeśli wyrażą Państwo zgodę na pomiar reklam, RevenueCat otrzymuje także identyfikator instalacji Meta SDK, aby móc przekazywać do Meta zdarzenia dotyczące okresu próbnego i subskrypcji; zapis Państwa wyboru dotyczącego pomiaru reklam jest przechowywany razem z Państwa anonimowym ID użytkownika niezależnie od tego, czy wyrażą Państwo zgodę, czy odmówią.",
+          "Nasz serwer przechowuje rekord powiązany z Państwa anonimowym ID subskrypcji. Zawiera on status subskrypcji przekazywany nam przez RevenueCat (plan, sklep, kraj, daty rozpoczęcia i zakończenia, okres próbny, anulowanie, problem z płatnością, zwrot oraz kwoty zapłacone za subskrypcję) oraz podsumowanie użycia. Dopóki Państwa subskrypcja lub wcześniejszy bezpłatny plan są aktywne, aplikacja wysyła to podsumowanie na nasz serwer: ile wycen i faktur Państwo utworzyli i ile dokumentów Państwo wysłali w każdym z trzech ostatnich dni, czy aplikacja działa w systemie iOS czy Android, wersję aplikacji i język aplikacji. Nasz serwer liczy także, ile żądań przygotowania szkicu i skanowania paragonów wysyłają Państwo dziennie. Jeśli są Państwo zalogowani, rekord jest powiązany z Państwa kontem. Podsumowanie zawiera wyłącznie liczby; nigdy nie zawiera Państwa dokumentów, Państwa klientów ani kwot z Państwa dokumentów.",
+          "Używamy tego rekordu, aby świadczyć usługę subskrypcji, odpowiadać na zgłoszenia do pomocy technicznej i rozumieć, jak używana jest aplikacja Bidpad, na podstawie naszego prawnie uzasadnionego interesu (KVKK art. 5/2-f, RODO art. 6(1)(f)). Nie jest on używany do celów reklamowych ani nikomu udostępniany. Mogą Państwo w każdej chwili wnieść sprzeciw, pisząc na adres support@puhuworks.com; przestajemy wtedy liczyć Państwa użycie i usuwamy posiadane liczby."
         ]
       },
       {
@@ -119,7 +121,8 @@
         "p": [
           "Dane na Państwa urządzeniu pozostają na nim do czasu, aż je Państwo usuną lub usuną aplikację. Zsynchronizowane dane pozostają na naszym serwerze do czasu, aż usuną Państwo swoje konto. Udostępniony dokument pozostaje na naszym serwerze do czasu, aż wyłączą Państwo jego link, i nie dłużej niż 90 dni od jego ostatniej aktualizacji przez Państwa. Tekst i zdjęcia wysyłane w celu przygotowania projektu lub zeskanowania paragonu nie są przez nas przechowywane.",
           "Każdej nocy tworzona jest zaszyfrowana kopia zapasowa naszego serwera, abyśmy mogli przywrócić usługę po awarii. Jedna kopia znajduje się na serwerze w Niemczech, a druga w magazynie danych Cloudflare ograniczonym do Unii Europejskiej. Dane, które Państwo usuną, mogą pozostać w tych kopiach zapasowych do 31 dni; potem same kopie zapasowe są usuwane. Używamy ich wyłącznie do przywrócenia usługi.",
-          "Jeśli chcą Państwo, aby anonimowy rekord subskrypcji w RevenueCat został usunięty, prosimy o wiadomość e-mail. Rejestry rozliczeń sklepu podlegają prawnym okresom przechowywania obowiązującym Apple lub Google."
+          "Jeśli chcą Państwo, aby anonimowy rekord subskrypcji w RevenueCat został usunięty, prosimy o wiadomość e-mail. Rejestry rozliczeń sklepu podlegają prawnym okresom przechowywania obowiązującym Apple lub Google.",
+          "Dzienne liczby użycia są przechowywane przez 400 dni, a historia subskrypcji przez dwa lata. Jeśli usuną Państwo konto, powiązane z nim liczby użycia zostaną usunięte, a powiązanie z kontem zostanie zniesione. Rekord zakończonej subskrypcji jest usuwany dwa lata po ostatniej aktywności."
         ]
       },
       {
