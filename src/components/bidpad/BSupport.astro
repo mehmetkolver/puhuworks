@@ -1,7 +1,7 @@
 ---
 /** Bidpad destek: iletişim ve sık sorulan sorular (details/summary, JavaScript'siz). */
 import Icon from '../Icon.astro';
-import { getB, COMPANY } from '../../i18n/bidpad';
+import { getB, SUPPORT_EMAIL } from '../../i18n/bidpad';
 interface Props { lang: string }
 const { lang } = Astro.props;
 const S = getB(lang).support;
@@ -12,7 +12,7 @@ const S = getB(lang).support;
   <p class="pw-lead">{S.intro}</p>
   <section class="legal__section">
     <h2>{S.contactHead}</h2>
-    <p class="k-contact"><Icon name="mail" size={20} /> {S.contactText} <a href={`mailto:${COMPANY.email}?subject=Bidpad`}>{COMPANY.email}</a></p>
+    <p class="k-contact"><Icon name="mail" size={20} /> {S.contactText} <a href={`mailto:${SUPPORT_EMAIL}?subject=Bidpad`}>{SUPPORT_EMAIL}</a></p>
   </section>
   <section class="legal__section">
     <h2>{S.faqHead}</h2>

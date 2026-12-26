@@ -10,6 +10,12 @@ import { COMPANY } from '../legal';
 
 export { COMPANY };
 
+/**
+ * Bidpad'in destek adresi: uygulamadaki ve mağaza kayıtlarındaki adresle aynı (support@puhusoftware.com).
+ * Sitenin künyesindeki adres farklı olduğu için, Repmore'daki gibi (src/i18n/repmore) burada ayrı tutulur.
+ */
+export const SUPPORT_EMAIL = 'support@puhusoftware.com';
+
 export interface BSection { h: string; p?: string[]; list?: string[]; company?: boolean }
 export interface BDict {
   nav: { privacy: string; terms: string; support: string; language: string; skip: string; updated: string; contact: string; copy: string };
@@ -63,7 +69,7 @@ const COMPANY_LABELS: Record<string, [string, string, string]> = {
 };
 export function companyLines(lang: string): string[] {
   const [a, t, e] = COMPANY_LABELS[lang] ?? COMPANY_LABELS.en;
-  return [COMPANY.name, `${a}: ${COMPANY.address}`, `${t}: ${COMPANY.taxOffice}, ${COMPANY.taxNo}`, `${e}: ${COMPANY.email}`];
+  return [COMPANY.name, `${a}: ${COMPANY.address}`, `${t}: ${COMPANY.taxOffice}, ${COMPANY.taxNo}`, `${e}: ${SUPPORT_EMAIL}`];
 }
 
 /** Apple Standart EULA (abonelik koşullarında bağlantı verilir). */
