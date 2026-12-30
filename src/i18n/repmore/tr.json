@@ -190,7 +190,7 @@
         "h": "Repmore Pro",
         "list": [
           "1.2 sürümünden itibaren Repmore'u kullanmak için bütün özellikleri içeren Repmore Pro gerekir. Ücretsiz planı telefonunda 1.2 sürümünden önce kullandıysan o telefonda sürer: antrenman kaydı, egzersiz kütüphanesi, dinlenme sayacı, plaka hesaplayıcı, kişisel rekorlar ve en fazla üç rutin. Yedek dosyası almak ve geri yüklemek herkese ücretsizdir.",
-          "Repmore Pro aylık abonelik ve yıllık abonelik olarak sunulur. Güncel fiyatlar uygulamada ve mağazada yerel para biriminle gösterilir. Yıllık plan, yeni aboneler için 3 günlük ücretsiz deneme süresiyle başlayabilir; deneme süresi bitmeden iptal etmezsen planın ücreti tahsil edilir.",
+          "1.2.1 sürümünden itibaren yeni kullanıcılar 3 gün boyunca bütün özellikleri ödeme kartı vermeden ücretsiz kullanabilir; bu günler bitince ücret alınmaz. Repmore Pro aylık abonelik ve yıllık abonelik olarak sunulur. Güncel fiyatlar uygulamada ve mağazada yerel para biriminle gösterilir. Yıllık plan, yeni aboneler için 3 günlük ücretsiz deneme süresiyle başlayabilir; deneme süresi bitmeden iptal etmezsen planın ücreti tahsil edilir.",
           "Ödeme, satın alma onaylandığında Apple Hesabından veya Google hesabından tahsil edilir. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmediği sürece otomatik olarak yenilenir.",
           "Aboneliğini App Store veya Google Play abonelik ayarlarından yönetebilir ve iptal edebilirsin. İadeler mağazanın kurallarına tabidir ve mağaza üzerinden talep edilir."
         ]
@@ -246,7 +246,7 @@
       {
         "q": "Repmore ücretsiz mi?",
         "a": [
-          "Yeni aboneysen yıllık planda 3 günlük ücretsiz denemeyle başlayabilirsin. Sonrasında Repmore aylık ya da yıllık abonelik ister; ikisi de bütün özellikleri içerir. Ücretsiz planı telefonunda 1.2 sürümünden önce kullandıysan o telefonda sürer. Yedek dosyası almak ve geri yüklemek her zaman ücretsizdir."
+          "1.2.1 sürümünden itibaren yeni kullanıcılar 3 gün boyunca bütün özellikleri ödeme kartı vermeden ücretsiz kullanabilir; bu günler bitince ücret alınmaz. Yeni aboneysen yıllık planda 3 günlük ücretsiz denemeyle başlayabilirsin. Sonrasında Repmore aylık ya da yıllık abonelik ister; ikisi de bütün özellikleri içerir. Ücretsiz planı telefonunda 1.2 sürümünden önce kullandıysan o telefonda sürer. Yedek dosyası almak ve geri yüklemek her zaman ücretsizdir."
         ]
       },
       {

@@ -190,7 +190,7 @@
         "h": "Repmore Pro",
         "list": [
           "Od verzije 1.2 za korištenje aplikacije Repmore potreban je Repmore Pro, koji uključuje sve značajke. Ako si besplatni plan na svom mobitelu koristio/la prije verzije 1.2, zadržavaš ga na tom mobitelu: bilježenje treninga, biblioteka vježbi, mjerač odmora, kalkulator ploča, osobni rekordi i do tri rutine. Spremanje i vraćanje datoteke sigurnosne kopije besplatno je za sve.",
-          "Repmore Pro nudi se kao mjesečna pretplata i godišnja pretplata. Trenutačne cijene prikazane su u aplikaciji i u trgovini u tvojoj lokalnoj valuti. Godišnji plan može za nove pretplatnike započeti besplatnim probnim razdobljem od 3 dana; ako ne otkažeš prije isteka probnog razdoblja, plan se naplaćuje.",
+          "Od verzije 1.2.1 novi korisnici mogu 3 dana besplatno koristiti sve značajke bez platne kartice; po isteku tih dana ništa se ne naplaćuje. Repmore Pro nudi se kao mjesečna pretplata i godišnja pretplata. Trenutačne cijene prikazane su u aplikaciji i u trgovini u tvojoj lokalnoj valuti. Godišnji plan može za nove pretplatnike započeti besplatnim probnim razdobljem od 3 dana; ako ne otkažeš prije isteka probnog razdoblja, plan se naplaćuje.",
           "Plaćanje se pri potvrdi kupnje naplaćuje putem tvog Apple računa ili Google računa. Pretplate se automatski obnavljaju ako se ne otkažu najmanje 24 sata prije kraja tekućeg razdoblja.",
           "Pretplatom možeš upravljati i otkazati je u postavkama pretplata u trgovini App Store ili Google Play. Povrati novca slijede pravila trgovine i traže se putem trgovine."
         ]
@@ -246,7 +246,7 @@
       {
         "q": "Je li Repmore besplatan?",
         "a": [
-          "Kao novi pretplatnik možeš na godišnjem planu započeti besplatnim probnim razdobljem od 3 dana. Nakon toga Repmore treba mjesečnu ili godišnju pretplatu; obje uključuju sve značajke. Ako si besplatni plan na svom mobitelu koristio/la prije verzije 1.2, zadržavaš ga na tom mobitelu. Spremanje i vraćanje datoteke sigurnosne kopije uvijek je besplatno."
+          "Od verzije 1.2.1 novi korisnici mogu 3 dana besplatno koristiti sve značajke bez platne kartice; po isteku tih dana ništa se ne naplaćuje. Kao novi pretplatnik možeš na godišnjem planu započeti besplatnim probnim razdobljem od 3 dana. Nakon toga Repmore treba mjesečnu ili godišnju pretplatu; obje uključuju sve značajke. Ako si besplatni plan na svom mobitelu koristio/la prije verzije 1.2, zadržavaš ga na tom mobitelu. Spremanje i vraćanje datoteke sigurnosne kopije uvijek je besplatno."
         ]
       },
       {

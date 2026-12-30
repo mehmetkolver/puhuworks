@@ -190,7 +190,7 @@
         "h": "Repmore Pro",
         "list": [
           "Od verze 1.2 vyžaduje používání aplikace Repmore předplatné Repmore Pro, které obsahuje všechny funkce. Pokud jsi bezplatný tarif používal(a) ve svém telefonu už před verzí 1.2, v tomto telefonu ti zůstane: zapisování tréninků, knihovna cviků, časovač odpočinku, kalkulačka kotoučů, osobní rekordy a až tři rutiny. Uložení a obnovení záložního souboru je zdarma pro všechny.",
-          "Repmore Pro se nabízí jako měsíční předplatné a roční předplatné. Aktuální ceny se zobrazují v aplikaci a v obchodě ve tvé místní měně. Roční tarif může pro nové předplatitele začínat 3denním bezplatným zkušebním obdobím; pokud ho nezrušíš před koncem zkušebního období, bude tarif naúčtován.",
+          "Od verze 1.2.1 mohou noví uživatelé používat všechny funkce 3 dny zdarma bez platební karty; po skončení těchto dnů se nic neúčtuje. Repmore Pro se nabízí jako měsíční předplatné a roční předplatné. Aktuální ceny se zobrazují v aplikaci a v obchodě ve tvé místní měně. Roční tarif může pro nové předplatitele začínat 3denním bezplatným zkušebním obdobím; pokud ho nezrušíš před koncem zkušebního období, bude tarif naúčtován.",
           "Platba je při potvrzení nákupu stržena z tvého účtu Apple nebo účtu Google. Předplatné se automaticky obnovuje, pokud není zrušeno nejméně 24 hodin před koncem aktuálního období.",
           "Předplatné můžeš spravovat a zrušit v nastavení předplatného v App Store nebo Google Play. Vrácení peněz se řídí pravidly obchodu a žádá se o ně prostřednictvím obchodu."
         ]
@@ -246,7 +246,7 @@
       {
         "q": "Je Repmore zdarma?",
         "a": [
-          "Jako nový předplatitel můžeš u ročního tarifu začít 3denním bezplatným zkušebním obdobím. Potom Repmore vyžaduje měsíční nebo roční předplatné; obě obsahují všechny funkce. Pokud jsi bezplatný tarif používal(a) ve svém telefonu už před verzí 1.2, v tomto telefonu ti zůstane. Uložení a obnovení záložního souboru je vždy zdarma."
+          "Od verze 1.2.1 mohou noví uživatelé používat všechny funkce 3 dny zdarma bez platební karty; po skončení těchto dnů se nic neúčtuje. Jako nový předplatitel můžeš u ročního tarifu začít 3denním bezplatným zkušebním obdobím. Potom Repmore vyžaduje měsíční nebo roční předplatné; obě obsahují všechny funkce. Pokud jsi bezplatný tarif používal(a) ve svém telefonu už před verzí 1.2, v tomto telefonu ti zůstane. Uložení a obnovení záložního souboru je vždy zdarma."
         ]
       },
       {

@@ -190,7 +190,7 @@
         "h": "Repmore Pro",
         "list": [
           "Od wersji 1.2 korzystanie z Repmore wymaga Repmore Pro, które obejmuje wszystkie funkcje. Jeśli przed wersją 1.2 korzystałeś(-aś) na swoim telefonie z darmowego planu, zachowujesz go na tym telefonie: zapisywanie treningów, biblioteka ćwiczeń, minutnik przerwy, kalkulator talerzy, rekordy osobiste i maksymalnie trzy rutyny. Zapisanie i przywrócenie pliku kopii zapasowej jest bezpłatne dla wszystkich.",
-          "Repmore Pro jest oferowany jako subskrypcja miesięczna i subskrypcja roczna. Aktualne ceny są wyświetlane w aplikacji i w sklepie w twojej lokalnej walucie. Plan roczny może zaczynać się od 3-dniowego bezpłatnego okresu próbnego dla nowych subskrybentów; jeśli nie anulujesz przed końcem okresu próbnego, plan zostanie opłacony.",
+          "Od wersji 1.2.1 nowi użytkownicy mogą korzystać ze wszystkich funkcji bezpłatnie przez 3 dni bez karty płatniczej; po upływie tych dni nic nie jest pobierane. Repmore Pro jest oferowany jako subskrypcja miesięczna i subskrypcja roczna. Aktualne ceny są wyświetlane w aplikacji i w sklepie w twojej lokalnej walucie. Plan roczny może zaczynać się od 3-dniowego bezpłatnego okresu próbnego dla nowych subskrybentów; jeśli nie anulujesz przed końcem okresu próbnego, plan zostanie opłacony.",
           "Płatność jest pobierana z twojego konta Apple lub konta Google w momencie potwierdzenia zakupu. Subskrypcje odnawiają się automatycznie, chyba że zostaną anulowane co najmniej 24 godziny przed końcem bieżącego okresu.",
           "Subskrypcją możesz zarządzać i anulować ją w ustawieniach subskrypcji App Store lub Google Play. Zwroty podlegają zasadom sklepu i składa się o nie za pośrednictwem sklepu."
         ]
@@ -246,7 +246,7 @@
       {
         "q": "Czy Repmore jest bezpłatny?",
         "a": [
-          "Jako nowy subskrybent możesz zacząć od 3-dniowego bezpłatnego okresu próbnego w planie rocznym. Potem Repmore wymaga subskrypcji miesięcznej lub rocznej; obie obejmują wszystkie funkcje. Jeśli przed wersją 1.2 korzystałeś(-aś) na swoim telefonie z darmowego planu, zachowujesz go na tym telefonie. Zapisanie i przywrócenie pliku kopii zapasowej jest zawsze bezpłatne."
+          "Od wersji 1.2.1 nowi użytkownicy mogą korzystać ze wszystkich funkcji bezpłatnie przez 3 dni bez karty płatniczej; po upływie tych dni nic nie jest pobierane. Jako nowy subskrybent możesz zacząć od 3-dniowego bezpłatnego okresu próbnego w planie rocznym. Potem Repmore wymaga subskrypcji miesięcznej lub rocznej; obie obejmują wszystkie funkcje. Jeśli przed wersją 1.2 korzystałeś(-aś) na swoim telefonie z darmowego planu, zachowujesz go na tym telefonie. Zapisanie i przywrócenie pliku kopii zapasowej jest zawsze bezpłatne."
         ]
       },
       {

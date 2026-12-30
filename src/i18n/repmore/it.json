@@ -190,7 +190,7 @@
         "h": "Repmore Pro",
         "list": [
           "Dalla versione 1.2, per usare Repmore serve Repmore Pro, che include tutte le funzioni. Se usavi già il piano gratuito sul tuo telefono prima della versione 1.2, lo mantieni su quel telefono: registrazione degli allenamenti, libreria di esercizi, timer di recupero, calcolatore dei dischi, record personali e fino a tre routine. Salvare e ripristinare un file di backup è gratuito per tutti.",
-          "Repmore Pro è offerto come abbonamento mensile e come abbonamento annuale. I prezzi in vigore sono indicati nell'app e nello store nella tua valuta locale. Il piano annuale può iniziare con una prova gratuita di 3 giorni per i nuovi abbonati; se non annulli prima della fine della prova, il piano viene addebitato.",
+          "Dalla versione 1.2.1, i nuovi utenti possono usare tutte le funzioni gratis per 3 giorni senza carta di pagamento; al termine di questi giorni non viene addebitato nulla. Repmore Pro è offerto come abbonamento mensile e come abbonamento annuale. I prezzi in vigore sono indicati nell'app e nello store nella tua valuta locale. Il piano annuale può iniziare con una prova gratuita di 3 giorni per i nuovi abbonati; se non annulli prima della fine della prova, il piano viene addebitato.",
           "Il pagamento viene addebitato sul tuo Account Apple o account Google alla conferma dell'acquisto. Gli abbonamenti si rinnovano automaticamente a meno che non vengano annullati almeno 24 ore prima della fine del periodo in corso.",
           "Puoi gestire e annullare il tuo abbonamento nelle impostazioni degli abbonamenti dell'App Store o di Google Play. I rimborsi seguono le regole dello store e si richiedono tramite lo store."
         ]
@@ -246,7 +246,7 @@
       {
         "q": "Repmore è gratuito?",
         "a": [
-          "Se sei un nuovo abbonato, puoi iniziare con una prova gratuita di 3 giorni sul piano annuale. In seguito Repmore richiede un abbonamento mensile o annuale; entrambi includono tutte le funzioni. Se usavi già il piano gratuito sul tuo telefono prima della versione 1.2, lo mantieni su quel telefono. Salvare e ripristinare un file di backup è sempre gratuito."
+          "Dalla versione 1.2.1, i nuovi utenti possono usare tutte le funzioni gratis per 3 giorni senza carta di pagamento; al termine di questi giorni non viene addebitato nulla. Se sei un nuovo abbonato, puoi iniziare con una prova gratuita di 3 giorni sul piano annuale. In seguito Repmore richiede un abbonamento mensile o annuale; entrambi includono tutte le funzioni. Se usavi già il piano gratuito sul tuo telefono prima della versione 1.2, lo mantieni su quel telefono. Salvare e ripristinare un file di backup è sempre gratuito."
         ]
       },
       {

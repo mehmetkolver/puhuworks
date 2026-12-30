@@ -190,7 +190,7 @@
         "h": "Repmore Pro",
         "list": [
           "À partir de la version 1.2, l'utilisation de Repmore nécessite Repmore Pro, qui comprend toutes les fonctions. Si tu utilisais déjà la formule gratuite sur ton téléphone avant la version 1.2, tu la conserves sur ce téléphone : enregistrement des séances, bibliothèque d'exercices, minuteur de repos, calculateur de disques, records personnels et jusqu'à trois routines. Enregistrer et restaurer un fichier de sauvegarde est gratuit pour tous.",
-          "Repmore Pro est proposé sous forme d'abonnement mensuel et d'abonnement annuel. Les prix en vigueur sont affichés dans l'app et dans le store dans ta devise locale. Le forfait annuel peut commencer par un essai gratuit de 3 jours pour les nouveaux abonnés ; si tu ne résilies pas avant la fin de l'essai, le forfait est facturé.",
+          "À partir de la version 1.2.1, les nouveaux utilisateurs peuvent utiliser toutes les fonctions gratuitement pendant 3 jours, sans carte de paiement ; rien n’est facturé à la fin de ces jours. Repmore Pro est proposé sous forme d'abonnement mensuel et d'abonnement annuel. Les prix en vigueur sont affichés dans l'app et dans le store dans ta devise locale. Le forfait annuel peut commencer par un essai gratuit de 3 jours pour les nouveaux abonnés ; si tu ne résilies pas avant la fin de l'essai, le forfait est facturé.",
           "Le paiement est débité sur ton compte Apple ou ton compte Google à la confirmation de l'achat. Les abonnements se renouvellent automatiquement, sauf s'ils sont résiliés au moins 24 heures avant la fin de la période en cours.",
           "Tu peux gérer et résilier ton abonnement dans les réglages d'abonnement de l'App Store ou de Google Play. Les remboursements suivent les règles du store et se demandent auprès du store."
         ]
@@ -246,7 +246,7 @@
       {
         "q": "Repmore est-il gratuit ?",
         "a": [
-          "Si tu es un nouvel abonné, tu peux commencer par un essai gratuit de 3 jours avec le forfait annuel. Ensuite, Repmore nécessite un abonnement mensuel ou annuel ; les deux comprennent toutes les fonctions. Si tu utilisais déjà la formule gratuite sur ton téléphone avant la version 1.2, tu la conserves sur ce téléphone. Enregistrer et restaurer un fichier de sauvegarde est toujours gratuit."
+          "À partir de la version 1.2.1, les nouveaux utilisateurs peuvent utiliser toutes les fonctions gratuitement pendant 3 jours, sans carte de paiement ; rien n’est facturé à la fin de ces jours. Si tu es un nouvel abonné, tu peux commencer par un essai gratuit de 3 jours avec le forfait annuel. Ensuite, Repmore nécessite un abonnement mensuel ou annuel ; les deux comprennent toutes les fonctions. Si tu utilisais déjà la formule gratuite sur ton téléphone avant la version 1.2, tu la conserves sur ce téléphone. Enregistrer et restaurer un fichier de sauvegarde est toujours gratuit."
         ]
       },
       {
