@@ -56,12 +56,12 @@
     "note": "Repmore to dziennik treningowy. Nie udziela porad medycznych ani porad dotyczących urazów. Zanim zaczniesz nowy program treningowy, porozmawiaj z wykwalifikowanym specjalistą."
   },
   "privacy": {
-    "updated": "Ostatnia aktualizacja: 27 grudnia 2026 r.",
+    "updated": "Ostatnia aktualizacja: 30 grudnia 2026 r.",
     "title": "Polityka prywatności Repmore · Puhu Software",
     "description": "Polityka prywatności Repmore: co aplikacja przechowuje, gdzie to przechowuje i jakie dane opuszczają twoje urządzenie.",
     "kicker": "Prywatność",
     "h1": "Polityka prywatności Repmore",
-    "intro": "Niniejsza polityka wyjaśnia, w jaki sposób aplikacja mobilna Repmore (iOS, watchOS i Android), opracowana przez Puhu Software, przetwarza dane osobowe, zgodnie z art. 10 tureckiej ustawy o ochronie danych osobowych (KVKK) oraz art. 13 ogólnego rozporządzenia UE o ochronie danych (RODO). W skrócie: Repmore działa bez konta i wtedy wszystko, co zapisujesz, zostaje na twoim urządzeniu i nigdy do nas nie trafia. Jeśli zdecydujesz się zalogować, twoje zapisy treningowe są przechowywane także na naszym serwerze, aby można je było odzyskać na innym telefonie. Poza tym jedyne dane, które opuszczają twoje urządzenie, dotyczą zakupów oraz, jeśli na to pozwolisz, pomiaru skuteczności naszych reklam.",
+    "intro": "Niniejsza polityka wyjaśnia, w jaki sposób aplikacja mobilna Repmore (iOS, watchOS i Android), opracowana przez Puhu Software, przetwarza dane osobowe, zgodnie z art. 10 tureckiej ustawy o ochronie danych osobowych (KVKK) oraz art. 13 ogólnego rozporządzenia UE o ochronie danych (RODO). W skrócie: Repmore działa bez konta i wtedy wszystko, co zapisujesz, zostaje na twoim urządzeniu i nigdy do nas nie trafia. Jeśli zdecydujesz się zalogować, twoje zapisy treningowe są przechowywane także na naszym serwerze, aby można je było odzyskać na innym telefonie. Poza tym jedyne dane, które opuszczają twoje urządzenie, dotyczą zakupów, zliczania trzech pierwszych kroków bez żadnego identyfikatora oraz, jeśli na to pozwolisz, pomiaru skuteczności naszych reklam.",
     "sections": [
       {
         "h": "Twórca aplikacji",
@@ -98,6 +98,13 @@
           "Repmore nie odczytuje żadnych danych z Apple Zdrowie ani z Health Connect. Prosi wyłącznie o dostęp do zapisu.",
           "Dane o zdrowiu nie są wysyłane ani do nas, ani do nikogo innego. Nigdy nie są wykorzystywane do reklamy, marketingu ani pomiaru reklam, nigdy nie są sprzedawane i nigdy nie są udostępniane osobom trzecim. Wykorzystywanie przez Repmore informacji otrzymanych z Health Connect jest zgodne z zasadami dotyczącymi uprawnień Health Connect, w tym z wymaganiami dotyczącymi ograniczonego użytkowania.",
           "W każdej chwili możesz wycofać uprawnienie w aplikacji Zdrowie (iPhone) lub w ustawieniach Health Connect (Android) i tam usunąć treningi zapisane przez Repmore."
+        ]
+      },
+      {
+        "h": "Zliczanie pierwszych kroków",
+        "p": [
+          "Aby wiedzieć, ile nowych instalacji kończy konfigurację, aplikacja informuje nasz serwer, w każdym przypadku tylko raz na instalację, że ekran powitalny został wyświetlony po raz pierwszy, że konfiguracja została zakończona i że następnie po raz pierwszy wyświetlono ekran subskrypcji. Dzieje się tak niezależnie od tego, czy masz konto. Każda wiadomość zawiera tylko informację, czy aplikacja działa w systemie iOS czy Android i który z trzech momentów nastąpił. Nie zawiera imienia i nazwiska, konta, identyfikatora instalacji ani identyfikatora reklamowego, języka, wersji aplikacji, odpowiedzi z konfiguracji ani danych treningowych.",
+          "Nasz serwer jedynie zwiększa o jeden sumę z danego dnia, a sumy dzienne są usuwane po 400 dniach. Połączenie przechodzi przez Cloudflare w sposób opisany powyżej. Nasz serwer używa twojego adresu IP wyłącznie tymczasowo w pamięci, aby ograniczyć nadużycia, i go nie zapisuje. Ponieważ wiadomości nie można powiązać z tobą, nie możemy odnaleźć ani usunąć pojedynczej wiadomości. Nie są one wykorzystywane do reklam i nie są wysyłane do Meta. Podstawa prawna: nasz prawnie uzasadniony interes polegający na zrozumieniu, w którym miejscu użytkownicy rezygnują, i ulepszaniu aplikacji (KVKK art. 5/2-f, RODO art. 6(1)(f))."
         ]
       },
       {

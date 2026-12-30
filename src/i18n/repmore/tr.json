@@ -56,12 +56,12 @@
     "note": "Repmore bir antrenman günlüğüdür. Tıbbi veya sakatlıkla ilgili tavsiye vermez. Yeni bir antrenman programına başlamadan önce yetkin bir uzmanla görüş."
   },
   "privacy": {
-    "updated": "Son güncelleme: 27 Aralık 2026",
+    "updated": "Son güncelleme: 30 Aralık 2026",
     "title": "Repmore gizlilik politikası · Puhu Software",
     "description": "Repmore gizlilik politikası: uygulamanın neleri sakladığı, nerede sakladığı ve hangi verilerin cihazından çıktığı.",
     "kicker": "Gizlilik",
     "h1": "Repmore gizlilik politikası",
-    "intro": "Bu politika, Puhu Software tarafından geliştirilen Repmore mobil uygulamasının (iOS, watchOS ve Android) kişisel verileri nasıl işlediğini, Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi ve AB Genel Veri Koruma Tüzüğü'nün (GDPR) 13. maddesi uyarınca açıklar. Kısaca: Repmore hesap olmadan çalışır; bu durumda kaydettiğin her şey cihazında kalır ve bize hiçbir zaman ulaşmaz. Giriş yapmayı seçersen, başka bir telefonda geri alabilmen için antrenman kayıtların sunucumuzda da tutulur. Bunun dışında cihazından çıkan veriler yalnızca satın almalarla ve, izin verirsen, reklamlarımızın işe yarayıp yaramadığını ölçmekle ilgilidir.",
+    "intro": "Bu politika, Puhu Software tarafından geliştirilen Repmore mobil uygulamasının (iOS, watchOS ve Android) kişisel verileri nasıl işlediğini, Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi ve AB Genel Veri Koruma Tüzüğü'nün (GDPR) 13. maddesi uyarınca açıklar. Kısaca: Repmore hesap olmadan çalışır; bu durumda kaydettiğin her şey cihazında kalır ve bize hiçbir zaman ulaşmaz. Giriş yapmayı seçersen, başka bir telefonda geri alabilmen için antrenman kayıtların sunucumuzda da tutulur. Bunun dışında cihazından çıkan veriler yalnızca satın almalarla, hiçbir kimlik taşımayan üç ilk adımın sayımıyla ve, izin verirsen, reklamlarımızın işe yarayıp yaramadığını ölçmekle ilgilidir.",
     "sections": [
       {
         "h": "Geliştirici",
@@ -98,6 +98,13 @@
           "Repmore, Apple Health'ten veya Health Connect'ten hiçbir veri okumaz. Yalnızca yazma izni ister.",
           "Sağlık verileri bize veya başka birine gönderilmez. Hiçbir zaman reklam, pazarlama veya reklam ölçümü için kullanılmaz, hiçbir zaman satılmaz ve hiçbir zaman üçüncü taraflarla paylaşılmaz. Repmore'un Health Connect'ten aldığı bilgileri kullanması, Sınırlı Kullanım gereklilikleri dahil Health Connect İzinleri politikasına uygundur.",
           "İzni istediğin zaman Sağlık uygulamasından (iPhone) veya Health Connect ayarlarından (Android) geri alabilir ve Repmore'un yazdığı antrenmanları oradan silebilirsin."
+        ]
+      },
+      {
+        "h": "İlk adımların sayımı",
+        "p": [
+          "Yeni kurulumların kaçının ilk kurulumu tamamladığını görmek için uygulama, karşılama ekranı ilk kez gösterildiğinde, ilk kurulum soruları bittiğinde ve bundan sonra abonelik ekranı ilk kez gösterildiğinde bunu her kurulumda birer kez sunucumuza bildirir. Bu, hesabın olsa da olmasa da yapılır. Her bildirim yalnızca uygulamanın iOS'ta mı Android'de mi çalıştığını ve üç andan hangisinin gerçekleştiğini söyler. Adını, hesabını, kurulum ya da reklam kimliğini, dilini, uygulama sürümünü, ilk kurulumda verdiğin yanıtları ya da antrenman verilerini taşımaz.",
+          "Sunucumuz yalnızca o günün toplamını bir artırır; günlük toplamlar 400 gün sonra silinir. Bağlantı, yukarıda anlatıldığı gibi Cloudflare üzerinden geçer. Sunucumuz IP adresini yalnızca kötüye kullanımı sınırlamak için geçici olarak bellekte kullanır ve kaydetmez. Bildirimler seninle ilişkilendirilemediği için tek bir bildirimi bulamayız ya da silemeyiz. Reklam için kullanılmaz ve Meta'ya gönderilmez. Hukuki dayanak: insanların nerede bıraktığını anlama ve uygulamayı geliştirme konusundaki meşru menfaatimiz (KVKK md. 5/2-f, GDPR md. 6(1)(f))."
         ]
       },
       {

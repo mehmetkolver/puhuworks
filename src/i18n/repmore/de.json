@@ -56,12 +56,12 @@
     "note": "Repmore ist ein Trainingstagebuch. Es gibt keine medizinischen Ratschläge und keine Ratschläge zu Verletzungen. Sprich mit einer qualifizierten Fachperson, bevor du ein neues Trainingsprogramm beginnst."
   },
   "privacy": {
-    "updated": "Zuletzt aktualisiert: 27. Dezember 2026",
+    "updated": "Zuletzt aktualisiert: 30. Dezember 2026",
     "title": "Repmore Datenschutzerklärung · Puhu Software",
     "description": "Die Datenschutzerklärung von Repmore: was die App speichert, wo sie es speichert und welche Daten dein Gerät verlassen.",
     "kicker": "Datenschutz",
     "h1": "Repmore Datenschutzerklärung",
-    "intro": "Diese Erklärung beschreibt, wie die von Puhu Software entwickelte mobile App Repmore (iOS, watchOS und Android) personenbezogene Daten verarbeitet, gemäß Artikel 10 des türkischen Gesetzes zum Schutz personenbezogener Daten (KVKK) und Artikel 13 der EU-Datenschutz-Grundverordnung (DSGVO). Kurz gesagt: Repmore funktioniert ohne Konto, und dann bleibt alles, was du erfasst, auf deinem Gerät und erreicht uns nie. Wenn du dich anmeldest, werden deine Trainingsdaten zusätzlich auf unserem Server gespeichert, damit du sie auf einem anderen Handy zurückbekommst. Abgesehen davon betreffen die einzigen Daten, die dein Gerät verlassen, Käufe und, wenn du es erlaubst, die Messung, ob unsere Werbung funktioniert.",
+    "intro": "Diese Erklärung beschreibt, wie die von Puhu Software entwickelte mobile App Repmore (iOS, watchOS und Android) personenbezogene Daten verarbeitet, gemäß Artikel 10 des türkischen Gesetzes zum Schutz personenbezogener Daten (KVKK) und Artikel 13 der EU-Datenschutz-Grundverordnung (DSGVO). Kurz gesagt: Repmore funktioniert ohne Konto, und dann bleibt alles, was du erfasst, auf deinem Gerät und erreicht uns nie. Wenn du dich anmeldest, werden deine Trainingsdaten zusätzlich auf unserem Server gespeichert, damit du sie auf einem anderen Handy zurückbekommst. Abgesehen davon betreffen die einzigen Daten, die dein Gerät verlassen, Käufe, eine Zählung von drei ersten Schritten ohne jede Kennung und, wenn du es erlaubst, die Messung, ob unsere Werbung funktioniert.",
     "sections": [
       {
         "h": "Entwickler",
@@ -98,6 +98,13 @@
           "Repmore liest keine Daten aus Apple Health oder Health Connect. Es fordert nur Schreibzugriff an.",
           "Gesundheitsdaten werden weder an uns noch an andere gesendet. Sie werden nie für Werbung, Marketing oder Werbemessung verwendet, nie verkauft und nie an Dritte weitergegeben. Die Nutzung von Informationen, die Repmore von Health Connect erhält, entspricht der Health Connect-Berechtigungsrichtlinie einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).",
           "Du kannst die Berechtigung jederzeit in der Health-App (iPhone) oder in den Health Connect-Einstellungen (Android) widerrufen und dort von Repmore geschriebene Trainings löschen."
+        ]
+      },
+      {
+        "h": "Zählung der ersten Schritte",
+        "p": [
+          "Um zu sehen, wie viele neue Installationen die Einrichtung abschließen, teilt die App unserem Server je Installation jeweils einmal mit, wenn der Willkommensbildschirm zum ersten Mal angezeigt wird, wenn die Einrichtung abgeschlossen ist und wenn danach der Abo-Bildschirm zum ersten Mal angezeigt wird. Das geschieht unabhängig davon, ob du ein Konto hast. Jede Mitteilung enthält nur, ob die App unter iOS oder Android läuft und welcher der drei Momente eingetreten ist. Sie enthält keinen Namen, kein Konto, keine Installations- oder Werbekennung, keine Sprache, keine App-Version, keine Antworten aus der Einrichtung und keine Trainingsdaten.",
+          "Unser Server erhöht nur die Summe des Tages um eins; die Tagessummen werden nach 400 Tagen gelöscht. Die Verbindung läuft wie oben beschrieben über Cloudflare. Deine IP-Adresse verwendet unser Server nur vorübergehend im Arbeitsspeicher, um Missbrauch zu begrenzen, und speichert sie nicht. Da die Mitteilungen nicht mit dir verknüpft werden können, können wir eine einzelne Mitteilung weder finden noch löschen. Sie werden nicht für Werbung verwendet und nicht an Meta gesendet. Rechtsgrundlage: unser berechtigtes Interesse, zu verstehen, an welcher Stelle Nutzer abbrechen, und die App zu verbessern (KVKK Art. 5/2-f, DSGVO Art. 6(1)(f))."
         ]
       },
       {

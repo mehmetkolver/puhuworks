@@ -56,12 +56,12 @@
     "note": "Repmore är en träningslogg. Den ger inga medicinska råd eller råd om skador. Tala med en kvalificerad yrkesperson innan du börjar med ett nytt träningsprogram."
   },
   "privacy": {
-    "updated": "Senast uppdaterad: 27 december 2026",
+    "updated": "Senast uppdaterad: 30 december 2026",
     "title": "Repmores integritetspolicy · Puhu Software",
     "description": "Repmores integritetspolicy: vad appen sparar, var den sparar det och vilka uppgifter som lämnar din enhet.",
     "kicker": "Integritet",
     "h1": "Repmores integritetspolicy",
-    "intro": "Den här policyn förklarar hur mobilappen Repmore (iOS, watchOS och Android), utvecklad av Puhu Software, hanterar personuppgifter, i enlighet med artikel 10 i den turkiska lagen om skydd av personuppgifter (KVKK) och artikel 13 i EU:s allmänna dataskyddsförordning (GDPR). I korthet: Repmore fungerar utan konto, och då stannar allt du loggar på din enhet och når aldrig oss. Om du väljer att logga in sparas dina träningsposter även på vår server så att du kan få tillbaka dem på en annan telefon. Utöver det är de enda uppgifter som lämnar din enhet sådana som gäller köp och, om du tillåter det, mätning av om våra annonser fungerar.",
+    "intro": "Den här policyn förklarar hur mobilappen Repmore (iOS, watchOS och Android), utvecklad av Puhu Software, hanterar personuppgifter, i enlighet med artikel 10 i den turkiska lagen om skydd av personuppgifter (KVKK) och artikel 13 i EU:s allmänna dataskyddsförordning (GDPR). I korthet: Repmore fungerar utan konto, och då stannar allt du loggar på din enhet och når aldrig oss. Om du väljer att logga in sparas dina träningsposter även på vår server så att du kan få tillbaka dem på en annan telefon. Utöver det är de enda uppgifter som lämnar din enhet sådana som gäller köp, en räkning av tre första steg utan någon identifierare och, om du tillåter det, mätning av om våra annonser fungerar.",
     "sections": [
       {
         "h": "Utvecklare",
@@ -98,6 +98,13 @@
           "Repmore läser inga uppgifter från Apple Health eller Health Connect. Appen ber endast om skrivbehörighet.",
           "Hälsouppgifter skickas inte till oss eller till någon annan. De används aldrig för annonsering, marknadsföring eller annonsmätning, säljs aldrig och delas aldrig med tredje parter. Repmores användning av information som tas emot från Health Connect följer Health Connect Permissions policy, inklusive kraven på begränsad användning (Limited Use).",
           "Du kan när som helst återkalla tillståndet i appen Hälsa (iPhone) eller i inställningarna för Health Connect (Android), och du kan radera pass som Repmore har skrivit därifrån."
+        ]
+      },
+      {
+        "h": "Räkning av de första stegen",
+        "p": [
+          "För att se hur många nya installationer som slutför konfigurationen meddelar appen vår server, en gång per installation i varje fall, att välkomstskärmen visas för första gången, att konfigurationen är klar och att prenumerationsskärmen därefter visas för första gången. Det sker oavsett om du har ett konto eller inte. Varje meddelande anger bara om appen körs på iOS eller Android och vilket av de tre tillfällena som har inträffat. Det innehåller inget namn, konto, installations- eller annons-ID, språk, appversion, svar från konfigurationen eller träningsdata.",
+          "Vår server ökar bara dagens summa med ett, och dagssummorna raderas efter 400 dagar. Anslutningen går via Cloudflare enligt beskrivningen ovan. Vår server använder din IP-adress endast tillfälligt i minnet för att begränsa missbruk och sparar den inte. Eftersom meddelandena inte kan kopplas till dig kan vi inte hitta eller radera ett enskilt meddelande. De används inte för annonsering och skickas inte till Meta. Rättslig grund: vårt berättigade intresse av att förstå var användare slutar och att förbättra appen (KVKK Art. 5/2-f, GDPR Art. 6(1)(f))."
         ]
       },
       {

@@ -56,12 +56,12 @@
     "note": "Repmore è un diario di allenamento. Non fornisce consigli medici né consigli sugli infortuni. Parla con un professionista qualificato prima di iniziare un nuovo programma di allenamento."
   },
   "privacy": {
-    "updated": "Ultimo aggiornamento: 27 dicembre 2026",
+    "updated": "Ultimo aggiornamento: 30 dicembre 2026",
     "title": "Informativa sulla privacy di Repmore · Puhu Software",
     "description": "L'informativa sulla privacy di Repmore: cosa salva l'app, dove lo salva e quali dati lasciano il tuo dispositivo.",
     "kicker": "Privacy",
     "h1": "Informativa sulla privacy di Repmore",
-    "intro": "Questa informativa spiega come l'app mobile Repmore (iOS, watchOS e Android), sviluppata da Puhu Software, tratta i dati personali, ai sensi dell'articolo 10 della legge turca sulla protezione dei dati personali (KVKK) e dell'articolo 13 del Regolamento generale sulla protezione dei dati dell'UE (GDPR). In breve: Repmore funziona senza account, e in quel caso tutto ciò che registri resta sul tuo dispositivo e non arriva mai a noi. Se scegli di accedere, i tuoi dati di allenamento vengono conservati anche sul nostro server, così puoi recuperarli su un altro telefono. A parte questo, gli unici dati che lasciano il tuo dispositivo riguardano gli acquisti e, se lo consenti, la misurazione dell'efficacia delle nostre pubblicità.",
+    "intro": "Questa informativa spiega come l'app mobile Repmore (iOS, watchOS e Android), sviluppata da Puhu Software, tratta i dati personali, ai sensi dell'articolo 10 della legge turca sulla protezione dei dati personali (KVKK) e dell'articolo 13 del Regolamento generale sulla protezione dei dati dell'UE (GDPR). In breve: Repmore funziona senza account, e in quel caso tutto ciò che registri resta sul tuo dispositivo e non arriva mai a noi. Se scegli di accedere, i tuoi dati di allenamento vengono conservati anche sul nostro server, così puoi recuperarli su un altro telefono. A parte questo, gli unici dati che lasciano il tuo dispositivo riguardano gli acquisti, un conteggio di tre primi passaggi privo di qualsiasi identificativo e, se lo consenti, la misurazione dell'efficacia delle nostre pubblicità.",
     "sections": [
       {
         "h": "Sviluppatore",
@@ -98,6 +98,13 @@
           "Repmore non legge alcun dato da Apple Salute o da Health Connect. Chiede solo l'accesso in scrittura.",
           "I dati sanitari non vengono inviati né a noi né a nessun altro. Non vengono mai usati per pubblicità, marketing o misurazione pubblicitaria, non vengono mai venduti e non vengono mai condivisi con terzi. L'uso da parte di Repmore delle informazioni ricevute da Health Connect rispetta le norme sulle autorizzazioni di Health Connect, inclusi i requisiti di uso limitato.",
           "Puoi revocare l'autorizzazione in qualsiasi momento nell'app Salute (iPhone) o nelle impostazioni di Health Connect (Android), e da lì puoi eliminare gli allenamenti scritti da Repmore."
+        ]
+      },
+      {
+        "h": "Conteggio dei primi passaggi",
+        "p": [
+          "Per sapere quante nuove installazioni completano la configurazione, l'app comunica al nostro server, una sola volta per installazione in ciascun caso, che la schermata di benvenuto viene mostrata per la prima volta, che la configurazione è terminata e che in seguito viene mostrata per la prima volta la schermata dell'abbonamento. Questo avviene sia che tu abbia un account sia che tu non lo abbia. Ogni messaggio indica soltanto se l'app funziona su iOS o Android e quale dei tre momenti si è verificato. Non contiene nome, account, identificativo di installazione o pubblicitario, lingua, versione dell'app, risposte date durante la configurazione né dati di allenamento.",
+          "Il nostro server si limita ad aggiungere uno al totale del giorno; i totali giornalieri vengono eliminati dopo 400 giorni. La connessione passa attraverso Cloudflare come descritto sopra. Il nostro server usa il tuo indirizzo IP solo temporaneamente in memoria per limitare gli abusi e non lo salva. Poiché i messaggi non possono essere collegati a te, non possiamo trovarne o eliminarne uno singolo. Non vengono usati per la pubblicità e non vengono inviati a Meta. Base giuridica: il nostro legittimo interesse a capire in quale punto le persone si fermano e a migliorare l'app (KVKK Art. 5/2-f, GDPR Art. 6(1)(f))."
         ]
       },
       {

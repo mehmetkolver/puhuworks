@@ -56,12 +56,12 @@
     "note": "Repmore is a training log. It does not give medical or injury advice. Talk to a qualified professional before starting a new training program."
   },
   "privacy": {
-    "updated": "Last updated: 27 December 2026",
+    "updated": "Last updated: 30 December 2026",
     "title": "Repmore privacy policy · Puhu Software",
     "description": "The Repmore privacy policy: what the app stores, where it stores it, and which data leaves your device.",
     "kicker": "Privacy",
     "h1": "Repmore privacy policy",
-    "intro": "This policy explains how the Repmore mobile app (iOS, watchOS and Android), developed by Puhu Software, handles personal data, in line with Article 10 of the Turkish Personal Data Protection Law (KVKK) and Article 13 of the EU General Data Protection Regulation (GDPR). In short: Repmore works without an account, and then everything you log stays on your device and never reaches us. If you choose to sign in, your training records are also kept on our server so that you can get them back on another phone. Apart from that, the only data that leaves your device relates to purchases and, if you allow it, to measuring whether our ads work.",
+    "intro": "This policy explains how the Repmore mobile app (iOS, watchOS and Android), developed by Puhu Software, handles personal data, in line with Article 10 of the Turkish Personal Data Protection Law (KVKK) and Article 13 of the EU General Data Protection Regulation (GDPR). In short: Repmore works without an account, and then everything you log stays on your device and never reaches us. If you choose to sign in, your training records are also kept on our server so that you can get them back on another phone. Apart from that, the only data that leaves your device relates to purchases, to a count of three early steps that carries no identifier and, if you allow it, to measuring whether our ads work.",
     "sections": [
       {
         "h": "Developer",
@@ -98,6 +98,13 @@
           "Repmore does not read any data from Apple Health or Health Connect. It asks for write access only.",
           "Health data is not sent to us or to anyone else. It is never used for advertising, marketing or ad measurement, never sold, and never shared with third parties. Repmore's use of information received from Health Connect adheres to the Health Connect Permissions policy, including the Limited Use requirements.",
           "You can withdraw the permission at any time in the Health app (iPhone) or in Health Connect settings (Android), and you can delete workouts Repmore wrote from there."
+        ]
+      },
+      {
+        "h": "Counting early steps",
+        "p": [
+          "To see how many new installations get through setup, the app tells our server, once each per installation, when the welcome screen is shown for the first time, when setup is finished and when the subscription screen is first shown after that. This happens whether or not you have an account. Each message says only whether the app runs on iOS or Android and which of the three moments happened. It carries no name, account, installation or advertising identifier, language, app version, setup answers or training data.",
+          "Our server only adds one to that day's total, and daily totals are deleted after 400 days. The connection passes through Cloudflare as described above. Our server uses your IP address only temporarily in memory to limit abuse and does not save it. Because the messages cannot be linked to you, we cannot find or delete an individual one. They are not used for advertising and are not sent to Meta. Legal basis: our legitimate interest in understanding where people stop and improving the app (KVKK Art. 5/2-f, GDPR Art. 6(1)(f))."
         ]
       },
       {

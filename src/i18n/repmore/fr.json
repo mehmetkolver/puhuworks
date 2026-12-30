@@ -56,12 +56,12 @@
     "note": "Repmore est un carnet d'entraînement. Il ne donne aucun conseil médical ni aucun conseil sur les blessures. Parle à un professionnel qualifié avant de commencer un nouveau programme d'entraînement."
   },
   "privacy": {
-    "updated": "Dernière mise à jour : 27 décembre 2026",
+    "updated": "Dernière mise à jour : 30 décembre 2026",
     "title": "Politique de confidentialité de Repmore · Puhu Software",
     "description": "La politique de confidentialité de Repmore : ce que l'app enregistre, où elle l'enregistre et quelles données quittent ton appareil.",
     "kicker": "Confidentialité",
     "h1": "Politique de confidentialité de Repmore",
-    "intro": "Cette politique explique comment l'application mobile Repmore (iOS, watchOS et Android), développée par Puhu Software, traite les données personnelles, conformément à l'article 10 de la loi turque sur la protection des données personnelles (KVKK) et à l'article 13 du Règlement général sur la protection des données de l'UE (RGPD). En bref : Repmore fonctionne sans compte, et dans ce cas tout ce que tu enregistres reste sur ton appareil et ne nous parvient jamais. Si tu choisis de te connecter, tes données d'entraînement sont aussi conservées sur notre serveur pour que tu puisses les récupérer sur un autre téléphone. En dehors de cela, les seules données qui quittent ton appareil concernent les achats et, si tu l'autorises, la mesure de l'efficacité de nos publicités.",
+    "intro": "Cette politique explique comment l'application mobile Repmore (iOS, watchOS et Android), développée par Puhu Software, traite les données personnelles, conformément à l'article 10 de la loi turque sur la protection des données personnelles (KVKK) et à l'article 13 du Règlement général sur la protection des données de l'UE (RGPD). En bref : Repmore fonctionne sans compte, et dans ce cas tout ce que tu enregistres reste sur ton appareil et ne nous parvient jamais. Si tu choisis de te connecter, tes données d'entraînement sont aussi conservées sur notre serveur pour que tu puisses les récupérer sur un autre téléphone. En dehors de cela, les seules données qui quittent ton appareil concernent les achats, un comptage de trois premières étapes sans aucun identifiant et, si tu l'autorises, la mesure de l'efficacité de nos publicités.",
     "sections": [
       {
         "h": "Développeur",
@@ -98,6 +98,13 @@
           "Repmore ne lit aucune donnée dans Apple Santé ni dans Health Connect. Il demande uniquement un accès en écriture.",
           "Les données de santé ne sont envoyées ni à nous ni à personne d'autre. Elles ne sont jamais utilisées pour la publicité, le marketing ou la mesure publicitaire, jamais vendues et jamais partagées avec des tiers. L'utilisation par Repmore des informations reçues de Health Connect respecte la politique relative aux autorisations Health Connect, y compris les exigences d'utilisation limitée.",
           "Tu peux retirer l'autorisation à tout moment dans l'app Santé (iPhone) ou dans les réglages de Health Connect (Android), et y supprimer les séances enregistrées par Repmore."
+        ]
+      },
+      {
+        "h": "Comptage des premières étapes",
+        "p": [
+          "Pour savoir combien de nouvelles installations terminent la configuration, l'application signale à notre serveur, une seule fois par installation dans chaque cas, que l'écran d'accueil s'affiche pour la première fois, que la configuration est terminée et que l'écran d'abonnement s'affiche ensuite pour la première fois. Cela se fait que tu aies un compte ou non. Chaque message indique seulement si l'application fonctionne sous iOS ou Android et lequel des trois moments s'est produit. Il ne contient ni nom, ni compte, ni identifiant d'installation ou publicitaire, ni langue, ni version de l'application, ni réponses données lors de la configuration, ni données d'entraînement.",
+          "Notre serveur ajoute simplement un au total du jour ; les totaux quotidiens sont supprimés au bout de 400 jours. La connexion passe par Cloudflare comme décrit ci-dessus. Notre serveur n'utilise ton adresse IP que temporairement en mémoire pour limiter les abus et ne l'enregistre pas. Comme les messages ne peuvent pas être reliés à toi, nous ne pouvons ni retrouver ni supprimer un message précis. Ils ne servent pas à la publicité et ne sont pas envoyés à Meta. Base juridique : notre intérêt légitime à comprendre à quel moment les personnes s'arrêtent et à améliorer l'application (KVKK Art. 5/2-f, RGPD Art. 6(1)(f))."
         ]
       },
       {

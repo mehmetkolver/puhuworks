@@ -56,12 +56,12 @@
     "note": "O Repmore é um diário de treino. Ele não dá orientação médica nem sobre lesões. Converse com um profissional qualificado antes de começar um novo programa de treino."
   },
   "privacy": {
-    "updated": "Última atualização: 27 de dezembro de 2026",
+    "updated": "Última atualização: 30 de dezembro de 2026",
     "title": "Política de privacidade do Repmore · Puhu Software",
     "description": "A política de privacidade do Repmore: o que o app armazena, onde armazena e quais dados saem do seu dispositivo.",
     "kicker": "Privacidade",
     "h1": "Política de privacidade do Repmore",
-    "intro": "Esta política explica como o aplicativo móvel Repmore (iOS, watchOS e Android), desenvolvido pela Puhu Software, trata dados pessoais, de acordo com o artigo 10 da Lei turca de Proteção de Dados Pessoais (KVKK) e o artigo 13 do Regulamento Geral sobre a Proteção de Dados da UE (RGPD). Em resumo: o Repmore funciona sem conta e, nesse caso, tudo o que você registra fica no seu dispositivo e nunca chega até nós. Se você optar por entrar, seus registros de treino também são mantidos no nosso servidor para que você possa recuperá-los em outro celular. Fora isso, os únicos dados que saem do seu dispositivo se referem a compras e, se você permitir, à medição da eficácia dos nossos anúncios.",
+    "intro": "Esta política explica como o aplicativo móvel Repmore (iOS, watchOS e Android), desenvolvido pela Puhu Software, trata dados pessoais, de acordo com o artigo 10 da Lei turca de Proteção de Dados Pessoais (KVKK) e o artigo 13 do Regulamento Geral sobre a Proteção de Dados da UE (RGPD). Em resumo: o Repmore funciona sem conta e, nesse caso, tudo o que você registra fica no seu dispositivo e nunca chega até nós. Se você optar por entrar, seus registros de treino também são mantidos no nosso servidor para que você possa recuperá-los em outro celular. Fora isso, os únicos dados que saem do seu dispositivo se referem a compras, a uma contagem de três primeiras etapas sem nenhum identificador e, se você permitir, à medição da eficácia dos nossos anúncios.",
     "sections": [
       {
         "h": "Desenvolvedor",
@@ -98,6 +98,13 @@
           "O Repmore não lê nenhum dado do Apple Saúde nem do Health Connect. Ele pede apenas acesso de gravação.",
           "Os dados de saúde não são enviados a nós nem a ninguém. Eles nunca são usados para publicidade, marketing ou medição de anúncios, nunca são vendidos e nunca são compartilhados com terceiros. O uso, pelo Repmore, de informações recebidas do Health Connect segue a política de permissões do Health Connect, incluindo os requisitos de uso limitado.",
           "Você pode retirar a permissão a qualquer momento no app Saúde (iPhone) ou nas configurações do Health Connect (Android) e, por lá, excluir os treinos gravados pelo Repmore."
+        ]
+      },
+      {
+        "h": "Contagem das primeiras etapas",
+        "p": [
+          "Para saber quantas novas instalações concluem a configuração, o aplicativo informa ao nosso servidor, uma única vez por instalação em cada caso, que a tela de boas-vindas foi exibida pela primeira vez, que a configuração foi concluída e que, depois disso, a tela de assinatura foi exibida pela primeira vez. Isso acontece tendo você uma conta ou não. Cada mensagem diz apenas se o aplicativo funciona em iOS ou Android e qual dos três momentos ocorreu. Ela não leva nome, conta, identificador de instalação ou de publicidade, idioma, versão do aplicativo, respostas da configuração nem dados de treino.",
+          "Nosso servidor apenas soma um ao total daquele dia; os totais diários são excluídos após 400 dias. A conexão passa pela Cloudflare como descrito acima. Nosso servidor usa o seu endereço IP apenas temporariamente na memória para limitar abusos e não o salva. Como as mensagens não podem ser vinculadas a você, não podemos localizar nem excluir uma mensagem específica. Elas não são usadas para publicidade e não são enviadas à Meta. Base legal: nosso interesse legítimo em entender em que ponto as pessoas param e em melhorar o aplicativo (KVKK Art. 5/2-f, RGPD Art. 6(1)(f))."
         ]
       },
       {

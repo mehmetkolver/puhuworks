@@ -56,12 +56,12 @@
     "note": "Repmore is een trainingslogboek. Het geeft geen medisch advies en geen advies over blessures. Overleg met een gekwalificeerde professional voordat je aan een nieuw trainingsprogramma begint."
   },
   "privacy": {
-    "updated": "Laatst bijgewerkt: 27 december 2026",
+    "updated": "Laatst bijgewerkt: 30 december 2026",
     "title": "Privacybeleid van Repmore · Puhu Software",
     "description": "Het privacybeleid van Repmore: wat de app opslaat, waar de app het opslaat en welke gegevens je apparaat verlaten.",
     "kicker": "Privacy",
     "h1": "Privacybeleid van Repmore",
-    "intro": "Dit beleid legt uit hoe de mobiele app Repmore (iOS, watchOS en Android), ontwikkeld door Puhu Software, persoonsgegevens verwerkt, in overeenstemming met artikel 10 van de Turkse wet op de bescherming van persoonsgegevens (KVKK) en artikel 13 van de Algemene Verordening Gegevensbescherming van de EU (AVG). Kort gezegd: Repmore werkt zonder account, en dan blijft alles wat je vastlegt op je apparaat en bereikt het ons nooit. Als je ervoor kiest in te loggen, worden je trainingsgegevens ook op onze server bewaard, zodat je ze op een andere telefoon terug kunt krijgen. Verder hebben de enige gegevens die je apparaat verlaten betrekking op aankopen en, als je dat toestaat, op het meten of onze advertenties werken.",
+    "intro": "Dit beleid legt uit hoe de mobiele app Repmore (iOS, watchOS en Android), ontwikkeld door Puhu Software, persoonsgegevens verwerkt, in overeenstemming met artikel 10 van de Turkse wet op de bescherming van persoonsgegevens (KVKK) en artikel 13 van de Algemene Verordening Gegevensbescherming van de EU (AVG). Kort gezegd: Repmore werkt zonder account, en dan blijft alles wat je vastlegt op je apparaat en bereikt het ons nooit. Als je ervoor kiest in te loggen, worden je trainingsgegevens ook op onze server bewaard, zodat je ze op een andere telefoon terug kunt krijgen. Verder hebben de enige gegevens die je apparaat verlaten betrekking op aankopen, op een telling van drie eerste stappen zonder enige identificatie en, als je dat toestaat, op het meten of onze advertenties werken.",
     "sections": [
       {
         "h": "Ontwikkelaar",
@@ -98,6 +98,13 @@
           "Repmore leest geen gegevens uit Apple Gezondheid of Health Connect. Het vraagt alleen schrijftoegang.",
           "Gezondheidsgegevens worden niet naar ons of naar iemand anders gestuurd. Ze worden nooit gebruikt voor advertenties, marketing of advertentiemeting, nooit verkocht en nooit met derden gedeeld. Het gebruik door Repmore van informatie die van Health Connect wordt ontvangen, voldoet aan het machtigingsbeleid van Health Connect, inclusief de vereisten voor beperkt gebruik.",
           "Je kunt de toestemming op elk moment intrekken in de Gezondheid-app (iPhone) of in de instellingen van Health Connect (Android), en daar kun je trainingen verwijderen die Repmore heeft geschreven."
+        ]
+      },
+      {
+        "h": "Telling van de eerste stappen",
+        "p": [
+          "Om te zien hoeveel nieuwe installaties de configuratie afronden, meldt de app aan onze server, telkens één keer per installatie, dat het welkomstscherm voor het eerst wordt getoond, dat de configuratie is voltooid en dat daarna het abonnementsscherm voor het eerst wordt getoond. Dit gebeurt of je nu een account hebt of niet. Elk bericht vermeldt alleen of de app op iOS of Android draait en welk van de drie momenten zich heeft voorgedaan. Het bevat geen naam, account, installatie- of advertentie-ID, taal, appversie, antwoorden uit de configuratie of trainingsgegevens.",
+          "Onze server telt alleen één op bij het totaal van die dag; de dagtotalen worden na 400 dagen verwijderd. De verbinding loopt via Cloudflare zoals hierboven beschreven. Onze server gebruikt je IP-adres alleen tijdelijk in het geheugen om misbruik te beperken en slaat het niet op. Omdat de berichten niet aan jou te koppelen zijn, kunnen we een afzonderlijk bericht niet terugvinden of verwijderen. Ze worden niet voor advertenties gebruikt en niet naar Meta gestuurd. Rechtsgrond: ons gerechtvaardigd belang om te begrijpen waar mensen afhaken en de app te verbeteren (KVKK Art. 5/2-f, AVG Art. 6(1)(f))."
         ]
       },
       {

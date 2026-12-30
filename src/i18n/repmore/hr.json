@@ -56,12 +56,12 @@
     "note": "Repmore je dnevnik treninga. Ne daje medicinske savjete ni savjete o ozljedama. Prije početka novog programa treninga posavjetuj se s kvalificiranim stručnjakom."
   },
   "privacy": {
-    "updated": "Zadnje ažuriranje: 27. prosinca 2026.",
+    "updated": "Zadnje ažuriranje: 30. prosinca 2026.",
     "title": "Pravila privatnosti za Repmore · Puhu Software",
     "description": "Pravila privatnosti za Repmore: što aplikacija pohranjuje, gdje to pohranjuje i koji podaci napuštaju tvoj uređaj.",
     "kicker": "Privatnost",
     "h1": "Pravila privatnosti za Repmore",
-    "intro": "Ova pravila objašnjavaju kako mobilna aplikacija Repmore (iOS, watchOS i Android), koju je razvio Puhu Software, postupa s osobnim podacima, u skladu s člankom 10. turskog Zakona o zaštiti osobnih podataka (KVKK) i člankom 13. Opće uredbe EU-a o zaštiti podataka (GDPR). Ukratko: Repmore radi bez korisničkog računa i tada sve što zabilježiš ostaje na tvom uređaju i nikada ne dolazi do nas. Ako se odlučiš prijaviti, tvoji zapisi treninga čuvaju se i na našem poslužitelju kako bi ih mogao vratiti na drugom telefonu. Osim toga, jedini podaci koji napuštaju tvoj uređaj odnose se na kupnje i, ako to dopustiš, na mjerenje djeluju li naši oglasi.",
+    "intro": "Ova pravila objašnjavaju kako mobilna aplikacija Repmore (iOS, watchOS i Android), koju je razvio Puhu Software, postupa s osobnim podacima, u skladu s člankom 10. turskog Zakona o zaštiti osobnih podataka (KVKK) i člankom 13. Opće uredbe EU-a o zaštiti podataka (GDPR). Ukratko: Repmore radi bez korisničkog računa i tada sve što zabilježiš ostaje na tvom uređaju i nikada ne dolazi do nas. Ako se odlučiš prijaviti, tvoji zapisi treninga čuvaju se i na našem poslužitelju kako bi ih mogao vratiti na drugom telefonu. Osim toga, jedini podaci koji napuštaju tvoj uređaj odnose se na kupnje, na brojanje triju prvih koraka bez ikakvog identifikatora i, ako to dopustiš, na mjerenje djeluju li naši oglasi.",
     "sections": [
       {
         "h": "Razvojni programer",
@@ -98,6 +98,13 @@
           "Repmore ne čita nikakve podatke iz aplikacija Apple Health ili Health Connect. Traži samo dopuštenje za pisanje.",
           "Zdravstveni podaci ne šalju se nama ni bilo kome drugome. Nikada se ne upotrebljavaju za oglašavanje, marketing ili mjerenje oglasa, nikada se ne prodaju i nikada se ne dijele s trećim stranama. Repmoreova upotreba informacija primljenih iz Health Connecta u skladu je s pravilima Health Connect Permissions policy, uključujući zahtjeve ograničene upotrebe (Limited Use).",
           "Dopuštenje možeš povući u bilo kojem trenutku u aplikaciji Zdravlje (iPhone) ili u postavkama Health Connecta (Android), a ondje možeš i izbrisati treninge koje je Repmore upisao."
+        ]
+      },
+      {
+        "h": "Brojanje prvih koraka",
+        "p": [
+          "Kako bismo vidjeli koliko novih instalacija dovrši početno postavljanje, aplikacija javlja našem poslužitelju, u svakom slučaju samo jednom po instalaciji, da je prvi put prikazan zaslon dobrodošlice, da je početno postavljanje dovršeno i da je nakon toga prvi put prikazan zaslon pretplate. To se događa bez obzira na to imaš li račun. Svaka poruka navodi samo radi li aplikacija na iOS-u ili Androidu i koji se od tih triju trenutaka dogodio. Ne sadrži ime, račun, identifikator instalacije ni oglašivački identifikator, jezik, verziju aplikacije, odgovore iz početnog postavljanja ni podatke o treningu.",
+          "Naš poslužitelj samo uvećava ukupan broj za taj dan za jedan, a dnevni se zbrojevi brišu nakon 400 dana. Veza prolazi kroz Cloudflare kako je gore opisano. Naš poslužitelj tvoju IP adresu upotrebljava samo privremeno u memoriji radi ograničavanja zlouporabe i ne sprema je. Budući da se poruke ne mogu povezati s tobom, ne možemo pronaći ni izbrisati pojedinačnu poruku. Ne upotrebljavaju se za oglašavanje i ne šalju se društvu Meta. Pravna osnova: naš legitimni interes da razumijemo gdje ljudi odustaju i da poboljšamo aplikaciju (KVKK čl. 5/2-f, GDPR čl. 6(1)(f))."
         ]
       },
       {
