@@ -7,7 +7,7 @@ export const tr = {
         sub: 'Puhu Software; mobil uygulama, web platformu ve yapay zeka çözümlerini tasarımdan yayına tek ekiple üretir. Aşağıdaki ürünlerin hepsini sıfırdan biz geliştirdik; aynı özeni sizin projenize taşıyoruz.',
         cta: 'Ücretsiz keşif görüşmesi al', cta2: 'Ürünlerimizi incele', assure: ['İlk görüşme ücretsiz', 'Taahhüt yok', 'Türkçe ve İngilizce'] },
       proof: { label: 'Rakamlarla Puhu Software', items: [
-        { n: '6', l: 'Sıfırdan geliştirdiğimiz uygulama' },
+        { n: '7', l: 'Sıfırdan geliştirdiğimiz uygulama' },
         { n: '1.500+', l: 'Ürünlerimizdeki otomatik test dosyası' }, { n: '3', l: 'Platform: iOS, Android ve web' } ] },
       tech: 'Kullandığımız teknolojiler',
       svc: { kicker: 'Hizmetler', title: 'Fikirden yayına, ihtiyacınız olan her şey.', lead: 'Bir ürünün başarılı olması için gereken her adımı tek çatı altında yürütüyoruz.',
@@ -16,7 +16,7 @@ export const tr = {
         s3: { h: 'Yapay zeka entegrasyonu', p: 'Ürününüze giren görsel üretimi, asistanlar ve iş akışı otomasyonları; mevcut uygulamanıza da eklenir.', tags: ['Görsel üretimi', 'Asistan', 'Otomasyon'] },
         s4: { h: 'UI/UX tasarım', p: 'Araştırmadan prototipe, tasarım sistemiyle kurulan ve ilk dokunuşta anlaşılan arayüzler.', tags: ['Tasarım sistemi', 'Prototip', 'Erişilebilirlik'] } },
       pr: { kicker: 'Ürünlerimiz', title: 'Önce kendimiz için yaptık.', lead: 'Size önerdiğimiz süreci kendi ürünlerimizde uyguluyoruz. Aşağıdaki ekranların hepsi uygulamaların kendisinden; her ürünü fikirden mağazaya kadar biz götürdük.',
-        visit: 'Siteyi ziyaret et', store: 'App Store\'da gör', play: 'Google Play\'de gör', next: 'Sıradaki ürün sizinki olabilir.', nextCta: 'Projeni konuşalım', tabsLabel: 'ekranları' },
+        visit: 'Siteyi ziyaret et', store: 'App Store\'da gör', play: 'Google Play\'de gör', soon: 'Yakında App Store ve Google Play\'de', next: 'Sıradaki ürün sizinki olabilir.', nextCta: 'Projeni konuşalım', tabsLabel: 'ekranları' },
       prod: {
         stocky: { name: 'Stocky', tag: 'Stok ve satış yönetimi',
           lead: 'Küçük ve orta ölçekli işletmeler için stok takibi ve satış yönetimi. Barkod okutup satış yapın, stoğu anlık görün, ekibinizi tek yerden yönetin. Telefonda ve tarayıcıda aynı veri.',
@@ -72,6 +72,15 @@ export const tr = {
           tabs: [ { label: 'İğne günü', h: 'Sıradaki iğne her an gözünün önünde', p: 'Geri sayım, ilaç ve doz, önerilen bölge, günün proteini ve suyu tek ekranda; iğneyi iki dokunuşla kaydet.', bullets: ['İğne günü ve bir gece önce hatırlatma', 'Bir önceki bölgeye göre bölge önerisi', 'Kaydedilmeyen iğne için nazik uyarı'], alt: ['Shotday Bugün ekranı', 'Shotday iğne kaydı'] },
             { label: 'Bölgeler ve geçmiş', h: 'Bölgeyi değiştir, takvimi tut', p: 'Vücut şemasında son iğnelerin hangi bölgede olduğu renkle görünür; takvimde iğne, yan etki ve tartı günleri.', bullets: ['Vücut ve liste görünümü', 'Kaçırılmış olabilecek iğne günü işareti', 'Günün ayrıntısı tek dokunuşla'], alt: ['Shotday enjeksiyon bölgeleri', 'Shotday takvim ve geçmiş'] },
             { label: 'İlerleme ve beslenme', h: 'Tek sayı değil, eğilim', p: 'Kilo eğrisi, başlangıçtan bu yana değişim, VKİ ve haftalık ortalama; protein ve su için günlük hedef halkaları ve seriler.', bullets: ['Hafta, ay ve tüm zamanlar', 'Hızlı protein ve su ekleme', 'Yan etki günlüğü ve haftalık örüntü'], alt: ['Shotday ilerleme ekranı', 'Shotday beslenme ekranı'] } ] },
+        totday: { name: 'Totday', tag: 'Bebek günlüğü · beslenme, bez ve uyku takibi',
+          lead: 'Bütün ailenin paylaştığı bebek günlüğü. Emzirmeyi, biberonu, bezi ve uykuyu tek elle, birkaç dokunuşla kaydet; bebeği devralan herkes kimin, ne zaman, ne kadar beslediğini görsün.',
+          stack: ['Flutter', 'Riverpod 3', 'drift (SQLite)', 'Firebase', 'RevenueCat', 'PDF rapor'],
+          points: [ { h: 'Tek günlük, her telefon', p: 'Aileni bir kodla davet et; her kayıtta kimin yazdığı görünür. Kendi telefonunda kayıt için hesap gerekmez, internetsiz de çalışır.' },
+            { h: 'İkizler için baştan düşünüldü', p: 'Tek ekranda yan yana 8 bebeğe kadar; bir beslenmeyi ikisine birden yaz, uyuyanı atla.' },
+            { h: 'Gece 3 için yapıldı', p: 'Gece saatlerinde koyu ve sıcak ekranlar, altta büyük düğmeler. 21 dilde, uygulama içinde reklam yok.' } ],
+          tabs: [ { label: 'Bugün ve aile', h: 'Sen uyurken neler olduğunu gör', p: 'Kim ne zaman beslendi, bez ne zaman değişti, kim uyuyor: hepsi tek bakışta. Akışta günün bütün kayıtları ve kimin yazdığı durur.', bullets: ['Her bebeğe ayrı ad ve renk', 'Türe göre süzülen günlük akış', 'Bakıcının sağlık bilgisini görüp görmeyeceğine sen karar verirsin'], alt: ['Totday Bugün ekranı, ikizler', 'Totday günlük akış', 'Totday aile ekranı'] },
+            { label: 'Kayıt', h: 'Tek elle, birkaç dokunuşla', p: 'Her taraf için emzirme sayacı, biberon miktarı, süt sağma, bez ve uyku. Miktar girmek için klavye gerekmez.', bullets: ['Duraklat, taraf değiştir, sıradaki tarafı gör', 'Anne sütü, mama ya da karışık', 'Gece görünümü ve uyku sesleri'], alt: ['Totday emzirme sayacı', 'Totday biberon kaydı', 'Totday gece görünümünde uyku'] },
+            { label: 'Eğilim ve büyüme', h: 'Doktora hazır git', p: '7, 14 ve 30 günlük beslenme, uyku ve bez eğilimleri; Dünya Sağlık Örgütü eğrilerinde büyüme ve doktor için tek sayfalık rapor.', bullets: ['Kilo, boy ve baş çevresi', 'Ateş, ilaç ve aşı kayıtları', 'Takip aracıdır, tıbbi tavsiye vermez'], alt: ['Totday eğilimler', 'Totday büyüme eğrisi', 'Totday doktor raporu'] } ] },
       },
       q: { kicker: 'Kalite', title: 'Kaliteyi şansa bırakmıyoruz.', lead: 'Kendi ürünlerimizde uyguladığımız standartlar, sizin projenizin de varsayılanı. Her madde bugün bu ürünlerin kod tabanında çalışan bir kural.',
         items: [
@@ -79,7 +88,7 @@ export const tr = {
           { n: '02', h: 'Erişilebilirlik ölçülür', p: '44px dokunma hedefi, AA kontrast taraması, iki kat büyütülmüş yazıda taşmayan ekranlar, ekran okuyucu etiketleri.', proof: '360 Garaj: kontrast ve yazı ölçeği testleri' },
           { n: '03', h: 'Tasarım sistemiyle kurulur', p: 'Renk, ölçü ve hareket token\'lardan gelir; ekranlarda çıplak değer yazılmaz. İki tema aynı dili konuşur.', proof: 'Her ürünün ve bu sitenin kendi tasarım sistemi' },
           { n: '04', h: 'Sözleşmeyle konuşan istemci', p: 'Mobil uygulama sunucuyla OpenAPI sözleşmesi üzerinden konuşur; her istek testte şemaya karşı doğrulanır.', proof: '360 Garaj ve Servis+' },
-          { n: '05', h: 'Baştan çok dilli', p: 'Metinler kodda değil çeviri dosyalarında; diller arası anahtar eşitliği testle korunur.', proof: 'Shotday, Bidpad ve Repmore 17; 360 Garaj 14; Stocky 13 dil' },
+          { n: '05', h: 'Baştan çok dilli', p: 'Metinler kodda değil çeviri dosyalarında; diller arası anahtar eşitliği testle korunur.', proof: 'Totday 21; Shotday, Bidpad ve Repmore 17; 360 Garaj 14; Stocky 13 dil' },
           { n: '06', h: 'Önce gizlilik', p: 'Kullanıcı izinleri kendi seçer, verisini indirip silebilir. Sırlar koda yazılmaz.', proof: '360 Garaj veri indirme, Stocky ekip yetkileri' } ] },
       pc: { kicker: 'Süreç', title: 'Nasıl çalışıyoruz?', steps: [
         { n: '01', h: 'Keşif', p: 'Hedefinizi, kullanıcılarınızı ve bütçenizi birlikte netleştiriyoruz.', out: 'Çıktı: kapsam ve aşamalı takvim' },

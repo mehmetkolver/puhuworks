@@ -8,7 +8,7 @@ export const en: Dict = {
         sub: 'Puhu Software designs and builds mobile apps, web platforms and AI features with one team, from first sketch to launch. We built every app below from scratch, and we bring the same care to yours.',
         cta: 'Book a free discovery call', cta2: 'See our products', assure: ['First call is free', 'No commitment', 'Turkish and English'] },
       proof: { label: 'Puhu Software in numbers', items: [
-        { n: '6', l: 'Apps we built from scratch' },
+        { n: '7', l: 'Apps we built from scratch' },
         { n: '1,500+', l: 'Automated test files across our products' }, { n: '3', l: 'Platforms: iOS, Android and web' } ] },
       tech: 'Technologies we use',
       svc: { kicker: 'Services', title: 'Everything you need, from idea to launch.', lead: 'We run every step a product needs to succeed under one roof.',
@@ -17,7 +17,7 @@ export const en: Dict = {
         s3: { h: 'AI integration', p: 'Image generation, assistants and workflow automation built into your product, including apps you already run.', tags: ['Image generation', 'Assistants', 'Automation'] },
         s4: { h: 'UI/UX design', p: 'From research to prototype: interfaces built on a design system and understood at first touch.', tags: ['Design systems', 'Prototyping', 'Accessibility'] } },
       pr: { kicker: 'Our products', title: 'We built them for ourselves first.', lead: 'We apply the process we offer you to our own products. Every screen below comes from the apps themselves, and we took each one from idea to the app stores.',
-        visit: 'Visit the site', store: 'View on the App Store', play: 'View on Google Play', next: 'The next product could be yours.', nextCta: 'Let’s talk', tabsLabel: 'screens' },
+        visit: 'Visit the site', store: 'View on the App Store', play: 'View on Google Play', soon: 'Coming soon to the App Store and Google Play', next: 'The next product could be yours.', nextCta: 'Let’s talk', tabsLabel: 'screens' },
       prod: {
         stocky: { name: 'Stocky', tag: 'Inventory and sales',
           lead: 'Inventory tracking and sales for small and mid-sized businesses. Scan a barcode to sell, see stock in real time, manage your team in one place. Same data on phone and browser.',
@@ -73,6 +73,15 @@ export const en: Dict = {
           tabs: [ { label: 'Shot day', h: 'Your next shot, always in view', p: 'Countdown, medication and dose, suggested site, today’s protein and water on one screen; log the shot in two taps.', bullets: ['Reminders on shot day and the night before', 'Site suggestion based on the last one', 'A gentle nudge if a shot isn’t logged'], alt: ['Shotday Today screen', 'Shotday log shot sheet'] },
             { label: 'Sites and history', h: 'Rotate sites, keep the calendar', p: 'A body map colors where your recent shots went; the calendar marks shot, side effect and weigh-in days.', bullets: ['Body and list views', 'Flags a possibly missed shot day', 'Day details in one tap'], alt: ['Shotday injection sites', 'Shotday calendar and history'] },
             { label: 'Progress and nutrition', h: 'Trends, not a single number', p: 'Weight curve, change since start, BMI and weekly average; daily goal rings and streaks for protein and water.', bullets: ['Week, month and all time', 'Quick protein and water logging', 'Side effect journal and weekly pattern'], alt: ['Shotday progress screen', 'Shotday nutrition screen'] } ] },
+        totday: { name: 'Totday', tag: 'Baby log · feeding, diapers and sleep',
+          lead: 'A baby log the whole family shares. Record breastfeeding, bottles, diapers and sleep one-handed in a few taps, so whoever takes over knows who fed the baby, when and how much.',
+          stack: ['Flutter', 'Riverpod 3', 'drift (SQLite)', 'Firebase', 'RevenueCat', 'PDF report'],
+          points: [ { h: 'One log, every phone', p: 'Invite your family with a code; every entry shows who wrote it. Logging on your own phone needs no account and works offline.' },
+            { h: 'Designed for twins from day one', p: 'Up to 8 babies side by side on one screen; log one feed for both, skip the one who’s asleep.' },
+            { h: 'Made for 3 a.m.', p: 'Dark, warm screens at night and big buttons within reach. In 21 languages, with no ads in the app.' } ],
+          tabs: [ { label: 'Today and family', h: 'Know what happened while you slept', p: 'When each baby last ate, when the diaper was changed, who’s asleep: all at a glance. The timeline keeps every entry of the day and who made it.', bullets: ['A name and color for each baby', 'Daily timeline, filtered by type', 'You decide whether a caregiver sees health details'], alt: ['Totday Today screen with twins', 'Totday daily timeline', 'Totday family screen'] },
+            { label: 'Logging', h: 'One hand, a few taps', p: 'A breastfeeding timer for each side, bottle amounts, pumping, diapers and sleep. No keyboard needed to enter an amount.', bullets: ['Pause, switch sides, see which side is next', 'Breast milk, formula or mixed', 'Night look and sleep sounds'], alt: ['Totday breastfeeding timer', 'Totday bottle entry', 'Totday sleep in the night look'] },
+            { label: 'Trends and growth', h: 'Arrive ready for the doctor', p: 'Feeding, sleep and diaper trends over 7, 14 and 30 days, growth on World Health Organization curves, and a one-page report for the doctor.', bullets: ['Weight, length and head size', 'Temperature, medicine and vaccine records', 'A tracking tool, not medical advice'], alt: ['Totday trends', 'Totday growth curve', 'Totday doctor report'] } ] },
       },
       q: { kicker: 'Quality', title: 'We don’t leave quality to chance.', lead: 'The standards we hold our own products to are the default for yours. Each item is a rule that runs in these codebases today.',
         items: [
@@ -80,7 +89,7 @@ export const en: Dict = {
           { n: '02', h: 'Accessibility is measured', p: '44px touch targets, AA contrast scans, screens that hold at double text size, screen reader labels.', proof: '360 Garaj: contrast and text scale tests' },
           { n: '03', h: 'Built on a design system', p: 'Colors, sizes and motion come from tokens, never raw values in screens. Both themes speak the same language.', proof: 'Every product, and this site, has its own design system' },
           { n: '04', h: 'Contract-checked clients', p: 'The mobile apps talk to the server through an OpenAPI contract; every request is validated against the schema in tests.', proof: '360 Garaj and Servis+' },
-          { n: '05', h: 'Multilingual from day one', p: 'Copy lives in translation files, not code; key parity across languages is enforced by tests.', proof: 'Shotday, Bidpad and Repmore 17; 360 Garaj 14; Stocky 13 languages' },
+          { n: '05', h: 'Multilingual from day one', p: 'Copy lives in translation files, not code; key parity across languages is enforced by tests.', proof: 'Totday 21; Shotday, Bidpad and Repmore 17; 360 Garaj 14; Stocky 13 languages' },
           { n: '06', h: 'Privacy first', p: 'Users choose their permissions and can download or delete their data. No secrets in code.', proof: '360 Garaj data export, Stocky team permissions' } ] },
       pc: { kicker: 'Process', title: 'How we work', steps: [
         { n: '01', h: 'Discovery', p: 'We clarify your goals, users and budget together.', out: 'Output: scope and phased timeline' },

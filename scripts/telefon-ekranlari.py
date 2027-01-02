@@ -15,7 +15,8 @@ durunca üstleri kayık görünüyordu. Bu betik scripts/ekran-ham/ içindeki ha
 Ham dosyalar: golden testlerden 600 × 1298 (durum çubuğu yok) ya da gerçek cihaz/simülatör çekiminden 600 × 1304
 (durum çubuğu var; g-charging ve g-request 2026-12-04'te 360garaj-app tanıtım çekiminden, g10 ve g13). Shotday (sd-*,
 2026-12-06) glp1-app golden altyapısıyla 393 × 854 pt, 600/393 piksel oranında, üstte 54 pt güvenli alanla çizildi;
-üst bandı boş olduğu için yalnız saat ve simgeler eklenir. Bidpad (bp-*) ve Repmore (rm-*) 2026-12-22 aynı yolla.
+üst bandı boş olduğu için yalnız saat ve simgeler eklenir. Bidpad (bp-*) ve Repmore (rm-*) 2026-12-22, Totday (td-*)
+2027-01-02 aynı yolla.
 
 Çalıştırma: python3 scripts/telefon-ekranlari.py   (Pillow gerekir; ham dosyalar değişmez, tekrar çalıştırılabilir)
 """

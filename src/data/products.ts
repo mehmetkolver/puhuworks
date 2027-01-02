@@ -2,15 +2,15 @@
  * Ürün vitrini: görseller ve yerleşim. Metinler src/i18n içinde (prod.<anahtar>), sekme sırası burada ile aynı.
  * Ekranlar uygulamaların kendi görsel (golden) testlerinden ve mağaza çekimlerinden; çizilmiş taslak değil.
  */
-export type ProductKey = 'stocky' | 'garaj' | 'servis' | 'bidpad' | 'repmore' | 'shotday';
+export type ProductKey = 'stocky' | 'garaj' | 'servis' | 'bidpad' | 'repmore' | 'shotday' | 'totday';
 
 export interface ProductShape {
   key: ProductKey;
   logos: string[];
   /** Karşı temada çizilir: sayfa koyuysa panel açık. Art arda iki ters panel olmaz. */
   inverse: boolean;
-  /** Ürünün kendi sitesi (kartta "siteyi ziyaret et" bağlantısı, 2026-12-03). */
-  url: string;
+  /** Ürünün kendi sitesi (kartta "siteyi ziyaret et" bağlantısı, 2026-12-03). Yoksa ürün henüz mağazada değildir: kart bağlantı yerine "Yakında" der. */
+  url?: string;
   /** Bağlantı ürünün sitesi değil App Store sayfası (Bidpad'in tanıtım sayfası yok, 2026-12-22): düğme "App Store'da gör" der. */
   store?: boolean;
   /** Google Play sayfası (2026-12-24: Bidpad Android'de yayına girdi). Varsa kartta ikinci düğme çıkar. */
@@ -42,6 +42,9 @@ export const PRODUCTS: ProductShape[] = [
   // Shotday (iOS + Android, 2026-12-06): ekranlar glp1-app görsel test altyapısıyla, uygulamanın örnek verisiyle.
   { key: 'shotday', url: 'https://puhusoftware.com/shotday/', logos: [img('icon-shotday')], inverse: true, tabs: [
     { phones: [img('sd-bugun'), img('sd-igne-kaydet')] }, { phones: [img('sd-bolgeler'), img('sd-gecmis')] }, { phones: [img('sd-ilerleme'), img('sd-beslenme')] } ] },
+  // Totday (iOS + Android, 2027-01-02): mağazada değil, yayına girince url / store / play eklenir. Ekranlar uygulamanın görsel test altyapısıyla, Türkçe örnek veriyle.
+  { key: 'totday', logos: [img('icon-totday')], inverse: false, tabs: [
+    { phones: [img('td-bugun'), img('td-akis'), img('td-aile')] }, { phones: [img('td-emzirme'), img('td-biberon'), img('td-uyku')] }, { phones: [img('td-egilimler'), img('td-buyume'), img('td-rapor')] } ] },
 ];
 
 /** Açılıştaki üç telefon (süs). */
